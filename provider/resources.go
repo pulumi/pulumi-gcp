@@ -502,6 +502,7 @@ var metadata []byte
 //nolint:lll
 func Provider() tfbridge.ProviderInfo {
 	gcpSDKv2 := gcpProvider.Provider()
+	addClusterKubeconfigs(gcpSDKv2)
 	p := pf.MuxShimWithDisjointgPF(context.Background(),
 		shimv2.NewProvider(gcpSDKv2, shimv2.WithPlanStateEdit(fixEmptyLabels)),
 		gcpPFProvider.New(gcpSDKv2))
@@ -1290,7 +1291,10 @@ func Provider() tfbridge.ProviderInfo {
 			},
 
 			// Container/Kubernetes resources
-			containerClusterToken:               {Tok: gcpResource(gcpKubernetes, "Cluster")},
+			containerClusterToken: {
+				Tok:    gcpResource(gcpKubernetes, "Cluster"),
+				Fields: kubeconfigsFieldInfo(),
+			},
 			"google_container_node_pool":        {Tok: gcpResource(gcpKubernetes, "NodePool")},
 			"google_container_registry":         {Tok: gcpResource(gcpKubernetes, "Registry")},
 			"google_container_aws_cluster":      {Tok: gcpResource(gcpKubernetes, "AwsCluster")},
@@ -2560,7 +2564,8 @@ func Provider() tfbridge.ProviderInfo {
 			"google_compute_health_check": {Tok: gcpDataSource(gcpCompute, "getHealthCheck")},
 
 			containerClusterToken: {
-				Tok: gcpDataSource(gcpKubernetes, "getCluster"),
+				Tok:    gcpDataSource(gcpKubernetes, "getCluster"),
+				Fields: kubeconfigsFieldInfo(),
 				Docs: &tfbridge.DocInfo{
 					Source: "google_container_cluster.html.markdown",
 				},

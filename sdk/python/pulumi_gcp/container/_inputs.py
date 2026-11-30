@@ -271,6 +271,8 @@ __all__ = [
     'ClusterIpAllocationPolicyNetworkTierConfigArgsDict',
     'ClusterIpAllocationPolicyPodCidrOverprovisionConfigArgs',
     'ClusterIpAllocationPolicyPodCidrOverprovisionConfigArgsDict',
+    'ClusterKubeconfigsArgs',
+    'ClusterKubeconfigsArgsDict',
     'ClusterLoggingConfigArgs',
     'ClusterLoggingConfigArgsDict',
     'ClusterMaintenancePolicyArgs',
@@ -8202,6 +8204,95 @@ class ClusterIpAllocationPolicyPodCidrOverprovisionConfigArgs:
     @disabled.setter
     def disabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "disabled", value)
+
+
+class ClusterKubeconfigsArgsDict(TypedDict):
+    default: NotRequired[pulumi.Input[Optional[_builtins.str]]]
+    """
+    Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+    """
+    dns: NotRequired[pulumi.Input[Optional[_builtins.str]]]
+    """
+    Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+    """
+    private_ip: NotRequired[pulumi.Input[Optional[_builtins.str]]]
+    """
+    Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+    """
+    public_ip: NotRequired[pulumi.Input[Optional[_builtins.str]]]
+    """
+    Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+    """
+
+@pulumi.input_type
+class ClusterKubeconfigsArgs:
+    def __init__(__self__, *,
+                 default: pulumi.Input[Optional[_builtins.str]] = None,
+                 dns: pulumi.Input[Optional[_builtins.str]] = None,
+                 private_ip: pulumi.Input[Optional[_builtins.str]] = None,
+                 public_ip: pulumi.Input[Optional[_builtins.str]] = None):
+        """
+        :param pulumi.Input[_builtins.str] default: Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+        :param pulumi.Input[_builtins.str] dns: Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+        :param pulumi.Input[_builtins.str] private_ip: Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+        :param pulumi.Input[_builtins.str] public_ip: Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+        """
+        if default is not None:
+            pulumi.set(__self__, "default", default)
+        if dns is not None:
+            pulumi.set(__self__, "dns", dns)
+        if private_ip is not None:
+            pulumi.set(__self__, "private_ip", private_ip)
+        if public_ip is not None:
+            pulumi.set(__self__, "public_ip", public_ip)
+
+    @_builtins.property
+    @pulumi.getter
+    def default(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+        """
+        return pulumi.get(self, "default")
+
+    @default.setter
+    def default(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "default", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def dns(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+        """
+        return pulumi.get(self, "dns")
+
+    @dns.setter
+    def dns(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "dns", value)
+
+    @_builtins.property
+    @pulumi.getter(name="privateIp")
+    def private_ip(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+        """
+        return pulumi.get(self, "private_ip")
+
+    @private_ip.setter
+    def private_ip(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "private_ip", value)
+
+    @_builtins.property
+    @pulumi.getter(name="publicIp")
+    def public_ip(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+        """
+        return pulumi.get(self, "public_ip")
+
+    @public_ip.setter
+    def public_ip(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "public_ip", value)
 
 
 class ClusterLoggingConfigArgsDict(TypedDict):

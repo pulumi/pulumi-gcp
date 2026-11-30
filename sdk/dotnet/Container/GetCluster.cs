@@ -328,6 +328,7 @@ namespace Pulumi.Gcp.Container
         public readonly string InTransitEncryptionConfig;
         public readonly int InitialNodeCount;
         public readonly ImmutableArray<Outputs.GetClusterIpAllocationPolicyResult> IpAllocationPolicies;
+        public readonly Outputs.GetClusterKubeconfigsResult Kubeconfigs;
         public readonly string LabelFingerprint;
         public readonly string? Location;
         public readonly ImmutableArray<Outputs.GetClusterLoggingConfigResult> LoggingConfigs;
@@ -482,6 +483,8 @@ namespace Pulumi.Gcp.Container
             int initialNodeCount,
 
             ImmutableArray<Outputs.GetClusterIpAllocationPolicyResult> ipAllocationPolicies,
+
+            Outputs.GetClusterKubeconfigsResult kubeconfigs,
 
             string labelFingerprint,
 
@@ -643,6 +646,7 @@ namespace Pulumi.Gcp.Container
             InTransitEncryptionConfig = inTransitEncryptionConfig;
             InitialNodeCount = initialNodeCount;
             IpAllocationPolicies = ipAllocationPolicies;
+            Kubeconfigs = kubeconfigs;
             LabelFingerprint = labelFingerprint;
             Location = location;
             LoggingConfigs = loggingConfigs;

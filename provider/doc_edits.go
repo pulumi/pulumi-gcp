@@ -25,6 +25,7 @@ func editRules(defaults []tfbridge.DocsEdit) []tfbridge.DocsEdit {
 		addCloudRunPubsubExample,
 		fixUpComposerEnvironmentWarning,
 		addContainerClusterAutopilotExample,
+		addContainerClusterKubeconfigExample,
 		fixUpServiceAccountIamConditionHeadings,
 		rewritemembersField,
 		skipBetaWarning,
@@ -289,6 +290,37 @@ var addContainerClusterAutopilotExample = targetedInsertBefore(
 		"}\n"+
 		"```\n\n",
 )
+
+// The resource and data source docs share a file name, so match on a heading only the resource doc has.
+var addContainerClusterKubeconfigExample = tfbridge.DocsEdit{
+	Path: "container_cluster.html.markdown",
+	Edit: func(_ string, content []byte) ([]byte, error) {
+		if !bytes.Contains(content, []byte("## Example Usage - with a separately managed node pool")) {
+			return content, nil
+		}
+		marker := []byte("## Argument Reference\n")
+		insertion := []byte("## Example Usage - Connecting to the Cluster\n\n" +
+			"The `kubeconfigs` output has a ready-to-use kubeconfig for each of the cluster's control plane endpoints.\n" +
+			"Pass one to a Kubernetes provider to deploy workloads to the cluster.\n" +
+			"Use `default` unless you need a specific endpoint, " +
+			"such as `private_ip` from inside the cluster's VPC or `dns` for DNS-based access.\n\n" +
+			"The kubeconfigs authenticate with " +
+			"[`gke-gcloud-auth-plugin`]" +
+			"(https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin), " +
+			"which must be installed wherever the kubeconfig is used.\n\n" +
+			"```hcl\n" +
+			"resource \"google_container_cluster\" \"primary\" {\n" +
+			"  name               = \"my-gke-cluster\"\n" +
+			"  location           = \"us-central1\"\n" +
+			"  initial_node_count = 1\n" +
+			"}\n\n" +
+			"output \"kubeconfig\" {\n" +
+			"  value = google_container_cluster.primary.kubeconfigs[0].default\n" +
+			"}\n" +
+			"```\n\n")
+		return bytes.Replace(content, marker, append(insertion, marker...), 1), nil
+	},
+}
 
 var fixUpServiceAccountIamConditionHeadings = tfbridge.DocsEdit{
 	Path: serviceAccountIamDocSource,

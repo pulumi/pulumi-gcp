@@ -30,6 +30,7 @@ import com.pulumi.gcp.container.outputs.ClusterGatewayApiConfig;
 import com.pulumi.gcp.container.outputs.ClusterGkeAutoUpgradeConfig;
 import com.pulumi.gcp.container.outputs.ClusterIdentityServiceConfig;
 import com.pulumi.gcp.container.outputs.ClusterIpAllocationPolicy;
+import com.pulumi.gcp.container.outputs.ClusterKubeconfigs;
 import com.pulumi.gcp.container.outputs.ClusterLoggingConfig;
 import com.pulumi.gcp.container.outputs.ClusterMaintenancePolicy;
 import com.pulumi.gcp.container.outputs.ClusterManagedMachineLearningDiagnosticsConfig;
@@ -364,6 +365,48 @@ import javax.annotation.Nullable;
  *             .enableAutopilot(true)
  *             .build());
  * 
+ *     }
+ * }
+ * }
+ * </pre>
+ * 
+ * ### Connecting To The Cluster
+ * 
+ * The `kubeconfigs` output has a ready-to-use kubeconfig for each of the cluster&#39;s control plane endpoints.
+ * Pass one to a Kubernetes provider to deploy workloads to the cluster.
+ * Use `default` unless you need a specific endpoint, such as `privateIp` from inside the cluster&#39;s VPC or `dns` for DNS-based access.
+ * 
+ * The kubeconfigs authenticate with [`gke-gcloud-auth-plugin`](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin), which must be installed wherever the kubeconfig is used.
+ * 
+ * <pre>
+ * {@code
+ * package generated_program;
+ * 
+ * import com.pulumi.Context;
+ * import com.pulumi.Pulumi;
+ * import com.pulumi.core.Output;
+ * import com.pulumi.gcp.container.Cluster;
+ * import com.pulumi.gcp.container.ClusterArgs;
+ * import java.util.ArrayList;
+ * import java.util.Arrays;
+ * import java.util.Map;
+ * import java.io.File;
+ * import java.nio.file.Files;
+ * import java.nio.file.Paths;
+ * 
+ * public class App {
+ *     public static void main(String[] args) {
+ *         Pulumi.run(App::stack);
+ *     }
+ * 
+ *     public static void stack(Context ctx) {
+ *         var primary = new Cluster("primary", ClusterArgs.builder()
+ *             .name("my-gke-cluster")
+ *             .location("us-central1")
+ *             .initialNodeCount(1)
+ *             .build());
+ * 
+ *         ctx.export("kubeconfig", primary.kubeconfigs().applyValue(_kubeconfigs -> _kubeconfigs.default()));
  *     }
  * }
  * }
@@ -1172,6 +1215,20 @@ public class Cluster extends com.pulumi.resources.CustomResource {
      */
     public Output<ClusterIpAllocationPolicy> ipAllocationPolicy() {
         return this.ipAllocationPolicy;
+    }
+    /**
+     * Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+     * 
+     */
+    @Export(name="kubeconfigs", refs={ClusterKubeconfigs.class}, tree="[0]")
+    private Output<ClusterKubeconfigs> kubeconfigs;
+
+    /**
+     * @return Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+     * 
+     */
+    public Output<ClusterKubeconfigs> kubeconfigs() {
+        return this.kubeconfigs;
     }
     /**
      * The fingerprint of the set of labels for this cluster.

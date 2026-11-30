@@ -25,6 +25,7 @@ import com.pulumi.gcp.container.inputs.ClusterGatewayApiConfigArgs;
 import com.pulumi.gcp.container.inputs.ClusterGkeAutoUpgradeConfigArgs;
 import com.pulumi.gcp.container.inputs.ClusterIdentityServiceConfigArgs;
 import com.pulumi.gcp.container.inputs.ClusterIpAllocationPolicyArgs;
+import com.pulumi.gcp.container.inputs.ClusterKubeconfigsArgs;
 import com.pulumi.gcp.container.inputs.ClusterLoggingConfigArgs;
 import com.pulumi.gcp.container.inputs.ClusterMaintenancePolicyArgs;
 import com.pulumi.gcp.container.inputs.ClusterManagedMachineLearningDiagnosticsConfigArgs;
@@ -896,6 +897,21 @@ public final class ClusterState extends com.pulumi.resources.ResourceArgs {
      */
     public Optional<Output<ClusterIpAllocationPolicyArgs>> ipAllocationPolicy() {
         return Optional.ofNullable(this.ipAllocationPolicy);
+    }
+
+    /**
+     * Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+     * 
+     */
+    @Import(name="kubeconfigs")
+    private @Nullable Output<ClusterKubeconfigsArgs> kubeconfigs;
+
+    /**
+     * @return Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+     * 
+     */
+    public Optional<Output<ClusterKubeconfigsArgs>> kubeconfigs() {
+        return Optional.ofNullable(this.kubeconfigs);
     }
 
     /**
@@ -2016,6 +2032,7 @@ public final class ClusterState extends com.pulumi.resources.ResourceArgs {
         this.inTransitEncryptionConfig = $.inTransitEncryptionConfig;
         this.initialNodeCount = $.initialNodeCount;
         this.ipAllocationPolicy = $.ipAllocationPolicy;
+        this.kubeconfigs = $.kubeconfigs;
         this.labelFingerprint = $.labelFingerprint;
         this.location = $.location;
         this.loggingConfig = $.loggingConfig;
@@ -3212,6 +3229,27 @@ public final class ClusterState extends com.pulumi.resources.ResourceArgs {
          */
         public Builder ipAllocationPolicy(ClusterIpAllocationPolicyArgs ipAllocationPolicy) {
             return ipAllocationPolicy(Output.of(ipAllocationPolicy));
+        }
+
+        /**
+         * @param kubeconfigs Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder kubeconfigs(@Nullable Output<ClusterKubeconfigsArgs> kubeconfigs) {
+            $.kubeconfigs = kubeconfigs;
+            return this;
+        }
+
+        /**
+         * @param kubeconfigs Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+         * 
+         * @return builder
+         * 
+         */
+        public Builder kubeconfigs(ClusterKubeconfigsArgs kubeconfigs) {
+            return kubeconfigs(Output.of(kubeconfigs));
         }
 
         /**

@@ -163,6 +163,7 @@ type LookupClusterResult struct {
 	InTransitEncryptionConfig                string                                              `pulumi:"inTransitEncryptionConfig"`
 	InitialNodeCount                         int                                                 `pulumi:"initialNodeCount"`
 	IpAllocationPolicies                     []GetClusterIpAllocationPolicy                      `pulumi:"ipAllocationPolicies"`
+	Kubeconfigs                              GetClusterKubeconfigs                               `pulumi:"kubeconfigs"`
 	LabelFingerprint                         string                                              `pulumi:"labelFingerprint"`
 	Location                                 *string                                             `pulumi:"location"`
 	LoggingConfigs                           []GetClusterLoggingConfig                           `pulumi:"loggingConfigs"`
@@ -465,6 +466,10 @@ func (o LookupClusterResultOutput) InitialNodeCount() pulumi.IntOutput {
 
 func (o LookupClusterResultOutput) IpAllocationPolicies() GetClusterIpAllocationPolicyArrayOutput {
 	return o.ApplyT(func(v LookupClusterResult) []GetClusterIpAllocationPolicy { return v.IpAllocationPolicies }).(GetClusterIpAllocationPolicyArrayOutput)
+}
+
+func (o LookupClusterResultOutput) Kubeconfigs() GetClusterKubeconfigsOutput {
+	return o.ApplyT(func(v LookupClusterResult) GetClusterKubeconfigs { return v.Kubeconfigs }).(GetClusterKubeconfigsOutput)
 }
 
 func (o LookupClusterResultOutput) LabelFingerprint() pulumi.StringOutput {

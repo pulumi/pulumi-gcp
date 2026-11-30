@@ -140,6 +140,7 @@ export interface GetClusterResult {
     readonly inTransitEncryptionConfig: string;
     readonly initialNodeCount: number;
     readonly ipAllocationPolicies: outputs.container.GetClusterIpAllocationPolicy[];
+    readonly kubeconfigs: outputs.container.GetClusterKubeconfigs;
     readonly labelFingerprint: string;
     readonly location?: string;
     readonly loggingConfigs: outputs.container.GetClusterLoggingConfig[];
