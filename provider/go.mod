@@ -197,7 +197,7 @@ require (
 	github.com/pulumi/inflector v0.2.1 // indirect
 	github.com/pulumi/pulumi-cloud-sdk/go v1.20261125.0 // indirect
 	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.0 // indirect
-	github.com/pulumi/pulumi-hcl v0.20.4 // indirect
+	github.com/pulumi/pulumi-hcl v0.20.5 // indirect
 	github.com/pulumi/pulumi-java v1.40.5 // indirect
 	github.com/pulumi/pulumi-yaml v1.39.2 // indirect
 	github.com/pulumi/terraform-diff-reader v0.0.2 // indirect
