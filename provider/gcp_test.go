@@ -18,7 +18,6 @@ import (
 	"github.com/pulumi/pulumi-terraform-bridge/v3/unstable/testutil"
 	"github.com/pulumi/pulumi/sdk/v3/go/common/diag"
 	"github.com/pulumi/pulumi/sdk/v3/go/common/resource"
-	pulumirpc "github.com/pulumi/pulumi/sdk/v3/proto/go"
 )
 
 func RegionListReturnHandler(regions []string) func(http.ResponseWriter, *http.Request) {
@@ -300,7 +299,6 @@ func (e *expectLogs) assertDone() {
 	assert.Fail(e.t, "un-popped logs found", "logs: %#v", e.expected)
 }
 
-// TestPreConfigureCallbackCredentialsHint checks that only missing credentials carry the ESC hint.
 func TestPreConfigureCallbackCredentialsHint(t *testing.T) {
 	tests := []struct {
 		name        string
@@ -336,8 +334,9 @@ func TestPreConfigureCallbackCredentialsHint(t *testing.T) {
 			if !tt.wantHint {
 				assert.Nil(t, hint)
 			} else {
-				assert.Equal(t, pulumirpc.Hint_DYNAMIC_CREDENTIALS, hint.GetKind())
-				assert.Contains(t, hint.GetMessage(), "`pulumi env setup gcp`")
+				require.NotNil(t, hint)
+				assert.Equal(t, tfbridge.HintDynamicCredentials, hint.Kind)
+				assert.Contains(t, hint.Message, "`pulumi env setup gcp`")
 			}
 		})
 	}
