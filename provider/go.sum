@@ -649,8 +649,8 @@ github.com/pulumi/pulumi-cloud-sdk/go v1.20261125.0 h1:2/3+TlWgJyzi+jiq1EoaQ37i7
 github.com/pulumi/pulumi-cloud-sdk/go v1.20261125.0/go.mod h1:aMwd3130zrFnJzpXi0X+Jd9DidPGT2I5zwGOhqqQ/GA=
 github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.0 h1:obJ0vnTUzQ4+PkO4blKThgUAnrsIKNd09fdyl3it5Eg=
 github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.0/go.mod h1:WhDgw/5uytP3Aeexzy7YKkFN9xrl8hN+uJUywEUJ3aU=
-github.com/pulumi/pulumi-hcl v0.20.4 h1:bIZWDiVim8B3ov7x+H1mh97HJBMS0kVg/jTDBGNx3T8=
-github.com/pulumi/pulumi-hcl v0.20.4/go.mod h1:66vcfhlCU8XtU8MhqHvfItKKz3JD8az5ksN1GYnlLEc=
+github.com/pulumi/pulumi-hcl v0.20.5 h1:muJDCdewVclW9rkq3Zxue5El9ZBm0uCkPMmBcyTsHyo=
+github.com/pulumi/pulumi-hcl v0.20.5/go.mod h1:kNLwPiACtH7/wkucqXL/TW0TUKrtAQqKuWslhfyVFWs=
 github.com/pulumi/pulumi-java v1.40.5 h1:nIQnDQRu31a6OxOt54RSutWVnOMBMlI8TmwNs8MUM9g=
 github.com/pulumi/pulumi-java v1.40.5/go.mod h1:3ljHfLeVFkMNuiWhyh+9ggQtWSgzqnkwo9qdOa0sQV4=
 github.com/pulumi/pulumi-terraform-bridge/v3 v3.143.1-0.20261124170342-7f8afdddeb60 h1:soba2bmui4fcrIMyzVLWWLeyL3HMm2GBKmsEHBjxjEI=
