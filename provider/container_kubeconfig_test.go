@@ -26,6 +26,23 @@ func TestProviderExposesClusterKubeconfigs(t *testing.T) {
 	assert.True(t, ok, "data source %s has no %s attribute", containerClusterToken, kubeconfigsField)
 }
 
+//nolint:staticcheck // The Terraform provider registers the deprecated non-context CRUD functions.
+func TestClusterKubeconfigsWrapEveryOperationThatReadsTheCluster(t *testing.T) {
+	p := gcpProvider.Provider()
+	addClusterKubeconfigs(p)
+
+	res := p.ResourcesMap[containerClusterToken]
+	ds := p.DataSourcesMap[containerClusterToken]
+	require.NotNil(t, res, "resource %s missing", containerClusterToken)
+	require.NotNil(t, ds, "data source %s missing", containerClusterToken)
+
+	msg := "%s %s is no longer registered as a non-context function, so kubeconfigs is not set after it"
+	assert.NotNil(t, res.Create, msg, containerClusterToken, "Create")
+	assert.NotNil(t, res.Read, msg, containerClusterToken, "Read")
+	assert.NotNil(t, res.Update, msg, containerClusterToken, "Update")
+	assert.NotNil(t, ds.Read, msg, "data source "+containerClusterToken, "Read")
+}
+
 func TestClusterKubeconfigs(t *testing.T) {
 	type want struct {
 		server string

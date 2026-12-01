@@ -6,8 +6,9 @@ import (
 	"fmt"
 
 	"github.com/hashicorp/terraform-plugin-sdk/v2/helper/schema"
-	"github.com/pulumi/pulumi-terraform-bridge/v3/pkg/tfbridge"
 	"gopkg.in/yaml.v3"
+
+	"github.com/pulumi/pulumi-terraform-bridge/v3/pkg/tfbridge"
 )
 
 const (
@@ -23,38 +24,27 @@ const (
 )
 
 // addClusterKubeconfigs adds a computed kubeconfigs block to google_container_cluster (resource and data source).
-// Upstream has no such attribute, and generating it here keeps it available in every SDK without overlays.
+// The Terraform provider has no such attribute, and adding it here keeps it available in every SDK without overlays.
 //
-//nolint:staticcheck // Upstream registers the deprecated non-context CRUD functions, so those are what we wrap.
+// This depends on the Terraform provider's cluster schema and CRUD functions. Tests in
+// container_kubeconfig_test.go fail if a provider upgrade changes them, so this skips missing pieces
+// instead of failing at runtime.
+//
+//nolint:staticcheck // The Terraform provider registers the deprecated non-context CRUD functions.
 func addClusterKubeconfigs(p *schema.Provider) {
-	res, ok := p.ResourcesMap[containerClusterToken]
-	if !ok {
-		panic(fmt.Sprintf("resource %q not found in upstream provider", containerClusterToken))
+	if res, ok := p.ResourcesMap[containerClusterToken]; ok {
+		res.Schema[kubeconfigsField] = kubeconfigsSchema(
+			" Existing clusters get this value on the next refresh or update.")
+		// Create and Update call the Terraform provider's read function directly rather than through the schema,
+		// so wrapping Read alone would leave kubeconfigs unset after those operations.
+		res.Create = withKubeconfigs(res.Create)
+		res.Read = withKubeconfigs(res.Read)
+		res.Update = withKubeconfigs(res.Update)
 	}
-	ds, ok := p.DataSourcesMap[containerClusterToken]
-	if !ok {
-		panic(fmt.Sprintf("data source %q not found in upstream provider", containerClusterToken))
+	if ds, ok := p.DataSourcesMap[containerClusterToken]; ok {
+		ds.Schema[kubeconfigsField] = kubeconfigsSchema("")
+		ds.Read = withKubeconfigs(ds.Read)
 	}
-	for _, field := range []string{"endpoint", "master_auth", "private_cluster_config", "control_plane_endpoints_config"} {
-		if _, ok := res.Schema[field]; !ok {
-			panic(fmt.Sprintf("%s.%s not found in upstream provider", containerClusterToken, field))
-		}
-	}
-
-	if res.Create == nil || res.Read == nil || res.Update == nil || ds.Read == nil {
-		panic(fmt.Sprintf("%s no longer uses the CRUD functions that kubeconfigs wraps", containerClusterToken))
-	}
-
-	res.Schema[kubeconfigsField] = kubeconfigsSchema(
-		" Existing clusters get this value on the next refresh or update.")
-	ds.Schema[kubeconfigsField] = kubeconfigsSchema("")
-
-	// Create and Update call upstream's read function directly rather than through the schema,
-	// so wrapping Read alone would leave kubeconfigs unset after those operations.
-	res.Create = withKubeconfigs(res.Create)
-	res.Read = withKubeconfigs(res.Read)
-	res.Update = withKubeconfigs(res.Update)
-	ds.Read = withKubeconfigs(ds.Read)
 }
 
 // kubeconfigsFieldInfo exposes kubeconfigs as a single object. SDKv2 rejects MaxItems on computed-only
@@ -95,6 +85,9 @@ func kubeconfigsSchema(extraDescription string) *schema.Schema {
 type crudFunc = func(*schema.ResourceData, interface{}) error
 
 func withKubeconfigs(f crudFunc) crudFunc {
+	if f == nil {
+		return nil
+	}
 	return func(d *schema.ResourceData, meta interface{}) error {
 		if err := f(d, meta); err != nil {
 			return err
@@ -116,6 +109,10 @@ func clusterKubeconfigs(d *schema.ResourceData) ([]map[string]interface{}, error
 		s, _ := d.Get(key).(string)
 		return s
 	}
+	getBool := func(key string) bool {
+		b, _ := d.Get(key).(bool)
+		return b
+	}
 
 	name := fmt.Sprintf("gke_%s_%s_%s", getString("project"), getString("location"), getString("name"))
 	ca := getString("master_auth.0.cluster_ca_certificate")
@@ -123,10 +120,10 @@ func clusterKubeconfigs(d *schema.ResourceData) ([]map[string]interface{}, error
 
 	// The block is absent on clusters that predate it, and absence means IP endpoints are enabled.
 	ipEndpoints, _ := d.Get("control_plane_endpoints_config.0.ip_endpoints_config").([]interface{})
-	ipEnabled := len(ipEndpoints) == 0 || d.Get("control_plane_endpoints_config.0.ip_endpoints_config.0.enabled").(bool)
+	ipEnabled := len(ipEndpoints) == 0 || getBool("control_plane_endpoints_config.0.ip_endpoints_config.0.enabled")
 
 	publicIP := getString("private_cluster_config.0.public_endpoint")
-	if publicIP == "" && !d.Get("private_cluster_config.0.enable_private_endpoint").(bool) {
+	if publicIP == "" && !getBool("private_cluster_config.0.enable_private_endpoint") {
 		publicIP = endpoint
 	}
 	privateIP := getString("private_cluster_config.0.private_endpoint")
