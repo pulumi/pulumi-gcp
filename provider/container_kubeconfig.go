@@ -4,9 +4,10 @@ package gcp
 
 import (
 	"fmt"
+	"strings"
+	"text/template"
 
 	"github.com/hashicorp/terraform-plugin-sdk/v2/helper/schema"
-	"gopkg.in/yaml.v3"
 
 	"github.com/pulumi/pulumi-terraform-bridge/v3/pkg/tfbridge"
 )
@@ -18,19 +19,11 @@ const (
 	kubeconfigPublicIP  = "public_ip"
 	kubeconfigPrivateIP = "private_ip"
 	kubeconfigDNS       = "dns"
-
-	gkeAuthPluginInstallHint = "Install gke-gcloud-auth-plugin for use with kubectl by following " +
-		"https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin"
 )
 
 // addClusterKubeconfigs adds a computed kubeconfigs block to google_container_cluster (resource and data source).
-// The Terraform provider has no such attribute, and adding it here keeps it available in every SDK without overlays.
 //
-// This depends on the Terraform provider's cluster schema and CRUD functions. Tests in
-// container_kubeconfig_test.go fail if a provider upgrade changes them, so this skips missing pieces
-// instead of failing at runtime.
-//
-//nolint:staticcheck // The Terraform provider registers the deprecated non-context CRUD functions.
+//nolint:staticcheck // SDKv2 deprecates Create/Read/Update, but they're the fields google_container_cluster sets.
 func addClusterKubeconfigs(p *schema.Provider) {
 	if res, ok := p.ResourcesMap[containerClusterToken]; ok {
 		res.Schema[kubeconfigsField] = kubeconfigsSchema(
@@ -166,68 +159,39 @@ func clusterKubeconfigs(d *schema.ResourceData) ([]map[string]interface{}, error
 	return []map[string]interface{}{result}, nil
 }
 
-type kubeconfig struct {
-	APIVersion     string              `yaml:"apiVersion"`
-	Kind           string              `yaml:"kind"`
-	Clusters       []kubeconfigCluster `yaml:"clusters"`
-	Contexts       []kubeconfigContext `yaml:"contexts"`
-	CurrentContext string              `yaml:"current-context"`
-	Users          []kubeconfigUser    `yaml:"users"`
-}
-
-type kubeconfigCluster struct {
-	Name    string `yaml:"name"`
-	Cluster struct {
-		Server                   string `yaml:"server"`
-		CertificateAuthorityData string `yaml:"certificate-authority-data,omitempty"`
-	} `yaml:"cluster"`
-}
-
-type kubeconfigContext struct {
-	Name    string `yaml:"name"`
-	Context struct {
-		Cluster string `yaml:"cluster"`
-		User    string `yaml:"user"`
-	} `yaml:"context"`
-}
-
-type kubeconfigUser struct {
-	Name string `yaml:"name"`
-	User struct {
-		Exec struct {
-			APIVersion         string `yaml:"apiVersion"`
-			Command            string `yaml:"command"`
-			InstallHint        string `yaml:"installHint"`
-			ProvideClusterInfo bool   `yaml:"provideClusterInfo"`
-		} `yaml:"exec"`
-	} `yaml:"user"`
-}
+// kubeconfigTemplate matches what `gcloud container clusters get-credentials` writes.
+// The values are cluster names, hosts and base64 data, none of which need YAML quoting.
+var kubeconfigTemplate = template.Must(template.New("kubeconfig").Parse(`apiVersion: v1
+kind: Config
+clusters:
+- name: {{ .Name }}
+  cluster:
+    server: {{ .Server }}
+{{- if .CAData }}
+    certificate-authority-data: {{ .CAData }}
+{{- end }}
+contexts:
+- name: {{ .Name }}
+  context:
+    cluster: {{ .Name }}
+    user: {{ .Name }}
+current-context: {{ .Name }}
+users:
+- name: {{ .Name }}
+  user:
+    exec:
+      apiVersion: client.authentication.k8s.io/v1beta1
+      command: gke-gcloud-auth-plugin
+      installHint: Install gke-gcloud-auth-plugin for use with kubectl by following
+        https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin
+      provideClusterInfo: true
+`))
 
 func renderKubeconfig(name, server, caData string) (string, error) {
-	cluster := kubeconfigCluster{Name: name}
-	cluster.Cluster.Server = server
-	cluster.Cluster.CertificateAuthorityData = caData
-
-	context := kubeconfigContext{Name: name}
-	context.Context.Cluster = name
-	context.Context.User = name
-
-	user := kubeconfigUser{Name: name}
-	user.User.Exec.APIVersion = "client.authentication.k8s.io/v1beta1"
-	user.User.Exec.Command = "gke-gcloud-auth-plugin"
-	user.User.Exec.InstallHint = gkeAuthPluginInstallHint
-	user.User.Exec.ProvideClusterInfo = true
-
-	out, err := yaml.Marshal(kubeconfig{
-		APIVersion:     "v1",
-		Kind:           "Config",
-		Clusters:       []kubeconfigCluster{cluster},
-		Contexts:       []kubeconfigContext{context},
-		CurrentContext: name,
-		Users:          []kubeconfigUser{user},
-	})
+	var out strings.Builder
+	err := kubeconfigTemplate.Execute(&out, struct{ Name, Server, CAData string }{name, server, caData})
 	if err != nil {
 		return "", fmt.Errorf("rendering kubeconfig for %s: %w", name, err)
 	}
-	return string(out), nil
+	return out.String(), nil
 }

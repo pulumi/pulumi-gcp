@@ -26,7 +26,7 @@ func TestProviderExposesClusterKubeconfigs(t *testing.T) {
 	assert.True(t, ok, "data source %s has no %s attribute", containerClusterToken, kubeconfigsField)
 }
 
-//nolint:staticcheck // The Terraform provider registers the deprecated non-context CRUD functions.
+//nolint:staticcheck // SDKv2 deprecates Create/Read/Update, but they're the fields google_container_cluster sets.
 func TestClusterKubeconfigsWrapEveryOperationThatReadsTheCluster(t *testing.T) {
 	p := gcpProvider.Provider()
 	addClusterKubeconfigs(p)
@@ -236,4 +236,101 @@ func TestClusterKubeconfigs(t *testing.T) {
 			}
 		})
 	}
+}
+
+func TestRenderKubeconfig(t *testing.T) {
+	tests := []struct {
+		name   string
+		server string
+		caData string
+		want   string
+	}{
+		{
+			name:   "IP endpoint with CA data",
+			server: "https://34.1.1.1",
+			caData: "Y2EtZGF0YQ==",
+			want: `apiVersion: v1
+kind: Config
+clusters:
+- name: gke_my-project_us-central1_my-cluster
+  cluster:
+    server: https://34.1.1.1
+    certificate-authority-data: Y2EtZGF0YQ==
+contexts:
+- name: gke_my-project_us-central1_my-cluster
+  context:
+    cluster: gke_my-project_us-central1_my-cluster
+    user: gke_my-project_us-central1_my-cluster
+current-context: gke_my-project_us-central1_my-cluster
+users:
+- name: gke_my-project_us-central1_my-cluster
+  user:
+    exec:
+      apiVersion: client.authentication.k8s.io/v1beta1
+      command: gke-gcloud-auth-plugin
+      installHint: Install gke-gcloud-auth-plugin for use with kubectl by following
+        https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin
+      provideClusterInfo: true
+`,
+		},
+		{
+			name:   "DNS endpoint without CA data",
+			server: "https://gke-abc123.us-central1.gke.goog",
+			want: `apiVersion: v1
+kind: Config
+clusters:
+- name: gke_my-project_us-central1_my-cluster
+  cluster:
+    server: https://gke-abc123.us-central1.gke.goog
+contexts:
+- name: gke_my-project_us-central1_my-cluster
+  context:
+    cluster: gke_my-project_us-central1_my-cluster
+    user: gke_my-project_us-central1_my-cluster
+current-context: gke_my-project_us-central1_my-cluster
+users:
+- name: gke_my-project_us-central1_my-cluster
+  user:
+    exec:
+      apiVersion: client.authentication.k8s.io/v1beta1
+      command: gke-gcloud-auth-plugin
+      installHint: Install gke-gcloud-auth-plugin for use with kubectl by following
+        https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin
+      provideClusterInfo: true
+`,
+		},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got, err := renderKubeconfig("gke_my-project_us-central1_my-cluster", tt.server, tt.caData)
+			require.NoError(t, err)
+			assert.Equal(t, tt.want, got)
+		})
+	}
+}
+
+type kubeconfig struct {
+	CurrentContext string `yaml:"current-context"`
+	Clusters       []struct {
+		Name    string `yaml:"name"`
+		Cluster struct {
+			Server                   string `yaml:"server"`
+			CertificateAuthorityData string `yaml:"certificate-authority-data"`
+		} `yaml:"cluster"`
+	} `yaml:"clusters"`
+	Contexts []struct {
+		Context struct {
+			Cluster string `yaml:"cluster"`
+			User    string `yaml:"user"`
+		} `yaml:"context"`
+	} `yaml:"contexts"`
+	Users []struct {
+		User struct {
+			Exec struct {
+				Command            string `yaml:"command"`
+				ProvideClusterInfo bool   `yaml:"provideClusterInfo"`
+			} `yaml:"exec"`
+		} `yaml:"user"`
+	} `yaml:"users"`
 }
