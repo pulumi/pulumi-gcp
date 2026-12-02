@@ -41,5 +41,9 @@ go.work.sum
 # Ignore local mise config
 mise.local.toml
 
+# Python tooling caches (scripts/ci-test-timing)
+__pycache__/
+.ruff_cache/
+
 # Don't ignore schema.go if it's part of the Go SDK
 !sdk/go/**/schema.go
