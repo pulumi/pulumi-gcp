@@ -13,9 +13,6 @@ The GCP provider must be configured with credentials to deploy and update resour
 
 ## Example
 
-<!---
-javascript removed
---->
 {{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
 
 {{% choosable language typescript %}}
