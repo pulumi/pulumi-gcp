@@ -402,6 +402,20 @@ var noCredentialsErr string
 //go:embed errors/wrong_region.txt
 var wrongRegionErr string
 
+const escHintMessage = "Pulumi ESC can give your stacks short-lived Google Cloud credentials through OIDC. " +
+	"To set it up, run `pulumi env setup gcp`.\nLearn more: " +
+	"https://www.pulumi.com/registry/packages/gcp/installation-configuration/?utm_source=cli#authenticate-with-dynamically-generated-credentials" //nolint:lll // URL
+
+// credentialsFailure hints at dynamic credentials only when no credentials are found. Credentials that are set but
+// can't be loaded, such as a malformed key file, are a configuration mistake.
+func credentialsFailure(err error) tfbridge.CheckFailureError {
+	failure := tfbridge.CheckFailureErrorElement{Reason: fmt.Sprintf(noCredentialsErr, err)}
+	if strings.Contains(err.Error(), "could not find default credentials") {
+		failure.Hint = &tfbridge.Hint{Kind: tfbridge.HintDynamicCredentials, Message: escHintMessage}
+	}
+	return tfbridge.CheckFailureError{Failures: []tfbridge.CheckFailureErrorElement{failure}}
+}
+
 //go:embed errors/no_project.txt
 var noProjectErr string
 
@@ -466,7 +480,7 @@ func preConfigureCallbackWithLogger(
 		// validate the gcloud config
 		err := config.LoadAndValidate(ctx)
 		if err != nil {
-			return fmt.Errorf(noCredentialsErr, err)
+			return credentialsFailure(err)
 		}
 
 		if !skipRegionValidation && config.Region != "" && config.Project != "" {
