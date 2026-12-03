@@ -204,18 +204,18 @@ jobs:
         sdk: all
         version: ${{ inputs.version }}
         npmTrustedPublishing: true
-        nugetTrustedPublishing: false
-        pypiTrustedPublishing: false
+        nugetTrustedPublishing: true
+        nugetUser: ${{ steps.esc-secrets.outputs.NUGET_USER }}
+        pypiTrustedPublishing: true
       env:
-        PYPI_USERNAME: __token__
-        PYPI_PASSWORD: ${{ steps.esc-secrets.outputs.PYPI_API_TOKEN }}
+        PYPI_PASSWORD: ""
         NODE_AUTH_TOKEN: ""
         SIGNING_KEY: ${{ steps.esc-secrets.outputs.JAVA_SIGNING_KEY }}
         SIGNING_KEY_ID: ${{ steps.esc-secrets.outputs.JAVA_SIGNING_KEY_ID }}
         SIGNING_PASSWORD: ${{ steps.esc-secrets.outputs.JAVA_SIGNING_PASSWORD }}
         PUBLISH_REPO_PASSWORD: ${{ steps.esc-secrets.outputs.OSSRH_PASSWORD }}
         PUBLISH_REPO_USERNAME: ${{ steps.esc-secrets.outputs.OSSRH_USERNAME }}
-        NUGET_PUBLISH_KEY: ${{ steps.esc-secrets.outputs.NUGET_PUBLISH_KEY }}
+        NUGET_PUBLISH_KEY: ""
     - name: Publish SDKs (except Java)
       if: inputs.skipJavaSdk == true
       uses: pulumi/pulumi-package-publisher@v0.2.0
@@ -223,16 +223,16 @@ jobs:
         sdk: all,!java
         version: ${{ inputs.version }}
         npmTrustedPublishing: true
-        nugetTrustedPublishing: false
-        pypiTrustedPublishing: false
+        nugetTrustedPublishing: true
+        nugetUser: ${{ steps.esc-secrets.outputs.NUGET_USER }}
+        pypiTrustedPublishing: true
       env:
-        PYPI_USERNAME: __token__
-        PYPI_PASSWORD: ${{ steps.esc-secrets.outputs.PYPI_API_TOKEN }}
+        PYPI_PASSWORD: ""
         NODE_AUTH_TOKEN: ""
         SIGNING_KEY: ${{ steps.esc-secrets.outputs.JAVA_SIGNING_KEY }}
         SIGNING_KEY_ID: ${{ steps.esc-secrets.outputs.JAVA_SIGNING_KEY_ID }}
         SIGNING_PASSWORD: ${{ steps.esc-secrets.outputs.JAVA_SIGNING_PASSWORD }}
-        NUGET_PUBLISH_KEY: ${{ steps.esc-secrets.outputs.NUGET_PUBLISH_KEY }}
+        NUGET_PUBLISH_KEY: ""
     - name: Download Go SDK
       uses: ./.github/actions/download-sdk
       with:
