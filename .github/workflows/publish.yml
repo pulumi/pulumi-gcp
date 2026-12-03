@@ -84,7 +84,7 @@ jobs:
     - name: Install project dependencies
       run: mise deps install
     - name: Configure AWS Credentials
-      uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+      uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
       with:
         aws-access-key-id: ${{ steps.esc-secrets.outputs.AWS_ACCESS_KEY_ID }}
         aws-region: us-east-2
@@ -199,11 +199,13 @@ jobs:
         registry-url: https://registry.npmjs.org
     - name: Publish SDKs
       if: inputs.skipJavaSdk == false
-      uses: pulumi/pulumi-package-publisher@v0.1.0
+      uses: pulumi/pulumi-package-publisher@v0.2.0
       with:
         sdk: all
         version: ${{ inputs.version }}
         npmTrustedPublishing: true
+        nugetTrustedPublishing: false
+        pypiTrustedPublishing: false
       env:
         PYPI_USERNAME: __token__
         PYPI_PASSWORD: ${{ steps.esc-secrets.outputs.PYPI_API_TOKEN }}
@@ -216,11 +218,13 @@ jobs:
         NUGET_PUBLISH_KEY: ${{ steps.esc-secrets.outputs.NUGET_PUBLISH_KEY }}
     - name: Publish SDKs (except Java)
       if: inputs.skipJavaSdk == true
-      uses: pulumi/pulumi-package-publisher@v0.1.0
+      uses: pulumi/pulumi-package-publisher@v0.2.0
       with:
         sdk: all,!java
         version: ${{ inputs.version }}
         npmTrustedPublishing: true
+        nugetTrustedPublishing: false
+        pypiTrustedPublishing: false
       env:
         PYPI_USERNAME: __token__
         PYPI_PASSWORD: ${{ steps.esc-secrets.outputs.PYPI_API_TOKEN }}
