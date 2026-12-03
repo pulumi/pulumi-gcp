@@ -1,6 +1,6 @@
 module github.com/pulumi/pulumi-gcp/release-verification/go
 
-go 1.26.6
+go 1.27.4
 
 require (
 	github.com/pulumi/pulumi-gcp/sdk/v10 v10.6.0
