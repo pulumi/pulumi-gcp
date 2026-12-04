@@ -25,6 +25,7 @@ import com.pulumi.gcp.container.outputs.GetClusterGatewayApiConfig;
 import com.pulumi.gcp.container.outputs.GetClusterGkeAutoUpgradeConfig;
 import com.pulumi.gcp.container.outputs.GetClusterIdentityServiceConfig;
 import com.pulumi.gcp.container.outputs.GetClusterIpAllocationPolicy;
+import com.pulumi.gcp.container.outputs.GetClusterKubeconfigs;
 import com.pulumi.gcp.container.outputs.GetClusterLoggingConfig;
 import com.pulumi.gcp.container.outputs.GetClusterMaintenancePolicy;
 import com.pulumi.gcp.container.outputs.GetClusterManagedMachineLearningDiagnosticsConfig;
@@ -122,6 +123,7 @@ public final class GetClusterResult {
     private String inTransitEncryptionConfig;
     private Integer initialNodeCount;
     private List<GetClusterIpAllocationPolicy> ipAllocationPolicies;
+    private GetClusterKubeconfigs kubeconfigs;
     private String labelFingerprint;
     private @Nullable String location;
     private List<GetClusterLoggingConfig> loggingConfigs;
@@ -327,6 +329,9 @@ public final class GetClusterResult {
     }
     public List<GetClusterIpAllocationPolicy> ipAllocationPolicies() {
         return this.ipAllocationPolicies;
+    }
+    public GetClusterKubeconfigs kubeconfigs() {
+        return this.kubeconfigs;
     }
     public String labelFingerprint() {
         return this.labelFingerprint;
@@ -554,6 +559,7 @@ public final class GetClusterResult {
         private String inTransitEncryptionConfig;
         private Integer initialNodeCount;
         private List<GetClusterIpAllocationPolicy> ipAllocationPolicies;
+        private GetClusterKubeconfigs kubeconfigs;
         private String labelFingerprint;
         private @Nullable String location;
         private List<GetClusterLoggingConfig> loggingConfigs;
@@ -661,6 +667,7 @@ public final class GetClusterResult {
     	      this.inTransitEncryptionConfig = defaults.inTransitEncryptionConfig;
     	      this.initialNodeCount = defaults.initialNodeCount;
     	      this.ipAllocationPolicies = defaults.ipAllocationPolicies;
+    	      this.kubeconfigs = defaults.kubeconfigs;
     	      this.labelFingerprint = defaults.labelFingerprint;
     	      this.location = defaults.location;
     	      this.loggingConfigs = defaults.loggingConfigs;
@@ -1165,6 +1172,14 @@ public final class GetClusterResult {
         }
         public Builder ipAllocationPolicies(GetClusterIpAllocationPolicy... ipAllocationPolicies) {
             return ipAllocationPolicies(List.of(ipAllocationPolicies));
+        }
+        @CustomType.Setter
+        public Builder kubeconfigs(GetClusterKubeconfigs kubeconfigs) {
+            if (kubeconfigs == null) {
+              throw new MissingRequiredPropertyException("GetClusterResult", "kubeconfigs");
+            }
+            this.kubeconfigs = kubeconfigs;
+            return this;
         }
         @CustomType.Setter
         public Builder labelFingerprint(String labelFingerprint) {
@@ -1763,6 +1778,7 @@ public final class GetClusterResult {
             _resultValue.inTransitEncryptionConfig = inTransitEncryptionConfig;
             _resultValue.initialNodeCount = initialNodeCount;
             _resultValue.ipAllocationPolicies = ipAllocationPolicies;
+            _resultValue.kubeconfigs = kubeconfigs;
             _resultValue.labelFingerprint = labelFingerprint;
             _resultValue.location = location;
             _resultValue.loggingConfigs = loggingConfigs;

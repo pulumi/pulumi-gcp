@@ -21505,6 +21505,9 @@
                             }
                         }
                     },
+                    "kubeconfigs": {
+                        "maxItemsOne": true
+                    },
                     "logging_config": {
                         "maxItemsOne": true,
                         "elem": {
@@ -58646,6 +58649,9 @@
                                 }
                             }
                         }
+                    },
+                    "kubeconfigs": {
+                        "maxItemsOne": true
                     },
                     "logging_config": {
                         "maxItemsOne": false,
