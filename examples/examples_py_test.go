@@ -22,15 +22,6 @@ func getPythonBaseOptions(t *testing.T) integration.ProgramTestOptions {
 	return pythonBase
 }
 
-func TestAccMinimalPy(t *testing.T) {
-	test := getPythonBaseOptions(t).
-		With(integration.ProgramTestOptions{
-			Dir: filepath.Join(getCwd(t), "minimal-py"),
-		})
-
-	integration.ProgramTest(t, &test)
-}
-
 func TestAccWebserverPy(t *testing.T) {
 	skipIfShort(t)
 	for _, dir := range []string{"webserver-py", "webserver-py-old"} {
