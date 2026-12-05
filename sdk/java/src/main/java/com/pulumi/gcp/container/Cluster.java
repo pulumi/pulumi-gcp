@@ -406,7 +406,7 @@ import javax.annotation.Nullable;
  *             .initialNodeCount(1)
  *             .build());
  * 
- *         ctx.export("kubeconfig", primary.kubeconfigs().applyValue(_kubeconfigs -> _kubeconfigs.default()));
+ *         ctx.export("kubeconfig", primary.kubeconfigs().applyValue(_kubeconfigs -> _kubeconfigs.default_()));
  *     }
  * }
  * }
