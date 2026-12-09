@@ -1903,6 +1903,7 @@ class _ClusterState:
                  in_transit_encryption_config: pulumi.Input[Optional[_builtins.str]] = None,
                  initial_node_count: pulumi.Input[Optional[_builtins.int]] = None,
                  ip_allocation_policy: pulumi.Input[Optional['ClusterIpAllocationPolicyArgs']] = None,
+                 kubeconfigs: pulumi.Input[Optional['ClusterKubeconfigsArgs']] = None,
                  label_fingerprint: pulumi.Input[Optional[_builtins.str]] = None,
                  location: pulumi.Input[Optional[_builtins.str]] = None,
                  logging_config: pulumi.Input[Optional['ClusterLoggingConfigArgs']] = None,
@@ -2066,6 +2067,7 @@ class _ClusterState:
         :param pulumi.Input['ClusterIpAllocationPolicyArgs'] ip_allocation_policy: Configuration of cluster IP allocation for
                VPC-native clusters. If this block is unset during creation, it will be set by the GKE backend.
                Structure is documented below.
+        :param pulumi.Input['ClusterKubeconfigsArgs'] kubeconfigs: Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
         :param pulumi.Input[_builtins.str] label_fingerprint: The fingerprint of the set of labels for this cluster.
         :param pulumi.Input[_builtins.str] location: The location (region or zone) in which the cluster
                master will be created, as well as the default node location. If you specify a
@@ -2334,6 +2336,8 @@ class _ClusterState:
             pulumi.set(__self__, "initial_node_count", initial_node_count)
         if ip_allocation_policy is not None:
             pulumi.set(__self__, "ip_allocation_policy", ip_allocation_policy)
+        if kubeconfigs is not None:
+            pulumi.set(__self__, "kubeconfigs", kubeconfigs)
         if label_fingerprint is not None:
             pulumi.set(__self__, "label_fingerprint", label_fingerprint)
         if location is not None:
@@ -3071,6 +3075,18 @@ class _ClusterState:
     @ip_allocation_policy.setter
     def ip_allocation_policy(self, value: pulumi.Input[Optional['ClusterIpAllocationPolicyArgs']]):
         pulumi.set(self, "ip_allocation_policy", value)
+
+    @_builtins.property
+    @pulumi.getter
+    def kubeconfigs(self) -> pulumi.Input[Optional['ClusterKubeconfigsArgs']]:
+        """
+        Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+        """
+        return pulumi.get(self, "kubeconfigs")
+
+    @kubeconfigs.setter
+    def kubeconfigs(self, value: pulumi.Input[Optional['ClusterKubeconfigsArgs']]):
+        pulumi.set(self, "kubeconfigs", value)
 
     @_builtins.property
     @pulumi.getter(name="labelFingerprint")
@@ -4100,6 +4116,25 @@ class Cluster(pulumi.CustomResource):
             enable_autopilot=True)
         ```
 
+        ### Connecting To The Cluster
+
+        The `kubeconfigs` output has a ready-to-use kubeconfig for each of the cluster's control plane endpoints.
+        Pass one to a Kubernetes provider to deploy workloads to the cluster.
+        Use `default` unless you need a specific endpoint, such as `private_ip` from inside the cluster's VPC or `dns` for DNS-based access.
+
+        The kubeconfigs authenticate with [`gke-gcloud-auth-plugin`](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin), which must be installed wherever the kubeconfig is used.
+
+        ```python
+        import pulumi
+        import pulumi_gcp as gcp
+
+        primary = gcp.container.Cluster("primary",
+            name="my-gke-cluster",
+            location="us-central1",
+            initial_node_count=1)
+        pulumi.export("kubeconfig", primary.kubeconfigs.default)
+        ```
+
         ## Import
 
         GKE clusters can be imported using the `project` , `location`, and `name`. If the project is omitted, the default
@@ -4536,6 +4571,25 @@ class Cluster(pulumi.CustomResource):
             enable_autopilot=True)
         ```
 
+        ### Connecting To The Cluster
+
+        The `kubeconfigs` output has a ready-to-use kubeconfig for each of the cluster's control plane endpoints.
+        Pass one to a Kubernetes provider to deploy workloads to the cluster.
+        Use `default` unless you need a specific endpoint, such as `private_ip` from inside the cluster's VPC or `dns` for DNS-based access.
+
+        The kubeconfigs authenticate with [`gke-gcloud-auth-plugin`](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin), which must be installed wherever the kubeconfig is used.
+
+        ```python
+        import pulumi
+        import pulumi_gcp as gcp
+
+        primary = gcp.container.Cluster("primary",
+            name="my-gke-cluster",
+            location="us-central1",
+            initial_node_count=1)
+        pulumi.export("kubeconfig", primary.kubeconfigs.default)
+        ```
+
         ## Import
 
         GKE clusters can be imported using the `project` , `location`, and `name`. If the project is omitted, the default
@@ -4776,6 +4830,7 @@ class Cluster(pulumi.CustomResource):
             __props__.__dict__["effective_labels"] = None
             __props__.__dict__["emulated_version"] = None
             __props__.__dict__["endpoint"] = None
+            __props__.__dict__["kubeconfigs"] = None
             __props__.__dict__["label_fingerprint"] = None
             __props__.__dict__["master_version"] = None
             __props__.__dict__["operation"] = None
@@ -4842,6 +4897,7 @@ class Cluster(pulumi.CustomResource):
             in_transit_encryption_config: pulumi.Input[Optional[_builtins.str]] = None,
             initial_node_count: pulumi.Input[Optional[_builtins.int]] = None,
             ip_allocation_policy: pulumi.Input[Optional[Union['ClusterIpAllocationPolicyArgs', 'ClusterIpAllocationPolicyArgsDict', 'outputs.ClusterIpAllocationPolicy']]] = None,
+            kubeconfigs: pulumi.Input[Optional[Union['ClusterKubeconfigsArgs', 'ClusterKubeconfigsArgsDict', 'outputs.ClusterKubeconfigs']]] = None,
             label_fingerprint: pulumi.Input[Optional[_builtins.str]] = None,
             location: pulumi.Input[Optional[_builtins.str]] = None,
             logging_config: pulumi.Input[Optional[Union['ClusterLoggingConfigArgs', 'ClusterLoggingConfigArgsDict', 'outputs.ClusterLoggingConfig']]] = None,
@@ -5009,6 +5065,7 @@ class Cluster(pulumi.CustomResource):
         :param pulumi.Input[Union['ClusterIpAllocationPolicyArgs', 'ClusterIpAllocationPolicyArgsDict', 'outputs.ClusterIpAllocationPolicy']] ip_allocation_policy: Configuration of cluster IP allocation for
                VPC-native clusters. If this block is unset during creation, it will be set by the GKE backend.
                Structure is documented below.
+        :param pulumi.Input[Union['ClusterKubeconfigsArgs', 'ClusterKubeconfigsArgsDict', 'outputs.ClusterKubeconfigs']] kubeconfigs: Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
         :param pulumi.Input[_builtins.str] label_fingerprint: The fingerprint of the set of labels for this cluster.
         :param pulumi.Input[_builtins.str] location: The location (region or zone) in which the cluster
                master will be created, as well as the default node location. If you specify a
@@ -5231,6 +5288,7 @@ class Cluster(pulumi.CustomResource):
         __props__.__dict__["in_transit_encryption_config"] = in_transit_encryption_config
         __props__.__dict__["initial_node_count"] = initial_node_count
         __props__.__dict__["ip_allocation_policy"] = ip_allocation_policy
+        __props__.__dict__["kubeconfigs"] = kubeconfigs
         __props__.__dict__["label_fingerprint"] = label_fingerprint
         __props__.__dict__["location"] = location
         __props__.__dict__["logging_config"] = logging_config
@@ -5339,6 +5397,7 @@ class Cluster(pulumi.CustomResource):
             in_transit_encryption_config: pulumi.Input[Optional[_builtins.str]] = None,
             initial_node_count: pulumi.Input[Optional[_builtins.int]] = None,
             ip_allocation_policy: pulumi.Input[Optional[Union['ClusterIpAllocationPolicyArgs', 'ClusterIpAllocationPolicyArgsDict', 'outputs.ClusterIpAllocationPolicy']]] = None,
+            kubeconfigs: pulumi.Input[Optional[Union['ClusterKubeconfigsArgs', 'ClusterKubeconfigsArgsDict', 'outputs.ClusterKubeconfigs']]] = None,
             label_fingerprint: pulumi.Input[Optional[_builtins.str]] = None,
             location: pulumi.Input[Optional[_builtins.str]] = None,
             logging_config: pulumi.Input[Optional[Union['ClusterLoggingConfigArgs', 'ClusterLoggingConfigArgsDict', 'outputs.ClusterLoggingConfig']]] = None,
@@ -5443,6 +5502,7 @@ class Cluster(pulumi.CustomResource):
         __props__["inTransitEncryptionConfig"] = in_transit_encryption_config
         __props__["initialNodeCount"] = initial_node_count
         __props__["ipAllocationPolicy"] = ip_allocation_policy
+        __props__["kubeconfigs"] = kubeconfigs
         __props__["labelFingerprint"] = label_fingerprint
         __props__["location"] = location
         __props__["loggingConfig"] = logging_config
@@ -5934,6 +5994,14 @@ class Cluster(pulumi.CustomResource):
         Structure is documented below.
         """
         return pulumi.get(self, "ip_allocation_policy")
+
+    @_builtins.property
+    @pulumi.getter
+    def kubeconfigs(self) -> pulumi.Output['outputs.ClusterKubeconfigs']:
+        """
+        Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+        """
+        return pulumi.get(self, "kubeconfigs")
 
     @_builtins.property
     @pulumi.getter(name="labelFingerprint")

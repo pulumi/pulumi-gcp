@@ -13,6 +13,7 @@ require (
 	github.com/pulumi/pulumi/sdk/v3 v3.278.0
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/api v0.310.0
+	gopkg.in/yaml.v3 v3.0.1
 	sourcegraph.com/sourcegraph/appdash v0.0.0-20211028080628-e2786a622600
 )
 
@@ -198,7 +199,7 @@ require (
 	github.com/pulumi/pulumi-cloud-sdk/go v1.20261203.0 // indirect
 	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.0 // indirect
 	github.com/pulumi/pulumi-hcl v0.20.5 // indirect
-	github.com/pulumi/pulumi-java v1.40.5 // indirect
+	github.com/pulumi/pulumi-java v1.40.6-0.20261130222725-d8e4399d3781 // indirect
 	github.com/pulumi/pulumi-yaml v1.39.2 // indirect
 	github.com/pulumi/terraform-diff-reader v0.0.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
@@ -275,7 +276,6 @@ require (
 	google.golang.org/grpc v1.85.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
-	gopkg.in/yaml.v3 v3.0.1 // indirect
 	lukechampine.com/frand v1.5.1 // indirect
 	mvdan.cc/gofumpt v0.9.2 // indirect
 )
