@@ -3,7 +3,7 @@ module github.com/pulumi/pulumi-gcp/examples/v10
 go 1.26.6
 
 require (
-	github.com/pulumi/providertest v0.8.0
+	github.com/pulumi/providertest v0.9.0
 	github.com/pulumi/pulumi-gcp/sdk/v10 v10.6.0
 	github.com/pulumi/pulumi/pkg/v3 v3.280.0
 	github.com/pulumi/pulumi/sdk/v3 v3.280.0
