@@ -1,5 +1,4 @@
 provider: gcp
-npmTrustedPublishing: true
 nugetTrustedPublishing: true
 pypiTrustedPublishing: true
 gcp: true
