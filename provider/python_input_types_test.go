@@ -9,11 +9,15 @@ import (
 	"github.com/stretchr/testify/require"
 )
 
-// The Python SDK is configured in resources.go with
-// tfbridge.PythonInputTypeClassesAndDicts, so that users can pass either
-// compute.FirewallAllowArgs(...) or a plain dict wherever an input type is expected. How the
-// generator acts on the setting is covered in pulumi/pulumi; this guards that the setting
-// reaches the schema.
+// resources.go sets tfbridge.PythonInputTypeClassesAndDicts, which makes the generated Python
+// SDK accept either style for input types:
+//
+//	gcp.compute.Firewall("fw", allows=[gcp.compute.FirewallAllowArgs(protocol="icmp")])  # class
+//	gcp.compute.Firewall("fw", allows=[{"protocol": "icmp"}])                            # dict
+//
+// If the setting is lost, only the class form type-checks and dict-based programs start
+// failing mypy/pyright. The generator itself is covered in pulumi/pulumi; this test only
+// guards that the setting reaches the schema.
 func TestPythonInputTypesClassesAndDicts(t *testing.T) {
 	var spec struct {
 		Language struct {
