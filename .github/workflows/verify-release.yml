@@ -111,6 +111,11 @@ jobs:
         uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
         with:
           install_components: gke-gcloud-auth-plugin
+          # gcloud >= 593.0.0 fails `components install` non-interactively on Windows
+          # ("Cannot use bundled Python installation"). Pin Windows to the last known
+          # good version until fixed upstream, then remove.
+          # Upstream bug: https://issuetracker.google.com/issues/597027009
+          version: ${{ matrix.runner == 'windows-latest' && '591.0.0' || 'latest' }}
       - name: Verify nodejs release
         uses: pulumi/verify-provider-release@52165c3d89dbd49691b82c056f377f37e6c21012 # v1.3.2
         with:
