@@ -65146,6 +65146,25 @@ export namespace container {
         disabled: pulumi.Input<boolean>;
     }
 
+    export interface ClusterKubeconfigs {
+        /**
+         * Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+         */
+        default?: pulumi.Input<string | undefined>;
+        /**
+         * Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+         */
+        dns?: pulumi.Input<string | undefined>;
+        /**
+         * Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+         */
+        privateIp?: pulumi.Input<string | undefined>;
+        /**
+         * Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+         */
+        publicIp?: pulumi.Input<string | undefined>;
+    }
+
     export interface ClusterLoggingConfig {
         /**
          * The GKE components exposing logs. Supported values include: `SYSTEM_COMPONENTS`, `APISERVER`, `CONTROLLER_MANAGER`, `SCHEDULER`, `WORKLOADS`, `KCP_VPA`, `KCP_CONNECTION`, `KCP_SSHD`, and `KCP_HPA`.

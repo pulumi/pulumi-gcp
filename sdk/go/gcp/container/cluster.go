@@ -271,6 +271,41 @@ import (
 //
 // ```
 //
+// ### Connecting To The Cluster
+//
+// The `kubeconfigs` output has a ready-to-use kubeconfig for each of the cluster's control plane endpoints.
+// Pass one to a Kubernetes provider to deploy workloads to the cluster.
+// Use `default` unless you need a specific endpoint, such as `privateIp` from inside the cluster's VPC or `dns` for DNS-based access.
+//
+// The kubeconfigs authenticate with [`gke-gcloud-auth-plugin`](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin), which must be installed wherever the kubeconfig is used.
+//
+// ```go
+// package main
+//
+// import (
+//
+//	"github.com/pulumi/pulumi-gcp/sdk/v10/go/gcp/container"
+//	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
+//
+// )
+//
+//	func main() {
+//		pulumi.Run(func(ctx *pulumi.Context) error {
+//			primary, err := container.NewCluster(ctx, "primary", &container.ClusterArgs{
+//				Name:             pulumi.String("my-gke-cluster"),
+//				Location:         pulumi.String("us-central1"),
+//				InitialNodeCount: pulumi.Int(1),
+//			})
+//			if err != nil {
+//				return err
+//			}
+//			ctx.Export("kubeconfig", primary.Kubeconfigs.Default())
+//			return nil
+//		})
+//	}
+//
+// ```
+//
 // ## Import
 //
 // GKE clusters can be imported using the `project` , `location`, and `name`. If the project is omitted, the default
@@ -452,6 +487,8 @@ type Cluster struct {
 	// VPC-native clusters. If this block is unset during creation, it will be set by the GKE backend.
 	// Structure is documented below.
 	IpAllocationPolicy ClusterIpAllocationPolicyOutput `pulumi:"ipAllocationPolicy"`
+	// Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+	Kubeconfigs ClusterKubeconfigsOutput `pulumi:"kubeconfigs"`
 	// The fingerprint of the set of labels for this cluster.
 	LabelFingerprint pulumi.StringOutput `pulumi:"labelFingerprint"`
 	// The location (region or zone) in which the cluster
@@ -870,6 +907,8 @@ type clusterState struct {
 	// VPC-native clusters. If this block is unset during creation, it will be set by the GKE backend.
 	// Structure is documented below.
 	IpAllocationPolicy *ClusterIpAllocationPolicy `pulumi:"ipAllocationPolicy"`
+	// Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+	Kubeconfigs *ClusterKubeconfigs `pulumi:"kubeconfigs"`
 	// The fingerprint of the set of labels for this cluster.
 	LabelFingerprint *string `pulumi:"labelFingerprint"`
 	// The location (region or zone) in which the cluster
@@ -1254,6 +1293,8 @@ type ClusterState struct {
 	// VPC-native clusters. If this block is unset during creation, it will be set by the GKE backend.
 	// Structure is documented below.
 	IpAllocationPolicy ClusterIpAllocationPolicyPtrInput
+	// Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+	Kubeconfigs ClusterKubeconfigsPtrInput
 	// The fingerprint of the set of labels for this cluster.
 	LabelFingerprint pulumi.StringPtrInput
 	// The location (region or zone) in which the cluster
@@ -2590,6 +2631,11 @@ func (o ClusterOutput) InitialNodeCount() pulumi.IntPtrOutput {
 // Structure is documented below.
 func (o ClusterOutput) IpAllocationPolicy() ClusterIpAllocationPolicyOutput {
 	return o.ApplyT(func(v *Cluster) ClusterIpAllocationPolicyOutput { return v.IpAllocationPolicy }).(ClusterIpAllocationPolicyOutput)
+}
+
+// Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+func (o ClusterOutput) Kubeconfigs() ClusterKubeconfigsOutput {
+	return o.ApplyT(func(v *Cluster) ClusterKubeconfigsOutput { return v.Kubeconfigs }).(ClusterKubeconfigsOutput)
 }
 
 // The fingerprint of the set of labels for this cluster.

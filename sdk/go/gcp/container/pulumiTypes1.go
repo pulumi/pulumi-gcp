@@ -13,6 +13,204 @@ import (
 
 var _ = internal.GetEnvOrDefault
 
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert struct {
+	// URI for the Secret Manager secret that hosts the client certificate.
+	GcpSecretManagerSecretUri string `pulumi:"gcpSecretManagerSecretUri"`
+}
+
+// GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs and GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput values.
+// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput` via:
+//
+//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs{...}
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput interface {
+	pulumi.Input
+
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs struct {
+	// URI for the Secret Manager secret that hosts the client certificate.
+	GcpSecretManagerSecretUri pulumi.StringInput `pulumi:"gcpSecretManagerSecretUri"`
+}
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
+	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(context.Background())
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput)
+}
+
+// GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray and GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput values.
+// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput` via:
+//
+//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray{ GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs{...} }
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput interface {
+	pulumi.Input
+
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray []GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
+	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(context.Background())
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput)
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput struct{ *pulumi.OutputState }
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
+	return o
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
+	return o
+}
+
+// URI for the Secret Manager secret that hosts the client certificate.
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) GcpSecretManagerSecretUri() pulumi.StringOutput {
+	return o.ApplyT(func(v GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert) string {
+		return v.GcpSecretManagerSecretUri
+	}).(pulumi.StringOutput)
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput struct{ *pulumi.OutputState }
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
+	return o
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
+	return o
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) Index(i pulumi.IntInput) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert {
+		return vs[0].([]GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)[vs[1].(int)]
+	}).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput)
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey struct {
+	// URI for the Secret Manager secret that hosts the private key.
+	GcpSecretManagerSecretUri string `pulumi:"gcpSecretManagerSecretUri"`
+}
+
+// GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs and GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput values.
+// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput` via:
+//
+//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs{...}
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput interface {
+	pulumi.Input
+
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs struct {
+	// URI for the Secret Manager secret that hosts the private key.
+	GcpSecretManagerSecretUri pulumi.StringInput `pulumi:"gcpSecretManagerSecretUri"`
+}
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
+	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(context.Background())
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput)
+}
+
+// GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray and GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput values.
+// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput` via:
+//
+//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray{ GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs{...} }
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput interface {
+	pulumi.Input
+
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput
+	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray []GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
+	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(context.Background())
+}
+
+func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput)
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput struct{ *pulumi.OutputState }
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
+	return o
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
+	return o
+}
+
+// URI for the Secret Manager secret that hosts the private key.
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) GcpSecretManagerSecretUri() pulumi.StringOutput {
+	return o.ApplyT(func(v GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey) string {
+		return v.GcpSecretManagerSecretUri
+	}).(pulumi.StringOutput)
+}
+
+type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput struct{ *pulumi.OutputState }
+
+func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
+	return o
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
+	return o
+}
+
+func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) Index(i pulumi.IntInput) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
+	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey {
+		return vs[0].([]GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)[vs[1].(int)]
+	}).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput)
+}
+
 type GetClusterNodeConfigContainerdConfigRegistryHostHostHeader struct {
 	// Configures the header key.
 	Key string `pulumi:"key"`
@@ -19253,6 +19451,10 @@ func (o GetClusterWorkloadIdentityConfigArrayOutput) Index(i pulumi.IntInput) Ge
 }
 
 func init() {
+	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostHeaderInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostHeaderArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostHeaderArrayInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostHeaderArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigWritableCgroupInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigWritableCgroupArgs{})
@@ -19583,6 +19785,10 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterWorkloadAltsConfigArrayInput)(nil)).Elem(), GetClusterWorkloadAltsConfigArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterWorkloadIdentityConfigInput)(nil)).Elem(), GetClusterWorkloadIdentityConfigArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterWorkloadIdentityConfigArrayInput)(nil)).Elem(), GetClusterWorkloadIdentityConfigArray{})
+	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput{})
+	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput{})
+	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput{})
+	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput{})
 	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostHeaderOutput{})
 	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostHeaderArrayOutput{})
 	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigWritableCgroupOutput{})

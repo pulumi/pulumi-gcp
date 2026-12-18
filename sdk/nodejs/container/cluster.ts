@@ -158,6 +158,26 @@ import * as utilities from "../utilities";
  * });
  * ```
  *
+ * ### Connecting To The Cluster
+ *
+ * The `kubeconfigs` output has a ready-to-use kubeconfig for each of the cluster's control plane endpoints.
+ * Pass one to a Kubernetes provider to deploy workloads to the cluster.
+ * Use `default` unless you need a specific endpoint, such as `privateIp` from inside the cluster's VPC or `dns` for DNS-based access.
+ *
+ * The kubeconfigs authenticate with [`gke-gcloud-auth-plugin`](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin), which must be installed wherever the kubeconfig is used.
+ *
+ * ```typescript
+ * import * as pulumi from "@pulumi/pulumi";
+ * import * as gcp from "@pulumi/gcp";
+ *
+ * const primary = new gcp.container.Cluster("primary", {
+ *     name: "my-gke-cluster",
+ *     location: "us-central1",
+ *     initialNodeCount: 1,
+ * });
+ * export const kubeconfig = primary.kubeconfigs["default"];
+ * ```
+ *
  * ## Import
  *
  * GKE clusters can be imported using the `project` , `location`, and `name`. If the project is omitted, the default
@@ -470,6 +490,10 @@ export class Cluster extends pulumi.CustomResource {
      * Structure is documented below.
      */
     declare public readonly ipAllocationPolicy: pulumi.Output<outputs.container.ClusterIpAllocationPolicy>;
+    /**
+     * Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+     */
+    declare public /*out*/ readonly kubeconfigs: pulumi.Output<outputs.container.ClusterKubeconfigs>;
     /**
      * The fingerprint of the set of labels for this cluster.
      */
@@ -869,6 +893,7 @@ export class Cluster extends pulumi.CustomResource {
             resourceInputs["inTransitEncryptionConfig"] = state?.inTransitEncryptionConfig;
             resourceInputs["initialNodeCount"] = state?.initialNodeCount;
             resourceInputs["ipAllocationPolicy"] = state?.ipAllocationPolicy;
+            resourceInputs["kubeconfigs"] = state?.kubeconfigs;
             resourceInputs["labelFingerprint"] = state?.labelFingerprint;
             resourceInputs["location"] = state?.location;
             resourceInputs["loggingConfig"] = state?.loggingConfig;
@@ -1023,6 +1048,7 @@ export class Cluster extends pulumi.CustomResource {
             resourceInputs["effectiveLabels"] = undefined /*out*/;
             resourceInputs["emulatedVersion"] = undefined /*out*/;
             resourceInputs["endpoint"] = undefined /*out*/;
+            resourceInputs["kubeconfigs"] = undefined /*out*/;
             resourceInputs["labelFingerprint"] = undefined /*out*/;
             resourceInputs["masterVersion"] = undefined /*out*/;
             resourceInputs["operation"] = undefined /*out*/;
@@ -1289,6 +1315,10 @@ export interface ClusterState {
      * Structure is documented below.
      */
     ipAllocationPolicy?: pulumi.Input<inputs.container.ClusterIpAllocationPolicy | undefined>;
+    /**
+     * Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+     */
+    kubeconfigs?: pulumi.Input<inputs.container.ClusterKubeconfigs | undefined>;
     /**
      * The fingerprint of the set of labels for this cluster.
      */
