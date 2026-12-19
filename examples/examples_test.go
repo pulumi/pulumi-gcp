@@ -15,15 +15,17 @@
 package examples
 
 import (
-	"io/ioutil"
+	"io"
 	"net/http"
 	"os"
 	"testing"
 	"time"
 
 	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 
 	"github.com/pulumi/pulumi/pkg/v3/testing/integration"
+	"github.com/pulumi/pulumi/sdk/v3/go/auto"
 )
 
 func skipIfShort(t *testing.T) {
@@ -78,17 +80,20 @@ func getBaseOptions(t *testing.T) integration.ProgramTestOptions {
 	}
 }
 
-func validateAPITest(isValid func(body string)) func(
-	t *testing.T, stack integration.RuntimeValidationStackInfo,
-) {
-	retrySchedule := []time.Duration{
-		5 * time.Second,
-		10 * time.Second,
-		20 * time.Second,
-		40 * time.Second,
-		80 * time.Second,
-		160 * time.Second,
-	}
+// apiRetrySchedule is the backoff schedule used when polling a freshly deployed HTTP endpoint.
+var apiRetrySchedule = []time.Duration{
+	5 * time.Second,
+	10 * time.Second,
+	20 * time.Second,
+	40 * time.Second,
+	80 * time.Second,
+	160 * time.Second,
+}
+
+// checkAPIEndpoint GETs url, retrying with the given backoff schedule while the endpoint is still provisioning, and
+// passes the final response body to isValid.
+func checkAPIEndpoint(t *testing.T, url string, schedule []time.Duration, isValid func(body string)) {
+	t.Helper()
 	isRetryable := func(resp *http.Response) bool {
 		// The infra may return 5xx before it has finished provisioning.
 		if resp.StatusCode >= 500 {
@@ -100,27 +105,48 @@ func validateAPITest(isValid func(body string)) func(
 		}
 		return false
 	}
+	var resp *http.Response
+	var err error
+	for _, sleepInterval := range schedule {
+		resp, err = http.Get(url)
+		if !assert.NoError(t, err) {
+			return
+		}
+		if !isRetryable(resp) {
+			break
+		}
+		t.Logf("validateAPITest: retrying HTTP %v", resp.StatusCode)
+		resp.Body.Close()
+		t.Logf("validateAPITest: backing off for %v", sleepInterval)
+		time.Sleep(sleepInterval)
+		resp = nil
+	}
+	if resp == nil {
+		// The schedule was exhausted without a usable response: make one final attempt.
+		resp, err = http.Get(url)
+		if !assert.NoError(t, err) {
+			return
+		}
+	}
+	defer resp.Body.Close()
+	body, err := io.ReadAll(resp.Body)
+	assert.NoError(t, err)
+	isValid(string(body))
+}
+
+func validateAPITest(isValid func(body string)) func(
+	t *testing.T, stack integration.RuntimeValidationStackInfo,
+) {
 	return func(t *testing.T, stack integration.RuntimeValidationStackInfo) {
 		t.Helper()
-		var resp *http.Response
-		var err error
-		url := stack.Outputs["url"].(string)
-		for _, sleepInterval := range retrySchedule {
-			resp, err = http.Get(url)
-			if !assert.NoError(t, err) {
-				return
-			}
-			if isRetryable(resp) {
-				t.Logf("validateAPITest: retrying HTTP %v", resp.StatusCode)
-			} else {
-				break
-			}
-			t.Logf("validateAPITest: backing off for %v", sleepInterval)
-			time.Sleep(sleepInterval)
-		}
-		defer resp.Body.Close()
-		body, err := ioutil.ReadAll(resp.Body)
-		assert.NoError(t, err)
-		isValid(string(body))
+		checkAPIEndpoint(t, stack.Outputs["url"].(string), apiRetrySchedule, isValid)
 	}
+}
+
+// validateAPIResult is the pulumitest counterpart of validateAPITest: it validates the "url" output of an auto.UpResult.
+func validateAPIResult(t *testing.T, up auto.UpResult, isValid func(body string)) {
+	t.Helper()
+	url, ok := up.Outputs["url"].Value.(string)
+	require.Truef(t, ok, "expected a string \"url\" output, got %#v", up.Outputs["url"].Value)
+	checkAPIEndpoint(t, url, apiRetrySchedule, isValid)
 }
