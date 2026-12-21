@@ -5,7 +5,7 @@
         "build": "tsc"
     },
     "dependencies": {
-        "@pulumi/pulumi": "3.281.0",
+        "@pulumi/pulumi": "3.282.0",
         "@pulumi/gcp": "latest"
     },
     "devDependencies": {
