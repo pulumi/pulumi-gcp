@@ -225,6 +225,36 @@ namespace Pulumi.Gcp.Container
     /// });
     /// ```
     /// 
+    /// ### Connecting To The Cluster
+    /// 
+    /// The `Kubeconfigs` output has a ready-to-use kubeconfig for each of the cluster's control plane endpoints.
+    /// Pass one to a Kubernetes provider to deploy workloads to the cluster.
+    /// Use `Default` unless you need a specific endpoint, such as `PrivateIp` from inside the cluster's VPC or `Dns` for DNS-based access.
+    /// 
+    /// The kubeconfigs authenticate with [`gke-gcloud-auth-plugin`](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin), which must be installed wherever the kubeconfig is used.
+    /// 
+    /// ```csharp
+    /// using System.Collections.Generic;
+    /// using System.Linq;
+    /// using Pulumi;
+    /// using Gcp = Pulumi.Gcp;
+    /// 
+    /// return await Deployment.RunAsync(() =&gt; 
+    /// {
+    ///     var primary = new Gcp.Container.Cluster("primary", new()
+    ///     {
+    ///         Name = "my-gke-cluster",
+    ///         Location = "us-central1",
+    ///         InitialNodeCount = 1,
+    ///     });
+    /// 
+    ///     return new Dictionary&lt;string, object?&gt;
+    ///     {
+    ///         ["kubeconfig"] = primary.Kubeconfigs.Apply(kubeconfigs =&gt; kubeconfigs.Default),
+    ///     };
+    /// });
+    /// ```
+    /// 
     /// ## Import
     /// 
     /// GKE clusters can be imported using the `Project` , `Location`, and `Name`. If the project is omitted, the default
@@ -593,6 +623,12 @@ namespace Pulumi.Gcp.Container
         /// </summary>
         [Output("ipAllocationPolicy")]
         public Output<Outputs.ClusterIpAllocationPolicy> IpAllocationPolicy { get; private set; } = null!;
+
+        /// <summary>
+        /// Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+        /// </summary>
+        [Output("kubeconfigs")]
+        public Output<Outputs.ClusterKubeconfigs> Kubeconfigs { get; private set; } = null!;
 
         /// <summary>
         /// The fingerprint of the set of labels for this cluster.
@@ -2206,6 +2242,12 @@ namespace Pulumi.Gcp.Container
         /// </summary>
         [Input("ipAllocationPolicy")]
         public Input<Inputs.ClusterIpAllocationPolicyGetArgs>? IpAllocationPolicy { get; set; }
+
+        /// <summary>
+        /// Kubeconfigs for connecting to the cluster, one for each control plane endpoint. Each authenticates with `gke-gcloud-auth-plugin`, which must be installed wherever the kubeconfig is used. Existing clusters get this value on the next refresh or update.
+        /// </summary>
+        [Input("kubeconfigs")]
+        public Input<Inputs.ClusterKubeconfigsGetArgs>? Kubeconfigs { get; set; }
 
         /// <summary>
         /// The fingerprint of the set of labels for this cluster.

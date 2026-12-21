@@ -20716,6 +20716,200 @@ func (o ClusterIpAllocationPolicyPodCidrOverprovisionConfigPtrOutput) Disabled()
 	}).(pulumi.BoolPtrOutput)
 }
 
+type ClusterKubeconfigs struct {
+	// Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+	Default *string `pulumi:"default"`
+	// Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+	Dns *string `pulumi:"dns"`
+	// Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+	PrivateIp *string `pulumi:"privateIp"`
+	// Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+	PublicIp *string `pulumi:"publicIp"`
+}
+
+// ClusterKubeconfigsInput is an input type that accepts ClusterKubeconfigsArgs and ClusterKubeconfigsOutput values.
+// You can construct a concrete instance of `ClusterKubeconfigsInput` via:
+//
+//	ClusterKubeconfigsArgs{...}
+type ClusterKubeconfigsInput interface {
+	pulumi.Input
+
+	ToClusterKubeconfigsOutput() ClusterKubeconfigsOutput
+	ToClusterKubeconfigsOutputWithContext(context.Context) ClusterKubeconfigsOutput
+}
+
+type ClusterKubeconfigsArgs struct {
+	// Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+	Default pulumi.StringPtrInput `pulumi:"default"`
+	// Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+	Dns pulumi.StringPtrInput `pulumi:"dns"`
+	// Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+	PrivateIp pulumi.StringPtrInput `pulumi:"privateIp"`
+	// Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+	PublicIp pulumi.StringPtrInput `pulumi:"publicIp"`
+}
+
+func (ClusterKubeconfigsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*ClusterKubeconfigs)(nil)).Elem()
+}
+
+func (i ClusterKubeconfigsArgs) ToClusterKubeconfigsOutput() ClusterKubeconfigsOutput {
+	return i.ToClusterKubeconfigsOutputWithContext(context.Background())
+}
+
+func (i ClusterKubeconfigsArgs) ToClusterKubeconfigsOutputWithContext(ctx context.Context) ClusterKubeconfigsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ClusterKubeconfigsOutput)
+}
+
+func (i ClusterKubeconfigsArgs) ToClusterKubeconfigsPtrOutput() ClusterKubeconfigsPtrOutput {
+	return i.ToClusterKubeconfigsPtrOutputWithContext(context.Background())
+}
+
+func (i ClusterKubeconfigsArgs) ToClusterKubeconfigsPtrOutputWithContext(ctx context.Context) ClusterKubeconfigsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ClusterKubeconfigsOutput).ToClusterKubeconfigsPtrOutputWithContext(ctx)
+}
+
+// ClusterKubeconfigsPtrInput is an input type that accepts ClusterKubeconfigsArgs, ClusterKubeconfigsPtr and ClusterKubeconfigsPtrOutput values.
+// You can construct a concrete instance of `ClusterKubeconfigsPtrInput` via:
+//
+//	        ClusterKubeconfigsArgs{...}
+//
+//	or:
+//
+//	        nil
+type ClusterKubeconfigsPtrInput interface {
+	pulumi.Input
+
+	ToClusterKubeconfigsPtrOutput() ClusterKubeconfigsPtrOutput
+	ToClusterKubeconfigsPtrOutputWithContext(context.Context) ClusterKubeconfigsPtrOutput
+}
+
+type clusterKubeconfigsPtrType ClusterKubeconfigsArgs
+
+func ClusterKubeconfigsPtr(v *ClusterKubeconfigsArgs) ClusterKubeconfigsPtrInput {
+	return (*clusterKubeconfigsPtrType)(v)
+}
+
+func (*clusterKubeconfigsPtrType) ElementType() reflect.Type {
+	return reflect.TypeOf((**ClusterKubeconfigs)(nil)).Elem()
+}
+
+func (i *clusterKubeconfigsPtrType) ToClusterKubeconfigsPtrOutput() ClusterKubeconfigsPtrOutput {
+	return i.ToClusterKubeconfigsPtrOutputWithContext(context.Background())
+}
+
+func (i *clusterKubeconfigsPtrType) ToClusterKubeconfigsPtrOutputWithContext(ctx context.Context) ClusterKubeconfigsPtrOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(ClusterKubeconfigsPtrOutput)
+}
+
+type ClusterKubeconfigsOutput struct{ *pulumi.OutputState }
+
+func (ClusterKubeconfigsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*ClusterKubeconfigs)(nil)).Elem()
+}
+
+func (o ClusterKubeconfigsOutput) ToClusterKubeconfigsOutput() ClusterKubeconfigsOutput {
+	return o
+}
+
+func (o ClusterKubeconfigsOutput) ToClusterKubeconfigsOutputWithContext(ctx context.Context) ClusterKubeconfigsOutput {
+	return o
+}
+
+func (o ClusterKubeconfigsOutput) ToClusterKubeconfigsPtrOutput() ClusterKubeconfigsPtrOutput {
+	return o.ToClusterKubeconfigsPtrOutputWithContext(context.Background())
+}
+
+func (o ClusterKubeconfigsOutput) ToClusterKubeconfigsPtrOutputWithContext(ctx context.Context) ClusterKubeconfigsPtrOutput {
+	return o.ApplyTWithContext(ctx, func(_ context.Context, v ClusterKubeconfigs) *ClusterKubeconfigs {
+		return &v
+	}).(ClusterKubeconfigsPtrOutput)
+}
+
+// Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+func (o ClusterKubeconfigsOutput) Default() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ClusterKubeconfigs) *string { return v.Default }).(pulumi.StringPtrOutput)
+}
+
+// Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+func (o ClusterKubeconfigsOutput) Dns() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ClusterKubeconfigs) *string { return v.Dns }).(pulumi.StringPtrOutput)
+}
+
+// Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+func (o ClusterKubeconfigsOutput) PrivateIp() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ClusterKubeconfigs) *string { return v.PrivateIp }).(pulumi.StringPtrOutput)
+}
+
+// Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+func (o ClusterKubeconfigsOutput) PublicIp() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v ClusterKubeconfigs) *string { return v.PublicIp }).(pulumi.StringPtrOutput)
+}
+
+type ClusterKubeconfigsPtrOutput struct{ *pulumi.OutputState }
+
+func (ClusterKubeconfigsPtrOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((**ClusterKubeconfigs)(nil)).Elem()
+}
+
+func (o ClusterKubeconfigsPtrOutput) ToClusterKubeconfigsPtrOutput() ClusterKubeconfigsPtrOutput {
+	return o
+}
+
+func (o ClusterKubeconfigsPtrOutput) ToClusterKubeconfigsPtrOutputWithContext(ctx context.Context) ClusterKubeconfigsPtrOutput {
+	return o
+}
+
+func (o ClusterKubeconfigsPtrOutput) Elem() ClusterKubeconfigsOutput {
+	return o.ApplyT(func(v *ClusterKubeconfigs) ClusterKubeconfigs {
+		if v != nil {
+			return *v
+		}
+		var ret ClusterKubeconfigs
+		return ret
+	}).(ClusterKubeconfigsOutput)
+}
+
+// Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+func (o ClusterKubeconfigsPtrOutput) Default() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *ClusterKubeconfigs) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Default
+	}).(pulumi.StringPtrOutput)
+}
+
+// Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+func (o ClusterKubeconfigsPtrOutput) Dns() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *ClusterKubeconfigs) *string {
+		if v == nil {
+			return nil
+		}
+		return v.Dns
+	}).(pulumi.StringPtrOutput)
+}
+
+// Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+func (o ClusterKubeconfigsPtrOutput) PrivateIp() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *ClusterKubeconfigs) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PrivateIp
+	}).(pulumi.StringPtrOutput)
+}
+
+// Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+func (o ClusterKubeconfigsPtrOutput) PublicIp() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *ClusterKubeconfigs) *string {
+		if v == nil {
+			return nil
+		}
+		return v.PublicIp
+	}).(pulumi.StringPtrOutput)
+}
+
 type ClusterLoggingConfig struct {
 	// The GKE components exposing logs. Supported values include: `SYSTEM_COMPONENTS`, `APISERVER`, `CONTROLLER_MANAGER`, `SCHEDULER`, `WORKLOADS`, `KCP_VPA`, `KCP_CONNECTION`, `KCP_SSHD`, and `KCP_HPA`.
 	EnableComponents []string `pulumi:"enableComponents"`
@@ -74490,6 +74684,85 @@ func (o GetClusterIpAllocationPolicyPodCidrOverprovisionConfigArrayOutput) Index
 	}).(GetClusterIpAllocationPolicyPodCidrOverprovisionConfigOutput)
 }
 
+type GetClusterKubeconfigs struct {
+	// Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+	Default string `pulumi:"default"`
+	// Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+	Dns string `pulumi:"dns"`
+	// Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+	PrivateIp string `pulumi:"privateIp"`
+	// Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+	PublicIp string `pulumi:"publicIp"`
+}
+
+// GetClusterKubeconfigsInput is an input type that accepts GetClusterKubeconfigsArgs and GetClusterKubeconfigsOutput values.
+// You can construct a concrete instance of `GetClusterKubeconfigsInput` via:
+//
+//	GetClusterKubeconfigsArgs{...}
+type GetClusterKubeconfigsInput interface {
+	pulumi.Input
+
+	ToGetClusterKubeconfigsOutput() GetClusterKubeconfigsOutput
+	ToGetClusterKubeconfigsOutputWithContext(context.Context) GetClusterKubeconfigsOutput
+}
+
+type GetClusterKubeconfigsArgs struct {
+	// Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+	Default pulumi.StringInput `pulumi:"default"`
+	// Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+	Dns pulumi.StringInput `pulumi:"dns"`
+	// Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+	PrivateIp pulumi.StringInput `pulumi:"privateIp"`
+	// Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+	PublicIp pulumi.StringInput `pulumi:"publicIp"`
+}
+
+func (GetClusterKubeconfigsArgs) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetClusterKubeconfigs)(nil)).Elem()
+}
+
+func (i GetClusterKubeconfigsArgs) ToGetClusterKubeconfigsOutput() GetClusterKubeconfigsOutput {
+	return i.ToGetClusterKubeconfigsOutputWithContext(context.Background())
+}
+
+func (i GetClusterKubeconfigsArgs) ToGetClusterKubeconfigsOutputWithContext(ctx context.Context) GetClusterKubeconfigsOutput {
+	return pulumi.ToOutputWithContext(ctx, i).(GetClusterKubeconfigsOutput)
+}
+
+type GetClusterKubeconfigsOutput struct{ *pulumi.OutputState }
+
+func (GetClusterKubeconfigsOutput) ElementType() reflect.Type {
+	return reflect.TypeOf((*GetClusterKubeconfigs)(nil)).Elem()
+}
+
+func (o GetClusterKubeconfigsOutput) ToGetClusterKubeconfigsOutput() GetClusterKubeconfigsOutput {
+	return o
+}
+
+func (o GetClusterKubeconfigsOutput) ToGetClusterKubeconfigsOutputWithContext(ctx context.Context) GetClusterKubeconfigsOutput {
+	return o
+}
+
+// Kubeconfig for the endpoint that `gcloud container clusters get-credentials` uses by default: the cluster's `endpoint`, or its DNS endpoint when IP endpoints are disabled.
+func (o GetClusterKubeconfigsOutput) Default() pulumi.StringOutput {
+	return o.ApplyT(func(v GetClusterKubeconfigs) string { return v.Default }).(pulumi.StringOutput)
+}
+
+// Kubeconfig for the cluster's DNS endpoint, equivalent to `gcloud container clusters get-credentials --dns-endpoint`. Empty when the DNS endpoint is not enabled.
+func (o GetClusterKubeconfigsOutput) Dns() pulumi.StringOutput {
+	return o.ApplyT(func(v GetClusterKubeconfigs) string { return v.Dns }).(pulumi.StringOutput)
+}
+
+// Kubeconfig for the cluster's private IP endpoint, equivalent to `gcloud container clusters get-credentials --internal-ip`. Empty when the cluster has no private endpoint.
+func (o GetClusterKubeconfigsOutput) PrivateIp() pulumi.StringOutput {
+	return o.ApplyT(func(v GetClusterKubeconfigs) string { return v.PrivateIp }).(pulumi.StringOutput)
+}
+
+// Kubeconfig for the cluster's public IP endpoint. Empty when the cluster has no public endpoint or IP endpoints are disabled.
+func (o GetClusterKubeconfigsOutput) PublicIp() pulumi.StringOutput {
+	return o.ApplyT(func(v GetClusterKubeconfigs) string { return v.PublicIp }).(pulumi.StringOutput)
+}
+
 type GetClusterLoggingConfig struct {
 	// GKE components exposing logs. Valid values include SYSTEM_COMPONENTS, APISERVER, CONTROLLER_MANAGER, KCP_CONNECTION, KCP_SSHD, KCP_HPA, KCP_VPA, SCHEDULER, and WORKLOADS.
 	EnableComponents []string `pulumi:"enableComponents"`
@@ -78771,204 +79044,6 @@ func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientArrayOutput) I
 	}).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientOutput)
 }
 
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert struct {
-	// URI for the Secret Manager secret that hosts the client certificate.
-	GcpSecretManagerSecretUri string `pulumi:"gcpSecretManagerSecretUri"`
-}
-
-// GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs and GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput values.
-// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput` via:
-//
-//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs{...}
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput interface {
-	pulumi.Input
-
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs struct {
-	// URI for the Secret Manager secret that hosts the client certificate.
-	GcpSecretManagerSecretUri pulumi.StringInput `pulumi:"gcpSecretManagerSecretUri"`
-}
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
-	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(context.Background())
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput)
-}
-
-// GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray and GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput values.
-// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput` via:
-//
-//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray{ GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs{...} }
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput interface {
-	pulumi.Input
-
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray []GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
-	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(context.Background())
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput)
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput struct{ *pulumi.OutputState }
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
-	return o
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
-	return o
-}
-
-// URI for the Secret Manager secret that hosts the client certificate.
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput) GcpSecretManagerSecretUri() pulumi.StringOutput {
-	return o.ApplyT(func(v GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert) string {
-		return v.GcpSecretManagerSecretUri
-	}).(pulumi.StringOutput)
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput struct{ *pulumi.OutputState }
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)(nil)).Elem()
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
-	return o
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput {
-	return o
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput) Index(i pulumi.IntInput) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert {
-		return vs[0].([]GetClusterNodeConfigContainerdConfigRegistryHostHostClientCert)[vs[1].(int)]
-	}).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput)
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey struct {
-	// URI for the Secret Manager secret that hosts the private key.
-	GcpSecretManagerSecretUri string `pulumi:"gcpSecretManagerSecretUri"`
-}
-
-// GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs and GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput values.
-// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput` via:
-//
-//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs{...}
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput interface {
-	pulumi.Input
-
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs struct {
-	// URI for the Secret Manager secret that hosts the private key.
-	GcpSecretManagerSecretUri pulumi.StringInput `pulumi:"gcpSecretManagerSecretUri"`
-}
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
-	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(context.Background())
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput)
-}
-
-// GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput is an input type that accepts GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray and GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput values.
-// You can construct a concrete instance of `GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput` via:
-//
-//	GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray{ GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs{...} }
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput interface {
-	pulumi.Input
-
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput
-	ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray []GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
-	return i.ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(context.Background())
-}
-
-func (i GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
-	return pulumi.ToOutputWithContext(ctx, i).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput)
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput struct{ *pulumi.OutputState }
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
-	return o
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
-	return o
-}
-
-// URI for the Secret Manager secret that hosts the private key.
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput) GcpSecretManagerSecretUri() pulumi.StringOutput {
-	return o.ApplyT(func(v GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey) string {
-		return v.GcpSecretManagerSecretUri
-	}).(pulumi.StringOutput)
-}
-
-type GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput struct{ *pulumi.OutputState }
-
-func (GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) ElementType() reflect.Type {
-	return reflect.TypeOf((*[]GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)(nil)).Elem()
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput() GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
-	return o
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) ToGetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutputWithContext(ctx context.Context) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput {
-	return o
-}
-
-func (o GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput) Index(i pulumi.IntInput) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput {
-	return pulumi.All(o, i).ApplyT(func(vs []interface{}) GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey {
-		return vs[0].([]GetClusterNodeConfigContainerdConfigRegistryHostHostClientKey)[vs[1].(int)]
-	}).(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput)
-}
-
 func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*AttachedClusterAuthorizationInput)(nil)).Elem(), AttachedClusterAuthorizationArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*AttachedClusterAuthorizationPtrInput)(nil)).Elem(), AttachedClusterAuthorizationArgs{})
@@ -79226,6 +79301,8 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*ClusterIpAllocationPolicyNetworkTierConfigPtrInput)(nil)).Elem(), ClusterIpAllocationPolicyNetworkTierConfigArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ClusterIpAllocationPolicyPodCidrOverprovisionConfigInput)(nil)).Elem(), ClusterIpAllocationPolicyPodCidrOverprovisionConfigArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ClusterIpAllocationPolicyPodCidrOverprovisionConfigPtrInput)(nil)).Elem(), ClusterIpAllocationPolicyPodCidrOverprovisionConfigArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ClusterKubeconfigsInput)(nil)).Elem(), ClusterKubeconfigsArgs{})
+	pulumi.RegisterInputType(reflect.TypeOf((*ClusterKubeconfigsPtrInput)(nil)).Elem(), ClusterKubeconfigsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ClusterLoggingConfigInput)(nil)).Elem(), ClusterLoggingConfigArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ClusterLoggingConfigPtrInput)(nil)).Elem(), ClusterLoggingConfigArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*ClusterMaintenancePolicyInput)(nil)).Elem(), ClusterMaintenancePolicyArgs{})
@@ -79888,6 +79965,7 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterIpAllocationPolicyNetworkTierConfigArrayInput)(nil)).Elem(), GetClusterIpAllocationPolicyNetworkTierConfigArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterIpAllocationPolicyPodCidrOverprovisionConfigInput)(nil)).Elem(), GetClusterIpAllocationPolicyPodCidrOverprovisionConfigArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterIpAllocationPolicyPodCidrOverprovisionConfigArrayInput)(nil)).Elem(), GetClusterIpAllocationPolicyPodCidrOverprovisionConfigArray{})
+	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterKubeconfigsInput)(nil)).Elem(), GetClusterKubeconfigsArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterLoggingConfigInput)(nil)).Elem(), GetClusterLoggingConfigArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterLoggingConfigArrayInput)(nil)).Elem(), GetClusterLoggingConfigArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterMaintenancePolicyInput)(nil)).Elem(), GetClusterMaintenancePolicyArgs{})
@@ -79958,10 +80036,6 @@ func init() {
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostCaArrayInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostCaArray{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientArgs{})
 	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientArrayInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArray{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArgs{})
-	pulumi.RegisterInputType(reflect.TypeOf((*GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayInput)(nil)).Elem(), GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArray{})
 	pulumi.RegisterOutputType(AttachedClusterAuthorizationOutput{})
 	pulumi.RegisterOutputType(AttachedClusterAuthorizationPtrOutput{})
 	pulumi.RegisterOutputType(AttachedClusterBinaryAuthorizationOutput{})
@@ -80218,6 +80292,8 @@ func init() {
 	pulumi.RegisterOutputType(ClusterIpAllocationPolicyNetworkTierConfigPtrOutput{})
 	pulumi.RegisterOutputType(ClusterIpAllocationPolicyPodCidrOverprovisionConfigOutput{})
 	pulumi.RegisterOutputType(ClusterIpAllocationPolicyPodCidrOverprovisionConfigPtrOutput{})
+	pulumi.RegisterOutputType(ClusterKubeconfigsOutput{})
+	pulumi.RegisterOutputType(ClusterKubeconfigsPtrOutput{})
 	pulumi.RegisterOutputType(ClusterLoggingConfigOutput{})
 	pulumi.RegisterOutputType(ClusterLoggingConfigPtrOutput{})
 	pulumi.RegisterOutputType(ClusterMaintenancePolicyOutput{})
@@ -80880,6 +80956,7 @@ func init() {
 	pulumi.RegisterOutputType(GetClusterIpAllocationPolicyNetworkTierConfigArrayOutput{})
 	pulumi.RegisterOutputType(GetClusterIpAllocationPolicyPodCidrOverprovisionConfigOutput{})
 	pulumi.RegisterOutputType(GetClusterIpAllocationPolicyPodCidrOverprovisionConfigArrayOutput{})
+	pulumi.RegisterOutputType(GetClusterKubeconfigsOutput{})
 	pulumi.RegisterOutputType(GetClusterLoggingConfigOutput{})
 	pulumi.RegisterOutputType(GetClusterLoggingConfigArrayOutput{})
 	pulumi.RegisterOutputType(GetClusterMaintenancePolicyOutput{})
@@ -80950,8 +81027,4 @@ func init() {
 	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostCaArrayOutput{})
 	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientOutput{})
 	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientArrayOutput{})
-	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertOutput{})
-	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientCertArrayOutput{})
-	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyOutput{})
-	pulumi.RegisterOutputType(GetClusterNodeConfigContainerdConfigRegistryHostHostClientKeyArrayOutput{})
 }
