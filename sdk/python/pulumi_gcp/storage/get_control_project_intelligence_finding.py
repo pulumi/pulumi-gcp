@@ -294,8 +294,8 @@ def get_control_project_intelligence_finding(finding_id: Optional[_builtins.str]
         type=pulumi.get(__ret__, 'type'),
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_control_project_intelligence_finding_output(finding_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                    location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                    location: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    project: pulumi.Input[Optional[_builtins.str]] = None,
                                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetControlProjectIntelligenceFindingResult]:
     """
     Retrieves information about a specific Cloud Storage intelligence finding in a project and location.

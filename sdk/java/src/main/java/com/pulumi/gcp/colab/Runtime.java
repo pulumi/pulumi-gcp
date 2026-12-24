@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myTemplate = new RuntimeTemplate("myTemplate", RuntimeTemplateArgs.builder()
+ *         var myTemplate = new RuntimeTemplate("my_template", RuntimeTemplateArgs.builder()
  *             .name("colab-runtime")
  *             .displayName("Runtime template basic")
  *             .location("us-central1")
@@ -116,7 +116,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myTemplate = new RuntimeTemplate("myTemplate", RuntimeTemplateArgs.builder()
+ *         var myTemplate = new RuntimeTemplate("my_template", RuntimeTemplateArgs.builder()
  *             .name("colab-runtime")
  *             .displayName("Runtime template basic")
  *             .location("us-central1")
@@ -181,7 +181,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myTemplate = new RuntimeTemplate("myTemplate", RuntimeTemplateArgs.builder()
+ *         var myTemplate = new RuntimeTemplate("my_template", RuntimeTemplateArgs.builder()
  *             .name("colab-runtime")
  *             .displayName("Runtime template full")
  *             .location("us-central1")

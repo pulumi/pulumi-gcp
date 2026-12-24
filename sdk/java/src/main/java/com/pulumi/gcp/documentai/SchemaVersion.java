@@ -63,7 +63,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("env", "test"))
  *             .build());
  * 
- *         var schemaVersion = new SchemaVersion("schemaVersion", SchemaVersionArgs.builder()
+ *         var schemaVersion = new SchemaVersion("schema_version", SchemaVersionArgs.builder()
  *             .location("us")
  *             .schemaId(schema.name())
  *             .displayName("my-schema-version")

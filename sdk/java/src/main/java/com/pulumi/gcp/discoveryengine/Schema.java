@@ -52,7 +52,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var basicDataStore = new DataStore("basicDataStore", DataStoreArgs.builder()
+ *         var basicDataStore = new DataStore("basic", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("data-store-id")
  *             .displayName("tf-test-structured-datastore")

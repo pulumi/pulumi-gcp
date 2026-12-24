@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Create a new service account
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .accountId("my-svc-acc")
  *             .build());
  * 

@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myService = new GenericService("myService", GenericServiceArgs.builder()
+ *         var myService = new GenericService("my_service", GenericServiceArgs.builder()
  *             .serviceId("my-service")
  *             .displayName("My Service my-service")
  *             .userLabels(Map.ofEntries(

@@ -80,7 +80,7 @@ import javax.annotation.Nullable;
  *             .locationUri(bucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *             .build());
  * 
- *         var myHiveTable = new HiveTable("myHiveTable", HiveTableArgs.builder()
+ *         var myHiveTable = new HiveTable("my_hive_table", HiveTableArgs.builder()
  *             .catalog(catalog.name())
  *             .database(database.name())
  *             .name("tf_test_table_52865")

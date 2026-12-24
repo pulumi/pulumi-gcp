@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *             .projectId("my-project-name")
  *             .build());
  * 
- *         var testBucket = new Bucket("testBucket", BucketArgs.builder()
+ *         var testBucket = new Bucket("test_bucket", BucketArgs.builder()
  *             .name("chronicle-test-bucket-my-project-name-_64336")
  *             .project("my-project-name")
  *             .location("us")
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *         var example = new DataExport("example", DataExportArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
- *             .gcsBucket(testBucket.name().applyValue(_name -> String.format("projects/%s/buckets/%s", project.number(),_name)))
+ *             .gcsBucket(testBucket.name().applyValue(_name -> String.format("projects/%s/buckets/%s", project.number(), _name)))
  *             .startTime("2025-01-01T00:00:00Z")
  *             .endTime("2025-01-01T12:00:00Z")
  *             .build());
@@ -114,7 +114,7 @@ import javax.annotation.Nullable;
  *             .projectId("my-project-name")
  *             .build());
  * 
- *         var testBucket = new Bucket("testBucket", BucketArgs.builder()
+ *         var testBucket = new Bucket("test_bucket", BucketArgs.builder()
  *             .name("chronicle-test-bucket-my-project-name-_34962")
  *             .project("my-project-name")
  *             .location("us")
@@ -124,7 +124,7 @@ import javax.annotation.Nullable;
  *         var example = new DataExport("example", DataExportArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
- *             .gcsBucket(testBucket.name().applyValue(_name -> String.format("projects/%s/buckets/%s", project.number(),_name)))
+ *             .gcsBucket(testBucket.name().applyValue(_name -> String.format("projects/%s/buckets/%s", project.number(), _name)))
  *             .startTime("2025-01-01T00:00:00Z")
  *             .endTime("2025-01-01T12:00:00Z")
  *             .includeLogTypes("projects/my-project-name/locations/us/instances/00000000-0000-0000-0000-000000000000/logTypes/GCP_CLOUDAUDIT")

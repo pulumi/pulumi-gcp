@@ -70,7 +70,7 @@ import javax.annotation.Nullable;
  *             .source(new FileAsset("./test-fixtures/hello-world.zip"))
  *             .build());
  * 
- *         var adminV3 = new StandardAppVersion("adminV3", StandardAppVersionArgs.builder()
+ *         var adminV3 = new StandardAppVersion("admin_v3", StandardAppVersionArgs.builder()
  *             .versionId("v3")
  *             .service("admin")
  *             .runtime("nodejs22")
@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
  *                         var bucketName = values.t1;
  *                         var objectName = values.t2;
- *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+ *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
  *                     }))
  *                     .build())
  *                 .build())
@@ -90,7 +90,7 @@ import javax.annotation.Nullable;
  *             .deleteServiceOnDestroy(true)
  *             .build());
  * 
- *         var webService = new ApplicationUrlDispatchRules("webService", ApplicationUrlDispatchRulesArgs.builder()
+ *         var webService = new ApplicationUrlDispatchRules("web_service", ApplicationUrlDispatchRulesArgs.builder()
  *             .dispatchRules(            
  *                 ApplicationUrlDispatchRulesDispatchRuleArgs.builder()
  *                     .domain("*")

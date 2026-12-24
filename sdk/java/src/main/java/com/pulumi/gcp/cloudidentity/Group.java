@@ -60,7 +60,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var cloudIdentityGroupBasic = new Group("cloudIdentityGroupBasic", GroupArgs.builder()
+ *         var cloudIdentityGroupBasic = new Group("cloud_identity_group_basic", GroupArgs.builder()
  *             .displayName("my-identity-group")
  *             .initialGroupConfig("WITH_INITIAL_OWNER")
  *             .parent("customers/A01b123xz")

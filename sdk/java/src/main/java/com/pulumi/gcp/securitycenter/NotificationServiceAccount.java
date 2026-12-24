@@ -59,21 +59,21 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var sccSa = new NotificationServiceAccount("sccSa", NotificationServiceAccountArgs.builder()
+ *         var sccSa = new NotificationServiceAccount("scc_sa", NotificationServiceAccountArgs.builder()
  *             .organization("1234567890")
  *             .build());
  * 
- *         var sccNotifications = new Topic("sccNotifications", TopicArgs.builder()
+ *         var sccNotifications = new Topic("scc_notifications", TopicArgs.builder()
  *             .name("scc-notifications-topic")
  *             .build());
  * 
- *         var sccPubsubPublisher = new TopicIAMMember("sccPubsubPublisher", TopicIAMMemberArgs.builder()
+ *         var sccPubsubPublisher = new TopicIAMMember("scc_pubsub_publisher", TopicIAMMemberArgs.builder()
  *             .topic(sccNotifications.id())
  *             .role("roles/pubsub.publisher")
  *             .member(sccSa.member())
  *             .build());
  * 
- *         var customNotificationConfig = new NotificationConfig("customNotificationConfig", NotificationConfigArgs.builder()
+ *         var customNotificationConfig = new NotificationConfig("custom_notification_config", NotificationConfigArgs.builder()
  *             .configId("my-config")
  *             .organization("1234567890")
  *             .description("My custom SCC Finding Notification Configuration")
@@ -111,7 +111,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var sccSa = new NotificationServiceAccount("sccSa", NotificationServiceAccountArgs.builder()
+ *         var sccSa = new NotificationServiceAccount("scc_sa", NotificationServiceAccountArgs.builder()
  *             .project("my-project-id")
  *             .build());
  * 

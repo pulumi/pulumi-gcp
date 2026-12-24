@@ -99,7 +99,7 @@ import (
 //						Members: []string{
 //							"user:jane@example.com",
 //						},
-//						Condition: {
+//						Condition: &organizations.GetIAMPolicyBindingCondition{
 //							Title:       "expires_after_2029_12_31",
 //							Description: pulumi.StringRef("Expiring at midnight of 2029-12-31"),
 //							Expression:  "request.time < timestamp(\"2030-01-01T00:00:00Z\")",
@@ -348,7 +348,7 @@ import (
 //						Members: []string{
 //							"user:jane@example.com",
 //						},
-//						Condition: {
+//						Condition: &organizations.GetIAMPolicyBindingCondition{
 //							Title:       "expires_after_2029_12_31",
 //							Description: pulumi.StringRef("Expiring at midnight of 2029-12-31"),
 //							Expression:  "request.time < timestamp(\"2030-01-01T00:00:00Z\")",

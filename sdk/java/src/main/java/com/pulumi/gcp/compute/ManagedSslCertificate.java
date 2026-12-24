@@ -92,14 +92,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHttpHealthCheck = new HttpHealthCheck("defaultHttpHealthCheck", HttpHealthCheckArgs.builder()
+ *         var defaultHttpHealthCheck = new HttpHealthCheck("default", HttpHealthCheckArgs.builder()
  *             .name("http-health-check")
  *             .requestPath("/")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHttpHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -126,13 +126,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTargetHttpsProxy = new TargetHttpsProxy("defaultTargetHttpsProxy", TargetHttpsProxyArgs.builder()
+ *         var defaultTargetHttpsProxy = new TargetHttpsProxy("default", TargetHttpsProxyArgs.builder()
  *             .name("test-proxy")
  *             .urlMap(defaultURLMap.id())
  *             .sslCertificates(default_.id())
  *             .build());
  * 
- *         var defaultGlobalForwardingRule = new GlobalForwardingRule("defaultGlobalForwardingRule", GlobalForwardingRuleArgs.builder()
+ *         var defaultGlobalForwardingRule = new GlobalForwardingRule("default", GlobalForwardingRuleArgs.builder()
  *             .name("forwarding-rule")
  *             .target(defaultTargetHttpsProxy.id())
  *             .portRange("443")

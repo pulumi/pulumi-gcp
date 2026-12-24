@@ -49,13 +49,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var basicTool = new Tool("basicTool", ToolArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var basicTool = new Tool("basic_tool", ToolArgs.builder()
  *             .location("global")
  *             .toolId("basic_tool_key")
  *             .toolKey("basic_tool_key")
@@ -63,25 +63,12 @@ import javax.annotation.Nullable;
  *             .description("A basic tool with OpenAPI spec")
  *             .actionConfirmationRequirement(Map.of("searchAction", "NOT_REQUIRED"))
  *             .openApiSpec(ToolOpenApiSpecArgs.builder()
- *                 .textSchema("""
- * openapi: 3.0.0
- * info:
- *   title: basic_tool_key
- *   version: 1.0.0
- * paths:
- *   /search:
- *     get:
- *       summary: Search function
- *       operationId: searchAction
- *       responses:
- *         '200':
- *           description: OK
- *                 """)
+ *                 .textSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: basic_tool_key}&#92;{@code n  version: 1.0.0}&#92;{@code npaths:}&#92;{@code n  /search:}&#92;{@code n    get:}&#92;{@code n      summary: Search function}&#92;{@code n      operationId: searchAction}&#92;{@code n      responses:}&#92;{@code n        '200':}&#92;{@code n          description: OK}&#92;{@code n")
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -128,7 +115,7 @@ import javax.annotation.Nullable;
  *         final var testProject = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var bqDataset = new Dataset("bqDataset", DatasetArgs.builder()
+ *         var bqDataset = new Dataset("bq_dataset", DatasetArgs.builder()
  *             .datasetId("df_tool_dataset")
  *             .friendlyName("test")
  *             .description("This is a test description")
@@ -136,20 +123,20 @@ import javax.annotation.Nullable;
  *             .deleteContentsOnDestroy(true)
  *             .build());
  * 
- *         var bqTable = new Table("bqTable", TableArgs.builder()
+ *         var bqTable = new Table("bq_table", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(bqDataset.datasetId())
  *             .tableId("df_tool_table")
  *             .build());
  * 
- *         var connectorSaDatasetPerms = new DatasetIamMember("connectorSaDatasetPerms", DatasetIamMemberArgs.builder()
+ *         var connectorSaDatasetPerms = new DatasetIamMember("connector_sa_dataset_perms", DatasetIamMemberArgs.builder()
  *             .project(testProject.projectId())
  *             .datasetId(bqDataset.datasetId())
  *             .role("roles/bigquery.dataEditor")
  *             .member(String.format("serviceAccount:%s-compute}{@literal @}{@code developer.gserviceaccount.com", testProject.number()))
  *             .build());
  * 
- *         var integrationConnector = new Connection("integrationConnector", ConnectionArgs.builder()
+ *         var integrationConnector = new Connection("integration_connector", ConnectionArgs.builder()
  *             .name("df-tool-connection")
  *             .location("us-central1")
  *             .connectorVersion(String.format("projects/%s/locations/global/providers/gcp/connectors/bigquery/versions/1", testProject.projectId()))
@@ -179,13 +166,13 @@ import javax.annotation.Nullable;
  *                 .dependsOn(connectorSaDatasetPerms)
  *                 .build());
  * 
- *         var connectorTool = new Tool("connectorTool", ToolArgs.builder()
+ *         var connectorTool = new Tool("connector_tool", ToolArgs.builder()
  *             .location("us-central1")
  *             .toolKey("connector_tool_key")
  *             .displayName("connector-tool")
  *             .description("A tool with Connector spec")
  *             .connectorSpec(ToolConnectorSpecArgs.builder()
- *                 .name(integrationConnector.name().applyValue(_name -> String.format("projects/%s/locations/us-central1/connections/%s", testProject.projectId(),_name)))
+ *                 .name(integrationConnector.name().applyValue(_name -> String.format("projects/%s/locations/us-central1/connections/%s", testProject.projectId(), _name)))
  *                 .actions(                
  *                     ToolConnectorSpecActionArgs.builder()
  *                         .connectionActionId("ExecuteCustomQuery")
@@ -232,7 +219,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var functionTool = new Tool("functionTool", ToolArgs.builder()
+ *         var functionTool = new Tool("function_tool", ToolArgs.builder()
  *             .location("global")
  *             .toolKey("function_tool_key")
  *             .displayName("function-tool")
@@ -286,32 +273,19 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var authTool = new Tool("authTool", ToolArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var authTool = new Tool("auth_tool", ToolArgs.builder()
  *             .location("global")
  *             .toolKey("auth_tool_key")
  *             .displayName("auth-tool")
  *             .description("A tool with OpenAPI spec and API Key Auth")
  *             .openApiSpec(ToolOpenApiSpecArgs.builder()
- *                 .textSchema("""
- * openapi: 3.0.0
- * info:
- *   title: auth_tool_key
- *   version: 1.0.0
- * paths:
- *   /search:
- *     get:
- *       summary: Search function
- *       operationId: searchAction
- *       responses:
- *         '200':
- *           description: OK
- *                 """)
+ *                 .textSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: auth_tool_key}&#92;{@code n  version: 1.0.0}&#92;{@code npaths:}&#92;{@code n  /search:}&#92;{@code n    get:}&#92;{@code n      summary: Search function}&#92;{@code n      operationId: searchAction}&#92;{@code n      responses:}&#92;{@code n        '200':}&#92;{@code n          description: OK}&#92;{@code n")
  *                 .authentication(ToolOpenApiSpecAuthenticationArgs.builder()
  *                     .apiKeyConfig(ToolOpenApiSpecAuthenticationApiKeyConfigArgs.builder()
  *                         .keyName("X-API-KEY")
@@ -323,8 +297,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -349,32 +323,19 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var bearerTool = new Tool("bearerTool", ToolArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var bearerTool = new Tool("bearer_tool", ToolArgs.builder()
  *             .location("global")
  *             .toolKey("bearer_token_tool_key")
  *             .displayName("bearer-tool")
  *             .description("A tool with OpenAPI spec and Bearer Token Auth")
  *             .openApiSpec(ToolOpenApiSpecArgs.builder()
- *                 .textSchema("""
- * openapi: 3.0.0
- * info:
- *   title: bearer_token_tool_key
- *   version: 1.0.0
- * paths:
- *   /search:
- *     get:
- *       summary: Search function
- *       operationId: searchAction
- *       responses:
- *         '200':
- *           description: OK
- *                 """)
+ *                 .textSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: bearer_token_tool_key}&#92;{@code n  version: 1.0.0}&#92;{@code npaths:}&#92;{@code n  /search:}&#92;{@code n    get:}&#92;{@code n      summary: Search function}&#92;{@code n      operationId: searchAction}&#92;{@code n      responses:}&#92;{@code n        '200':}&#92;{@code n          description: OK}&#92;{@code n")
  *                 .authentication(ToolOpenApiSpecAuthenticationArgs.builder()
  *                     .bearerTokenConfig(ToolOpenApiSpecAuthenticationBearerTokenConfigArgs.builder()
  *                         .token("secret-token")
@@ -384,8 +345,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -415,32 +376,19 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var oauthTool = new Tool("oauthTool", ToolArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var oauthTool = new Tool("oauth_tool", ToolArgs.builder()
  *             .location("global")
  *             .toolKey("oauth_tool_key")
  *             .displayName("oauth-tool")
  *             .description("A tool with OpenAPI spec and OAuth Config")
  *             .openApiSpec(ToolOpenApiSpecArgs.builder()
- *                 .textSchema("""
- * openapi: 3.0.0
- * info:
- *   title: oauth_tool_key
- *   version: 1.0.0
- * paths:
- *   /search:
- *     get:
- *       summary: Search function
- *       operationId: searchAction
- *       responses:
- *         '200':
- *           description: OK
- *                 """)
+ *                 .textSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: oauth_tool_key}&#92;{@code n  version: 1.0.0}&#92;{@code npaths:}&#92;{@code n  /search:}&#92;{@code n    get:}&#92;{@code n      summary: Search function}&#92;{@code n      operationId: searchAction}&#92;{@code n      responses:}&#92;{@code n        '200':}&#92;{@code n          description: OK}&#92;{@code n")
  *                 .authentication(ToolOpenApiSpecAuthenticationArgs.builder()
  *                     .oauthConfig(ToolOpenApiSpecAuthenticationOauthConfigArgs.builder()
  *                         .clientId("client-id")
@@ -467,8 +415,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -493,32 +441,19 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var serviceAgentTool = new Tool("serviceAgentTool", ToolArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var serviceAgentTool = new Tool("service_agent_tool", ToolArgs.builder()
  *             .location("global")
  *             .toolKey("service_agent_tool_key")
  *             .displayName("service-agent-tool")
  *             .description("A tool with OpenAPI spec and Service Agent Auth")
  *             .openApiSpec(ToolOpenApiSpecArgs.builder()
- *                 .textSchema("""
- * openapi: 3.0.0
- * info:
- *   title: service_agent_tool_key
- *   version: 1.0.0
- * paths:
- *   /search:
- *     get:
- *       summary: Search function
- *       operationId: searchAction
- *       responses:
- *         '200':
- *           description: OK
- *                 """)
+ *                 .textSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: service_agent_tool_key}&#92;{@code n  version: 1.0.0}&#92;{@code npaths:}&#92;{@code n  /search:}&#92;{@code n    get:}&#92;{@code n      summary: Search function}&#92;{@code n      operationId: searchAction}&#92;{@code n      responses:}&#92;{@code n        '200':}&#92;{@code n          description: OK}&#92;{@code n")
  *                 .authentication(ToolOpenApiSpecAuthenticationArgs.builder()
  *                     .serviceAgentAuthConfig(ToolOpenApiSpecAuthenticationServiceAgentAuthConfigArgs.builder()
  *                         .serviceAgentAuth("ID_TOKEN")
@@ -527,8 +462,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

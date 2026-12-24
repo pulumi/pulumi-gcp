@@ -109,11 +109,11 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var vertexIndexEndpointDeployed = new AiIndexEndpoint("vertexIndexEndpointDeployed", AiIndexEndpointArgs.builder()
+ *         var vertexIndexEndpointDeployed = new AiIndexEndpoint("vertex_index_endpoint_deployed", AiIndexEndpointArgs.builder()
  *             .displayName("sample-endpoint")
  *             .description("A sample vertex endpoint")
  *             .region("us-central1")
- *             .network(String.format("projects/%s/global/networks/%s", project.number(),vertexNetwork.name()))
+ *             .network(String.format("projects/%s/global/networks/%s", project.number(), vertexNetwork.name()))
  *             .labels(Map.of("label-one", "value-one"))
  *             .build());
  * 
@@ -121,7 +121,7 @@ import javax.annotation.Nullable;
  *             .accountId("vertex-sa")
  *             .build());
  * 
- *         var basicDeployedIndex = new AiIndexEndpointDeployedIndex("basicDeployedIndex", AiIndexEndpointDeployedIndexArgs.builder()
+ *         var basicDeployedIndex = new AiIndexEndpointDeployedIndex("basic_deployed_index", AiIndexEndpointDeployedIndexArgs.builder()
  *             .deployedIndexId("deployed_index_id")
  *             .displayName("vertex-deployed-index")
  *             .region("us-central1")
@@ -142,10 +142,7 @@ import javax.annotation.Nullable;
  *         var data = new BucketObject("data", BucketObjectArgs.builder()
  *             .name("contents/data.json")
  *             .bucket(bucket.name())
- *             .content("""
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "42}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.5, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "cat}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "feline}&#92;{@code "]}}{@code ]}}{@code
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "43}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.6, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "dog}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "canine}&#92;{@code "]}}{@code ]}}{@code
- *             """)
+ *             .content("}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "42}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.5, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "cat}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "feline}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "43}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.6, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "dog}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "canine}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code
@@ -238,15 +235,15 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var vertexIndexEndpointDeployed = new AiIndexEndpoint("vertexIndexEndpointDeployed", AiIndexEndpointArgs.builder()
+ *         var vertexIndexEndpointDeployed = new AiIndexEndpoint("vertex_index_endpoint_deployed", AiIndexEndpointArgs.builder()
  *             .displayName("sample-endpoint")
  *             .description("A sample vertex endpoint")
  *             .region("us-central1")
- *             .network(String.format("projects/%s/global/networks/%s", project.number(),vertexNetwork.name()))
+ *             .network(String.format("projects/%s/global/networks/%s", project.number(), vertexNetwork.name()))
  *             .labels(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var basicDeployedIndex = new AiIndexEndpointDeployedIndex("basicDeployedIndex", AiIndexEndpointDeployedIndexArgs.builder()
+ *         var basicDeployedIndex = new AiIndexEndpointDeployedIndex("basic_deployed_index", AiIndexEndpointDeployedIndexArgs.builder()
  *             .deployedIndexId("deployed_index_id")
  *             .displayName("vertex-deployed-index")
  *             .region("us-central1")
@@ -270,10 +267,7 @@ import javax.annotation.Nullable;
  *         var data = new BucketObject("data", BucketObjectArgs.builder()
  *             .name("contents/data.json")
  *             .bucket(bucket.name())
- *             .content("""
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "42}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.5, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "cat}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "feline}&#92;{@code "]}}{@code ]}}{@code
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "43}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.6, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "dog}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "canine}&#92;{@code "]}}{@code ]}}{@code
- *             """)
+ *             .content("}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "42}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.5, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "cat}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "feline}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "43}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.6, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "dog}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "canine}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code

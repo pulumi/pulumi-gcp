@@ -451,7 +451,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var zonalBucket = new Bucket("zonalBucket", BucketArgs.builder()
+ *         var zonalBucket = new Bucket("zonal_bucket", BucketArgs.builder()
  *             .location("US-CENTRAL1")
  *             .customPlacementConfig(BucketCustomPlacementConfigArgs.builder()
  *                 .dataLocations("US-CENTRAL1-B")

@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("internal-ranges")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -103,7 +103,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("internal-ranges")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -148,7 +148,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("internal-ranges")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -196,12 +196,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("internal-ranges")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("overlapping-subnet")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-central1")
@@ -256,7 +256,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("internal-ranges")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -316,7 +316,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("internal-ranges")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -365,7 +365,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("internal-ranges")
  *             .autoCreateSubnetworks(false)
  *             .build());

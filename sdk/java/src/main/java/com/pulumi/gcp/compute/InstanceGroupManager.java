@@ -248,7 +248,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var workloadPolicy = new ResourcePolicy("workloadPolicy", ResourcePolicyArgs.builder()
+ *         var workloadPolicy = new ResourcePolicy("workload_policy", ResourcePolicyArgs.builder()
  *             .name("tf-test-gce-policy")
  *             .region("us-central1")
  *             .workloadPolicy(ResourcePolicyWorkloadPolicyArgs.builder()

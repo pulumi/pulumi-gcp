@@ -100,7 +100,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var customDataAccessLabel = new DataAccessLabel("customDataAccessLabel", DataAccessLabelArgs.builder()
+ *         var customDataAccessLabel = new DataAccessLabel("custom_data_access_label", DataAccessLabelArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataAccessLabelId("label-id")
@@ -234,7 +234,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var customDataAccessLabel = new DataAccessLabel("customDataAccessLabel", DataAccessLabelArgs.builder()
+ *         var customDataAccessLabel = new DataAccessLabel("custom_data_access_label", DataAccessLabelArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataAccessLabelId("label-id")

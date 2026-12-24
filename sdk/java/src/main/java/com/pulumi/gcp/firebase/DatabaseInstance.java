@@ -142,24 +142,24 @@ import javax.annotation.Nullable;
  *             .service("firebase.googleapis.com")
  *             .build());
  * 
- *         var defaultProject = new com.pulumi.gcp.firebase.Project("defaultProject", com.pulumi.gcp.firebase.ProjectArgs.builder()
+ *         var defaultProject = new com.pulumi.gcp.firebase.Project("default", com.pulumi.gcp.firebase.ProjectArgs.builder()
  *             .project(default_.projectId())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(firebase)
  *                 .build());
  * 
- *         var firebaseDatabase = new Service("firebaseDatabase", ServiceArgs.builder()
+ *         var firebaseDatabase = new Service("firebase_database", ServiceArgs.builder()
  *             .project(defaultProject.project())
  *             .service("firebasedatabase.googleapis.com")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(firebaseDatabase)
  *                 .build());
  * 
- *         var defaultDatabaseInstance = new DatabaseInstance("defaultDatabaseInstance", DatabaseInstanceArgs.builder()
+ *         var defaultDatabaseInstance = new DatabaseInstance("default", DatabaseInstanceArgs.builder()
  *             .project(defaultProject.project())
  *             .region("us-central1")
  *             .instanceId("rtdb-project-default-rtdb")

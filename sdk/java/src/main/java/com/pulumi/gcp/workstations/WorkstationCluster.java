@@ -61,12 +61,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-west4")
@@ -129,22 +129,22 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var tagKey = new TagKey("tagKey", TagKeyArgs.builder()
+ *         var tagKey = new TagKey("tag_key", TagKeyArgs.builder()
  *             .parent(String.format("projects/%s", project.number()))
  *             .shortName("keyname")
  *             .build());
  * 
- *         var tagValue = new TagValue("tagValue", TagValueArgs.builder()
+ *         var tagValue = new TagValue("tag_value", TagValueArgs.builder()
  *             .parent(tagKey.name().applyValue(_name -> String.format("tagKeys/%s", _name)))
  *             .shortName("valuename")
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("workstation-cluster-private")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster-private")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("europe-west4")
@@ -170,7 +170,7 @@ import javax.annotation.Nullable;
  *             .tags(Output.tuple(tagKey.shortName(), tagValue.shortName()).applyValue(values -> {
  *                 var tagKeyShortName = values.t1;
  *                 var tagValueShortName = values.t2;
- *                 return Map.of(String.format("%s/%s", project.projectId(),tagKeyShortName), tagValueShortName);
+ *                 return Map.of(String.format("%s/%s", project.projectId(), tagKeyShortName), tagValueShortName);
  *             }))
  *             .build());
  * 

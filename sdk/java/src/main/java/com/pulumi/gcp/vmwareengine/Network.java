@@ -94,7 +94,7 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         // there can be only 1 Legacy network per region for a given project,
  *         // so creating new project for isolation in CI.
- *         var acceptanceProject = new Project("acceptanceProject", ProjectArgs.builder()
+ *         var acceptanceProject = new Project("acceptance", ProjectArgs.builder()
  *             .name("vmw-proj")
  *             .projectId("vmw-proj")
  *             .orgId("123456789")
@@ -102,7 +102,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(acceptanceProject)

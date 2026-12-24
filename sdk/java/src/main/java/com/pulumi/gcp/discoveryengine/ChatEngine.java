@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testDataStore = new DataStore("testDataStore", DataStoreArgs.builder()
+ *         var testDataStore = new DataStore("test_data_store", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("data-store")
  *             .displayName("Structured datastore")
@@ -67,7 +67,7 @@ import javax.annotation.Nullable;
  *             .solutionTypes("SOLUTION_TYPE_CHAT")
  *             .build());
  * 
- *         var testDataStore2 = new DataStore("testDataStore2", DataStoreArgs.builder()
+ *         var testDataStore2 = new DataStore("test_data_store_2", DataStoreArgs.builder()
  *             .location(testDataStore.location())
  *             .dataStoreId("data-store-2")
  *             .displayName("Structured datastore 2")
@@ -132,7 +132,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testDataStore = new DataStore("testDataStore", DataStoreArgs.builder()
+ *         var testDataStore = new DataStore("test_data_store", DataStoreArgs.builder()
  *             .location("eu")
  *             .dataStoreId("data-store")
  *             .displayName("Structured datastore")

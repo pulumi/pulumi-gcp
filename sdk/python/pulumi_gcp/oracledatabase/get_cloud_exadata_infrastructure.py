@@ -229,7 +229,7 @@ def get_cloud_exadata_infrastructure(cloud_exadata_infrastructure_id: Optional[_
         pulumi_labels=pulumi.get(__ret__, 'pulumi_labels'))
 def get_cloud_exadata_infrastructure_output(cloud_exadata_infrastructure_id: pulumi.Input[Optional[_builtins.str]] = None,
                                             location: pulumi.Input[Optional[_builtins.str]] = None,
-                                            project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                            project: pulumi.Input[Optional[_builtins.str]] = None,
                                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCloudExadataInfrastructureResult]:
     """
     Get information about an ExadataInfrastructure.

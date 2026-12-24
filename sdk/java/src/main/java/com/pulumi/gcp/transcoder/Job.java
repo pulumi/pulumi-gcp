@@ -76,13 +76,13 @@ import javax.annotation.Nullable;
  *             .publicAccessPrevention("enforced")
  *             .build());
  * 
- *         var exampleMp4 = new BucketObject("exampleMp4", BucketObjectArgs.builder()
+ *         var exampleMp4 = new BucketObject("example_mp4", BucketObjectArgs.builder()
  *             .name("example.mp4")
  *             .source(new FileAsset("./test-fixtures/example.mp4"))
  *             .bucket(default_.name())
  *             .build());
  * 
- *         var defaultJobTemplate = new JobTemplate("defaultJobTemplate", JobTemplateArgs.builder()
+ *         var defaultJobTemplate = new JobTemplate("default", JobTemplateArgs.builder()
  *             .jobTemplateId("example-job-template")
  *             .location("us-central1")
  *             .config(JobTemplateConfigArgs.builder()
@@ -91,7 +91,7 @@ import javax.annotation.Nullable;
  *                     .uri(Output.tuple(default_.name(), exampleMp4.name()).applyValue(values -> {
  *                         var defaultName = values.t1;
  *                         var exampleMp4Name = values.t2;
- *                         return String.format("gs://%s/%s", defaultName,exampleMp4Name);
+ *                         return String.format("gs://%s/%s", defaultName, exampleMp4Name);
  *                     }))
  *                     .build())
  *                 .output(JobTemplateConfigOutputArgs.builder()
@@ -176,7 +176,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("label", "key"))
  *             .build());
  * 
- *         var defaultJob = new Job("defaultJob", JobArgs.builder()
+ *         var defaultJob = new Job("default", JobArgs.builder()
  *             .templateId(defaultJobTemplate.name())
  *             .location("us-central1")
  *             .labels(Map.of("label", "key"))
@@ -237,17 +237,17 @@ import javax.annotation.Nullable;
  *             .publicAccessPrevention("enforced")
  *             .build());
  * 
- *         var exampleMp4 = new BucketObject("exampleMp4", BucketObjectArgs.builder()
+ *         var exampleMp4 = new BucketObject("example_mp4", BucketObjectArgs.builder()
  *             .name("example.mp4")
  *             .source(new FileAsset("./test-fixtures/example.mp4"))
  *             .bucket(default_.name())
  *             .build());
  * 
- *         var transcoderNotifications = new Topic("transcoderNotifications", TopicArgs.builder()
+ *         var transcoderNotifications = new Topic("transcoder_notifications", TopicArgs.builder()
  *             .name("transcoder-notifications")
  *             .build());
  * 
- *         var defaultJob = new Job("defaultJob", JobArgs.builder()
+ *         var defaultJob = new Job("default", JobArgs.builder()
  *             .location("us-central1")
  *             .config(JobConfigArgs.builder()
  *                 .inputs(JobConfigInputArgs.builder()
@@ -255,7 +255,7 @@ import javax.annotation.Nullable;
  *                     .uri(Output.tuple(default_.name(), exampleMp4.name()).applyValue(values -> {
  *                         var defaultName = values.t1;
  *                         var exampleMp4Name = values.t2;
- *                         return String.format("gs://%s/%s", defaultName,exampleMp4Name);
+ *                         return String.format("gs://%s/%s", defaultName, exampleMp4Name);
  *                     }))
  *                     .build())
  *                 .editLists(JobConfigEditListArgs.builder()
@@ -417,13 +417,13 @@ import javax.annotation.Nullable;
  *             .publicAccessPrevention("enforced")
  *             .build());
  * 
- *         var exampleMp4 = new BucketObject("exampleMp4", BucketObjectArgs.builder()
+ *         var exampleMp4 = new BucketObject("example_mp4", BucketObjectArgs.builder()
  *             .name("example.mp4")
  *             .source(new FileAsset("./test-fixtures/example.mp4"))
  *             .bucket(default_.name())
  *             .build());
  * 
- *         var encryptionKey = new Secret("encryptionKey", SecretArgs.builder()
+ *         var encryptionKey = new Secret("encryption_key", SecretArgs.builder()
  *             .secretId("transcoder-encryption-key")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -431,7 +431,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var encryptionKeySecretVersion = new SecretVersion("encryptionKeySecretVersion", SecretVersionArgs.builder()
+ *         var encryptionKeySecretVersion = new SecretVersion("encryption_key", SecretVersionArgs.builder()
  *             .secret(encryptionKey.name())
  *             .secretData("4A67F2C1B8E93A4F6D3E7890A1BC23DF")
  *             .build());
@@ -445,14 +445,14 @@ import javax.annotation.Nullable;
  *             .service("transcoder.googleapis.com")
  *             .build());
  * 
- *         var transcoderEncryptionKeyAccessor = new SecretIamMember("transcoderEncryptionKeyAccessor", SecretIamMemberArgs.builder()
+ *         var transcoderEncryptionKeyAccessor = new SecretIamMember("transcoder_encryption_key_accessor", SecretIamMemberArgs.builder()
  *             .secretId(encryptionKey.secretId())
  *             .project(encryptionKey.project())
  *             .role("roles/secretmanager.secretAccessor")
  *             .member(transcoder.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var defaultJob = new Job("defaultJob", JobArgs.builder()
+ *         var defaultJob = new Job("default", JobArgs.builder()
  *             .location("us-central1")
  *             .config(JobConfigArgs.builder()
  *                 .inputs(JobConfigInputArgs.builder()
@@ -460,7 +460,7 @@ import javax.annotation.Nullable;
  *                     .uri(Output.tuple(default_.name(), exampleMp4.name()).applyValue(values -> {
  *                         var defaultName = values.t1;
  *                         var exampleMp4Name = values.t2;
- *                         return String.format("gs://%s/%s", defaultName,exampleMp4Name);
+ *                         return String.format("gs://%s/%s", defaultName, exampleMp4Name);
  *                     }))
  *                     .build())
  *                 .elementaryStreams(                
@@ -655,19 +655,19 @@ import javax.annotation.Nullable;
  *             .publicAccessPrevention("enforced")
  *             .build());
  * 
- *         var exampleMp4 = new BucketObject("exampleMp4", BucketObjectArgs.builder()
+ *         var exampleMp4 = new BucketObject("example_mp4", BucketObjectArgs.builder()
  *             .name("example.mp4")
  *             .source(new FileAsset("./test-fixtures/example.mp4"))
  *             .bucket(default_.name())
  *             .build());
  * 
- *         var overlayPng = new BucketObject("overlayPng", BucketObjectArgs.builder()
+ *         var overlayPng = new BucketObject("overlay_png", BucketObjectArgs.builder()
  *             .name("overlay.png")
  *             .source(new FileAsset("./test-fixtures/overlay.png"))
  *             .bucket(default_.name())
  *             .build());
  * 
- *         var defaultJob = new Job("defaultJob", JobArgs.builder()
+ *         var defaultJob = new Job("default", JobArgs.builder()
  *             .location("us-central1")
  *             .config(JobConfigArgs.builder()
  *                 .inputs(JobConfigInputArgs.builder()
@@ -675,7 +675,7 @@ import javax.annotation.Nullable;
  *                     .uri(Output.tuple(default_.name(), exampleMp4.name()).applyValue(values -> {
  *                         var defaultName = values.t1;
  *                         var exampleMp4Name = values.t2;
- *                         return String.format("gs://%s/%s", defaultName,exampleMp4Name);
+ *                         return String.format("gs://%s/%s", defaultName, exampleMp4Name);
  *                     }))
  *                     .build())
  *                 .editLists(JobConfigEditListArgs.builder()
@@ -702,7 +702,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(default_.name(), overlayPng.name()).applyValue(values -> {
  *                             var defaultName = values.t1;
  *                             var overlayPngName = values.t2;
- *                             return String.format("gs://%s/%s", defaultName,overlayPngName);
+ *                             return String.format("gs://%s/%s", defaultName, overlayPngName);
  *                         }))
  *                         .build())
  *                     .build())
@@ -836,13 +836,13 @@ import javax.annotation.Nullable;
  *             .publicAccessPrevention("enforced")
  *             .build());
  * 
- *         var exampleMp4 = new BucketObject("exampleMp4", BucketObjectArgs.builder()
+ *         var exampleMp4 = new BucketObject("example_mp4", BucketObjectArgs.builder()
  *             .name("example.mp4")
  *             .source(new FileAsset("./test-fixtures/example.mp4"))
  *             .bucket(default_.name())
  *             .build());
  * 
- *         var defaultJob = new Job("defaultJob", JobArgs.builder()
+ *         var defaultJob = new Job("default", JobArgs.builder()
  *             .location("us-central1")
  *             .config(JobConfigArgs.builder()
  *                 .inputs(JobConfigInputArgs.builder()
@@ -850,7 +850,7 @@ import javax.annotation.Nullable;
  *                     .uri(Output.tuple(default_.name(), exampleMp4.name()).applyValue(values -> {
  *                         var defaultName = values.t1;
  *                         var exampleMp4Name = values.t2;
- *                         return String.format("gs://%s/%s", defaultName,exampleMp4Name);
+ *                         return String.format("gs://%s/%s", defaultName, exampleMp4Name);
  *                     }))
  *                     .build())
  *                 .editLists(JobConfigEditListArgs.builder()

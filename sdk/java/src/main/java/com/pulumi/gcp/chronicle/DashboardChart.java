@@ -71,14 +71,14 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         // A Native Dashboard is required to create a Dashboard Chart.
- *         var myDashboard = new NativeDashboard("myDashboard", NativeDashboardArgs.builder()
+ *         var myDashboard = new NativeDashboard("my_dashboard", NativeDashboardArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .displayName("dashboard_1")
@@ -100,7 +100,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var myChart = new DashboardChart("myChart", DashboardChartArgs.builder()
+ *         var myChart = new DashboardChart("my_chart", DashboardChartArgs.builder()
  *             .location(myDashboard.location())
  *             .instance(myDashboard.instance())
  *             .nativeDashboard(myDashboard.name())
@@ -167,18 +167,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *                 .build())
  *             .dashboardQuery(DashboardChartDashboardQueryArgs.builder()
- *                 .query("""
- * $IOC_Type = ioc.ioc_type
- *       
- * match:
- *   $IOC_Type
- *       
- * outcome:
- *   $IOC_Count = count(ioc.ioc_value) 
- *       
- * order:
- *   $IOC_Count desc
- *                 """)
+ *                 .query("$IOC_Type = ioc.ioc_type}&#92;{@code n      }&#92;{@code nmatch:}&#92;{@code n  $IOC_Type}&#92;{@code n      }&#92;{@code noutcome:}&#92;{@code n  $IOC_Count = count(ioc.ioc_value) }&#92;{@code n      }&#92;{@code norder:}&#92;{@code n  $IOC_Count desc}&#92;{@code n")
  *                 .input(DashboardChartDashboardQueryInputArgs.builder()
  *                     .relativeTime(DashboardChartDashboardQueryInputRelativeTimeArgs.builder()
  *                         .timeUnit("DAY")
@@ -188,7 +177,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var buttonTile = new DashboardChart("buttonTile", DashboardChartArgs.builder()
+ *         var buttonTile = new DashboardChart("button_tile", DashboardChartArgs.builder()
  *             .location(myDashboard.location())
  *             .instance(myDashboard.instance())
  *             .nativeDashboard(myDashboard.name())
@@ -216,7 +205,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var markdownTile = new DashboardChart("markdownTile", DashboardChartArgs.builder()
+ *         var markdownTile = new DashboardChart("markdown_tile", DashboardChartArgs.builder()
  *             .location(myDashboard.location())
  *             .instance(myDashboard.instance())
  *             .nativeDashboard(myDashboard.name())
@@ -231,9 +220,7 @@ import javax.annotation.Nullable;
  *                 .tileType("TILE_TYPE_MARKDOWN")
  *                 .visualization(DashboardChartDashboardChartVisualizationArgs.builder()
  *                     .markdown(DashboardChartDashboardChartVisualizationMarkdownArgs.builder()
- *                         .content("""
- * ### Dashboard Header
- * This is a markdown block used for descriptions or section headers.                        """)
+ *                         .content("### Dashboard Header}&#92;{@code nThis is a markdown block used for descriptions or section headers.")
  *                         .properties(DashboardChartDashboardChartVisualizationMarkdownPropertiesArgs.builder()
  *                             .backgroundColor("#09326C")
  *                             .build())
@@ -242,8 +229,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

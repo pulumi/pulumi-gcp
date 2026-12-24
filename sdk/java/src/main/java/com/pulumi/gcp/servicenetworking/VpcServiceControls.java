@@ -92,7 +92,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Create an IP address
- *         var defaultGlobalAddress = new GlobalAddress("defaultGlobalAddress", GlobalAddressArgs.builder()
+ *         var defaultGlobalAddress = new GlobalAddress("default", GlobalAddressArgs.builder()
  *             .name("psa-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -101,14 +101,14 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Create a private connection
- *         var defaultConnection = new Connection("defaultConnection", ConnectionArgs.builder()
+ *         var defaultConnection = new Connection("default", ConnectionArgs.builder()
  *             .network(default_.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(defaultGlobalAddress.name())
  *             .build());
  * 
  *         // Enable VPC-SC on the producer network
- *         var defaultVpcServiceControls = new VpcServiceControls("defaultVpcServiceControls", VpcServiceControlsArgs.builder()
+ *         var defaultVpcServiceControls = new VpcServiceControls("default", VpcServiceControlsArgs.builder()
  *             .network(default_.name())
  *             .service("servicenetworking.googleapis.com")
  *             .enabled(true)

@@ -216,7 +216,7 @@ def get_maven_artifact(artifact_id: Optional[_builtins.str] = None,
 def get_maven_artifact_output(artifact_id: pulumi.Input[Optional[_builtins.str]] = None,
                               group_id: pulumi.Input[Optional[_builtins.str]] = None,
                               location: pulumi.Input[Optional[_builtins.str]] = None,
-                              project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                              project: pulumi.Input[Optional[_builtins.str]] = None,
                               repository_id: pulumi.Input[Optional[_builtins.str]] = None,
                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetMavenArtifactResult]:
     """

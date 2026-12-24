@@ -325,17 +325,17 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var privatecaSa = new ServiceIdentity("privatecaSa", ServiceIdentityArgs.builder()
+ *         var privatecaSa = new ServiceIdentity("privateca_sa", ServiceIdentityArgs.builder()
  *             .service("privateca.googleapis.com")
  *             .build());
  * 
- *         var privatecaSaKeyuserSignerverifier = new CryptoKeyIAMMember("privatecaSaKeyuserSignerverifier", CryptoKeyIAMMemberArgs.builder()
+ *         var privatecaSaKeyuserSignerverifier = new CryptoKeyIAMMember("privateca_sa_keyuser_signerverifier", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("projects/keys-project/locations/us-central1/keyRings/key-ring/cryptoKeys/crypto-key")
  *             .role("roles/cloudkms.signerVerifier")
  *             .member(privatecaSa.member())
  *             .build());
  * 
- *         var privatecaSaKeyuserViewer = new CryptoKeyIAMMember("privatecaSaKeyuserViewer", CryptoKeyIAMMemberArgs.builder()
+ *         var privatecaSaKeyuserViewer = new CryptoKeyIAMMember("privateca_sa_keyuser_viewer", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("projects/keys-project/locations/us-central1/keyRings/key-ring/cryptoKeys/crypto-key")
  *             .role("roles/viewer")
  *             .member(privatecaSa.member())

@@ -77,11 +77,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("test-network")
  *             .build());
  * 
- *         var sourcePool = new StoragePool("sourcePool", StoragePoolArgs.builder()
+ *         var sourcePool = new StoragePool("source_pool", StoragePoolArgs.builder()
  *             .name("source-pool")
  *             .location("us-central1")
  *             .serviceLevel("PREMIUM")
@@ -89,7 +89,7 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var destinationPool = new StoragePool("destinationPool", StoragePoolArgs.builder()
+ *         var destinationPool = new StoragePool("destination_pool", StoragePoolArgs.builder()
  *             .name("destination-pool")
  *             .location("us-west2")
  *             .serviceLevel("PREMIUM")
@@ -98,7 +98,7 @@ import javax.annotation.Nullable;
  *             .allowAutoTiering(true)
  *             .build());
  * 
- *         var sourceVolume = new Volume("sourceVolume", VolumeArgs.builder()
+ *         var sourceVolume = new Volume("source_volume", VolumeArgs.builder()
  *             .location(sourcePool.location())
  *             .name("source-volume")
  *             .capacityGib("100")
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("FORCE")
  *             .build());
  * 
- *         var testReplication = new VolumeReplication("testReplication", VolumeReplicationArgs.builder()
+ *         var testReplication = new VolumeReplication("test_replication", VolumeReplicationArgs.builder()
  *             .location(sourceVolume.location())
  *             .volumeName(sourceVolume.name())
  *             .name("test-replication")

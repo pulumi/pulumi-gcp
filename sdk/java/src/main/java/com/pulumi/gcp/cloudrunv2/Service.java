@@ -351,12 +351,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var customTestNetwork = new Network("customTestNetwork", NetworkArgs.builder()
+ *         var customTestNetwork = new Network("custom_test", NetworkArgs.builder()
  *             .name("run-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var customTest = new Subnetwork("customTest", SubnetworkArgs.builder()
+ *         var customTest = new Subnetwork("custom_test", SubnetworkArgs.builder()
  *             .name("run-subnetwork")
  *             .ipCidrRange("10.2.0.0/28")
  *             .region("us-central1")
@@ -833,7 +833,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultBucket = new Bucket("defaultBucket", BucketArgs.builder()
+ *         var defaultBucket = new Bucket("default", BucketArgs.builder()
  *             .name("cloudrun-service")
  *             .location("US")
  *             .build());
@@ -901,7 +901,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .name("cloudrun-service")
  *             .location("us-central1-b")
  *             .tier("BASIC_HDD")
@@ -987,7 +987,7 @@ import javax.annotation.Nullable;
  *             .name("network-services-mesh")
  *             .build());
  * 
- *         var waitForMesh = new Sleep("waitForMesh", SleepArgs.builder()
+ *         var waitForMesh = new Sleep("wait_for_mesh", SleepArgs.builder()
  *             .createDuration("1m")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(mesh)
@@ -1148,7 +1148,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var sourceTar = new BucketObject("sourceTar", BucketObjectArgs.builder()
+ *         var sourceTar = new BucketObject("source_tar", BucketObjectArgs.builder()
  *             .name("function-source.zip")
  *             .bucket(sourcebucket.name())
  *             .source(new FileAsset("./test-fixtures/cr-zip-nodejs-hello.tar.gz"))

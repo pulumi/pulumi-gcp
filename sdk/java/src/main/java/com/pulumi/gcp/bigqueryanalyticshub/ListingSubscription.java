@@ -62,12 +62,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var subscription = new DataExchange("subscription", DataExchangeArgs.builder()
  *             .location("US")
  *             .dataExchangeId("my_data_exchange")
@@ -75,14 +75,14 @@ import javax.annotation.Nullable;
  *             .description("Test Description")
  *             .build());
  * 
- *         var subscriptionDataset = new Dataset("subscriptionDataset", DatasetArgs.builder()
+ *         var subscriptionDataset = new Dataset("subscription", DatasetArgs.builder()
  *             .datasetId("my_listing")
  *             .friendlyName("my_listing")
  *             .description("Test Description")
  *             .location("US")
  *             .build());
  * 
- *         var subscriptionListing = new Listing("subscriptionListing", ListingArgs.builder()
+ *         var subscriptionListing = new Listing("subscription", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(subscription.dataExchangeId())
  *             .listingId("my_listing")
@@ -93,13 +93,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var subscriptionListingSubscription = new ListingSubscription("subscriptionListingSubscription", ListingSubscriptionArgs.builder()
+ *         var subscriptionListingSubscription = new ListingSubscription("subscription", ListingSubscriptionArgs.builder()
  *             .location("US")
  *             .dataExchangeId(subscription.dataExchangeId())
  *             .listingId(subscriptionListing.listingId())
  *             .destinationDataset(ListingSubscriptionDestinationDatasetArgs.builder()
  *                 .description("A test subscription")
- *                 .friendlyName("👋")
+ *                 .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *                 .labels(Map.of("testing", "123"))
  *                 .location("US")
  *                 .datasetReference(ListingSubscriptionDestinationDatasetDatasetReferenceArgs.builder()
@@ -109,8 +109,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -151,7 +151,7 @@ import javax.annotation.Nullable;
  *             .displayName("my_data_exchange")
  *             .build());
  * 
- *         var subscriptionListing = new Listing("subscriptionListing", ListingArgs.builder()
+ *         var subscriptionListing = new Listing("subscription", ListingArgs.builder()
  *             .location("us")
  *             .dataExchangeId(subscription.dataExchangeId())
  *             .listingId("my_listing")
@@ -162,7 +162,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var subscriptionListingSubscription = new ListingSubscription("subscriptionListingSubscription", ListingSubscriptionArgs.builder()
+ *         var subscriptionListingSubscription = new ListingSubscription("subscription", ListingSubscriptionArgs.builder()
  *             .location("us")
  *             .dataExchangeId(subscription.dataExchangeId())
  *             .listingId(subscriptionListing.listingId())
@@ -221,11 +221,11 @@ import javax.annotation.Nullable;
  *             .description("example pubsub listing subscription")
  *             .build());
  * 
- *         var subscriptionTopic = new Topic("subscriptionTopic", TopicArgs.builder()
+ *         var subscriptionTopic = new Topic("subscription", TopicArgs.builder()
  *             .name("my_pubsub_topic")
  *             .build());
  * 
- *         var subscriptionListing = new Listing("subscriptionListing", ListingArgs.builder()
+ *         var subscriptionListing = new Listing("subscription", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(subscription.dataExchangeId())
  *             .listingId("my_listing")
@@ -236,7 +236,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var subscriptionListingSubscription = new ListingSubscription("subscriptionListingSubscription", ListingSubscriptionArgs.builder()
+ *         var subscriptionListingSubscription = new ListingSubscription("subscription", ListingSubscriptionArgs.builder()
  *             .location("US")
  *             .dataExchangeId(subscription.dataExchangeId())
  *             .listingId(subscriptionListing.listingId())

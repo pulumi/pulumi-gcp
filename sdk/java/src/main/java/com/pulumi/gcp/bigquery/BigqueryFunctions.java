@@ -1211,7 +1211,7 @@ public final class BigqueryFunctions {
      *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
-     *         var keySaUser = new CryptoKeyIAMMember("keySaUser", CryptoKeyIAMMemberArgs.builder()
+     *         var keySaUser = new CryptoKeyIAMMember("key_sa_user", CryptoKeyIAMMemberArgs.builder()
      *             .cryptoKeyId(key.get("id"))
      *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
      *             .member(String.format("serviceAccount:%s", bqSa.email()))
@@ -1266,7 +1266,7 @@ public final class BigqueryFunctions {
      *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
-     *         var keySaUser = new CryptoKeyIAMMember("keySaUser", CryptoKeyIAMMemberArgs.builder()
+     *         var keySaUser = new CryptoKeyIAMMember("key_sa_user", CryptoKeyIAMMemberArgs.builder()
      *             .cryptoKeyId(key.get("id"))
      *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
      *             .member(String.format("serviceAccount:%s", bqSa.email()))
@@ -1321,7 +1321,7 @@ public final class BigqueryFunctions {
      *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
-     *         var keySaUser = new CryptoKeyIAMMember("keySaUser", CryptoKeyIAMMemberArgs.builder()
+     *         var keySaUser = new CryptoKeyIAMMember("key_sa_user", CryptoKeyIAMMemberArgs.builder()
      *             .cryptoKeyId(key.get("id"))
      *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
      *             .member(String.format("serviceAccount:%s", bqSa.email()))
@@ -1376,7 +1376,7 @@ public final class BigqueryFunctions {
      *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
-     *         var keySaUser = new CryptoKeyIAMMember("keySaUser", CryptoKeyIAMMemberArgs.builder()
+     *         var keySaUser = new CryptoKeyIAMMember("key_sa_user", CryptoKeyIAMMemberArgs.builder()
      *             .cryptoKeyId(key.get("id"))
      *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
      *             .member(String.format("serviceAccount:%s", bqSa.email()))
@@ -1431,7 +1431,7 @@ public final class BigqueryFunctions {
      *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
-     *         var keySaUser = new CryptoKeyIAMMember("keySaUser", CryptoKeyIAMMemberArgs.builder()
+     *         var keySaUser = new CryptoKeyIAMMember("key_sa_user", CryptoKeyIAMMemberArgs.builder()
      *             .cryptoKeyId(key.get("id"))
      *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
      *             .member(String.format("serviceAccount:%s", bqSa.email()))
@@ -1486,7 +1486,7 @@ public final class BigqueryFunctions {
      *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
-     *         var keySaUser = new CryptoKeyIAMMember("keySaUser", CryptoKeyIAMMemberArgs.builder()
+     *         var keySaUser = new CryptoKeyIAMMember("key_sa_user", CryptoKeyIAMMemberArgs.builder()
      *             .cryptoKeyId(key.get("id"))
      *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
      *             .member(String.format("serviceAccount:%s", bqSa.email()))
@@ -1541,7 +1541,7 @@ public final class BigqueryFunctions {
      *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
-     *         var keySaUser = new CryptoKeyIAMMember("keySaUser", CryptoKeyIAMMemberArgs.builder()
+     *         var keySaUser = new CryptoKeyIAMMember("key_sa_user", CryptoKeyIAMMemberArgs.builder()
      *             .cryptoKeyId(key.get("id"))
      *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
      *             .member(String.format("serviceAccount:%s", bqSa.email()))

@@ -185,7 +185,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var deploy_gemma_11_2b_it = new AiEndpointWithModelGardenDeployment("deploy-gemma-11-2b-it", AiEndpointWithModelGardenDeploymentArgs.builder()
+ *         var deploy_gemma_11_2b_it = new AiEndpointWithModelGardenDeployment("deploy-gemma-1_1-2b-it", AiEndpointWithModelGardenDeploymentArgs.builder()
  *             .publisherModelName("publishers/google/models/gemma}{@literal @}{@code gemma-1.1-2b-it")
  *             .location("us-central1")
  *             .modelConfig(AiEndpointWithModelGardenDeploymentModelConfigArgs.builder()
@@ -203,7 +203,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var deploy_qwen3_06b = new AiEndpointWithModelGardenDeployment("deploy-qwen3-06b", AiEndpointWithModelGardenDeploymentArgs.builder()
+ *         var deploy_qwen3_06b = new AiEndpointWithModelGardenDeployment("deploy-qwen3-0_6b", AiEndpointWithModelGardenDeploymentArgs.builder()
  *             .huggingFaceModelId("Qwen/Qwen3-0.6B")
  *             .location("us-central1")
  *             .modelConfig(AiEndpointWithModelGardenDeploymentModelConfigArgs.builder()
@@ -221,7 +221,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var deploy_llama_32_1b = new AiEndpointWithModelGardenDeployment("deploy-llama-32-1b", AiEndpointWithModelGardenDeploymentArgs.builder()
+ *         var deploy_llama_32_1b = new AiEndpointWithModelGardenDeployment("deploy-llama-3_2-1b", AiEndpointWithModelGardenDeploymentArgs.builder()
  *             .publisherModelName("publishers/meta/models/llama3-2}{@literal @}{@code llama-3.2-1b")
  *             .location("us-central1")
  *             .modelConfig(AiEndpointWithModelGardenDeploymentModelConfigArgs.builder()
@@ -273,7 +273,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var deploy_gemma_11_2b_it = new AiEndpointWithModelGardenDeployment("deploy-gemma-11-2b-it", AiEndpointWithModelGardenDeploymentArgs.builder()
+ *         var deploy_gemma_11_2b_it = new AiEndpointWithModelGardenDeployment("deploy-gemma-1_1-2b-it", AiEndpointWithModelGardenDeploymentArgs.builder()
  *             .publisherModelName("publishers/google/models/gemma}{@literal @}{@code gemma-1.1-2b-it")
  *             .location("us-central1")
  *             .modelConfig(AiEndpointWithModelGardenDeploymentModelConfigArgs.builder()
@@ -291,7 +291,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var deploy_qwen3_06b = new AiEndpointWithModelGardenDeployment("deploy-qwen3-06b", AiEndpointWithModelGardenDeploymentArgs.builder()
+ *         var deploy_qwen3_06b = new AiEndpointWithModelGardenDeployment("deploy-qwen3-0_6b", AiEndpointWithModelGardenDeploymentArgs.builder()
  *             .huggingFaceModelId("Qwen/Qwen3-0.6B")
  *             .location("us-central1")
  *             .modelConfig(AiEndpointWithModelGardenDeploymentModelConfigArgs.builder()
@@ -311,7 +311,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(deploy_gemma_11_2b_it)
  *                 .build());
  * 
- *         var deploy_llama_32_1b = new AiEndpointWithModelGardenDeployment("deploy-llama-32-1b", AiEndpointWithModelGardenDeploymentArgs.builder()
+ *         var deploy_llama_32_1b = new AiEndpointWithModelGardenDeployment("deploy-llama-3_2-1b", AiEndpointWithModelGardenDeploymentArgs.builder()
  *             .publisherModelName("publishers/meta/models/llama3-2}{@literal @}{@code llama-3.2-1b")
  *             .location("us-central1")
  *             .modelConfig(AiEndpointWithModelGardenDeploymentModelConfigArgs.builder()

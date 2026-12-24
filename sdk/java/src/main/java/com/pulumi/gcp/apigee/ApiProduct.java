@@ -68,11 +68,11 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -80,13 +80,13 @@ import javax.annotation.Nullable;
  *             .network(apigeeNetwork.id())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
  *             .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(current.project())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -94,14 +94,14 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigeeVpcConnection)
  *                 .build());
  * 
- *         var apigeeInstance = new Instance("apigeeInstance", InstanceArgs.builder()
+ *         var apigeeInstance = new Instance("apigee_instance", InstanceArgs.builder()
  *             .name("my-instance")
  *             .location("us-central1")
  *             .orgId(apigeeOrg.id())
  *             .peeringCidrRange("SLASH_22")
  *             .build());
  * 
- *         var basicApiProduct = new ApiProduct("basicApiProduct", ApiProductArgs.builder()
+ *         var basicApiProduct = new ApiProduct("basic_api_product", ApiProductArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .name("my-product")
  *             .displayName("My Basic API Product")
@@ -158,11 +158,11 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -170,13 +170,13 @@ import javax.annotation.Nullable;
  *             .network(apigeeNetwork.id())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
  *             .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(current.project())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -184,25 +184,25 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigeeVpcConnection)
  *                 .build());
  * 
- *         var apigeeInstance = new Instance("apigeeInstance", InstanceArgs.builder()
+ *         var apigeeInstance = new Instance("apigee_instance", InstanceArgs.builder()
  *             .name("my-instance")
  *             .location("us-central1")
  *             .orgId(apigeeOrg.id())
  *             .peeringCidrRange("SLASH_22")
  *             .build());
  * 
- *         var envDev = new Environment("envDev", EnvironmentArgs.builder()
+ *         var envDev = new Environment("env_dev", EnvironmentArgs.builder()
  *             .name("dev")
  *             .orgId(apigeeOrg.id())
  *             .build());
  * 
- *         var testApigeeApi = new Api("testApigeeApi", ApiArgs.builder()
+ *         var testApigeeApi = new Api("test_apigee_api", ApiArgs.builder()
  *             .name("hello-world")
  *             .orgId(apigeeOrg.name())
  *             .configBundle("apigee_api_bundle.zip")
  *             .build());
  * 
- *         var fullApiProduct = new ApiProduct("fullApiProduct", ApiProductArgs.builder()
+ *         var fullApiProduct = new ApiProduct("full_api_product", ApiProductArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .name("my-product")
  *             .displayName("My full API Product")

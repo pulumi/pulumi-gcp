@@ -85,7 +85,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(cloudkms)
  *                 .build());
  * 
- *         var waitEnableServiceApi = new Sleep("waitEnableServiceApi", SleepArgs.builder()
+ *         var waitEnableServiceApi = new Sleep("wait_enable_service_api", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -93,14 +93,14 @@ import javax.annotation.Nullable;
  *                     contactcenterinsights)
  *                 .build());
  * 
- *         var gcpSa = new ServiceIdentity("gcpSa", ServiceIdentityArgs.builder()
+ *         var gcpSa = new ServiceIdentity("gcp_sa", ServiceIdentityArgs.builder()
  *             .service("contactcenterinsights.googleapis.com")
  *             .project(project.projectId())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(waitEnableServiceApi)
  *                 .build());
  * 
- *         var waitCreateSa = new Sleep("waitCreateSa", SleepArgs.builder()
+ *         var waitCreateSa = new Sleep("wait_create_sa", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(gcpSa)
@@ -120,7 +120,7 @@ import javax.annotation.Nullable;
  *             .purpose("ENCRYPT_DECRYPT")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(key.id())
  *             .member(StdFunctions.replace(ReplaceArgs.builder()
  *                 .text(gcpSa.member())

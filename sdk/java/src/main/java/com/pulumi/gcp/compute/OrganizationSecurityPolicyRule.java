@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policyOrganizationSecurityPolicyRule", OrganizationSecurityPolicyRuleArgs.builder()
+ *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policy", OrganizationSecurityPolicyRuleArgs.builder()
  *             .policyId(policy.id())
  *             .action("allow")
  *             .match(OrganizationSecurityPolicyRuleMatchArgs.builder()
@@ -117,7 +117,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policyOrganizationSecurityPolicyRule", OrganizationSecurityPolicyRuleArgs.builder()
+ *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policy", OrganizationSecurityPolicyRuleArgs.builder()
  *             .policyId(policy.id())
  *             .action("allow")
  *             .match(OrganizationSecurityPolicyRuleMatchArgs.builder()
@@ -173,7 +173,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policyOrganizationSecurityPolicyRule", OrganizationSecurityPolicyRuleArgs.builder()
+ *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policy", OrganizationSecurityPolicyRuleArgs.builder()
  *             .policyId(policy.id())
  *             .action("allow")
  *             .match(OrganizationSecurityPolicyRuleMatchArgs.builder()
@@ -247,7 +247,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policyOrganizationSecurityPolicyRule", OrganizationSecurityPolicyRuleArgs.builder()
+ *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policy", OrganizationSecurityPolicyRuleArgs.builder()
  *             .policyId(policy.id())
  *             .action("allow")
  *             .match(OrganizationSecurityPolicyRuleMatchArgs.builder()
@@ -310,7 +310,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policyOrganizationSecurityPolicyRule", OrganizationSecurityPolicyRuleArgs.builder()
+ *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policy", OrganizationSecurityPolicyRuleArgs.builder()
  *             .policyId(policy.id())
  *             .action("redirect")
  *             .match(OrganizationSecurityPolicyRuleMatchArgs.builder()
@@ -366,7 +366,7 @@ import javax.annotation.Nullable;
  *             .type("FIREWALL")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policyOrganizationSecurityPolicyRule", OrganizationSecurityPolicyRuleArgs.builder()
+ *         var policyOrganizationSecurityPolicyRule = new OrganizationSecurityPolicyRule("policy", OrganizationSecurityPolicyRuleArgs.builder()
  *             .policyId(policy.id())
  *             .action("allow")
  *             .direction("INGRESS")

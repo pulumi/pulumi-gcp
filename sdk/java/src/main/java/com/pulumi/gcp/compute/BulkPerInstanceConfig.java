@@ -79,7 +79,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var bulk_igmInstanceGroupManager = new InstanceGroupManager("bulk-igmInstanceGroupManager", InstanceGroupManagerArgs.builder()
+ *         var bulk_igmInstanceGroupManager = new InstanceGroupManager("bulk-igm", InstanceGroupManagerArgs.builder()
  *             .description("Terraform test bulk instance group manager")
  *             .name("bulk-igm")
  *             .zone("us-central1-a")

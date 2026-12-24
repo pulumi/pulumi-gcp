@@ -212,7 +212,7 @@ import javax.annotation.Nullable;
  * 
  *         var test_access = new ServicePerimeter("test-access", ServicePerimeterArgs.builder()
  *             .parent(String.format("accessPolicies/%s", test_accessGoogleAccessContextManagerAccessPolicy.get("name")))
- *             .name(String.format("accessPolicies/%s/servicePerimeters/%s", test_accessGoogleAccessContextManagerAccessPolicy.get("name")))
+ *             .name(String.format("accessPolicies/%s/servicePerimeters/%%s", test_accessGoogleAccessContextManagerAccessPolicy.get("name")))
  *             .title("%s")
  *             .perimeterType("PERIMETER_TYPE_REGULAR")
  *             .status(ServicePerimeterStatusArgs.builder()

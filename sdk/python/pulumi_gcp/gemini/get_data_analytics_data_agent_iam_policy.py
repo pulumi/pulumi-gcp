@@ -142,8 +142,8 @@ def get_data_analytics_data_agent_iam_policy(data_agent_id: Optional[_builtins.s
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'))
 def get_data_analytics_data_agent_iam_policy_output(data_agent_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                    location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                    location: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    project: pulumi.Input[Optional[_builtins.str]] = None,
                                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDataAnalyticsDataAgentIamPolicyResult]:
     """
     Retrieves the current IAM policy data for dataagent

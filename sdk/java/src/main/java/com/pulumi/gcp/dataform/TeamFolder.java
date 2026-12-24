@@ -48,7 +48,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataformTeamFolderBasic = new TeamFolder("dataformTeamFolderBasic", TeamFolderArgs.builder()
+ *         var dataformTeamFolderBasic = new TeamFolder("dataform_team_folder_basic", TeamFolderArgs.builder()
  *             .region("us-central1")
  *             .displayName("Basic TeamFolder-_69391")
  *             .build());

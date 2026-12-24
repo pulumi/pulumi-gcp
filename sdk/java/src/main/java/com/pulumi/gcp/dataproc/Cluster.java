@@ -184,7 +184,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var hoCluster = new Cluster("hoCluster", ClusterArgs.builder()
+ *         var hoCluster = new Cluster("ho_cluster", ClusterArgs.builder()
  *             .name("my-ho-cluster")
  *             .region("us-central1")
  *             .clusterConfig(ClusterClusterConfigArgs.builder()
@@ -244,7 +244,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var acceleratedCluster = new Cluster("acceleratedCluster", ClusterArgs.builder()
+ *         var acceleratedCluster = new Cluster("accelerated_cluster", ClusterArgs.builder()
  *             .name("my-cluster-with-gpu")
  *             .region("us-central1")
  *             .clusterConfig(ClusterClusterConfigArgs.builder()

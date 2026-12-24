@@ -84,15 +84,7 @@ import javax.annotation.Nullable;
  *             .table(table.name())
  *             .columnFamily("name")
  *             .deletionPolicy("ABANDON")
- *             .gcRules("""
- *   }{{@code
- *     }&#92;{@code "rules}&#92;{@code ": [
- *       }{{@code
- *         }&#92;{@code "max_age}&#92;{@code ": }&#92;{@code "168h}&#92;{@code "
- *       }}{@code
- *     ]
- *   }}{@code
- *             """)
+ *             .gcRules("  }{&#92;{@code n    }&#92;&#92;&#92;{@code "rules}&#92;&#92;&#92;{@code ": [}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "max_age}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "168h}&#92;&#92;&#92;{@code "}&#92;{@code n      }}&#92;{@code n    ]}&#92;{@code n  }}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code
@@ -129,19 +121,7 @@ import javax.annotation.Nullable;
  *             .table(table.get("name"))
  *             .columnFamily("name")
  *             .deletionPolicy("ABANDON")
- *             .gcRules("""
- *   }{{@code
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "union}&#92;{@code ",
- *     }&#92;{@code "rules}&#92;{@code ": [
- *       }{{@code
- *         }&#92;{@code "max_age}&#92;{@code ": }&#92;{@code "168h}&#92;{@code "
- *       }}{@code ,
- *       }{{@code
- *         }&#92;{@code "max_version}&#92;{@code ": 10
- *       }}{@code
- *     ]
- *   }}{@code
- *             """)
+ *             .gcRules("  }{&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "union}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "rules}&#92;&#92;&#92;{@code ": [}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "max_age}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "168h}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "max_version}&#92;&#92;&#92;{@code ": 10}&#92;{@code n      }}&#92;{@code n    ]}&#92;{@code n  }}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code
@@ -201,27 +181,7 @@ import javax.annotation.Nullable;
  *             .table(table.name())
  *             .columnFamily("cf1")
  *             .deletionPolicy("ABANDON")
- *             .gcRules("""
- *   }{{@code
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "union}&#92;{@code ",
- *     }&#92;{@code "rules}&#92;{@code ": [
- *       }{{@code
- *         }&#92;{@code "max_age}&#92;{@code ": }&#92;{@code "10h}&#92;{@code "
- *       }}{@code ,
- *       }{{@code
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "intersection}&#92;{@code ",
- *         }&#92;{@code "rules}&#92;{@code ": [
- *           }{{@code
- *             }&#92;{@code "max_age}&#92;{@code ": }&#92;{@code "2h}&#92;{@code "
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "max_version}&#92;{@code ": 2
- *           }}{@code
- *         ]
- *       }}{@code
- *     ]
- *   }}{@code
- *             """)
+ *             .gcRules("  }{&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "union}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "rules}&#92;&#92;&#92;{@code ": [}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "max_age}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "10h}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "intersection}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "rules}&#92;&#92;&#92;{@code ": [}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "max_age}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "2h}&#92;&#92;&#92;{@code "}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "max_version}&#92;&#92;&#92;{@code ": 2}&#92;{@code n          }}&#92;{@code n        ]}&#92;{@code n      }}&#92;{@code n    ]}&#92;{@code n  }}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code

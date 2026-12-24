@@ -83,7 +83,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -172,7 +172,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -319,7 +319,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -377,7 +377,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -440,7 +440,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -491,7 +491,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -563,7 +563,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -619,7 +619,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var externalProxy = new GlobalNetworkEndpointGroup("externalProxy", GlobalNetworkEndpointGroupArgs.builder()
+ *         var externalProxy = new GlobalNetworkEndpointGroup("external_proxy", GlobalNetworkEndpointGroupArgs.builder()
  *             .name("network-endpoint")
  *             .networkEndpointType("INTERNET_FQDN_PORT")
  *             .defaultPort(443)
@@ -699,7 +699,7 @@ import javax.annotation.Nullable;
  *             .network(custom.id())
  *             .build());
  * 
- *         var defaultInstanceTemplate = new InstanceTemplate("defaultInstanceTemplate", InstanceTemplateArgs.builder()
+ *         var defaultInstanceTemplate = new InstanceTemplate("default", InstanceTemplateArgs.builder()
  *             .name("instance-template")
  *             .machineType("e2-micro")
  *             .disks(InstanceTemplateDiskArgs.builder()
@@ -711,13 +711,7 @@ import javax.annotation.Nullable;
  *                 .network(custom.id())
  *                 .subnetwork(default_.id())
  *                 .build())
- *             .metadata(Map.of("startup-script", """
- * #!/bin/bash
- * echo }&#92;{@code "Hello World from MIG VM}&#92;{@code " > /var/www/html/index.html
- * apt-get update -y
- * apt-get install -y apache2
- * systemctl start apache2
- *             """))
+ *             .metadata(Map.of("startup-script", "#!/bin/bash}&#92;{@code necho }&#92;&#92;&#92;{@code "Hello World from MIG VM}&#92;&#92;&#92;{@code " > /var/www/html/index.html}&#92;{@code napt-get update -y}&#92;{@code napt-get install -y apache2}&#92;{@code nsystemctl start apache2}&#92;{@code n"))
  *             .build());
  * 
  *         var foobar = new RegionInstanceGroupManager("foobar", RegionInstanceGroupManagerArgs.builder()
@@ -730,14 +724,14 @@ import javax.annotation.Nullable;
  *             .targetSize(1)
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .description("Hello World 1234")
  *             .portName("http")
@@ -784,7 +778,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -878,7 +872,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Zonal NEG with GCE_VM_IP_PORT
- *         var defaultNetworkEndpointGroup = new NetworkEndpointGroup("defaultNetworkEndpointGroup", NetworkEndpointGroupArgs.builder()
+ *         var defaultNetworkEndpointGroup = new NetworkEndpointGroup("default", NetworkEndpointGroupArgs.builder()
  *             .name("network-endpoint")
  *             .network(default_.id())
  *             .defaultPort(90)
@@ -886,7 +880,7 @@ import javax.annotation.Nullable;
  *             .networkEndpointType("GCE_VM_IP_PORT")
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .timeoutSec(1)
  *             .checkIntervalSec(1)
@@ -895,7 +889,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .healthChecks(defaultHealthCheck.id())
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
@@ -963,14 +957,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("defaultBackendAuthenticationConfig", BackendAuthenticationConfigArgs.builder()
+ *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("default", BackendAuthenticationConfigArgs.builder()
  *             .name("authentication")
  *             .wellKnownRoots("PUBLIC_ROOTS")
  *             .build());
@@ -1026,7 +1020,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -1162,7 +1156,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("defaultBackendAuthenticationConfig", BackendAuthenticationConfigArgs.builder()
+ *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("default", BackendAuthenticationConfigArgs.builder()
  *             .name("authentication")
  *             .wellKnownRoots("PUBLIC_ROOTS")
  *             .build());

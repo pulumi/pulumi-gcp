@@ -139,14 +139,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("my-subnetwork")
  *             .ipCidrRange("10.1.0.0/16")
  *             .region("us-central1")
  *             .network(default_.id())
  *             .build());
  * 
- *         var privateConnection = new PrivateConnection("privateConnection", PrivateConnectionArgs.builder()
+ *         var privateConnection = new PrivateConnection("private_connection", PrivateConnectionArgs.builder()
  *             .displayName("Private connection")
  *             .location("us-central1")
  *             .privateConnectionId("my-connection")
@@ -156,7 +156,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var natVmIp = new Address("natVmIp", AddressArgs.builder()
+ *         var natVmIp = new Address("nat_vm_ip", AddressArgs.builder()
  *             .name("nat-vm-ip")
  *             .build());
  * 
@@ -191,7 +191,7 @@ import javax.annotation.Nullable;
  *             .password(pwd.get("result"))
  *             .build());
  * 
- *         var natVm = new Instance("natVm", InstanceArgs.builder()
+ *         var natVm = new Instance("nat_vm", InstanceArgs.builder()
  *             .name("nat-vm")
  *             .machineType("e2-medium")
  *             .zone("us-central1-a")
@@ -208,25 +208,7 @@ import javax.annotation.Nullable;
  *                     .natIp(natVmIp.address())
  *                     .build())
  *                 .build())
- *             .metadataStartupScript(instance.publicIpAddress().applyValue(_publicIpAddress -> """
- * #! /bin/bash
- * # See https://cloud.google.com/datastream/docs/private-connectivity#set-up-reverse-proxy
- * export DB_ADDR=%s
- * export DB_PORT=5432
- * echo 1 > /proc/sys/net/ipv4/ip_forward
- * md_url_prefix=}&#92;{@code "http://169.254.169.254/computeMetadata/v1/instance}&#92;{@code "
- * vm_nic_ip=}&#92;{@code "$(curl -H }&#92;{@code "Metadata-Flavor: Google}&#92;{@code " $}{{@code md_url_prefix}}{@code /network-interfaces/0/ip)}&#92;{@code "
- * iptables -t nat -F
- * iptables -t nat -A PREROUTING }&#92;&#92;{@code
- *      -p tcp --dport $DB_PORT }&#92;&#92;{@code
- *      -j DNAT }&#92;&#92;{@code
- *      --to-destination $DB_ADDR
- * iptables -t nat -A POSTROUTING }&#92;&#92;{@code
- *      -p tcp --dport $DB_PORT }&#92;&#92;{@code
- *      -j SNAT }&#92;&#92;{@code
- *      --to-source $vm_nic_ip
- * iptables-save
- * ", _publicIpAddress)))
+ *             .metadataStartupScript(instance.publicIpAddress().applyValue(_publicIpAddress -> String.format("#! /bin/bash}&#92;{@code n# See https://cloud.google.com/datastream/docs/private-connectivity#set-up-reverse-proxy}&#92;{@code nexport DB_ADDR=%s}&#92;{@code nexport DB_PORT=5432}&#92;{@code necho 1 > /proc/sys/net/ipv4/ip_forward}&#92;{@code nmd_url_prefix=}&#92;&#92;&#92;{@code "http://169.254.169.254/computeMetadata/v1/instance}&#92;&#92;&#92;{@code "}&#92;{@code nvm_nic_ip=}&#92;&#92;&#92;{@code "$(curl -H }&#92;&#92;&#92;{@code "Metadata-Flavor: Google}&#92;&#92;&#92;{@code " $}{{@code md_url_prefix}}{@code /network-interfaces/0/ip)}&#92;&#92;&#92;{@code "}&#92;{@code niptables -t nat -F}&#92;{@code niptables -t nat -A PREROUTING }&#92;&#92;&#92;&#92;&#92;{@code n     -p tcp --dport $DB_PORT }&#92;&#92;&#92;&#92;&#92;{@code n     -j DNAT }&#92;&#92;&#92;&#92;&#92;{@code n     --to-destination $DB_ADDR}&#92;{@code niptables -t nat -A POSTROUTING }&#92;&#92;&#92;&#92;&#92;{@code n     -p tcp --dport $DB_PORT }&#92;&#92;&#92;&#92;&#92;{@code n     -j SNAT }&#92;&#92;&#92;&#92;&#92;{@code n     --to-source $vm_nic_ip}&#92;{@code niptables-save}&#92;{@code n", _publicIpAddress)))
  *             .build());
  * 
  *         var rules = new Firewall("rules", FirewallArgs.builder()
@@ -241,7 +223,7 @@ import javax.annotation.Nullable;
  *             .sourceRanges(privateConnection.vpcPeeringConfig().applyValue(_vpcPeeringConfig -> _vpcPeeringConfig.subnet()))
  *             .build());
  * 
- *         var defaultConnectionProfile = new ConnectionProfile("defaultConnectionProfile", ConnectionProfileArgs.builder()
+ *         var defaultConnectionProfile = new ConnectionProfile("default", ConnectionProfileArgs.builder()
  *             .displayName("Connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("my-profile")
@@ -493,6 +475,121 @@ import javax.annotation.Nullable;
  * </pre>
  * 
  * ### Datastream Stream Postgresql Sslconfig Server And Client Verification
+ * 
+ * <pre>
+ * {@code
+ * package generated_program;
+ * 
+ * import com.pulumi.Context;
+ * import com.pulumi.Pulumi;
+ * import com.pulumi.core.Output;
+ * import com.pulumi.gcp.datastream.DatastreamFunctions;
+ * import com.pulumi.gcp.datastream.inputs.GetStaticIpsArgs;
+ * import com.pulumi.gcp.sql.DatabaseInstance;
+ * import com.pulumi.gcp.sql.DatabaseInstanceArgs;
+ * import com.pulumi.gcp.sql.inputs.DatabaseInstanceSettingsArgs;
+ * import com.pulumi.gcp.sql.inputs.DatabaseInstanceSettingsIpConfigurationArgs;
+ * import com.pulumi.std.StdFunctions;
+ * import com.pulumi.std.inputs.FormatArgs;
+ * import com.pulumi.gcp.sql.Database;
+ * import com.pulumi.gcp.sql.DatabaseArgs;
+ * import com.pulumi.random.Password;
+ * import com.pulumi.random.PasswordArgs;
+ * import com.pulumi.gcp.sql.User;
+ * import com.pulumi.gcp.sql.UserArgs;
+ * import com.pulumi.gcp.sql.SslCert;
+ * import com.pulumi.gcp.sql.SslCertArgs;
+ * import com.pulumi.gcp.datastream.ConnectionProfile;
+ * import com.pulumi.gcp.datastream.ConnectionProfileArgs;
+ * import com.pulumi.gcp.datastream.inputs.ConnectionProfilePostgresqlProfileArgs;
+ * import com.pulumi.gcp.datastream.inputs.ConnectionProfilePostgresqlProfileSslConfigArgs;
+ * import com.pulumi.gcp.datastream.inputs.ConnectionProfilePostgresqlProfileSslConfigServerAndClientVerificationArgs;
+ * import static com.pulumi.codegen.internal.Maps.entries;
+ * import java.util.stream.Collectors;
+ * import java.util.stream.IntStream;
+ * import java.util.ArrayList;
+ * import java.util.Arrays;
+ * import java.util.Map;
+ * import java.io.File;
+ * import java.nio.file.Files;
+ * import java.nio.file.Paths;
+ * 
+ * public class App {
+ *     public static void main(String[] args) {
+ *         Pulumi.run(App::stack);
+ *     }
+ * 
+ *     public static void stack(Context ctx) {
+ *         final var datastreamIps = DatastreamFunctions.getStaticIps(GetStaticIpsArgs.builder()
+ *             .location("us-central1")
+ *             .build());
+ * 
+ *         var instance = new DatabaseInstance("instance", DatabaseInstanceArgs.builder()
+ *             .name("my-instance")
+ *             .databaseVersion("POSTGRES_15")
+ *             .region("us-central1")
+ *             .settings(DatabaseInstanceSettingsArgs.builder()
+ *                 .tier("db-f1-micro")
+ *                 .ipConfiguration(DatabaseInstanceSettingsIpConfigurationArgs.builder()
+ *                     .authorizedNetworks(entries(datastreamIps.staticIps()).applyValue(_entries -> _entries.stream().map(entry -> com.pulumi.gcp.sql.inputs.DatabaseInstanceSettingsIpConfigurationAuthorizedNetworkArgs.builder()
+ *                         .name(StdFunctions.format(FormatArgs.builder()
+ *                             .input("datastream-%d")
+ *                             .args(entry.get("key"))
+ *                             .build()).result())
+ *                         .value(entry.get("value"))
+ *                         .build()).collect(Collectors.toList())))
+ *                     .ipv4Enabled(true)
+ *                     .sslMode("TRUSTED_CLIENT_CERTIFICATE_REQUIRED")
+ *                     .build())
+ *                 .build())
+ *             .deletionProtection(true)
+ *             .build());
+ * 
+ *         var db = new Database("db", DatabaseArgs.builder()
+ *             .instance(instance.name())
+ *             .name("db")
+ *             .build());
+ * 
+ *         var pwd = new Password("pwd", PasswordArgs.builder()
+ *             .length(16)
+ *             .special(false)
+ *             .build());
+ * 
+ *         var user = new User("user", UserArgs.builder()
+ *             .name("user")
+ *             .instance(instance.name())
+ *             .password(pwd.get("result"))
+ *             .build());
+ * 
+ *         var clientCert = new SslCert("client_cert", SslCertArgs.builder()
+ *             .commonName("client-name")
+ *             .instance(instance.name())
+ *             .build());
+ * 
+ *         var default_ = new ConnectionProfile("default", ConnectionProfileArgs.builder()
+ *             .displayName("Connection Profile")
+ *             .location("us-central1")
+ *             .connectionProfileId("profile-id")
+ *             .postgresqlProfile(ConnectionProfilePostgresqlProfileArgs.builder()
+ *                 .hostname(instance.publicIpAddress())
+ *                 .port(5432)
+ *                 .username("user")
+ *                 .password(pwd.get("result"))
+ *                 .database(db.name())
+ *                 .sslConfig(ConnectionProfilePostgresqlProfileSslConfigArgs.builder()
+ *                     .serverAndClientVerification(ConnectionProfilePostgresqlProfileSslConfigServerAndClientVerificationArgs.builder()
+ *                         .clientCertificate(clientCert.cert())
+ *                         .clientKey(clientCert.privateKey())
+ *                         .caCertificate(clientCert.serverCaCert())
+ *                         .build())
+ *                     .build())
+ *                 .build())
+ *             .build());
+ * 
+ *     }
+ * }
+ * }
+ * </pre>
  * 
  * ### Datastream Connection Profile Salesforce
  * 

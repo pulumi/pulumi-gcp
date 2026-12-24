@@ -47,16 +47,16 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var categoryTestId = new Glossary("categoryTestId", GlossaryArgs.builder()
+ *         var categoryTestId = new Glossary("category_test_id", GlossaryArgs.builder()
  *             .glossaryId("tf-test-glossary_16451")
  *             .location("us-central1")
  *             .build());
  * 
- *         var categoryTestIdGlossaryCategory = new GlossaryCategory("categoryTestIdGlossaryCategory", GlossaryCategoryArgs.builder()
+ *         var categoryTestIdGlossaryCategory = new GlossaryCategory("category_test_id", GlossaryCategoryArgs.builder()
  *             .parent(Output.tuple(categoryTestId.project(), categoryTestId.glossaryId()).applyValue(values -> {
  *                 var project = values.t1;
  *                 var glossaryId = values.t2;
- *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project,glossaryId);
+ *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project, glossaryId);
  *             }))
  *             .glossaryId(categoryTestId.glossaryId())
  *             .location("us-central1")
@@ -94,16 +94,16 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var categoryTestIdFull = new Glossary("categoryTestIdFull", GlossaryArgs.builder()
+ *         var categoryTestIdFull = new Glossary("category_test_id_full", GlossaryArgs.builder()
  *             .glossaryId("tf-test-glossary_54136")
  *             .location("us-central1")
  *             .build());
  * 
- *         var categoryTestIdFullGlossaryCategory = new GlossaryCategory("categoryTestIdFullGlossaryCategory", GlossaryCategoryArgs.builder()
+ *         var categoryTestIdFullGlossaryCategory = new GlossaryCategory("category_test_id_full", GlossaryCategoryArgs.builder()
  *             .parent(Output.tuple(categoryTestIdFull.project(), categoryTestIdFull.glossaryId()).applyValue(values -> {
  *                 var project = values.t1;
  *                 var glossaryId = values.t2;
- *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project,glossaryId);
+ *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project, glossaryId);
  *             }))
  *             .glossaryId(categoryTestIdFull.glossaryId())
  *             .location("us-central1")

@@ -223,7 +223,7 @@ def get_regional_parameter(location: Optional[_builtins.str] = None,
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_regional_parameter_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                                   parameter_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegionalParameterResult]:
     """
     Use this data source to get information about a Parameter Manager Regional Parameter.

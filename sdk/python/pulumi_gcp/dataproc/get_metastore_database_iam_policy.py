@@ -156,8 +156,8 @@ def get_metastore_database_iam_policy(database: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         service_id=pulumi.get(__ret__, 'service_id'))
 def get_metastore_database_iam_policy_output(database: pulumi.Input[Optional[_builtins.str]] = None,
-                                             location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                             project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                             location: pulumi.Input[Optional[_builtins.str]] = None,
+                                             project: pulumi.Input[Optional[_builtins.str]] = None,
                                              service_id: pulumi.Input[Optional[_builtins.str]] = None,
                                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetMetastoreDatabaseIamPolicyResult]:
     """

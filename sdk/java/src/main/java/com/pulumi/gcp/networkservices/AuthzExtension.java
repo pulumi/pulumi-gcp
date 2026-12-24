@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *             .portName("grpc")
  *             .build());
  * 
- *         var defaultAuthzExtension = new AuthzExtension("defaultAuthzExtension", AuthzExtensionArgs.builder()
+ *         var defaultAuthzExtension = new AuthzExtension("default", AuthzExtensionArgs.builder()
  *             .name("my-authz-ext")
  *             .project("my-project-name")
  *             .location("us-west1")
@@ -114,7 +114,7 @@ import javax.annotation.Nullable;
  *             .portName("grpc")
  *             .build());
  * 
- *         var defaultAuthzExtension = new AuthzExtension("defaultAuthzExtension", AuthzExtensionArgs.builder()
+ *         var defaultAuthzExtension = new AuthzExtension("default", AuthzExtensionArgs.builder()
  *             .name("my-authz-ext-with-grpc")
  *             .project("my-project-name")
  *             .location("us-west1")

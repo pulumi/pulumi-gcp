@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var multicastDomain = new MulticastDomain("multicastDomain", MulticastDomainArgs.builder()
+ *         var multicastDomain = new MulticastDomain("multicast_domain", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-domain-mgca")
  *             .location("global")
  *             .adminNetwork(network.id())
@@ -84,13 +84,13 @@ import javax.annotation.Nullable;
  *                 .dependsOn(network)
  *                 .build());
  * 
- *         var multicastDomainActivation = new MulticastDomainActivation("multicastDomainActivation", MulticastDomainActivationArgs.builder()
+ *         var multicastDomainActivation = new MulticastDomainActivation("multicast_domain_activation", MulticastDomainActivationArgs.builder()
  *             .multicastDomainActivationId("test-domain-activation-mgca")
  *             .location("us-central1-b")
  *             .multicastDomain(multicastDomain.id())
  *             .build());
  * 
- *         var consumerAssociation = new MulticastConsumerAssociation("consumerAssociation", MulticastConsumerAssociationArgs.builder()
+ *         var consumerAssociation = new MulticastConsumerAssociation("consumer_association", MulticastConsumerAssociationArgs.builder()
  *             .multicastConsumerAssociationId("test-consumer-association-mgca")
  *             .location("us-central1-b")
  *             .network(network.id())
@@ -99,7 +99,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(network)
  *                 .build());
  * 
- *         var internalRange = new InternalRange("internalRange", InternalRangeArgs.builder()
+ *         var internalRange = new InternalRange("internal_range", InternalRangeArgs.builder()
  *             .name("test-internal-range-mgca")
  *             .network(network.selfLink())
  *             .usage("FOR_VPC")
@@ -107,21 +107,21 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("224.2.0.2/32")
  *             .build());
  * 
- *         var groupRange = new MulticastGroupRange("groupRange", MulticastGroupRangeArgs.builder()
+ *         var groupRange = new MulticastGroupRange("group_range", MulticastGroupRangeArgs.builder()
  *             .multicastGroupRangeId("test-group-range-mgca")
  *             .location("global")
  *             .reservedInternalRange(internalRange.id())
  *             .multicastDomain(multicastDomain.id())
  *             .build());
  * 
- *         var groupRangeActivation = new MulticastGroupRangeActivation("groupRangeActivation", MulticastGroupRangeActivationArgs.builder()
+ *         var groupRangeActivation = new MulticastGroupRangeActivation("group_range_activation", MulticastGroupRangeActivationArgs.builder()
  *             .multicastGroupRangeActivationId("test-mgra-mgca")
  *             .location("us-central1-b")
  *             .multicastGroupRange(groupRange.id())
  *             .multicastDomainActivation(multicastDomainActivation.id())
  *             .build());
  * 
- *         var mgcaTest = new MulticastGroupConsumerActivation("mgcaTest", MulticastGroupConsumerActivationArgs.builder()
+ *         var mgcaTest = new MulticastGroupConsumerActivation("mgca_test", MulticastGroupConsumerActivationArgs.builder()
  *             .multicastGroupConsumerActivationId("test-mgca-mgca")
  *             .location("us-central1-b")
  *             .multicastGroupRangeActivation(groupRangeActivation.id())

@@ -29,7 +29,7 @@ import * as utilities from "../utilities";
  *     matchGlob: "example-{foo,bar}.json",
  *     prefix: "example",
  * });
- * export const base64EncodedJsonContents = example.then(example => example.bucketObjects.map(__item => __item.contentBase64));
+ * export const base64EncodedJsonContents = example.then(example => example.bucketObjects!.map(__item => __item.contentBase64));
  * ```
  */
 export function getBucketObjectContents(args: GetBucketObjectContentsArgs, opts?: pulumi.InvokeOptions): Promise<GetBucketObjectContentsResult> {
@@ -98,7 +98,7 @@ export interface GetBucketObjectContentsResult {
  *     matchGlob: "example-{foo,bar}.json",
  *     prefix: "example",
  * });
- * export const base64EncodedJsonContents = example.then(example => example.bucketObjects.map(__item => __item.contentBase64));
+ * export const base64EncodedJsonContents = example.then(example => example.bucketObjects!.map(__item => __item.contentBase64));
  * ```
  */
 export function getBucketObjectContentsOutput(args: GetBucketObjectContentsOutputArgs, opts?: pulumi.InvokeOutputOptions): pulumi.Output<GetBucketObjectContentsResult> {

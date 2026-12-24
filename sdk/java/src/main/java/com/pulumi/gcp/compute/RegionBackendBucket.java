@@ -71,14 +71,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var imageBackendBucket = new Bucket("imageBackendBucket", BucketArgs.builder()
+ *         var imageBackendBucket = new Bucket("image_backend", BucketArgs.builder()
  *             .name("region-image-store-bucket")
  *             .location("US-CENTRAL1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var imageBackend = new RegionBackendBucket("imageBackend", RegionBackendBucketArgs.builder()
+ *         var imageBackend = new RegionBackendBucket("image_backend", RegionBackendBucketArgs.builder()
  *             .name("region-image-backend-bucket")
  *             .region("us-central1")
  *             .bucketName(imageBackendBucket.name())
@@ -120,7 +120,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var internalBackendBucket = new Bucket("internalBackendBucket", BucketArgs.builder()
+ *         var internalBackendBucket = new Bucket("internal_backend", BucketArgs.builder()
  *             .name("regional-internal-bucket")
  *             .location("US-CENTRAL1")
  *             .forceDestroy(true)
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var internalBackend = new RegionBackendBucket("internalBackend", RegionBackendBucketArgs.builder()
+ *         var internalBackend = new RegionBackendBucket("internal_backend", RegionBackendBucketArgs.builder()
  *             .name("regional-internal-backend")
  *             .region("us-central1")
  *             .bucketName(internalBackendBucket.name())
@@ -179,7 +179,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var externalBackendBucket = new Bucket("externalBackendBucket", BucketArgs.builder()
+ *         var externalBackendBucket = new Bucket("external_backend", BucketArgs.builder()
  *             .name("regional-external-bucket")
  *             .location("US-EAST1")
  *             .forceDestroy(true)
@@ -190,7 +190,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var externalBackend = new RegionBackendBucket("externalBackend", RegionBackendBucketArgs.builder()
+ *         var externalBackend = new RegionBackendBucket("external_backend", RegionBackendBucketArgs.builder()
  *             .name("regional-external-backend")
  *             .region("us-east1")
  *             .bucketName(externalBackendBucket.name())
@@ -204,7 +204,7 @@ import javax.annotation.Nullable;
  *             .content("<html><body><h1>Regional External LB Backend Bucket</h1></body></html>")
  *             .build());
  * 
- *         var staticAsset = new BucketObject("staticAsset", BucketObjectArgs.builder()
+ *         var staticAsset = new BucketObject("static_asset", BucketObjectArgs.builder()
  *             .name("assets/style.css")
  *             .bucket(externalBackendBucket.name())
  *             .content("body { font-family: Arial, sans-serif; }")

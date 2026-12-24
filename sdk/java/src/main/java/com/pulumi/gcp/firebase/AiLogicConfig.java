@@ -87,7 +87,7 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for permissions to propagate
  *         // If your Pulumi setup has a retry mechanism, this wait is unnecessary
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *                     firebase)
  *                 .build());
  * 
- *         var defaultAiLogicConfig = new AiLogicConfig("defaultAiLogicConfig", AiLogicConfigArgs.builder()
+ *         var defaultAiLogicConfig = new AiLogicConfig("default", AiLogicConfigArgs.builder()
  *             .project(default_.project())
  *             .location("global")
  *             .build(), CustomResourceOptions.builder()
@@ -162,7 +162,7 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for permissions to propagate
  *         // If your Pulumi setup has a retry mechanism, this wait is unnecessary
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -170,7 +170,7 @@ import javax.annotation.Nullable;
  *                     firebase)
  *                 .build());
  * 
- *         var defaultAiLogicConfig = new AiLogicConfig("defaultAiLogicConfig", AiLogicConfigArgs.builder()
+ *         var defaultAiLogicConfig = new AiLogicConfig("default", AiLogicConfigArgs.builder()
  *             .project(default_.project())
  *             .location("global")
  *             .telemetryConfig(AiLogicConfigTelemetryConfigArgs.builder()

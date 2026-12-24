@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .createWithoutValidation(false)
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -123,19 +123,19 @@ import javax.annotation.Nullable;
  *             .createWithoutValidation(false)
  *             .build());
  * 
- *         var defaultNetworkAttachment = new NetworkAttachment("defaultNetworkAttachment", NetworkAttachmentArgs.builder()
+ *         var defaultNetworkAttachment = new NetworkAttachment("default", NetworkAttachmentArgs.builder()
  *             .name("my-attachment")
  *             .region("us-west1")
  *             .connectionPreference("ACCEPT_AUTOMATIC")
  *             .subnetworks(googleComputeSubnetwork.get("default").get("id"))
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("my-subnetwork")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-west1")

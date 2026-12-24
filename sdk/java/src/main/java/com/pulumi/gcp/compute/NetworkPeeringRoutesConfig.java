@@ -56,17 +56,17 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var networkPrimary = new Network("networkPrimary", NetworkArgs.builder()
+ *         var networkPrimary = new Network("network_primary", NetworkArgs.builder()
  *             .name("primary-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var networkSecondary = new Network("networkSecondary", NetworkArgs.builder()
+ *         var networkSecondary = new Network("network_secondary", NetworkArgs.builder()
  *             .name("secondary-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var peeringPrimary = new NetworkPeering("peeringPrimary", NetworkPeeringArgs.builder()
+ *         var peeringPrimary = new NetworkPeering("peering_primary", NetworkPeeringArgs.builder()
  *             .name("primary-peering")
  *             .network(networkPrimary.id())
  *             .peerNetwork(networkSecondary.id())
@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *             .exportSubnetRoutesWithPublicIp(true)
  *             .build());
  * 
- *         var peeringPrimaryRoutes = new NetworkPeeringRoutesConfig("peeringPrimaryRoutes", NetworkPeeringRoutesConfigArgs.builder()
+ *         var peeringPrimaryRoutes = new NetworkPeeringRoutesConfig("peering_primary_routes", NetworkPeeringRoutesConfigArgs.builder()
  *             .peering(peeringPrimary.name())
  *             .network(networkPrimary.name())
  *             .importCustomRoutes(true)
@@ -85,7 +85,7 @@ import javax.annotation.Nullable;
  *             .exportSubnetRoutesWithPublicIp(true)
  *             .build());
  * 
- *         var peeringSecondary = new NetworkPeering("peeringSecondary", NetworkPeeringArgs.builder()
+ *         var peeringSecondary = new NetworkPeering("peering_secondary", NetworkPeeringArgs.builder()
  *             .name("secondary-peering")
  *             .network(networkSecondary.id())
  *             .peerNetwork(networkPrimary.id())
@@ -131,17 +131,17 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gkeNetwork = new Network("gkeNetwork", NetworkArgs.builder()
+ *         var gkeNetwork = new Network("gke_network", NetworkArgs.builder()
  *             .name("gke-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var workloadNetwork = new Network("workloadNetwork", NetworkArgs.builder()
+ *         var workloadNetwork = new Network("workload_network", NetworkArgs.builder()
  *             .name("workload-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var peeringGkeToWorkload = new NetworkPeering("peeringGkeToWorkload", NetworkPeeringArgs.builder()
+ *         var peeringGkeToWorkload = new NetworkPeering("peering_gke_to_workload", NetworkPeeringArgs.builder()
  *             .name("peering-gke-to-workload")
  *             .network(gkeNetwork.id())
  *             .peerNetwork(workloadNetwork.id())
@@ -149,20 +149,20 @@ import javax.annotation.Nullable;
  *             .exportCustomRoutes(true)
  *             .build());
  * 
- *         var peeringGkeRoutes = new NetworkPeeringRoutesConfig("peeringGkeRoutes", NetworkPeeringRoutesConfigArgs.builder()
+ *         var peeringGkeRoutes = new NetworkPeeringRoutesConfig("peering_gke_routes", NetworkPeeringRoutesConfigArgs.builder()
  *             .peering(peeringGkeToWorkload.name())
  *             .network(gkeNetwork.name())
  *             .importCustomRoutes(true)
  *             .exportCustomRoutes(true)
  *             .build());
  * 
- *         var peeringWorkloadToGke = new NetworkPeering("peeringWorkloadToGke", NetworkPeeringArgs.builder()
+ *         var peeringWorkloadToGke = new NetworkPeering("peering_workload_to_gke", NetworkPeeringArgs.builder()
  *             .name("peering-workload-to-gke")
  *             .network(workloadNetwork.id())
  *             .peerNetwork(gkeNetwork.id())
  *             .build());
  * 
- *         var gkeSubnetwork = new Subnetwork("gkeSubnetwork", SubnetworkArgs.builder()
+ *         var gkeSubnetwork = new Subnetwork("gke_subnetwork", SubnetworkArgs.builder()
  *             .name("gke-subnetwork")
  *             .region("us-central1")
  *             .network(gkeNetwork.name())
@@ -179,7 +179,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var gkeCluster = new Cluster("gkeCluster", ClusterArgs.builder()
+ *         var gkeCluster = new Cluster("gke_cluster", ClusterArgs.builder()
  *             .name("gke-cluster")
  *             .location("us-central1-a")
  *             .initialNodeCount(1)

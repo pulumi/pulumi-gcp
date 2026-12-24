@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultSSLCertificate = new SSLCertificate("defaultSSLCertificate", SSLCertificateArgs.builder()
+ *         var defaultSSLCertificate = new SSLCertificate("default", SSLCertificateArgs.builder()
  *             .name("my-certificate")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
  *                 .input("path/to/private.key")
@@ -76,14 +76,14 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultHttpHealthCheck = new HttpHealthCheck("defaultHttpHealthCheck", HttpHealthCheckArgs.builder()
+ *         var defaultHttpHealthCheck = new HttpHealthCheck("default", HttpHealthCheckArgs.builder()
  *             .name("http-health-check")
  *             .requestPath("/")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -92,7 +92,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHttpHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -158,7 +158,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultSSLCertificate = new SSLCertificate("defaultSSLCertificate", SSLCertificateArgs.builder()
+ *         var defaultSSLCertificate = new SSLCertificate("default", SSLCertificateArgs.builder()
  *             .name("my-certificate")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
  *                 .input("path/to/private.key")
@@ -168,14 +168,14 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultHttpHealthCheck = new HttpHealthCheck("defaultHttpHealthCheck", HttpHealthCheckArgs.builder()
+ *         var defaultHttpHealthCheck = new HttpHealthCheck("default", HttpHealthCheckArgs.builder()
  *             .name("http-health-check")
  *             .requestPath("/")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -184,7 +184,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHttpHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -264,7 +264,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var defaultTrustConfig = new TrustConfig("defaultTrustConfig", TrustConfigArgs.builder()
+ *         var defaultTrustConfig = new TrustConfig("default", TrustConfigArgs.builder()
  *             .name("my-trust-config")
  *             .description("sample description for the trust config")
  *             .location("global")
@@ -283,18 +283,18 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var defaultServerTlsPolicy = new ServerTlsPolicy("defaultServerTlsPolicy", ServerTlsPolicyArgs.builder()
+ *         var defaultServerTlsPolicy = new ServerTlsPolicy("default", ServerTlsPolicyArgs.builder()
  *             .name("my-tls-policy")
  *             .description("my description")
  *             .location("global")
  *             .allowOpen(false)
  *             .mtlsPolicy(ServerTlsPolicyMtlsPolicyArgs.builder()
  *                 .clientValidationMode("ALLOW_INVALID_OR_MISSING_CLIENT_CERT")
- *                 .clientValidationTrustConfig(defaultTrustConfig.name().applyValue(_name -> String.format("projects/%s/locations/global/trustConfigs/%s", project.number(),_name)))
+ *                 .clientValidationTrustConfig(defaultTrustConfig.name().applyValue(_name -> String.format("projects/%s/locations/global/trustConfigs/%s", project.number(), _name)))
  *                 .build())
  *             .build());
  * 
- *         var defaultSSLCertificate = new SSLCertificate("defaultSSLCertificate", SSLCertificateArgs.builder()
+ *         var defaultSSLCertificate = new SSLCertificate("default", SSLCertificateArgs.builder()
  *             .name("my-certificate")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
  *                 .input("path/to/private.key")
@@ -304,14 +304,14 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultHttpHealthCheck = new HttpHealthCheck("defaultHttpHealthCheck", HttpHealthCheckArgs.builder()
+ *         var defaultHttpHealthCheck = new HttpHealthCheck("default", HttpHealthCheckArgs.builder()
  *             .name("http-health-check")
  *             .requestPath("/")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -320,7 +320,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHttpHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -386,7 +386,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .name("my-certificate")
  *             .scope("ALL_REGIONS")
  *             .selfManaged(CertificateSelfManagedArgs.builder()
@@ -399,7 +399,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -407,7 +407,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("INTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -473,7 +473,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultSSLCertificate = new SSLCertificate("defaultSSLCertificate", SSLCertificateArgs.builder()
+ *         var defaultSSLCertificate = new SSLCertificate("default", SSLCertificateArgs.builder()
  *             .name("my-certificate")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
  *                 .input("path/to/private.key")
@@ -483,14 +483,14 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultHttpHealthCheck = new HttpHealthCheck("defaultHttpHealthCheck", HttpHealthCheckArgs.builder()
+ *         var defaultHttpHealthCheck = new HttpHealthCheck("default", HttpHealthCheckArgs.builder()
  *             .name("http-health-check")
  *             .requestPath("/")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -499,7 +499,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHttpHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())

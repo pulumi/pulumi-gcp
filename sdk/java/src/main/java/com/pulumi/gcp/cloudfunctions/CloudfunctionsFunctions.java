@@ -47,7 +47,7 @@ public final class CloudfunctionsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .build());
      * 
@@ -89,7 +89,7 @@ public final class CloudfunctionsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .build());
      * 
@@ -131,7 +131,7 @@ public final class CloudfunctionsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .build());
      * 
@@ -173,7 +173,7 @@ public final class CloudfunctionsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .build());
      * 
@@ -215,7 +215,7 @@ public final class CloudfunctionsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = CloudfunctionsFunctions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .build());
      * 

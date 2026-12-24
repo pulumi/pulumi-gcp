@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var basicEntityType = new CxEntityType("basicEntityType", CxEntityTypeArgs.builder()
+ *         var basicEntityType = new CxEntityType("basic_entity_type", CxEntityTypeArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyEntity")
  *             .kind("KIND_MAP")

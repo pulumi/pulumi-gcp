@@ -132,9 +132,9 @@ def get_instance_groups(filter: Optional[_builtins.str] = None,
         instance_groups=pulumi.get(__ret__, 'instance_groups'),
         project=pulumi.get(__ret__, 'project'),
         zone=pulumi.get(__ret__, 'zone'))
-def get_instance_groups_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                               project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                               zone: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_instance_groups_output(filter: pulumi.Input[Optional[_builtins.str]] = None,
+                               project: pulumi.Input[Optional[_builtins.str]] = None,
+                               zone: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetInstanceGroupsResult]:
     """
     Get a list of Instance Groups within GCE. For more information, see [the official documentation](https://cloud.google.com/compute/docs/instance-groups/#unmanaged_instance_groups)

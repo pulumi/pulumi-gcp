@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testScope = new DataAccessScope("testScope", DataAccessScopeArgs.builder()
+ *         var testScope = new DataAccessScope("test_scope", DataAccessScopeArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataAccessScopeId("scope-id")

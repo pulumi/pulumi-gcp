@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var target-vm = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var target_vm = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("default")
  *             .build());
  * 
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var target_vmInstance = new Instance("target-vmInstance", InstanceArgs.builder()
+ *         var target_vmInstance = new Instance("target-vm", InstanceArgs.builder()
  *             .name("custom-network-target-vm")
  *             .machineType("e2-medium")
  *             .zone("us-central1-a")
@@ -145,7 +145,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var customNetwork = new TargetInstance("customNetwork", TargetInstanceArgs.builder()
+ *         var customNetwork = new TargetInstance("custom_network", TargetInstanceArgs.builder()
  *             .name("custom-network")
  *             .instance(target_vmInstance.id())
  *             .network(target_vm.selfLink())
@@ -204,7 +204,7 @@ import javax.annotation.Nullable;
  *             .routingMode("REGIONAL")
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("custom-default-subnet")
  *             .ipCidrRange("10.1.2.0/24")
  *             .network(default_.id())
@@ -246,7 +246,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var edgeSecService = new NetworkEdgeSecurityService("edgeSecService", NetworkEdgeSecurityServiceArgs.builder()
+ *         var edgeSecService = new NetworkEdgeSecurityService("edge_sec_service", NetworkEdgeSecurityServiceArgs.builder()
  *             .region("southamerica-west1")
  *             .name("tf-test-edgesec_55138")
  *             .securityPolicy(policyddosprotection.selfLink())
@@ -261,7 +261,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(edgeSecService)
  *                 .build());
  * 
- *         var defaultTargetInstance = new TargetInstance("defaultTargetInstance", TargetInstanceArgs.builder()
+ *         var defaultTargetInstance = new TargetInstance("default", TargetInstanceArgs.builder()
  *             .name("target-instance")
  *             .zone("southamerica-west1-a")
  *             .instance(target_vm.id())

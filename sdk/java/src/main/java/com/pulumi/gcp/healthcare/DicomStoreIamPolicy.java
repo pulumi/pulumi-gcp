@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var dicomStore = new DicomStoreIamPolicy("dicomStore", DicomStoreIamPolicyArgs.builder()
+ *         var dicomStore = new DicomStoreIamPolicy("dicom_store", DicomStoreIamPolicyArgs.builder()
  *             .dicomStoreId("your-dicom-store-id")
  *             .policyData(admin.policyData())
  *             .build());
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var dicomStore = new DicomStoreIamBinding("dicomStore", DicomStoreIamBindingArgs.builder()
+ *         var dicomStore = new DicomStoreIamBinding("dicom_store", DicomStoreIamBindingArgs.builder()
  *             .dicomStoreId("your-dicom-store-id")
  *             .role("roles/editor")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -130,7 +130,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var dicomStore = new DicomStoreIamMember("dicomStore", DicomStoreIamMemberArgs.builder()
+ *         var dicomStore = new DicomStoreIamMember("dicom_store", DicomStoreIamMemberArgs.builder()
  *             .dicomStoreId("your-dicom-store-id")
  *             .role("roles/editor")
  *             .member("user:jane}{@literal @}{@code example.com")
@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var dicomStore = new DicomStoreIamBinding("dicomStore", DicomStoreIamBindingArgs.builder()
+ *         var dicomStore = new DicomStoreIamBinding("dicom_store", DicomStoreIamBindingArgs.builder()
  *             .dicomStoreId("your-dicom-store-id")
  *             .role("roles/editor")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -200,7 +200,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var dicomStore = new DicomStoreIamMember("dicomStore", DicomStoreIamMemberArgs.builder()
+ *         var dicomStore = new DicomStoreIamMember("dicom_store", DicomStoreIamMemberArgs.builder()
  *             .dicomStoreId("your-dicom-store-id")
  *             .role("roles/editor")
  *             .member("user:jane}{@literal @}{@code example.com")

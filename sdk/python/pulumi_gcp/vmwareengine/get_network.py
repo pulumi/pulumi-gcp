@@ -208,7 +208,7 @@ def get_network(location: Optional[_builtins.str] = None,
         vpc_networks=pulumi.get(__ret__, 'vpc_networks'))
 def get_network_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                        name: pulumi.Input[Optional[_builtins.str]] = None,
-                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       project: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetNetworkResult]:
     """
     Use this data source to get details about a VMwareEngine network resource.

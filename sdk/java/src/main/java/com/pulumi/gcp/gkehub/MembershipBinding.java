@@ -84,7 +84,7 @@ import javax.annotation.Nullable;
  *             .scopeId("tf-test-scope_67762")
  *             .build());
  * 
- *         var membershipBinding = new MembershipBinding("membershipBinding", MembershipBindingArgs.builder()
+ *         var membershipBinding = new MembershipBinding("membership_binding", MembershipBindingArgs.builder()
  *             .membershipBindingId("tf-test-membership-binding_44154")
  *             .scope(scope.name())
  *             .membershipId(membership.membershipId())

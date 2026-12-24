@@ -80,7 +80,7 @@ import javax.annotation.Nullable;
  *             .network(network.name())
  *             .build());
  * 
- *         var healthCheck = new RegionHealthCheck("healthCheck", RegionHealthCheckArgs.builder()
+ *         var healthCheck = new RegionHealthCheck("health_check", RegionHealthCheckArgs.builder()
  *             .name("example-hc")
  *             .region("us-central1")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -88,7 +88,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var backendService = new RegionBackendService("backendService", RegionBackendServiceArgs.builder()
+ *         var backendService = new RegionBackendService("backend_service", RegionBackendServiceArgs.builder()
  *             .name("example-bs")
  *             .region("us-central1")
  *             .healthChecks(healthCheck.id())
@@ -96,7 +96,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("INTERNAL")
  *             .build());
  * 
- *         var forwardingRule = new ForwardingRule("forwardingRule", ForwardingRuleArgs.builder()
+ *         var forwardingRule = new ForwardingRule("forwarding_rule", ForwardingRuleArgs.builder()
  *             .name("example-fwr")
  *             .region("us-central1")
  *             .network(network.name())
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *             .isMirroringCollector(true)
  *             .build());
  * 
- *         var deploymentGroup = new MirroringDeploymentGroup("deploymentGroup", MirroringDeploymentGroupArgs.builder()
+ *         var deploymentGroup = new MirroringDeploymentGroup("deployment_group", MirroringDeploymentGroupArgs.builder()
  *             .mirroringDeploymentGroupId("example-dg")
  *             .location("global")
  *             .network(network.id())

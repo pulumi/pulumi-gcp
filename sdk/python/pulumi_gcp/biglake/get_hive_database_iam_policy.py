@@ -142,7 +142,7 @@ def get_hive_database_iam_policy(catalog: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'))
 def get_hive_database_iam_policy_output(catalog: pulumi.Input[Optional[_builtins.str]] = None,
                                         name: pulumi.Input[Optional[_builtins.str]] = None,
-                                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                        project: pulumi.Input[Optional[_builtins.str]] = None,
                                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetHiveDatabaseIamPolicyResult]:
     """
     Retrieves the current IAM policy data for hivedatabase

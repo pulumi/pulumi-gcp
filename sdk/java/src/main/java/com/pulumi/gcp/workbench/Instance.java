@@ -156,7 +156,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gpuReservation = new Reservation("gpuReservation", ReservationArgs.builder()
+ *         var gpuReservation = new Reservation("gpu_reservation", ReservationArgs.builder()
  *             .name("wbi-reservation")
  *             .zone("us-central1-b")
  *             .specificReservation(ReservationSpecificReservationArgs.builder()
@@ -311,12 +311,12 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myNetwork = new Network("myNetwork", NetworkArgs.builder()
+ *         var myNetwork = new Network("my_network", NetworkArgs.builder()
  *             .name("wbi-test-default")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var mySubnetwork = new Subnetwork("mySubnetwork", SubnetworkArgs.builder()
+ *         var mySubnetwork = new Subnetwork("my_subnetwork", SubnetworkArgs.builder()
  *             .name("wbi-test-default")
  *             .network(myNetwork.id())
  *             .region("us-central1")
@@ -328,13 +328,13 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var actAsPermission = new IAMMember("actAsPermission", IAMMemberArgs.builder()
+ *         var actAsPermission = new IAMMember("act_as_permission", IAMMemberArgs.builder()
  *             .serviceAccountId("projects/my-project-name/serviceAccounts/my}{@literal @}{@code service-account.com")
  *             .role("roles/iam.serviceAccountUser")
  *             .member("user:example}{@literal @}{@code example.com")
  *             .build());
  * 
- *         var gpuReservation = new Reservation("gpuReservation", ReservationArgs.builder()
+ *         var gpuReservation = new Reservation("gpu_reservation", ReservationArgs.builder()
  *             .name("wbi-reservation")
  *             .zone("us-central1-a")
  *             .specificReservation(ReservationSpecificReservationArgs.builder()
@@ -351,7 +351,7 @@ import javax.annotation.Nullable;
  *             .specificReservationRequired(true)
  *             .build());
  * 
- *         var myPolicy = new ResourcePolicy("myPolicy", ResourcePolicyArgs.builder()
+ *         var myPolicy = new ResourcePolicy("my_policy", ResourcePolicyArgs.builder()
  *             .name("wbi-policy")
  *             .region("us-central1")
  *             .snapshotSchedulePolicy(ResourcePolicySnapshotSchedulePolicyArgs.builder()
@@ -518,7 +518,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var actAsPermission = new IAMBinding("actAsPermission", IAMBindingArgs.builder()
+ *         var actAsPermission = new IAMBinding("act_as_permission", IAMBindingArgs.builder()
  *             .serviceAccountId("projects/my-project-name/serviceAccounts/1111111111111-compute}{@literal @}{@code developer.gserviceaccount.com")
  *             .role("roles/iam.serviceAccountUser")
  *             .members("user:example}{@literal @}{@code example.com")

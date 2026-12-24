@@ -76,31 +76,31 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var agentRegistry = new Service("agentRegistry", ServiceArgs.builder()
+ *         var agentRegistry = new Service("agent_registry", ServiceArgs.builder()
  *             .service("agentregistry.googleapis.com")
  *             .disableOnDestroy(false)
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("my-gateway-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("my-gateway-subnetwork")
  *             .region("us-central1")
  *             .network(defaultNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var defaultNetworkAttachment = new NetworkAttachment("defaultNetworkAttachment", NetworkAttachmentArgs.builder()
+ *         var defaultNetworkAttachment = new NetworkAttachment("default", NetworkAttachmentArgs.builder()
  *             .name("my-gateway-attachment")
  *             .region("us-central1")
  *             .connectionPreference("ACCEPT_AUTOMATIC")
  *             .subnetworks(defaultSubnetwork.id())
  *             .build());
  * 
- *         var defaultManagedZone = new ManagedZone("defaultManagedZone", ManagedZoneArgs.builder()
+ *         var defaultManagedZone = new ManagedZone("default", ManagedZoneArgs.builder()
  *             .name("my-gateway-zone")
  *             .dnsName("example.com.")
  *             .description("Private zone used by AgentGateway DNS peering")
@@ -112,7 +112,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultAgentConnectivityTemplate = new AgentConnectivityTemplate("defaultAgentConnectivityTemplate", AgentConnectivityTemplateArgs.builder()
+ *         var defaultAgentConnectivityTemplate = new AgentConnectivityTemplate("default", AgentConnectivityTemplateArgs.builder()
  *             .agentConnectivityTemplateId("my-full-agent-gateway-template")
  *             .location("us-central1")
  *             .description("A basic configuration for Agent Connectivity Template")
@@ -142,7 +142,7 @@ import javax.annotation.Nullable;
  *             .googleManaged(AgentGatewayGoogleManagedArgs.builder()
  *                 .governedAccessPath("AGENT_TO_ANYWHERE")
  *                 .build())
- *             .agentConnectivityTemplate(defaultAgentConnectivityTemplate.agentConnectivityTemplateId().applyValue(_agentConnectivityTemplateId -> String.format("projects/%s/locations/us-central1/agentConnectivityTemplates/%s", project.number(),_agentConnectivityTemplateId)))
+ *             .agentConnectivityTemplate(defaultAgentConnectivityTemplate.agentConnectivityTemplateId().applyValue(_agentConnectivityTemplateId -> String.format("projects/%s/locations/us-central1/agentConnectivityTemplates/%s", project.number(), _agentConnectivityTemplateId)))
  *             .registries("//agentregistry.googleapis.com/projects/my-project-name/locations/us-central1")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(agentRegistry)
@@ -181,7 +181,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var agentRegistry = new Service("agentRegistry", ServiceArgs.builder()
+ *         var agentRegistry = new Service("agent_registry", ServiceArgs.builder()
  *             .service("agentregistry.googleapis.com")
  *             .disableOnDestroy(false)
  *             .build());

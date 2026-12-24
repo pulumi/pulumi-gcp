@@ -137,9 +137,9 @@ def get_control_project_intelligence_finding_revisions(finding_id: Optional[_bui
         project=pulumi.get(__ret__, 'project'),
         revisions=pulumi.get(__ret__, 'revisions'))
 def get_control_project_intelligence_finding_revisions_output(finding_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                              location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                              page_size: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                                              project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                              location: pulumi.Input[Optional[_builtins.str]] = None,
+                                                              page_size: pulumi.Input[Optional[_builtins.int]] = None,
+                                                              project: pulumi.Input[Optional[_builtins.str]] = None,
                                                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetControlProjectIntelligenceFindingRevisionsResult]:
     """
     Retrieves a list of Cloud Storage intelligence finding revisions in a specified project and location.

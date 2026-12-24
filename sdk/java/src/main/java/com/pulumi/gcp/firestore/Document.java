@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
@@ -150,7 +150,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
@@ -180,7 +180,7 @@ import javax.annotation.Nullable;
  *             .fields("}{&#92;{@code "something}&#92;{@code ":}{&#92;{@code "mapValue}&#92;{@code ":}{&#92;{@code "fields}&#92;{@code ":}{&#92;{@code "akey}&#92;{@code ":}{&#92;{@code "stringValue}&#92;{@code ":}&#92;{@code "avalue}&#92;{@code "}}}}}}{@code ")
  *             .build());
  * 
- *         var subDocument = new Document("subDocument", DocumentArgs.builder()
+ *         var subDocument = new Document("sub_document", DocumentArgs.builder()
  *             .project(project.projectId())
  *             .database(database.name())
  *             .collection(mydoc.path().applyValue(_path -> String.format("%s/subdocs", _path)))
@@ -188,7 +188,7 @@ import javax.annotation.Nullable;
  *             .fields("}{&#92;{@code "something}&#92;{@code ":}{&#92;{@code "mapValue}&#92;{@code ":}{&#92;{@code "fields}&#92;{@code ":}{&#92;{@code "ayo}&#92;{@code ":}{&#92;{@code "stringValue}&#92;{@code ":}&#92;{@code "val2}&#92;{@code "}}}}}}{@code ")
  *             .build());
  * 
- *         var subSubDocument = new Document("subSubDocument", DocumentArgs.builder()
+ *         var subSubDocument = new Document("sub_sub_document", DocumentArgs.builder()
  *             .project(project.projectId())
  *             .database(database.name())
  *             .collection(subDocument.path().applyValue(_path -> String.format("%s/subsubdocs", _path)))

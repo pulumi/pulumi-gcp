@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var agentAiReasoningEngine = new AiReasoningEngine("agentAiReasoningEngine", AiReasoningEngineArgs.builder()
+ *         var agentAiReasoningEngine = new AiReasoningEngine("agent", AiReasoningEngineArgs.builder()
  *             .displayName("example-agent")
  *             .region("us-central1")
  *             .spec(AiReasoningEngineSpecArgs.builder()
@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var waitForIngestion = new Sleep("waitForIngestion", SleepArgs.builder()
+ *         var waitForIngestion = new Sleep("wait_for_ingestion", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(agentAiReasoningEngine)

@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var wasmPlugin = new WasmPlugin("wasmPlugin", WasmPluginArgs.builder()
+ *         var wasmPlugin = new WasmPlugin("wasm_plugin", WasmPluginArgs.builder()
  *             .name("my-wasm-plugin")
  *             .description("my wasm plugin from a docker repository")
  *             .mainVersionId("v1")
@@ -115,7 +115,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var wasmPlugin = new WasmPlugin("wasmPlugin", WasmPluginArgs.builder()
+ *         var wasmPlugin = new WasmPlugin("wasm_plugin", WasmPluginArgs.builder()
  *             .name("my-wasm-plugin")
  *             .description("my wasm plugin from a generic repository")
  *             .mainVersionId("v1")

@@ -66,11 +66,11 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -78,13 +78,13 @@ import javax.annotation.Nullable;
  *             .network(apigeeNetwork.id())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
  *             .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(current.project())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -92,12 +92,12 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigeeVpcConnection)
  *                 .build());
  * 
- *         var analyticsBucket = new Bucket("analyticsBucket", BucketArgs.builder()
+ *         var analyticsBucket = new Bucket("analytics_bucket", BucketArgs.builder()
  *             .name("my-analytics-bucket")
  *             .location("US")
  *             .build());
  * 
- *         var apigeeDatastore = new Datastore("apigeeDatastore", DatastoreArgs.builder()
+ *         var apigeeDatastore = new Datastore("apigee_datastore", DatastoreArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .displayName("my_datastore")
  *             .targetType("gcs")
@@ -152,11 +152,11 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -164,13 +164,13 @@ import javax.annotation.Nullable;
  *             .network(apigeeNetwork.id())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
  *             .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(current.project())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -178,12 +178,12 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigeeVpcConnection)
  *                 .build());
  * 
- *         var analyticsDataset = new Dataset("analyticsDataset", DatasetArgs.builder()
+ *         var analyticsDataset = new Dataset("analytics_dataset", DatasetArgs.builder()
  *             .datasetId("my_analytics_dataset")
  *             .location("US")
  *             .build());
  * 
- *         var apigeeDatastore = new Datastore("apigeeDatastore", DatastoreArgs.builder()
+ *         var apigeeDatastore = new Datastore("apigee_datastore", DatastoreArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .displayName("my_bigquery_datastore")
  *             .targetType("bigquery")

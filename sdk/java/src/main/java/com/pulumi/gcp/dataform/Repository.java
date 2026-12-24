@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretVersion = new SecretVersion("secretVersion", SecretVersionArgs.builder()
+ *         var secretVersion = new SecretVersion("secret_version", SecretVersionArgs.builder()
  *             .secret(secret.id())
  *             .secretData("secret-data")
  *             .build());
@@ -86,18 +86,18 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var exampleKey = new CryptoKey("exampleKey", CryptoKeyArgs.builder()
+ *         var exampleKey = new CryptoKey("example_key", CryptoKeyArgs.builder()
  *             .name("example-crypto-key-name")
  *             .keyRing(keyring.id())
  *             .build());
  * 
- *         var cryptoKeyBinding = new CryptoKeyIAMBinding("cryptoKeyBinding", CryptoKeyIAMBindingArgs.builder()
+ *         var cryptoKeyBinding = new CryptoKeyIAMBinding("crypto_key_binding", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId(exampleKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .members(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-dataform.iam.gserviceaccount.com", project.get("number")))
  *             .build());
  * 
- *         var dataformRepository = new Repository("dataformRepository", RepositoryArgs.builder()
+ *         var dataformRepository = new Repository("dataform_repository", RepositoryArgs.builder()
  *             .name("dataform_repository")
  *             .displayName("dataform_repository")
  *             .npmrcEnvironmentVariablesSecretVersion(secretVersion.id())

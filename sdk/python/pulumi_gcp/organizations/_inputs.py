@@ -601,11 +601,11 @@ class PolicyRestorePolicyArgs:
 
 
 class GetIAMPolicyAuditConfigArgsDict(TypedDict):
-    audit_log_configs: Sequence['GetIAMPolicyAuditConfigAuditLogConfigArgsDict']
+    audit_log_configs: pulumi.Input[Sequence[pulumi.Input['GetIAMPolicyAuditConfigAuditLogConfigArgsDict']]]
     """
     A nested block that defines the operations you'd like to log.
     """
-    service: _builtins.str
+    service: pulumi.Input[_builtins.str]
     """
     Defines a service that will be enabled for audit logging. For example, `storage.googleapis.com`, `cloudsql.googleapis.com`. `allServices` is a special value that covers all services.
     """
@@ -613,46 +613,46 @@ class GetIAMPolicyAuditConfigArgsDict(TypedDict):
 @pulumi.input_type
 class GetIAMPolicyAuditConfigArgs:
     def __init__(__self__, *,
-                 audit_log_configs: Sequence['GetIAMPolicyAuditConfigAuditLogConfigArgs'],
-                 service: _builtins.str):
+                 audit_log_configs: pulumi.Input[Sequence[pulumi.Input['GetIAMPolicyAuditConfigAuditLogConfigArgs']]],
+                 service: pulumi.Input[_builtins.str]):
         """
-        :param Sequence['GetIAMPolicyAuditConfigAuditLogConfigArgs'] audit_log_configs: A nested block that defines the operations you'd like to log.
-        :param _builtins.str service: Defines a service that will be enabled for audit logging. For example, `storage.googleapis.com`, `cloudsql.googleapis.com`. `allServices` is a special value that covers all services.
+        :param pulumi.Input[Sequence[pulumi.Input['GetIAMPolicyAuditConfigAuditLogConfigArgs']]] audit_log_configs: A nested block that defines the operations you'd like to log.
+        :param pulumi.Input[_builtins.str] service: Defines a service that will be enabled for audit logging. For example, `storage.googleapis.com`, `cloudsql.googleapis.com`. `allServices` is a special value that covers all services.
         """
         pulumi.set(__self__, "audit_log_configs", audit_log_configs)
         pulumi.set(__self__, "service", service)
 
     @_builtins.property
     @pulumi.getter(name="auditLogConfigs")
-    def audit_log_configs(self) -> Sequence['GetIAMPolicyAuditConfigAuditLogConfigArgs']:
+    def audit_log_configs(self) -> pulumi.Input[Sequence[pulumi.Input['GetIAMPolicyAuditConfigAuditLogConfigArgs']]]:
         """
         A nested block that defines the operations you'd like to log.
         """
         return pulumi.get(self, "audit_log_configs")
 
     @audit_log_configs.setter
-    def audit_log_configs(self, value: Sequence['GetIAMPolicyAuditConfigAuditLogConfigArgs']):
+    def audit_log_configs(self, value: pulumi.Input[Sequence[pulumi.Input['GetIAMPolicyAuditConfigAuditLogConfigArgs']]]):
         pulumi.set(self, "audit_log_configs", value)
 
     @_builtins.property
     @pulumi.getter
-    def service(self) -> _builtins.str:
+    def service(self) -> pulumi.Input[_builtins.str]:
         """
         Defines a service that will be enabled for audit logging. For example, `storage.googleapis.com`, `cloudsql.googleapis.com`. `allServices` is a special value that covers all services.
         """
         return pulumi.get(self, "service")
 
     @service.setter
-    def service(self, value: _builtins.str):
+    def service(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "service", value)
 
 
 class GetIAMPolicyAuditConfigAuditLogConfigArgsDict(TypedDict):
-    log_type: _builtins.str
+    log_type: pulumi.Input[_builtins.str]
     """
     Defines the logging level. `DATA_READ`, `DATA_WRITE` and `ADMIN_READ` capture different types of events. See [the audit configuration documentation](https://docs.cloud.google.com/resource-manager/reference/rest/Shared.Types/AuditConfig) for more details.
     """
-    exempted_members: NotRequired[Sequence[_builtins.str]]
+    exempted_members: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Specifies the identities that are exempt from these types of logging operations. Follows the same format of the `members` array for `binding`.
     """
@@ -660,11 +660,11 @@ class GetIAMPolicyAuditConfigAuditLogConfigArgsDict(TypedDict):
 @pulumi.input_type
 class GetIAMPolicyAuditConfigAuditLogConfigArgs:
     def __init__(__self__, *,
-                 log_type: _builtins.str,
-                 exempted_members: Optional[Sequence[_builtins.str]] = None):
+                 log_type: pulumi.Input[_builtins.str],
+                 exempted_members: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param _builtins.str log_type: Defines the logging level. `DATA_READ`, `DATA_WRITE` and `ADMIN_READ` capture different types of events. See [the audit configuration documentation](https://docs.cloud.google.com/resource-manager/reference/rest/Shared.Types/AuditConfig) for more details.
-        :param Sequence[_builtins.str] exempted_members: Specifies the identities that are exempt from these types of logging operations. Follows the same format of the `members` array for `binding`.
+        :param pulumi.Input[_builtins.str] log_type: Defines the logging level. `DATA_READ`, `DATA_WRITE` and `ADMIN_READ` capture different types of events. See [the audit configuration documentation](https://docs.cloud.google.com/resource-manager/reference/rest/Shared.Types/AuditConfig) for more details.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] exempted_members: Specifies the identities that are exempt from these types of logging operations. Follows the same format of the `members` array for `binding`.
         """
         pulumi.set(__self__, "log_type", log_type)
         if exempted_members is not None:
@@ -672,31 +672,31 @@ class GetIAMPolicyAuditConfigAuditLogConfigArgs:
 
     @_builtins.property
     @pulumi.getter(name="logType")
-    def log_type(self) -> _builtins.str:
+    def log_type(self) -> pulumi.Input[_builtins.str]:
         """
         Defines the logging level. `DATA_READ`, `DATA_WRITE` and `ADMIN_READ` capture different types of events. See [the audit configuration documentation](https://docs.cloud.google.com/resource-manager/reference/rest/Shared.Types/AuditConfig) for more details.
         """
         return pulumi.get(self, "log_type")
 
     @log_type.setter
-    def log_type(self, value: _builtins.str):
+    def log_type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "log_type", value)
 
     @_builtins.property
     @pulumi.getter(name="exemptedMembers")
-    def exempted_members(self) -> Optional[Sequence[_builtins.str]]:
+    def exempted_members(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Specifies the identities that are exempt from these types of logging operations. Follows the same format of the `members` array for `binding`.
         """
         return pulumi.get(self, "exempted_members")
 
     @exempted_members.setter
-    def exempted_members(self, value: Optional[Sequence[_builtins.str]]):
+    def exempted_members(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "exempted_members", value)
 
 
 class GetIAMPolicyBindingArgsDict(TypedDict):
-    members: Sequence[_builtins.str]
+    members: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     An array of identities that will be granted the privilege in the `role`. For more details on format and restrictions see https://cloud.google.com/billing/reference/rest/v1/Policy#Binding
     Each entry can have one of the following values:
@@ -707,13 +707,13 @@ class GetIAMPolicyBindingArgsDict(TypedDict):
     * **group:{emailid}**: An email address that represents a Google group. For example, admins@example.com.
     * **domain:{domain}**: A G Suite domain (primary, instead of alias) name that represents all the users of that domain. For example, google.com or example.com.
     """
-    role: _builtins.str
+    role: pulumi.Input[_builtins.str]
     """
     The role/permission that will be granted to the members.
     See the [IAM Roles](https://cloud.google.com/compute/docs/access/iam) documentation for a complete list of roles.
     Note that custom roles must be of the format `[projects|organizations]/{parent-name}/roles/{role-name}`.
     """
-    condition: NotRequired['GetIAMPolicyBindingConditionArgsDict']
+    condition: NotRequired[pulumi.Input[Optional['GetIAMPolicyBindingConditionArgsDict']]]
     """
     An [IAM Condition](https://cloud.google.com/iam/docs/conditions-overview) for a given binding. Structure is documented below.
     """
@@ -721,11 +721,11 @@ class GetIAMPolicyBindingArgsDict(TypedDict):
 @pulumi.input_type
 class GetIAMPolicyBindingArgs:
     def __init__(__self__, *,
-                 members: Sequence[_builtins.str],
-                 role: _builtins.str,
-                 condition: Optional['GetIAMPolicyBindingConditionArgs'] = None):
+                 members: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 role: pulumi.Input[_builtins.str],
+                 condition: pulumi.Input[Optional['GetIAMPolicyBindingConditionArgs']] = None):
         """
-        :param Sequence[_builtins.str] members: An array of identities that will be granted the privilege in the `role`. For more details on format and restrictions see https://cloud.google.com/billing/reference/rest/v1/Policy#Binding
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] members: An array of identities that will be granted the privilege in the `role`. For more details on format and restrictions see https://cloud.google.com/billing/reference/rest/v1/Policy#Binding
                Each entry can have one of the following values:
                * **allUsers**: A special identifier that represents anyone who is on the internet; with or without a Google account. Some resources **don't** support this identity.
                * **allAuthenticatedUsers**: A special identifier that represents anyone who is authenticated with a Google account or a service account. Some resources **don't** support this identity.
@@ -733,10 +733,10 @@ class GetIAMPolicyBindingArgs:
                * **serviceAccount:{emailid}**: An email address that represents a service account. For example, my-other-app@appspot.gserviceaccount.com.
                * **group:{emailid}**: An email address that represents a Google group. For example, admins@example.com.
                * **domain:{domain}**: A G Suite domain (primary, instead of alias) name that represents all the users of that domain. For example, google.com or example.com.
-        :param _builtins.str role: The role/permission that will be granted to the members.
+        :param pulumi.Input[_builtins.str] role: The role/permission that will be granted to the members.
                See the [IAM Roles](https://cloud.google.com/compute/docs/access/iam) documentation for a complete list of roles.
                Note that custom roles must be of the format `[projects|organizations]/{parent-name}/roles/{role-name}`.
-        :param 'GetIAMPolicyBindingConditionArgs' condition: An [IAM Condition](https://cloud.google.com/iam/docs/conditions-overview) for a given binding. Structure is documented below.
+        :param pulumi.Input['GetIAMPolicyBindingConditionArgs'] condition: An [IAM Condition](https://cloud.google.com/iam/docs/conditions-overview) for a given binding. Structure is documented below.
         """
         pulumi.set(__self__, "members", members)
         pulumi.set(__self__, "role", role)
@@ -745,7 +745,7 @@ class GetIAMPolicyBindingArgs:
 
     @_builtins.property
     @pulumi.getter
-    def members(self) -> Sequence[_builtins.str]:
+    def members(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         An array of identities that will be granted the privilege in the `role`. For more details on format and restrictions see https://cloud.google.com/billing/reference/rest/v1/Policy#Binding
         Each entry can have one of the following values:
@@ -759,12 +759,12 @@ class GetIAMPolicyBindingArgs:
         return pulumi.get(self, "members")
 
     @members.setter
-    def members(self, value: Sequence[_builtins.str]):
+    def members(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "members", value)
 
     @_builtins.property
     @pulumi.getter
-    def role(self) -> _builtins.str:
+    def role(self) -> pulumi.Input[_builtins.str]:
         """
         The role/permission that will be granted to the members.
         See the [IAM Roles](https://cloud.google.com/compute/docs/access/iam) documentation for a complete list of roles.
@@ -773,32 +773,32 @@ class GetIAMPolicyBindingArgs:
         return pulumi.get(self, "role")
 
     @role.setter
-    def role(self, value: _builtins.str):
+    def role(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "role", value)
 
     @_builtins.property
     @pulumi.getter
-    def condition(self) -> Optional['GetIAMPolicyBindingConditionArgs']:
+    def condition(self) -> pulumi.Input[Optional['GetIAMPolicyBindingConditionArgs']]:
         """
         An [IAM Condition](https://cloud.google.com/iam/docs/conditions-overview) for a given binding. Structure is documented below.
         """
         return pulumi.get(self, "condition")
 
     @condition.setter
-    def condition(self, value: Optional['GetIAMPolicyBindingConditionArgs']):
+    def condition(self, value: pulumi.Input[Optional['GetIAMPolicyBindingConditionArgs']]):
         pulumi.set(self, "condition", value)
 
 
 class GetIAMPolicyBindingConditionArgsDict(TypedDict):
-    expression: _builtins.str
+    expression: pulumi.Input[_builtins.str]
     """
     Textual representation of an expression in Common Expression Language syntax.
     """
-    title: _builtins.str
+    title: pulumi.Input[_builtins.str]
     """
     A title for the expression, i.e. a short string describing its purpose.
     """
-    description: NotRequired[_builtins.str]
+    description: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     An optional description of the expression. This is a longer text which describes the expression, e.g. when hovered over it in a UI.
     """
@@ -806,13 +806,13 @@ class GetIAMPolicyBindingConditionArgsDict(TypedDict):
 @pulumi.input_type
 class GetIAMPolicyBindingConditionArgs:
     def __init__(__self__, *,
-                 expression: _builtins.str,
-                 title: _builtins.str,
-                 description: Optional[_builtins.str] = None):
+                 expression: pulumi.Input[_builtins.str],
+                 title: pulumi.Input[_builtins.str],
+                 description: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str expression: Textual representation of an expression in Common Expression Language syntax.
-        :param _builtins.str title: A title for the expression, i.e. a short string describing its purpose.
-        :param _builtins.str description: An optional description of the expression. This is a longer text which describes the expression, e.g. when hovered over it in a UI.
+        :param pulumi.Input[_builtins.str] expression: Textual representation of an expression in Common Expression Language syntax.
+        :param pulumi.Input[_builtins.str] title: A title for the expression, i.e. a short string describing its purpose.
+        :param pulumi.Input[_builtins.str] description: An optional description of the expression. This is a longer text which describes the expression, e.g. when hovered over it in a UI.
         """
         pulumi.set(__self__, "expression", expression)
         pulumi.set(__self__, "title", title)
@@ -821,38 +821,38 @@ class GetIAMPolicyBindingConditionArgs:
 
     @_builtins.property
     @pulumi.getter
-    def expression(self) -> _builtins.str:
+    def expression(self) -> pulumi.Input[_builtins.str]:
         """
         Textual representation of an expression in Common Expression Language syntax.
         """
         return pulumi.get(self, "expression")
 
     @expression.setter
-    def expression(self, value: _builtins.str):
+    def expression(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "expression", value)
 
     @_builtins.property
     @pulumi.getter
-    def title(self) -> _builtins.str:
+    def title(self) -> pulumi.Input[_builtins.str]:
         """
         A title for the expression, i.e. a short string describing its purpose.
         """
         return pulumi.get(self, "title")
 
     @title.setter
-    def title(self, value: _builtins.str):
+    def title(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "title", value)
 
     @_builtins.property
     @pulumi.getter
-    def description(self) -> Optional[_builtins.str]:
+    def description(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         An optional description of the expression. This is a longer text which describes the expression, e.g. when hovered over it in a UI.
         """
         return pulumi.get(self, "description")
 
     @description.setter
-    def description(self, value: Optional[_builtins.str]):
+    def description(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "description", value)
 
 

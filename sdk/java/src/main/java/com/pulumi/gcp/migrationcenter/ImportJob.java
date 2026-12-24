@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *             .type("SOURCE_TYPE_CUSTOM")
  *             .build());
  * 
- *         var defaultImportJob = new ImportJob("defaultImportJob", ImportJobArgs.builder()
+ *         var defaultImportJob = new ImportJob("default", ImportJobArgs.builder()
  *             .location("us-central1")
  *             .importJobId("import-job-test")
  *             .assetSource(default_.id())

@@ -304,8 +304,8 @@ def get_instance(name: Optional[_builtins.str] = None,
         reserved_ip_range_ids=pulumi.get(__ret__, 'reserved_ip_range_ids'),
         zones=pulumi.get(__ret__, 'zones'))
 def get_instance_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                        region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                        project: pulumi.Input[Optional[_builtins.str]] = None,
+                        region: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetInstanceResult]:
     """
     Use this data source to get information about the available instance. For more details refer the [API docs](https://cloud.google.com/memorystore/docs/memcached/reference/rest/v1/projects.locations.instances).

@@ -65,14 +65,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var jobBucket = new Bucket("jobBucket", BucketArgs.builder()
+ *         var jobBucket = new Bucket("job_bucket", BucketArgs.builder()
  *             .name("example-custom-job-bucket")
  *             .location("US-CENTRAL1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var customJob = new AiCustomJob("customJob", AiCustomJobArgs.builder()
+ *         var customJob = new AiCustomJob("custom_job", AiCustomJobArgs.builder()
  *             .displayName("example-custom-job")
  *             .region("us-central1")
  *             .labels(Map.of("env", "test"))
@@ -146,7 +146,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var customJob = new AiCustomJob("customJob", AiCustomJobArgs.builder()
+ *         var customJob = new AiCustomJob("custom_job", AiCustomJobArgs.builder()
  *             .displayName("example-custom-job-models")
  *             .region("us-central1")
  *             .jobSpec(AiCustomJobJobSpecArgs.builder()
@@ -223,7 +223,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var customJobSa = new Account("customJobSa", AccountArgs.builder()
+ *         var customJobSa = new Account("custom_job_sa", AccountArgs.builder()
  *             .accountId("job-sa")
  *             .displayName("Custom Job Service Account")
  *             .build());
@@ -233,14 +233,14 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var jobBucket = new Bucket("jobBucket", BucketArgs.builder()
+ *         var jobBucket = new Bucket("job_bucket", BucketArgs.builder()
  *             .name("example-custom-job-python-bucket")
  *             .location("US-CENTRAL1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var trainerPackage = new BucketObject("trainerPackage", BucketObjectArgs.builder()
+ *         var trainerPackage = new BucketObject("trainer_package", BucketObjectArgs.builder()
  *             .name("trainer-0.1.tar.gz")
  *             .bucket(jobBucket.name())
  *             .content("placeholder")
@@ -249,13 +249,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("example-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-aiplatform.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var customJob = new AiCustomJob("customJob", AiCustomJobArgs.builder()
+ *         var customJob = new AiCustomJob("custom_job", AiCustomJobArgs.builder()
  *             .displayName("example-custom-job-python")
  *             .region("us-central1")
  *             .encryptionSpec(AiCustomJobEncryptionSpecArgs.builder()
@@ -301,7 +301,7 @@ import javax.annotation.Nullable;
  *                         .packageUris(Output.tuple(jobBucket.name(), trainerPackage.name()).applyValue(values -> }{{@code
  *                             var jobBucketName = values.t1;
  *                             var trainerPackageName = values.t2;
- *                             return String.format("gs://%s/%s", jobBucketName,trainerPackageName);
+ *                             return String.format("gs://%s/%s", jobBucketName, trainerPackageName);
  *                         }}{@code ))
  *                         .pythonModule("trainer.task")
  *                         .args("--epochs=1")
@@ -371,12 +371,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var vertexNetwork = new Network("vertexNetwork", NetworkArgs.builder()
+ *         var vertexNetwork = new Network("vertex_network", NetworkArgs.builder()
  *             .name("custom-job-vpc-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var vertexRange = new GlobalAddress("vertexRange", GlobalAddressArgs.builder()
+ *         var vertexRange = new GlobalAddress("vertex_range", GlobalAddressArgs.builder()
  *             .name("custom-job-vpc-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -384,7 +384,7 @@ import javax.annotation.Nullable;
  *             .network(vertexNetwork.id())
  *             .build());
  * 
- *         var vertexVpcConnection = new Connection("vertexVpcConnection", ConnectionArgs.builder()
+ *         var vertexVpcConnection = new Connection("vertex_vpc_connection", ConnectionArgs.builder()
  *             .network(vertexNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(vertexRange.name())
@@ -393,11 +393,11 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var customJob = new AiCustomJob("customJob", AiCustomJobArgs.builder()
+ *         var customJob = new AiCustomJob("custom_job", AiCustomJobArgs.builder()
  *             .displayName("example-custom-job-tpu")
  *             .region("us-central1")
  *             .jobSpec(AiCustomJobJobSpecArgs.builder()
- *                 .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(),_name)))
+ *                 .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(), _name)))
  *                 .reservedIpRanges(vertexRange.name())
  *                 .workerPoolSpecs(AiCustomJobJobSpecWorkerPoolSpecArgs.builder()
  *                     .replicaCount(1)

@@ -44,7 +44,7 @@ public final class DatalineageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = DatalineageFunctions.getConfig(GetConfigArgs.builder()
+     *         final var default_ = DatalineageFunctions.getConfig(GetConfigArgs.builder()
      *             .parent("projects/my-project-name")
      *             .location("global")
      *             .build());
@@ -87,7 +87,7 @@ public final class DatalineageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = DatalineageFunctions.getConfig(GetConfigArgs.builder()
+     *         final var default_ = DatalineageFunctions.getConfig(GetConfigArgs.builder()
      *             .parent("projects/my-project-name")
      *             .location("global")
      *             .build());
@@ -130,7 +130,7 @@ public final class DatalineageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = DatalineageFunctions.getConfig(GetConfigArgs.builder()
+     *         final var default_ = DatalineageFunctions.getConfig(GetConfigArgs.builder()
      *             .parent("projects/my-project-name")
      *             .location("global")
      *             .build());
@@ -173,7 +173,7 @@ public final class DatalineageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = DatalineageFunctions.getConfig(GetConfigArgs.builder()
+     *         final var default_ = DatalineageFunctions.getConfig(GetConfigArgs.builder()
      *             .parent("projects/my-project-name")
      *             .location("global")
      *             .build());
@@ -216,7 +216,7 @@ public final class DatalineageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = DatalineageFunctions.getConfig(GetConfigArgs.builder()
+     *         final var default_ = DatalineageFunctions.getConfig(GetConfigArgs.builder()
      *             .parent("projects/my-project-name")
      *             .location("global")
      *             .build());

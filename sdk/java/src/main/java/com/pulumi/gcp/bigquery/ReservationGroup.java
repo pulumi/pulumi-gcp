@@ -47,7 +47,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var reservationGroup = new ReservationGroup("reservationGroup", ReservationGroupArgs.builder()
+ *         var reservationGroup = new ReservationGroup("reservation_group", ReservationGroupArgs.builder()
  *             .name("my-reservation-group")
  *             .location("us-west2")
  *             .build());

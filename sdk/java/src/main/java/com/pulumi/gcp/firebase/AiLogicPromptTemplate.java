@@ -96,7 +96,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var globalOnly = new AiLogicPromptTemplate("globalOnly", AiLogicPromptTemplateArgs.builder()
+ *         var globalOnly = new AiLogicPromptTemplate("global_only", AiLogicPromptTemplateArgs.builder()
  *             .location("global")
  *             .templateId("global-only-template")
  *             .regionalPropagationDisabled(true)
@@ -128,25 +128,20 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var basic = new AiLogicPromptTemplate("basic", AiLogicPromptTemplateArgs.builder()
  *             .location("global")
  *             .templateId("basic-template")
- *             .templateString("""
- * ---
- * model: gemini-2.5-flash
- * ---
- * Hello world!
- *             """)
+ *             .templateString("---}&#92;{@code nmodel: gemini-2.5-flash}&#92;{@code n---}&#92;{@code nHello world!}&#92;{@code n")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

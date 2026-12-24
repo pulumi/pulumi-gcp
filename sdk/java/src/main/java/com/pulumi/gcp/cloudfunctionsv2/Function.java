@@ -297,7 +297,7 @@ import javax.annotation.Nullable;
  *             .member(account.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var cloudRunInvoker = new IamMember("cloudRunInvoker", IamMemberArgs.builder()
+ *         var cloudRunInvoker = new IamMember("cloud_run_invoker", IamMemberArgs.builder()
  *             .project(function.project())
  *             .location(function.location())
  *             .service(function.name())
@@ -305,7 +305,7 @@ import javax.annotation.Nullable;
  *             .member(account.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var invokeCloudFunction = new Job("invokeCloudFunction", JobArgs.builder()
+ *         var invokeCloudFunction = new Job("invoke_cloud_function", JobArgs.builder()
  *             .name("invoke-gcf-function")
  *             .description("Schedule the HTTPS trigger for cloud function")
  *             .schedule("0 0 * * *")
@@ -668,19 +668,19 @@ import javax.annotation.Nullable;
  *             .displayName("Test Service Account")
  *             .build());
  * 
- *         var logWriter = new IAMMember("logWriter", IAMMemberArgs.builder()
+ *         var logWriter = new IAMMember("log_writer", IAMMemberArgs.builder()
  *             .project(account.project())
  *             .role("roles/logging.logWriter")
  *             .member(account.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var artifactRegistryWriter = new IAMMember("artifactRegistryWriter", IAMMemberArgs.builder()
+ *         var artifactRegistryWriter = new IAMMember("artifact_registry_writer", IAMMemberArgs.builder()
  *             .project(account.project())
  *             .role("roles/artifactregistry.writer")
  *             .member(account.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var storageObjectAdmin = new IAMMember("storageObjectAdmin", IAMMemberArgs.builder()
+ *         var storageObjectAdmin = new IAMMember("storage_object_admin", IAMMemberArgs.builder()
  *             .project(account.project())
  *             .role("roles/storage.objectAdmin")
  *             .member(account.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
@@ -699,7 +699,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // builder permissions need to stablize before it can pull the source zip
- *         var wait60s = new Sleep("wait60s", SleepArgs.builder()
+ *         var wait60s = new Sleep("wait_60s", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -804,7 +804,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretSecretVersion = new SecretVersion("secretSecretVersion", SecretVersionArgs.builder()
+ *         var secretSecretVersion = new SecretVersion("secret", SecretVersionArgs.builder()
  *             .secret(secret.name())
  *             .secretData("secret")
  *             .enabled(true)
@@ -911,7 +911,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretSecretVersion = new SecretVersion("secretSecretVersion", SecretVersionArgs.builder()
+ *         var secretSecretVersion = new SecretVersion("secret", SecretVersionArgs.builder()
  *             .secret(secret.name())
  *             .secretData("secret")
  *             .enabled(true)
@@ -1098,7 +1098,7 @@ import javax.annotation.Nullable;
  *             .source(new FileAsset("function-source.zip"))
  *             .build());
  * 
- *         var eaSa = new ServiceIdentity("eaSa", ServiceIdentityArgs.builder()
+ *         var eaSa = new ServiceIdentity("ea_sa", ServiceIdentityArgs.builder()
  *             .project(projectGetProject.projectId())
  *             .service("eventarc.googleapis.com")
  *             .build());
@@ -1109,7 +1109,7 @@ import javax.annotation.Nullable;
  *             .format("DOCKER")
  *             .build());
  * 
- *         var gcfCmekKeyuser = new CryptoKeyIAMBinding("gcfCmekKeyuser", CryptoKeyIAMBindingArgs.builder()
+ *         var gcfCmekKeyuser = new CryptoKeyIAMBinding("gcf_cmek_keyuser", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId("cmek-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .members(            

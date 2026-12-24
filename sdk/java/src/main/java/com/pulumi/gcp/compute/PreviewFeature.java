@@ -52,7 +52,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gcePreviewFeature = new PreviewFeature("gcePreviewFeature", PreviewFeatureArgs.builder()
+ *         var gcePreviewFeature = new PreviewFeature("gce_preview_feature", PreviewFeatureArgs.builder()
  *             .name("alpha-api-access")
  *             .activationStatus("ACTIVATION_STATE_UNSPECIFIED")
  *             .rolloutOperation(PreviewFeatureRolloutOperationArgs.builder()

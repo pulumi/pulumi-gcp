@@ -56,11 +56,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+ *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
  *             .project("my-project-name")
  *             .build());
  * 
- *         var pubsubEditorRole = new IAMMember("pubsubEditorRole", IAMMemberArgs.builder()
+ *         var pubsubEditorRole = new IAMMember("pubsub_editor_role", IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/pubsub.editor")
  *             .member(String.format("serviceAccount:%s", default_.email()))

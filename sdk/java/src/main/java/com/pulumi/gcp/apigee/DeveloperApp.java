@@ -66,19 +66,19 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(projectGoogleProject.get("projectId"))
  *             .disableVpcPeering(true)
  *             .build());
  * 
- *         var apigeeInstance = new Instance("apigeeInstance", InstanceArgs.builder()
+ *         var apigeeInstance = new Instance("apigee_instance", InstanceArgs.builder()
  *             .name("instance")
  *             .location("us-central1")
  *             .orgId(apigeeOrg.id())
  *             .build());
  * 
- *         var apiProduct = new ApiProduct("apiProduct", ApiProductArgs.builder()
+ *         var apiProduct = new ApiProduct("api_product", ApiProductArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .name("sample-api")
  *             .displayName("A sample API Product")
@@ -100,7 +100,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigeeInstance)
  *                 .build());
  * 
- *         var apigeeDeveloperApp = new DeveloperApp("apigeeDeveloperApp", DeveloperAppArgs.builder()
+ *         var apigeeDeveloperApp = new DeveloperApp("apigee_developer_app", DeveloperAppArgs.builder()
  *             .name("sample-app")
  *             .orgId(apigeeOrg.id())
  *             .developerId(developer.id())
@@ -166,7 +166,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
@@ -179,7 +179,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(wait60Seconds)
  *                 .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(project.projectId())
  *             .disableVpcPeering(true)
@@ -187,13 +187,13 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigee)
  *                 .build());
  * 
- *         var apigeeInstance = new Instance("apigeeInstance", InstanceArgs.builder()
+ *         var apigeeInstance = new Instance("apigee_instance", InstanceArgs.builder()
  *             .name("instance")
  *             .location("us-central1")
  *             .orgId(apigeeOrg.id())
  *             .build());
  * 
- *         var apiProduct = new ApiProduct("apiProduct", ApiProductArgs.builder()
+ *         var apiProduct = new ApiProduct("api_product", ApiProductArgs.builder()
  *             .name("sample-api")
  *             .orgId(apigeeOrg.id())
  *             .displayName("A sample API Product")
@@ -216,7 +216,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigeeInstance)
  *                 .build());
  * 
- *         var apigeeDeveloperApp = new DeveloperApp("apigeeDeveloperApp", DeveloperAppArgs.builder()
+ *         var apigeeDeveloperApp = new DeveloperApp("apigee_developer_app", DeveloperAppArgs.builder()
  *             .name("sample-app")
  *             .appFamily("default")
  *             .developerEmail(developer.email())

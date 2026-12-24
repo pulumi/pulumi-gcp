@@ -2135,13 +2135,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -2190,7 +2190,7 @@ public final class KmsFunctions {
      *             .ciphertext("CiQAqD+xX4SXOSziF4a8JYvq4spfAuWhhYSNul33H85HnVtNQW4SOgDu2UZ46dQCRFl5MF6ekabviN8xq+F+2035ZJ85B+xTYXqNf4mZs0RJitnWWuXlYQh6axnnJYu3kDU=")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -2260,13 +2260,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -2315,7 +2315,7 @@ public final class KmsFunctions {
      *             .ciphertext("CiQAqD+xX4SXOSziF4a8JYvq4spfAuWhhYSNul33H85HnVtNQW4SOgDu2UZ46dQCRFl5MF6ekabviN8xq+F+2035ZJ85B+xTYXqNf4mZs0RJitnWWuXlYQh6axnnJYu3kDU=")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -2385,13 +2385,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -2440,7 +2440,7 @@ public final class KmsFunctions {
      *             .ciphertext("CiQAqD+xX4SXOSziF4a8JYvq4spfAuWhhYSNul33H85HnVtNQW4SOgDu2UZ46dQCRFl5MF6ekabviN8xq+F+2035ZJ85B+xTYXqNf4mZs0RJitnWWuXlYQh6axnnJYu3kDU=")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -2510,13 +2510,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -2565,7 +2565,7 @@ public final class KmsFunctions {
      *             .ciphertext("CiQAqD+xX4SXOSziF4a8JYvq4spfAuWhhYSNul33H85HnVtNQW4SOgDu2UZ46dQCRFl5MF6ekabviN8xq+F+2035ZJ85B+xTYXqNf4mZs0RJitnWWuXlYQh6axnnJYu3kDU=")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -2635,13 +2635,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -2690,7 +2690,7 @@ public final class KmsFunctions {
      *             .ciphertext("CiQAqD+xX4SXOSziF4a8JYvq4spfAuWhhYSNul33H85HnVtNQW4SOgDu2UZ46dQCRFl5MF6ekabviN8xq+F+2035ZJ85B+xTYXqNf4mZs0RJitnWWuXlYQh6axnnJYu3kDU=")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -2763,13 +2763,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKeyCryptoKey = new CryptoKey("myCryptoKeyCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKeyCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .purpose("ASYMMETRIC_DECRYPT")
@@ -2815,31 +2815,19 @@ public final class KmsFunctions {
      * import java.nio.file.Files;
      * import java.nio.file.Paths;
      * 
-     * public class App {
-     *     public static void main(String[] args) {
+     * public class App }{{@code
+     *     public static void main(String[] args) }{{@code
      *         Pulumi.run(App::stack);
-     *     }
+     *     }}{@code
      * 
-     *     public static void stack(Context ctx) {
+     *     public static void stack(Context ctx) }{{@code
      *         final var sqlUserPassword = KmsFunctions.getKMSSecretAsymmetric(GetKMSSecretAsymmetricArgs.builder()
      *             .cryptoKeyVersion(myCryptoKey.get("id"))
      *             .crc32("12c59e54")
-     *             .ciphertext("""
-     *     M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq
-     *     ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75
-     *     4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx
-     *     eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs
-     *     wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr
-     *     LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc
-     *     yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1
-     *     J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL
-     *     IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z
-     *     mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9
-     *     A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=
-     *             """)
+     *             .ciphertext("    M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq}&#92;{@code n    ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75}&#92;{@code n    4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx}&#92;{@code n    eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs}&#92;{@code n    wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr}&#92;{@code n    LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc}&#92;{@code n    yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1}&#92;{@code n    J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL}&#92;{@code n    IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z}&#92;{@code n    mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9}&#92;{@code n    A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=}&#92;{@code n")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -2858,8 +2846,8 @@ public final class KmsFunctions {
      *             .password(sqlUserPasswordGoogleKmsSecret.get("plaintext"))
      *             .build());
      * 
-     *     }
-     * }
+     *     }}{@code
+     * }}{@code
      * }
      * </pre>
      * 
@@ -2912,13 +2900,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKeyCryptoKey = new CryptoKey("myCryptoKeyCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKeyCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .purpose("ASYMMETRIC_DECRYPT")
@@ -2964,31 +2952,19 @@ public final class KmsFunctions {
      * import java.nio.file.Files;
      * import java.nio.file.Paths;
      * 
-     * public class App {
-     *     public static void main(String[] args) {
+     * public class App }{{@code
+     *     public static void main(String[] args) }{{@code
      *         Pulumi.run(App::stack);
-     *     }
+     *     }}{@code
      * 
-     *     public static void stack(Context ctx) {
+     *     public static void stack(Context ctx) }{{@code
      *         final var sqlUserPassword = KmsFunctions.getKMSSecretAsymmetric(GetKMSSecretAsymmetricArgs.builder()
      *             .cryptoKeyVersion(myCryptoKey.get("id"))
      *             .crc32("12c59e54")
-     *             .ciphertext("""
-     *     M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq
-     *     ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75
-     *     4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx
-     *     eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs
-     *     wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr
-     *     LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc
-     *     yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1
-     *     J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL
-     *     IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z
-     *     mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9
-     *     A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=
-     *             """)
+     *             .ciphertext("    M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq}&#92;{@code n    ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75}&#92;{@code n    4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx}&#92;{@code n    eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs}&#92;{@code n    wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr}&#92;{@code n    LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc}&#92;{@code n    yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1}&#92;{@code n    J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL}&#92;{@code n    IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z}&#92;{@code n    mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9}&#92;{@code n    A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=}&#92;{@code n")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -3007,8 +2983,8 @@ public final class KmsFunctions {
      *             .password(sqlUserPasswordGoogleKmsSecret.get("plaintext"))
      *             .build());
      * 
-     *     }
-     * }
+     *     }}{@code
+     * }}{@code
      * }
      * </pre>
      * 
@@ -3061,13 +3037,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKeyCryptoKey = new CryptoKey("myCryptoKeyCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKeyCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .purpose("ASYMMETRIC_DECRYPT")
@@ -3113,31 +3089,19 @@ public final class KmsFunctions {
      * import java.nio.file.Files;
      * import java.nio.file.Paths;
      * 
-     * public class App {
-     *     public static void main(String[] args) {
+     * public class App }{{@code
+     *     public static void main(String[] args) }{{@code
      *         Pulumi.run(App::stack);
-     *     }
+     *     }}{@code
      * 
-     *     public static void stack(Context ctx) {
+     *     public static void stack(Context ctx) }{{@code
      *         final var sqlUserPassword = KmsFunctions.getKMSSecretAsymmetric(GetKMSSecretAsymmetricArgs.builder()
      *             .cryptoKeyVersion(myCryptoKey.get("id"))
      *             .crc32("12c59e54")
-     *             .ciphertext("""
-     *     M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq
-     *     ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75
-     *     4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx
-     *     eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs
-     *     wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr
-     *     LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc
-     *     yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1
-     *     J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL
-     *     IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z
-     *     mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9
-     *     A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=
-     *             """)
+     *             .ciphertext("    M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq}&#92;{@code n    ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75}&#92;{@code n    4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx}&#92;{@code n    eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs}&#92;{@code n    wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr}&#92;{@code n    LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc}&#92;{@code n    yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1}&#92;{@code n    J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL}&#92;{@code n    IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z}&#92;{@code n    mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9}&#92;{@code n    A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=}&#92;{@code n")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -3156,8 +3120,8 @@ public final class KmsFunctions {
      *             .password(sqlUserPasswordGoogleKmsSecret.get("plaintext"))
      *             .build());
      * 
-     *     }
-     * }
+     *     }}{@code
+     * }}{@code
      * }
      * </pre>
      * 
@@ -3210,13 +3174,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKeyCryptoKey = new CryptoKey("myCryptoKeyCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKeyCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .purpose("ASYMMETRIC_DECRYPT")
@@ -3262,31 +3226,19 @@ public final class KmsFunctions {
      * import java.nio.file.Files;
      * import java.nio.file.Paths;
      * 
-     * public class App {
-     *     public static void main(String[] args) {
+     * public class App }{{@code
+     *     public static void main(String[] args) }{{@code
      *         Pulumi.run(App::stack);
-     *     }
+     *     }}{@code
      * 
-     *     public static void stack(Context ctx) {
+     *     public static void stack(Context ctx) }{{@code
      *         final var sqlUserPassword = KmsFunctions.getKMSSecretAsymmetric(GetKMSSecretAsymmetricArgs.builder()
      *             .cryptoKeyVersion(myCryptoKey.get("id"))
      *             .crc32("12c59e54")
-     *             .ciphertext("""
-     *     M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq
-     *     ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75
-     *     4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx
-     *     eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs
-     *     wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr
-     *     LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc
-     *     yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1
-     *     J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL
-     *     IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z
-     *     mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9
-     *     A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=
-     *             """)
+     *             .ciphertext("    M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq}&#92;{@code n    ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75}&#92;{@code n    4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx}&#92;{@code n    eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs}&#92;{@code n    wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr}&#92;{@code n    LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc}&#92;{@code n    yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1}&#92;{@code n    J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL}&#92;{@code n    IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z}&#92;{@code n    mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9}&#92;{@code n    A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=}&#92;{@code n")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -3305,8 +3257,8 @@ public final class KmsFunctions {
      *             .password(sqlUserPasswordGoogleKmsSecret.get("plaintext"))
      *             .build());
      * 
-     *     }
-     * }
+     *     }}{@code
+     * }}{@code
      * }
      * </pre>
      * 
@@ -3359,13 +3311,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKeyCryptoKey = new CryptoKey("myCryptoKeyCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKeyCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .purpose("ASYMMETRIC_DECRYPT")
@@ -3411,31 +3363,19 @@ public final class KmsFunctions {
      * import java.nio.file.Files;
      * import java.nio.file.Paths;
      * 
-     * public class App {
-     *     public static void main(String[] args) {
+     * public class App }{{@code
+     *     public static void main(String[] args) }{{@code
      *         Pulumi.run(App::stack);
-     *     }
+     *     }}{@code
      * 
-     *     public static void stack(Context ctx) {
+     *     public static void stack(Context ctx) }{{@code
      *         final var sqlUserPassword = KmsFunctions.getKMSSecretAsymmetric(GetKMSSecretAsymmetricArgs.builder()
      *             .cryptoKeyVersion(myCryptoKey.get("id"))
      *             .crc32("12c59e54")
-     *             .ciphertext("""
-     *     M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq
-     *     ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75
-     *     4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx
-     *     eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs
-     *     wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr
-     *     LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc
-     *     yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1
-     *     J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL
-     *     IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z
-     *     mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9
-     *     A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=
-     *             """)
+     *             .ciphertext("    M7nUoba9EGVTu2LjNjBKGdGVBYjyS/i/AY+4yQMQF0Qf/RfUfX31Jw6+VO9OuThq}&#92;{@code n    ylu/7ihX9XD4bM7yYdXnMv9p1OHQUlorSBSbb/J6n1W9UJhcp6um8Tw8/Isx4f75}&#92;{@code n    4PskYS6f8Y2ItliGt1/A9iR5BTgGtJBwOxMlgoX2Ggq+Nh4E5SbdoaE5o6CO1nBx}&#92;{@code n    eIPsPEebQ6qC4JehQM3IGuV/lrm58+hZhaXAqNzX1cEYyAt5GYqJIVCiI585SUYs}&#92;{@code n    wRToGyTgaN+zthF0HP9IWlR4Am4LmJ/1OcePTnYw11CkU8wNRbDzVAzogwNH+rXr}&#92;{@code n    LTmf7hxVjBm6bBSVSNFcBKAXFlllubSfIeZ5hgzGqn54OmSf6odO12L5JxllddHc}&#92;{@code n    yAd54vWKs2kJtnsKV2V4ZdkI0w6y1TeI67baFZDNGo6qsCpFMPnvv7d46Pg2VOp1}&#92;{@code n    J6Ivner0NnNHE4MzNmpZRk8WXMwqq4P/gTiT7F/aCX6oFCUQ4AWPQhJYh2dkcOmL}&#92;{@code n    IP+47Veb10aFn61F1CJwpmOOiGNXKdDT1vK8CMnnwhm825K0q/q9Zqpzc1+1ae1z}&#92;{@code n    mSqol1zCoa88CuSN6nTLQlVnN/dzfrGbc0boJPaM0iGhHtSzHk4SWg84LhiJB1q9}&#92;{@code n    A9XFJmOVdkvRY9nnz/iVLAdd0Q3vFtLqCdUYsNN2yh4=}&#92;{@code n")
      *             .build());
      * 
-     *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+     *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
      *             .byteLength(4)
      *             .build());
      * 
@@ -3454,8 +3394,8 @@ public final class KmsFunctions {
      *             .password(sqlUserPasswordGoogleKmsSecret.get("plaintext"))
      *             .build());
      * 
-     *     }
-     * }
+     *     }}{@code
+     * }}{@code
      * }
      * </pre>
      * 
@@ -3507,13 +3447,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -3629,13 +3569,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -3751,13 +3691,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -3873,13 +3813,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());
@@ -3995,13 +3935,13 @@ public final class KmsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myKeyRing = new KeyRing("myKeyRing", KeyRingArgs.builder()
+     *         var myKeyRing = new KeyRing("my_key_ring", KeyRingArgs.builder()
      *             .project("my-project")
      *             .name("my-key-ring")
      *             .location("us-central1")
      *             .build());
      * 
-     *         var myCryptoKey = new CryptoKey("myCryptoKey", CryptoKeyArgs.builder()
+     *         var myCryptoKey = new CryptoKey("my_crypto_key", CryptoKeyArgs.builder()
      *             .name("my-crypto-key")
      *             .keyRing(myKeyRing.id())
      *             .build());

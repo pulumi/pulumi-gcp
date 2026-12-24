@@ -291,21 +291,21 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var addrIntf = new Address("addrIntf", AddressArgs.builder()
+ *         var addrIntf = new Address("addr_intf", AddressArgs.builder()
  *             .name("my-router-addr-intf")
  *             .region(subnetwork.region())
  *             .subnetwork(subnetwork.id())
  *             .addressType("INTERNAL")
  *             .build());
  * 
- *         var addrIntfRedundant = new Address("addrIntfRedundant", AddressArgs.builder()
+ *         var addrIntfRedundant = new Address("addr_intf_redundant", AddressArgs.builder()
  *             .name("my-router-addr-intf-red")
  *             .region(subnetwork.region())
  *             .subnetwork(subnetwork.id())
  *             .addressType("INTERNAL")
  *             .build());
  * 
- *         var addrPeer = new Address("addrPeer", AddressArgs.builder()
+ *         var addrPeer = new Address("addr_peer", AddressArgs.builder()
  *             .name("my-router-addr-peer")
  *             .region(subnetwork.region())
  *             .subnetwork(subnetwork.id())
@@ -354,7 +354,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var interfaceRedundant = new RouterInterface("interfaceRedundant", RouterInterfaceArgs.builder()
+ *         var interfaceRedundant = new RouterInterface("interface_redundant", RouterInterfaceArgs.builder()
  *             .name("my-router-intf-red")
  *             .region(router.region())
  *             .router(router.name())
@@ -496,13 +496,13 @@ import javax.annotation.Nullable;
  *             .region(subnetwork.region())
  *             .build());
  * 
- *         var vpnGateway = new HaVpnGateway("vpnGateway", HaVpnGatewayArgs.builder()
+ *         var vpnGateway = new HaVpnGateway("vpn_gateway", HaVpnGatewayArgs.builder()
  *             .name("my-router-gateway")
  *             .network(network.selfLink())
  *             .region(subnetwork.region())
  *             .build());
  * 
- *         var externalGateway = new ExternalVpnGateway("externalGateway", ExternalVpnGatewayArgs.builder()
+ *         var externalGateway = new ExternalVpnGateway("external_gateway", ExternalVpnGatewayArgs.builder()
  *             .name("my-router-external-gateway")
  *             .redundancyType("SINGLE_IP_INTERNALLY_REDUNDANT")
  *             .description("An externally managed VPN gateway")
@@ -521,7 +521,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var vpnTunnel = new VPNTunnel("vpnTunnel", VPNTunnelArgs.builder()
+ *         var vpnTunnel = new VPNTunnel("vpn_tunnel", VPNTunnelArgs.builder()
  *             .name("my-router")
  *             .region(subnetwork.region())
  *             .vpnGateway(vpnGateway.id())
@@ -532,7 +532,7 @@ import javax.annotation.Nullable;
  *             .vpnGatewayInterface(0)
  *             .build());
  * 
- *         var routerInterface = new RouterInterface("routerInterface", RouterInterfaceArgs.builder()
+ *         var routerInterface = new RouterInterface("router_interface", RouterInterfaceArgs.builder()
  *             .name("my-router")
  *             .router(router.name())
  *             .region(router.region())
@@ -581,7 +581,7 @@ import javax.annotation.Nullable;
  *                     rp_export)
  *                 .build());
  * 
- *         var routerPeer = new RouterPeer("routerPeer", RouterPeerArgs.builder()
+ *         var routerPeer = new RouterPeer("router_peer", RouterPeerArgs.builder()
  *             .name("my-router-peer")
  *             .router(router.name())
  *             .region(router.region())

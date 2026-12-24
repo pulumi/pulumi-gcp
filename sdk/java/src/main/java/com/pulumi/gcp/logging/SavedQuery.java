@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var savedQuery = new SavedQuery("savedQuery", SavedQueryArgs.builder()
+ *         var savedQuery = new SavedQuery("saved_query", SavedQueryArgs.builder()
  *             .name("my-saved-query")
  *             .displayName("My Saved Query")
  *             .parent("projects/my-project-name")
@@ -96,7 +96,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var savedQuery = new SavedQuery("savedQuery", SavedQueryArgs.builder()
+ *         var savedQuery = new SavedQuery("saved_query", SavedQueryArgs.builder()
  *             .name("my-saved-query-private")
  *             .displayName("My Saved Query")
  *             .parent("projects/my-project-name")
@@ -139,7 +139,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var savedQuery = new SavedQuery("savedQuery", SavedQueryArgs.builder()
+ *         var savedQuery = new SavedQuery("saved_query", SavedQueryArgs.builder()
  *             .name("my-saved-query-summary-fields")
  *             .displayName("My Saved Query")
  *             .parent("projects/my-project-name")
@@ -183,35 +183,26 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var savedQuery = new SavedQuery("savedQuery", SavedQueryArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var savedQuery = new SavedQuery("saved_query", SavedQueryArgs.builder()
  *             .name("my-saved-query-sql")
  *             .displayName("My Saved Query")
  *             .parent("projects/my-project-name")
  *             .location("global")
  *             .description("A saved query")
  *             .opsAnalyticsQuery(SavedQueryOpsAnalyticsQueryArgs.builder()
- *                 .sqlQueryText("""
- * SELECT
- *   timestamp, log_name, severity, json_payload, resource, labels
- * FROM
- *   VIEW
- * WHERE
- *   timestamp > TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 1 HOUR)
- * ORDER BY timestamp ASC
- * LIMIT 100
- *                 """)
+ *                 .sqlQueryText("SELECT}&#92;{@code n  timestamp, log_name, severity, json_payload, resource, labels}&#92;{@code nFROM}&#92;{@code n  VIEW}&#92;{@code nWHERE}&#92;{@code n  timestamp > TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 1 HOUR)}&#92;{@code nORDER BY timestamp ASC}&#92;{@code nLIMIT 100}&#92;{@code n")
  *                 .build())
  *             .visibility("SHARED")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

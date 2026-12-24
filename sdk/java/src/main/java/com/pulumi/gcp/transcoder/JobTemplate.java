@@ -353,7 +353,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var encryptionKey = new Secret("encryptionKey", SecretArgs.builder()
+ *         var encryptionKey = new Secret("encryption_key", SecretArgs.builder()
  *             .secretId("transcoder-encryption-key")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -361,7 +361,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var encryptionKeySecretVersion = new SecretVersion("encryptionKeySecretVersion", SecretVersionArgs.builder()
+ *         var encryptionKeySecretVersion = new SecretVersion("encryption_key", SecretVersionArgs.builder()
  *             .secret(encryptionKey.name())
  *             .secretData("4A67F2C1B8E93A4F6D3E7890A1BC23DF")
  *             .build());
@@ -544,7 +544,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var transcoderNotifications = new Topic("transcoderNotifications", TopicArgs.builder()
+ *         var transcoderNotifications = new Topic("transcoder_notifications", TopicArgs.builder()
  *             .name("transcoder-notifications")
  *             .build());
  * 

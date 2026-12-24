@@ -92,7 +92,7 @@ import javax.annotation.Nullable;
  *             .metadata(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var guestPolicies = new GuestPolicies("guestPolicies", GuestPoliciesArgs.builder()
+ *         var guestPolicies = new GuestPolicies("guest_policies", GuestPoliciesArgs.builder()
  *             .guestPolicyId("guest-policy")
  *             .assignment(GuestPoliciesAssignmentArgs.builder()
  *                 .instances(foobar.id())
@@ -138,7 +138,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var guestPolicies = new GuestPolicies("guestPolicies", GuestPoliciesArgs.builder()
+ *         var guestPolicies = new GuestPolicies("guest_policies", GuestPoliciesArgs.builder()
  *             .guestPolicyId("guest-policy")
  *             .assignment(GuestPoliciesAssignmentArgs.builder()
  *                 .groupLabels(                
@@ -225,7 +225,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var guestPolicies = new GuestPolicies("guestPolicies", GuestPoliciesArgs.builder()
+ *         var guestPolicies = new GuestPolicies("guest_policies", GuestPoliciesArgs.builder()
  *             .guestPolicyId("guest-policy")
  *             .assignment(GuestPoliciesAssignmentArgs.builder()
  *                 .zones(                

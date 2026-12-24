@@ -60,7 +60,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault-simple-test")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault-disk-test")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
@@ -186,7 +186,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault-csql-test")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
@@ -248,7 +248,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault-filestore-test")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
@@ -308,7 +308,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault-netapp-test")
  *             .backupMinimumEnforcedRetentionDuration("100000s")

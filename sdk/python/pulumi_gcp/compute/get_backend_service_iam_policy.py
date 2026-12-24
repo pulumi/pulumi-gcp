@@ -128,7 +128,7 @@ def get_backend_service_iam_policy(name: Optional[_builtins.str] = None,
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'))
 def get_backend_service_iam_policy_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                          project: pulumi.Input[Optional[_builtins.str]] = None,
                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackendServiceIamPolicyResult]:
     """
     Retrieves the current IAM policy data for backendservice

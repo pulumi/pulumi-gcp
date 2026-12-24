@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicProfile = new Datascan("basicProfile", DatascanArgs.builder()
+ *         var basicProfile = new Datascan("basic_profile", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("dataprofile-basic")
  *             .data(DatascanDataArgs.builder()
@@ -130,7 +130,7 @@ import javax.annotation.Nullable;
  *             .deleteContentsOnDestroy(true)
  *             .build());
  * 
- *         var fullProfile = new Datascan("fullProfile", DatascanArgs.builder()
+ *         var fullProfile = new Datascan("full_profile", DatascanArgs.builder()
  *             .location("us-central1")
  *             .displayName("Full Datascan Profile")
  *             .dataScanId("dataprofile-full")
@@ -202,7 +202,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var onetimeProfile = new Datascan("onetimeProfile", DatascanArgs.builder()
+ *         var onetimeProfile = new Datascan("onetime_profile", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("dataprofile-onetime")
  *             .data(DatascanDataArgs.builder()
@@ -256,7 +256,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicQuality = new Datascan("basicQuality", DatascanArgs.builder()
+ *         var basicQuality = new Datascan("basic_quality", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("dataquality-basic")
  *             .data(DatascanDataArgs.builder()
@@ -330,7 +330,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var fullQuality = new Datascan("fullQuality", DatascanArgs.builder()
+ *         var fullQuality = new Datascan("full_quality", DatascanArgs.builder()
  *             .location("us-central1")
  *             .displayName("Full Datascan Quality")
  *             .dataScanId("dataquality-full")
@@ -481,7 +481,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var onetimeQuality = new Datascan("onetimeQuality", DatascanArgs.builder()
+ *         var onetimeQuality = new Datascan("onetime_quality", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("dataquality-onetime")
  *             .data(DatascanDataArgs.builder()
@@ -543,20 +543,20 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var tfTestBucket = new Bucket("tfTestBucket", BucketArgs.builder()
+ *         var tfTestBucket = new Bucket("tf_test_bucket", BucketArgs.builder()
  *             .name("tf-test-bucket-name-_59033")
  *             .location("us-west1")
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var basicDiscovery = new Datascan("basicDiscovery", DatascanArgs.builder()
+ *         var basicDiscovery = new Datascan("basic_discovery", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("datadiscovery-basic")
  *             .data(DatascanDataArgs.builder()
  *                 .resource(Output.tuple(tfTestBucket.project(), tfTestBucket.name()).applyValue(values -> {
  *                     var project = values.t1;
  *                     var name = values.t2;
- *                     return String.format("//storage.googleapis.com/projects/%s/buckets/%s", project,name);
+ *                     return String.format("//storage.googleapis.com/projects/%s/buckets/%s", project, name);
  *                 }))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -613,13 +613,13 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var tfTestBucket = new Bucket("tfTestBucket", BucketArgs.builder()
+ *         var tfTestBucket = new Bucket("tf_test_bucket", BucketArgs.builder()
  *             .name("tf-test-bucket-name-_32081")
  *             .location("us-west1")
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var tfTestConnection = new Connection("tfTestConnection", ConnectionArgs.builder()
+ *         var tfTestConnection = new Connection("tf_test_connection", ConnectionArgs.builder()
  *             .connectionId("tf-test-connection-_10393")
  *             .location("us-central1")
  *             .friendlyName("tf-test-connection-_33052")
@@ -628,7 +628,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var fullDiscovery = new Datascan("fullDiscovery", DatascanArgs.builder()
+ *         var fullDiscovery = new Datascan("full_discovery", DatascanArgs.builder()
  *             .location("us-central1")
  *             .displayName("Full Datascan Discovery")
  *             .dataScanId("datadiscovery-full")
@@ -638,7 +638,7 @@ import javax.annotation.Nullable;
  *                 .resource(Output.tuple(tfTestBucket.project(), tfTestBucket.name()).applyValue(values -> {
  *                     var project = values.t1;
  *                     var name = values.t2;
- *                     return String.format("//storage.googleapis.com/projects/%s/buckets/%s", project,name);
+ *                     return String.format("//storage.googleapis.com/projects/%s/buckets/%s", project, name);
  *                 }))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -655,7 +655,7 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var location = values.t2;
  *                         var connectionId = values.t3;
- *                         return String.format("projects/%s/locations/%s/connections/%s", project,location,connectionId);
+ *                         return String.format("projects/%s/locations/%s/connections/%s", project, location, connectionId);
  *                     }))
  *                     .location(tfTestBucket.location())
  *                     .project(tfTestBucket.project().applyValue(_project -> String.format("projects/%s", _project)))
@@ -719,20 +719,20 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var tfTestBucket = new Bucket("tfTestBucket", BucketArgs.builder()
+ *         var tfTestBucket = new Bucket("tf_test_bucket", BucketArgs.builder()
  *             .name("tf-test-bucket-name-_3684")
  *             .location("us-west1")
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var onetimeDiscovery = new Datascan("onetimeDiscovery", DatascanArgs.builder()
+ *         var onetimeDiscovery = new Datascan("onetime_discovery", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("datadiscovery-onetime")
  *             .data(DatascanDataArgs.builder()
  *                 .resource(Output.tuple(tfTestBucket.project(), tfTestBucket.name()).applyValue(values -> {
  *                     var project = values.t1;
  *                     var name = values.t2;
- *                     return String.format("//storage.googleapis.com/projects/%s/buckets/%s", project,name);
+ *                     return String.format("//storage.googleapis.com/projects/%s/buckets/%s", project, name);
  *                 }))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -785,66 +785,16 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var tfDataplexTestDataset = new Dataset("tfDataplexTestDataset", DatasetArgs.builder()
+ *         var tfDataplexTestDataset = new Dataset("tf_dataplex_test_dataset", DatasetArgs.builder()
  *             .datasetId("tf_test_dataplex_dataset_id__10719")
  *             .defaultTableExpirationMs(3600000)
  *             .build());
  * 
- *         var tfDataplexTestTable = new Table("tfDataplexTestTable", TableArgs.builder()
+ *         var tfDataplexTestTable = new Table("tf_dataplex_test_table", TableArgs.builder()
  *             .datasetId(tfDataplexTestDataset.datasetId())
  *             .tableId("tf_test_dataplex_table_id__1443")
  *             .deletionProtection(false)
- *             .schema("""
- *     [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "station_id}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The id of the bike station}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "address}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The address of the bike station}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "power_type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The powert type of the bike station}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "property_type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The type of the property}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "number_of_docks}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The number of docks the property have}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "footprint_length}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The footpring lenght of the property}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "council_district}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The council district the property is in}&#92;{@code "
- *     }}{@code
- *     ]
- *             """)
+ *             .schema("    [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "station_id}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The id of the bike station}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "address}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The address of the bike station}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "power_type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The powert type of the bike station}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "property_type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The type of the property}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "number_of_docks}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The number of docks the property have}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "footprint_length}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The footpring lenght of the property}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "council_district}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The council district the property is in}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n    ]}&#92;{@code n")
  *             .build());
  * 
  *         var documentation = new Datascan("documentation", DatascanArgs.builder()
@@ -854,7 +804,7 @@ import javax.annotation.Nullable;
  *                 .resource(Output.tuple(tfDataplexTestDataset.datasetId(), tfDataplexTestTable.tableId()).applyValue(values -> }{{@code
  *                     var datasetId = values.t1;
  *                     var tableId = values.t2;
- *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId,tableId);
+ *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId, tableId);
  *                 }}{@code ))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -909,76 +859,26 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var tfDataplexTestDataset = new Dataset("tfDataplexTestDataset", DatasetArgs.builder()
+ *         var tfDataplexTestDataset = new Dataset("tf_dataplex_test_dataset", DatasetArgs.builder()
  *             .datasetId("tf_test_dataplex_dataset_id__26032")
  *             .defaultTableExpirationMs(3600000)
  *             .build());
  * 
- *         var tfDataplexTestTable = new Table("tfDataplexTestTable", TableArgs.builder()
+ *         var tfDataplexTestTable = new Table("tf_dataplex_test_table", TableArgs.builder()
  *             .datasetId(tfDataplexTestDataset.datasetId())
  *             .tableId("tf_test_dataplex_table_id__8647")
  *             .deletionProtection(false)
- *             .schema("""
- *     [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "station_id}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The id of the bike station}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "address}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The address of the bike station}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "power_type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The powert type of the bike station}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "property_type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The type of the property}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "number_of_docks}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The number of docks the property have}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "footprint_length}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The footpring lenght of the property}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "council_district}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The council district the property is in}&#92;{@code "
- *     }}{@code
- *     ]
- *             """)
+ *             .schema("    [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "station_id}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The id of the bike station}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "address}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The address of the bike station}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "power_type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The powert type of the bike station}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "property_type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The type of the property}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "number_of_docks}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The number of docks the property have}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "footprint_length}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The footpring lenght of the property}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "council_district}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The council district the property is in}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n    ]}&#92;{@code n")
  *             .build());
  * 
- *         var onetimeDocumentation = new Datascan("onetimeDocumentation", DatascanArgs.builder()
+ *         var onetimeDocumentation = new Datascan("onetime_documentation", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("datadocumentation-onetime")
  *             .data(DatascanDataArgs.builder()
  *                 .resource(Output.tuple(tfDataplexTestDataset.datasetId(), tfDataplexTestTable.tableId()).applyValue(values -> }{{@code
  *                     var datasetId = values.t1;
  *                     var tableId = values.t2;
- *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId,tableId);
+ *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId, tableId);
  *                 }}{@code ))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -1034,42 +934,29 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var tfTestDataset = new Dataset("tfTestDataset", DatasetArgs.builder()
+ *         var tfTestDataset = new Dataset("tf_test_dataset", DatasetArgs.builder()
  *             .datasetId("tf_test_ds__50610")
  *             .defaultTableExpirationMs(3600000)
  *             .deleteContentsOnDestroy(true)
  *             .project("my-project-name")
  *             .build());
  * 
- *         var tfTestTable = new Table("tfTestTable", TableArgs.builder()
+ *         var tfTestTable = new Table("tf_test_table", TableArgs.builder()
  *             .datasetId(tfTestDataset.datasetId())
  *             .tableId("tf_test_tbl__77124")
  *             .deletionProtection(false)
  *             .project("my-project-name")
- *             .schema("""
- *     [
- *       }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "word}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code "
- *       }}{@code ,
- *       }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "word_count}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code "
- *       }}{@code
- *     ]
- *             """)
+ *             .schema("    [}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "word}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "word_count}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code "}&#92;{@code n      }}&#92;{@code n    ]}&#92;{@code n")
  *             .build());
  * 
- *         var identityUserCredential = new Datascan("identityUserCredential", DatascanArgs.builder()
+ *         var identityUserCredential = new Datascan("identity_user_credential", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("dataplex-id-user-cred")
  *             .data(DatascanDataArgs.builder()
  *                 .resource(Output.tuple(tfTestDataset.datasetId(), tfTestTable.tableId()).applyValue(values -> }{{@code
  *                     var datasetId = values.t1;
  *                     var tableId = values.t2;
- *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId,tableId);
+ *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId, tableId);
  *                 }}{@code ))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -1146,31 +1033,31 @@ import javax.annotation.Nullable;
  *             .project("my-project-name")
  *             .build());
  * 
- *         var dataplexSaImpersonate = new com.pulumi.gcp.serviceaccount.IAMMember("dataplexSaImpersonate", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
+ *         var dataplexSaImpersonate = new com.pulumi.gcp.serviceaccount.IAMMember("dataplex_sa_impersonate", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
  *             .serviceAccountId(sa.name())
  *             .role("roles/iam.serviceAccountTokenCreator")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-dataplex.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(dataplexSaImpersonate)
  *                 .build());
  * 
- *         var saBqDataViewer = new com.pulumi.gcp.projects.IAMMember("saBqDataViewer", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var saBqDataViewer = new com.pulumi.gcp.projects.IAMMember("sa_bq_data_viewer", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/bigquery.dataViewer")
  *             .member(sa.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var saBqJobUser = new com.pulumi.gcp.projects.IAMMember("saBqJobUser", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var saBqJobUser = new com.pulumi.gcp.projects.IAMMember("sa_bq_job_user", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/bigquery.jobUser")
  *             .member(sa.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var tfTestDataset = new Dataset("tfTestDataset", DatasetArgs.builder()
+ *         var tfTestDataset = new Dataset("tf_test_dataset", DatasetArgs.builder()
  *             .datasetId("tf_test_ds__20665")
  *             .defaultTableExpirationMs(3600000)
  *             .deleteContentsOnDestroy(true)
@@ -1182,35 +1069,22 @@ import javax.annotation.Nullable;
  *                     saBqJobUser)
  *                 .build());
  * 
- *         var tfTestTable = new Table("tfTestTable", TableArgs.builder()
+ *         var tfTestTable = new Table("tf_test_table", TableArgs.builder()
  *             .datasetId(tfTestDataset.datasetId())
  *             .tableId("tf_test_tbl__85160")
  *             .deletionProtection(false)
  *             .project("my-project-name")
- *             .schema("""
- *     [
- *       }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "word}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code "
- *       }}{@code ,
- *       }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "word_count}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code "
- *       }}{@code
- *     ]
- *             """)
+ *             .schema("    [}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "word}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "word_count}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code "}&#92;{@code n      }}&#92;{@code n    ]}&#92;{@code n")
  *             .build());
  * 
- *         var identityServiceAccount = new Datascan("identityServiceAccount", DatascanArgs.builder()
+ *         var identityServiceAccount = new Datascan("identity_service_account", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("dataplex-id-sa")
  *             .data(DatascanDataArgs.builder()
  *                 .resource(Output.tuple(tfTestDataset.datasetId(), tfTestTable.tableId()).applyValue(values -> }{{@code
  *                     var datasetId = values.t1;
  *                     var tableId = values.t2;
- *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId,tableId);
+ *                     return String.format("//bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId, tableId);
  *                 }}{@code ))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -1297,25 +1171,25 @@ import javax.annotation.Nullable;
  *             .project("my-project-name")
  *             .build());
  * 
- *         var dataplexSaImpersonate = new com.pulumi.gcp.serviceaccount.IAMMember("dataplexSaImpersonate", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
+ *         var dataplexSaImpersonate = new com.pulumi.gcp.serviceaccount.IAMMember("dataplex_sa_impersonate", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
  *             .serviceAccountId(sa.name())
  *             .role("roles/iam.serviceAccountTokenCreator")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-dataplex.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var saBqDataViewer = new com.pulumi.gcp.projects.IAMMember("saBqDataViewer", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var saBqDataViewer = new com.pulumi.gcp.projects.IAMMember("sa_bq_data_viewer", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/bigquery.dataViewer")
  *             .member(sa.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var saBqJobUser = new com.pulumi.gcp.projects.IAMMember("saBqJobUser", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var saBqJobUser = new com.pulumi.gcp.projects.IAMMember("sa_bq_job_user", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/bigquery.jobUser")
  *             .member(sa.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var tfTestDataset = new Dataset("tfTestDataset", DatasetArgs.builder()
+ *         var tfTestDataset = new Dataset("tf_test_dataset", DatasetArgs.builder()
  *             .datasetId("tf_test_dataset_id__16199")
  *             .defaultTableExpirationMs(3600000)
  *             .deleteContentsOnDestroy(true)
@@ -1328,29 +1202,21 @@ import javax.annotation.Nullable;
  *                     saBqJobUser)
  *                 .build());
  * 
- *         var tfTestTable = new Table("tfTestTable", TableArgs.builder()
+ *         var tfTestTable = new Table("tf_test_table", TableArgs.builder()
  *             .datasetId(tfTestDataset.datasetId())
  *             .tableId("tf_test_table_id__21563")
  *             .deletionProtection(false)
  *             .project("my-project-name")
- *             .schema("""
- *     [
- *     }{{@code
- *       "name": "name",
- *       "type": "STRING",
- *       "mode": "NULLABLE"
- *     }}{@code
- *     ]
- *             """)
+ *             .schema("    [}&#92;{@code n    }{&#92;{@code n      }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",}&#92;{@code n      }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",}&#92;{@code n      }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "}&#92;{@code n    }}&#92;{@code n    ]}&#92;{@code n")
  *             .build());
  * 
- *         var testGroup = new EntryGroup("testGroup", EntryGroupArgs.builder()
+ *         var testGroup = new EntryGroup("test_group", EntryGroupArgs.builder()
  *             .location("us-central1")
  *             .entryGroupId("tf-test-group-_25141")
  *             .project("my-project-name")
  *             .build());
  * 
- *         var testEntry = new Entry("testEntry", EntryArgs.builder()
+ *         var testEntry = new Entry("test_entry", EntryArgs.builder()
  *             .location("us-central1")
  *             .entryGroupId(testGroup.entryGroupId())
  *             .entryId("tf-test-entry-_30827")
@@ -1378,28 +1244,28 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var waitForBqSync = new Sleep("waitForBqSync", SleepArgs.builder()
+ *         var waitForBqSync = new Sleep("wait_for_bq_sync", SleepArgs.builder()
  *             .createDuration("300s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(tfTestTable)
  *                 .build());
  * 
- *         var bqTableEntry = new Entry("bqTableEntry", EntryArgs.builder()
+ *         var bqTableEntry = new Entry("bq_table_entry", EntryArgs.builder()
  *             .entryGroupId("}{@literal @}{@code bigquery")
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .entryId(Output.tuple(tfTestDataset.datasetId(), tfTestTable.tableId()).applyValue(values -> }{{@code
  *                 var datasetId = values.t1;
  *                 var tableId = values.t2;
- *                 return String.format("bigquery.googleapis.com/projects/%s/datasets/%s/tables/%s", project.projectId(),datasetId,tableId);
+ *                 return String.format("bigquery.googleapis.com/projects/%s/datasets/%s/tables/%s", project.projectId(), datasetId, tableId);
  *             }}{@code ))
  *             .entryType("projects/655216118709/locations/global/entryTypes/bigquery-table")
  *             .fullyQualifiedName(Output.tuple(tfTestDataset.datasetId(), tfTestTable.tableId()).applyValue(values -> }{{@code
  *                 var datasetId = values.t1;
  *                 var tableId = values.t2;
- *                 return String.format("bigquery:%s.%s.%s", project.projectId(),datasetId,tableId);
+ *                 return String.format("bigquery:%s.%s.%s", project.projectId(), datasetId, tableId);
  *             }}{@code ))
- *             .parentEntry(tfTestDataset.datasetId().applyValue(_datasetId -> String.format("projects/%s/locations/us-central1/entryGroups/}{@literal @}{@code bigquery/entries/bigquery.googleapis.com/projects/%s/datasets/%s", project.projectId(),project.projectId(),_datasetId)))
+ *             .parentEntry(tfTestDataset.datasetId().applyValue(_datasetId -> String.format("projects/%s/locations/us-central1/entryGroups/}{@literal @}{@code bigquery/entries/bigquery.googleapis.com/projects/%s/datasets/%s", project.projectId(), project.projectId(), _datasetId)))
  *             .aspects(EntryAspectArgs.builder()
  *                 .aspectKey("655216118709.global.data-rules}{@literal @}{@code Schema.name")
  *                 .aspect(EntryAspectAspectArgs.builder()
@@ -1418,7 +1284,7 @@ import javax.annotation.Nullable;
  *                                             jsonProperty("name", name),
  *                                             jsonProperty("values", jsonObject(
  *                                                 jsonProperty("table_name", jsonObject(
- *                                                     jsonProperty("value", String.format("`%s.%s.%s`", project.projectId(),datasetId,tableId))
+ *                                                     jsonProperty("value", String.format("`%s.%s.%s`", project.projectId(), datasetId, tableId))
  *                                                 )),
  *                                                 jsonProperty("column_name", jsonObject(
  *                                                     jsonProperty("value", "name")
@@ -1437,7 +1303,7 @@ import javax.annotation.Nullable;
  *                                             jsonProperty("name", name),
  *                                             jsonProperty("values", jsonObject(
  *                                                 jsonProperty("table_name", jsonObject(
- *                                                     jsonProperty("value", String.format("`%s.%s.%s`", project.projectId(),datasetId,tableId))
+ *                                                     jsonProperty("value", String.format("`%s.%s.%s`", project.projectId(), datasetId, tableId))
  *                                                 )),
  *                                                 jsonProperty("column_name", jsonObject(
  *                                                     jsonProperty("value", "name")
@@ -1459,13 +1325,13 @@ import javax.annotation.Nullable;
  *                     testEntry)
  *                 .build());
  * 
- *         var waitForAspectPropagation = new Sleep("waitForAspectPropagation", SleepArgs.builder()
+ *         var waitForAspectPropagation = new Sleep("wait_for_aspect_propagation", SleepArgs.builder()
  *             .createDuration("300s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(bqTableEntry)
  *                 .build());
  * 
- *         var reusableRulesCatalogBased = new Datascan("reusableRulesCatalogBased", DatascanArgs.builder()
+ *         var reusableRulesCatalogBased = new Datascan("reusable_rules_catalog_based", DatascanArgs.builder()
  *             .location("us-central1")
  *             .dataScanId("dataquality-catalog")
  *             .displayName("Catalog Datascan Quality")
@@ -1474,7 +1340,7 @@ import javax.annotation.Nullable;
  *                 .resource(Output.tuple(tfTestDataset.datasetId(), tfTestTable.tableId()).applyValue(values -> }{{@code
  *                     var datasetId = values.t1;
  *                     var tableId = values.t2;
- *                     return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s/tables/%s", project.projectId(),datasetId,tableId);
+ *                     return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s/tables/%s", project.projectId(), datasetId, tableId);
  *                 }}{@code ))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()
@@ -1564,37 +1430,37 @@ import javax.annotation.Nullable;
  *             .project(project.projectId())
  *             .build());
  * 
- *         var dataplexSaImpersonate = new com.pulumi.gcp.serviceaccount.IAMMember("dataplexSaImpersonate", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
+ *         var dataplexSaImpersonate = new com.pulumi.gcp.serviceaccount.IAMMember("dataplex_sa_impersonate", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
  *             .serviceAccountId(sa.name())
  *             .role("roles/iam.serviceAccountTokenCreator")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-dataplex.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(dataplexSaImpersonate)
  *                 .build());
  * 
- *         var saBqDataViewer = new com.pulumi.gcp.projects.IAMMember("saBqDataViewer", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var saBqDataViewer = new com.pulumi.gcp.projects.IAMMember("sa_bq_data_viewer", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/bigquery.dataViewer")
  *             .member(sa.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var saBqJobUser = new com.pulumi.gcp.projects.IAMMember("saBqJobUser", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var saBqJobUser = new com.pulumi.gcp.projects.IAMMember("sa_bq_job_user", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/bigquery.jobUser")
  *             .member(sa.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var testGroup = new EntryGroup("testGroup", EntryGroupArgs.builder()
+ *         var testGroup = new EntryGroup("test_group", EntryGroupArgs.builder()
  *             .location("us-central1")
  *             .entryGroupId("tf-test-group-_16178")
  *             .project(project.projectId())
  *             .build());
  * 
- *         var testEntry = new Entry("testEntry", EntryArgs.builder()
+ *         var testEntry = new Entry("test_entry", EntryArgs.builder()
  *             .location("us-central1")
  *             .entryGroupId(testGroup.entryGroupId())
  *             .entryId("tf-test-entry-_26317")
@@ -1614,7 +1480,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var tfTestDataset = new Dataset("tfTestDataset", DatasetArgs.builder()
+ *         var tfTestDataset = new Dataset("tf_test_dataset", DatasetArgs.builder()
  *             .datasetId("tf_test_dataset_id__4866")
  *             .defaultTableExpirationMs(3600000)
  *             .location("us-central1")
@@ -1626,23 +1492,15 @@ import javax.annotation.Nullable;
  *                     saBqJobUser)
  *                 .build());
  * 
- *         var tfTestTable = new Table("tfTestTable", TableArgs.builder()
+ *         var tfTestTable = new Table("tf_test_table", TableArgs.builder()
  *             .datasetId(tfTestDataset.datasetId())
  *             .tableId("tf_test_table_id__12618")
  *             .deletionProtection(false)
  *             .project(project.projectId())
- *             .schema("""
- *     [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code
- *     ]
- *             """)
+ *             .schema("    [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n    ]}&#92;{@code n")
  *             .build());
  * 
- *         var dataQualityTemplateReference = new Datascan("dataQualityTemplateReference", DatascanArgs.builder()
+ *         var dataQualityTemplateReference = new Datascan("data_quality_template_reference", DatascanArgs.builder()
  *             .location("us-central1")
  *             .displayName("Data Quality Template Reference")
  *             .dataScanId("dataquality-template")
@@ -1650,7 +1508,7 @@ import javax.annotation.Nullable;
  *                 .resource(Output.tuple(tfTestDataset.datasetId(), tfTestTable.tableId()).applyValue(values -> }{{@code
  *                     var datasetId = values.t1;
  *                     var tableId = values.t2;
- *                     return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s/tables/%s", project.projectId(),datasetId,tableId);
+ *                     return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s/tables/%s", project.projectId(), datasetId, tableId);
  *                 }}{@code ))
  *                 .build())
  *             .executionSpec(DatascanExecutionSpecArgs.builder()

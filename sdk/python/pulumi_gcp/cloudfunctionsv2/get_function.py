@@ -248,7 +248,7 @@ def get_function(location: Optional[_builtins.str] = None,
         url=pulumi.get(__ret__, 'url'))
 def get_function_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                         name: pulumi.Input[Optional[_builtins.str]] = None,
-                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                        project: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetFunctionResult]:
     """
     Get information about a Google Cloud Function (2nd gen). For more information see:

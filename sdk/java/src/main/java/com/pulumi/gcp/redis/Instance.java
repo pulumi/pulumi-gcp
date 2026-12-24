@@ -107,7 +107,7 @@ import javax.annotation.Nullable;
  *         // If this network hasn't been created and you are using this example in your
  *         // config, add an additional network resource or change
  *         // this from "data"to "resource"
- *         final var redis-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var redis_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("redis-test-network")
  *             .build());
  * 
@@ -230,7 +230,7 @@ import javax.annotation.Nullable;
  *             .name("redis-test-network")
  *             .build());
  * 
- *         var serviceRange = new GlobalAddress("serviceRange", GlobalAddressArgs.builder()
+ *         var serviceRange = new GlobalAddress("service_range", GlobalAddressArgs.builder()
  *             .name("address")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -238,7 +238,7 @@ import javax.annotation.Nullable;
  *             .network(redis_network.id())
  *             .build());
  * 
- *         var privateServiceConnection = new Connection("privateServiceConnection", ConnectionArgs.builder()
+ *         var privateServiceConnection = new Connection("private_service_connection", ConnectionArgs.builder()
  *             .network(redis_network.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(serviceRange.name())
@@ -298,7 +298,7 @@ import javax.annotation.Nullable;
  *         // If this network hasn't been created and you are using this example in your
  *         // config, add an additional network resource or change
  *         // this from "data"to "resource"
- *         final var redis-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var redis_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("redis-test-network")
  *             .build());
  * 
@@ -355,12 +355,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var redisKeyring = new KeyRing("redisKeyring", KeyRingArgs.builder()
+ *         var redisKeyring = new KeyRing("redis_keyring", KeyRingArgs.builder()
  *             .name("redis-keyring")
  *             .location("northamerica-south1")
  *             .build());
  * 
- *         var redisKey = new CryptoKey("redisKey", CryptoKeyArgs.builder()
+ *         var redisKey = new CryptoKey("redis_key", CryptoKeyArgs.builder()
  *             .name("redis-key")
  *             .keyRing(redisKeyring.id())
  *             .build());
@@ -373,7 +373,7 @@ import javax.annotation.Nullable;
  *         // If this network hasn't been created and you are using this example in your
  *         // config, add an additional network resource or change
  *         // this from "data"to "resource"
- *         final var redis-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var redis_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("redis-test-network")
  *             .build());
  * 

@@ -74,15 +74,11 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var materializedView = new MaterializedView("materializedView", MaterializedViewArgs.builder()
+ *         var materializedView = new MaterializedView("materialized_view", MaterializedViewArgs.builder()
  *             .materializedViewId("bt-materialized-view")
  *             .instance(instance.name())
  *             .deletionProtection(false)
- *             .query("""
- * SELECT _key, COUNT(CF['col1']) as Count
- * FROM ` + }&#92;{@code "`bt-table`}&#92;{@code " + `
- * GROUP BY _key
- *             """)
+ *             .query("SELECT _key, COUNT(CF['col1']) as Count}&#92;{@code nFROM ` + }&#92;&#92;&#92;{@code "`bt-table`}&#92;&#92;&#92;{@code " + `}&#92;{@code nGROUP BY _key}&#92;{@code n")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(table)
  *                 .build());

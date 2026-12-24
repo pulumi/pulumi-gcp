@@ -55,7 +55,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
      *             .name("my-service")
      *             .build());
      * 
@@ -102,7 +102,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
      *             .name("my-service")
      *             .build());
      * 
@@ -149,7 +149,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
      *             .name("my-service")
      *             .build());
      * 
@@ -196,7 +196,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
      *             .name("my-service")
      *             .build());
      * 
@@ -243,7 +243,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getConfig(GetConfigArgs.builder()
      *             .name("my-service")
      *             .build());
      * 
@@ -505,7 +505,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
      *             .parent("my-service")
      *             .name("prod-variables/hostname")
      *             .build());
@@ -553,7 +553,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
      *             .parent("my-service")
      *             .name("prod-variables/hostname")
      *             .build());
@@ -601,7 +601,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
      *             .parent("my-service")
      *             .name("prod-variables/hostname")
      *             .build());
@@ -649,7 +649,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
      *             .parent("my-service")
      *             .name("prod-variables/hostname")
      *             .build());
@@ -697,7 +697,7 @@ public final class RuntimeconfigFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var run-service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
+     *         final var run_service = RuntimeconfigFunctions.getVariable(GetVariableArgs.builder()
      *             .parent("my-service")
      *             .name("prod-variables/hostname")
      *             .build());

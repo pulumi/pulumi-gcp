@@ -67,7 +67,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Create a project
- *         var kmsProject = new Project("kmsProject", ProjectArgs.builder()
+ *         var kmsProject = new Project("kms_project", ProjectArgs.builder()
  *             .projectId("my-project")
  *             .name("my-project")
  *             .orgId("123456789")
@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Enable the Cloud KMS API.
- *         var kmsApiService = new Service("kmsApiService", ServiceArgs.builder()
+ *         var kmsApiService = new Service("kms_api_service", ServiceArgs.builder()
  *             .service("cloudkms.googleapis.com")
  *             .project(kmsProject.projectId())
  *             .disableDependentServices(true)
@@ -84,7 +84,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(kmsProject)
  *                 .build());
  * 
- *         var waitEnableServiceApi = new Sleep("waitEnableServiceApi", SleepArgs.builder()
+ *         var waitEnableServiceApi = new Sleep("wait_enable_service_api", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(kmsApiService)

@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .location("US")
  *             .build());
  * 
- *         var publicRule = new BucketAccessControl("publicRule", BucketAccessControlArgs.builder()
+ *         var publicRule = new BucketAccessControl("public_rule", BucketAccessControlArgs.builder()
  *             .bucket(bucket.name())
  *             .role("READER")
  *             .entity("allUsers")

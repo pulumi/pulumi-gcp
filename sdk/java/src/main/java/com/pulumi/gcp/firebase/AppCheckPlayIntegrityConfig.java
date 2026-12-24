@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Enables the Play Integrity API
- *         var playIntegrity = new Service("playIntegrity", ServiceArgs.builder()
+ *         var playIntegrity = new Service("play_integrity", ServiceArgs.builder()
  *             .project("my-project-name")
  *             .service("playintegrity.googleapis.com")
  *             .build());
@@ -72,13 +72,13 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for App Check to recognize the new app
  *         // If your app already exists, you don't have to wait 30 seconds.
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var defaultAppCheckPlayIntegrityConfig = new AppCheckPlayIntegrityConfig("defaultAppCheckPlayIntegrityConfig", AppCheckPlayIntegrityConfigArgs.builder()
+ *         var defaultAppCheckPlayIntegrityConfig = new AppCheckPlayIntegrityConfig("default", AppCheckPlayIntegrityConfigArgs.builder()
  *             .project("my-project-name")
  *             .appId(default_.appId())
  *             .build(), CustomResourceOptions.builder()
@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Enables the Play Integrity API
- *         var playIntegrity = new Service("playIntegrity", ServiceArgs.builder()
+ *         var playIntegrity = new Service("play_integrity", ServiceArgs.builder()
  *             .project("my-project-name")
  *             .service("playintegrity.googleapis.com")
  *             .build());
@@ -137,13 +137,13 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for App Check to recognize the new app
  *         // If your app already exists, you don't have to wait 30 seconds.
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var defaultAppCheckPlayIntegrityConfig = new AppCheckPlayIntegrityConfig("defaultAppCheckPlayIntegrityConfig", AppCheckPlayIntegrityConfigArgs.builder()
+ *         var defaultAppCheckPlayIntegrityConfig = new AppCheckPlayIntegrityConfig("default", AppCheckPlayIntegrityConfigArgs.builder()
  *             .project("my-project-name")
  *             .appId(default_.appId())
  *             .tokenTtl("7200s")

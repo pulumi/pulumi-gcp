@@ -155,7 +155,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Wait after service account creation to limit eventual consistency errors.
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(sa)

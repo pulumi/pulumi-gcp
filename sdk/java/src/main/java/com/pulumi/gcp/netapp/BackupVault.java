@@ -53,7 +53,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testBackupVault = new BackupVault("testBackupVault", BackupVaultArgs.builder()
+ *         var testBackupVault = new BackupVault("test_backup_vault", BackupVaultArgs.builder()
  *             .name("test-backup-vault")
  *             .location("us-west1")
  *             .description("Terraform created vault")

@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // use existing network with connectivity to the thirdparty datastore
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("default")
  *             .build());
  * 
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *         //      mtu              = 1500
  *         //    }
  *         //  }
- *         var exampleThirdparty = new Datastore("exampleThirdparty", DatastoreArgs.builder()
+ *         var exampleThirdparty = new Datastore("example_thirdparty", DatastoreArgs.builder()
  *             .name("thirdparty-datastore")
  *             .location("us-west1-a")
  *             .description("example thirdparty datastore.")
@@ -135,7 +135,7 @@ import javax.annotation.Nullable;
  *         //      mtu              = 1500
  *         //    }
  *         //  }
- *         var exampleFilestore = new Datastore("exampleFilestore", DatastoreArgs.builder()
+ *         var exampleFilestore = new Datastore("example_filestore", DatastoreArgs.builder()
  *             .name("filestore-datastore")
  *             .location("")
  *             .description("example google_file_service.filestore datastore.")
@@ -180,7 +180,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Use existing netapp volume
- *         var testVolume = new Volume("testVolume", VolumeArgs.builder()
+ *         var testVolume = new Volume("test_volume", VolumeArgs.builder()
  *             .name("netapp-volume")
  *             .location("us-west1")
  *             .build());
@@ -197,7 +197,7 @@ import javax.annotation.Nullable;
  *         //      mtu              = 1500
  *         //    }
  *         //  }
- *         var exampleNetapp = new Datastore("exampleNetapp", DatastoreArgs.builder()
+ *         var exampleNetapp = new Datastore("example_netapp", DatastoreArgs.builder()
  *             .name("netapp-datastore")
  *             .location("us-west1")
  *             .description("example google_file_service.netapp datastore.")

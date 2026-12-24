@@ -49,7 +49,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var opsAgentPolicy = new ZoneVmExtensionPolicy("opsAgentPolicy", ZoneVmExtensionPolicyArgs.builder()
+ *         var opsAgentPolicy = new ZoneVmExtensionPolicy("ops_agent_policy", ZoneVmExtensionPolicyArgs.builder()
  *             .name("zonal-ops-agent-policy")
  *             .zone("us-central1-a")
  *             .extensionPolicies(ZoneVmExtensionPolicyExtensionPolicyArgs.builder()

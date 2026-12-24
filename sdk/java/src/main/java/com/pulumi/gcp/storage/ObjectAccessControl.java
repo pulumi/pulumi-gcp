@@ -78,7 +78,7 @@ import javax.annotation.Nullable;
  *             .source(new FileAsset("../static/img/header-logo.png"))
  *             .build());
  * 
- *         var publicRule = new ObjectAccessControl("publicRule", ObjectAccessControlArgs.builder()
+ *         var publicRule = new ObjectAccessControl("public_rule", ObjectAccessControlArgs.builder()
  *             .object(object.outputName())
  *             .bucket(bucket.name())
  *             .role("READER")

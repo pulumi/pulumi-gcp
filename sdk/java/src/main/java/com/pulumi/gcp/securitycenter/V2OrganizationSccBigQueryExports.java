@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("env", "default"))
  *             .build());
  * 
- *         var customBigQueryExportConfig = new V2OrganizationSccBigQueryExports("customBigQueryExportConfig", V2OrganizationSccBigQueryExportsArgs.builder()
+ *         var customBigQueryExportConfig = new V2OrganizationSccBigQueryExports("custom_big_query_export_config", V2OrganizationSccBigQueryExportsArgs.builder()
  *             .name("my-export")
  *             .bigQueryExportId("my-export")
  *             .organization("123456789")

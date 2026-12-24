@@ -86,7 +86,7 @@ import javax.annotation.Nullable;
  *             .changeStreamRetention("24h0m0s")
  *             .build());
  * 
- *         var authorizedView = new AuthorizedView("authorizedView", AuthorizedViewArgs.builder()
+ *         var authorizedView = new AuthorizedView("authorized_view", AuthorizedViewArgs.builder()
  *             .name("tf-authorized-view")
  *             .instanceName(instance.name())
  *             .tableName(table.name())

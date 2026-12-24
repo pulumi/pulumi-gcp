@@ -92,7 +92,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var customTest = new Subnetwork("customTest", SubnetworkArgs.builder()
+ *         var customTest = new Subnetwork("custom_test", SubnetworkArgs.builder()
  *             .name("vpc-con")
  *             .ipCidrRange("10.2.0.0/28")
  *             .region("us-central1")

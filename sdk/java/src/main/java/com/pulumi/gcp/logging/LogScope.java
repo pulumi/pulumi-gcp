@@ -50,7 +50,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var loggingLogScope = new LogScope("loggingLogScope", LogScopeArgs.builder()
+ *         var loggingLogScope = new LogScope("logging_log_scope", LogScopeArgs.builder()
  *             .parent("projects/my-project-name")
  *             .location("global")
  *             .name("projects/my-project-name/locations/global/logScopes/my-log-scope")

@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -167,7 +167,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -215,7 +215,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new RegionHealthCheck("healthCheck", RegionHealthCheckArgs.builder()
+ *         var healthCheck = new RegionHealthCheck("health_check", RegionHealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .region("us-central1")
  *             .tcpHealthCheck(RegionHealthCheckTcpHealthCheckArgs.builder()
@@ -263,7 +263,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new RegionHealthCheck("healthCheck", RegionHealthCheckArgs.builder()
+ *         var healthCheck = new RegionHealthCheck("health_check", RegionHealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .region("us-central1")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -317,7 +317,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -383,7 +383,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
@@ -458,20 +458,20 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("rbs-net")
  *             .autoCreateSubnetworks(false)
  *             .routingMode("REGIONAL")
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("rbs-net-default")
  *             .ipCidrRange("10.1.2.0/24")
  *             .region("us-central1")
  *             .network(defaultNetwork.id())
  *             .build());
  * 
- *         var instanceTemplate = new InstanceTemplate("instanceTemplate", InstanceTemplateArgs.builder()
+ *         var instanceTemplate = new InstanceTemplate("instance_template", InstanceTemplateArgs.builder()
  *             .name("region-service-template")
  *             .machineType("e2-medium")
  *             .networkInterfaces(InstanceTemplateNetworkInterfaceArgs.builder()
@@ -499,7 +499,7 @@ import javax.annotation.Nullable;
  *             .targetSize(1)
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .region("us-central1")
  *             .name("rbs-health-check")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -577,7 +577,7 @@ import javax.annotation.Nullable;
  *             .network(custom.id())
  *             .build());
  * 
- *         var defaultInstanceTemplate = new InstanceTemplate("defaultInstanceTemplate", InstanceTemplateArgs.builder()
+ *         var defaultInstanceTemplate = new InstanceTemplate("default", InstanceTemplateArgs.builder()
  *             .name("instance-template")
  *             .machineType("e2-micro")
  *             .disks(InstanceTemplateDiskArgs.builder()
@@ -589,13 +589,7 @@ import javax.annotation.Nullable;
  *                 .network(custom.id())
  *                 .subnetwork(default_.id())
  *                 .build())
- *             .metadata(Map.of("startup-script", """
- * #!/bin/bash
- * echo }&#92;{@code "Hello World from MIG VM}&#92;{@code " > /var/www/html/index.html
- * apt-get update -y
- * apt-get install -y apache2
- * systemctl start apache2
- *             """))
+ *             .metadata(Map.of("startup-script", "#!/bin/bash}&#92;{@code necho }&#92;&#92;&#92;{@code "Hello World from MIG VM}&#92;&#92;&#92;{@code " > /var/www/html/index.html}&#92;{@code napt-get update -y}&#92;{@code napt-get install -y apache2}&#92;{@code nsystemctl start apache2}&#92;{@code n"))
  *             .build());
  * 
  *         var foobar = new RegionInstanceGroupManager("foobar", RegionInstanceGroupManagerArgs.builder()
@@ -608,7 +602,7 @@ import javax.annotation.Nullable;
  *             .targetSize(1)
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .region("us-central1")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -616,7 +610,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("region-service")
  *             .region("us-central1")
  *             .description("Hello World 1234")
@@ -666,7 +660,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new RegionHealthCheck("healthCheck", RegionHealthCheckArgs.builder()
+ *         var healthCheck = new RegionHealthCheck("health_check", RegionHealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .region("us-central1")
  *             .tcpHealthCheck(RegionHealthCheckTcpHealthCheckArgs.builder()
@@ -722,7 +716,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new RegionHealthCheck("healthCheck", RegionHealthCheckArgs.builder()
+ *         var healthCheck = new RegionHealthCheck("health_check", RegionHealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .region("us-central1")
  *             .tcpHealthCheck(RegionHealthCheckTcpHealthCheckArgs.builder()
@@ -783,7 +777,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Zonal NEG with GCE_VM_IP_PORT
- *         var defaultNetworkEndpointGroup = new NetworkEndpointGroup("defaultNetworkEndpointGroup", NetworkEndpointGroupArgs.builder()
+ *         var defaultNetworkEndpointGroup = new NetworkEndpointGroup("default", NetworkEndpointGroupArgs.builder()
  *             .name("network-endpoint")
  *             .network(default_.id())
  *             .defaultPort(90)
@@ -791,14 +785,14 @@ import javax.annotation.Nullable;
  *             .networkEndpointType("GCE_VM_IP_PORT")
  *             .build());
  * 
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("rbs-health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .region("us-central1")
  *             .name("region-service")
  *             .healthChecks(healthCheck.id())
@@ -990,7 +984,7 @@ import javax.annotation.Nullable;
  *             .name("rbs-net")
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .region("us-central1")
  *             .name("region-service")
  *             .protocol("UDP")
@@ -1056,7 +1050,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("rbs-subnet")
  *             .ipCidrRange("10.1.2.0/24")
  *             .region("us-central1")
@@ -1097,7 +1091,7 @@ import javax.annotation.Nullable;
  *             .ipAddress(endpoint_instance.networkInterfaces().applyValue(_networkInterfaces -> _networkInterfaces.get(0).networkIp()))
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .region("us-central1")
  *             .name("region-service")
  *             .protocol("UDP")
@@ -1174,7 +1168,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("rbs-subnet")
  *             .ipCidrRange("10.1.2.0/24")
  *             .region("us-central1")
@@ -1217,7 +1211,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .region("us-central1")
  *             .name("region-service")
  *             .protocol("UNSPECIFIED")
@@ -1275,7 +1269,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("health-check")
  *             .region("europe-north1")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -1283,7 +1277,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("defaultBackendAuthenticationConfig", BackendAuthenticationConfigArgs.builder()
+ *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("default", BackendAuthenticationConfigArgs.builder()
  *             .name("authentication")
  *             .location("europe-north1")
  *             .wellKnownRoots("PUBLIC_ROOTS")
@@ -1341,7 +1335,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("health-check")
  *             .region("europe-north1")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()

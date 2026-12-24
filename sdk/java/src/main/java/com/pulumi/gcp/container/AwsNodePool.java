@@ -143,7 +143,7 @@ import javax.annotation.Nullable;
  *             .project("my-project-name")
  *             .build());
  * 
- *         var primaryAwsNodePool = new AwsNodePool("primaryAwsNodePool", AwsNodePoolArgs.builder()
+ *         var primaryAwsNodePool = new AwsNodePool("primary", AwsNodePoolArgs.builder()
  *             .autoscaling(AwsNodePoolAutoscalingArgs.builder()
  *                 .maxNodeCount(5)
  *                 .minNodeCount(1)
@@ -313,7 +313,7 @@ import javax.annotation.Nullable;
  *             .project("my-project-name")
  *             .build());
  * 
- *         var primaryAwsNodePool = new AwsNodePool("primaryAwsNodePool", AwsNodePoolArgs.builder()
+ *         var primaryAwsNodePool = new AwsNodePool("primary", AwsNodePoolArgs.builder()
  *             .autoscaling(AwsNodePoolAutoscalingArgs.builder()
  *                 .maxNodeCount(5)
  *                 .minNodeCount(1)
@@ -475,7 +475,7 @@ import javax.annotation.Nullable;
  *             .project("my-project-name")
  *             .build());
  * 
- *         var primaryAwsNodePool = new AwsNodePool("primaryAwsNodePool", AwsNodePoolArgs.builder()
+ *         var primaryAwsNodePool = new AwsNodePool("primary", AwsNodePoolArgs.builder()
  *             .autoscaling(AwsNodePoolAutoscalingArgs.builder()
  *                 .maxNodeCount(5)
  *                 .minNodeCount(1)

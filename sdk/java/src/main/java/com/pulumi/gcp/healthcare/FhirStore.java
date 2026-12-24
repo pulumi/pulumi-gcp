@@ -127,7 +127,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var bqDataset = new com.pulumi.gcp.bigquery.Dataset("bqDataset", com.pulumi.gcp.bigquery.DatasetArgs.builder()
+ *         var bqDataset = new com.pulumi.gcp.bigquery.Dataset("bq_dataset", com.pulumi.gcp.bigquery.DatasetArgs.builder()
  *             .datasetId("bq_example_dataset")
  *             .friendlyName("test")
  *             .description("This is a test description")
@@ -150,7 +150,7 @@ import javax.annotation.Nullable;
  *                     .datasetUri(Output.tuple(bqDataset.project(), bqDataset.datasetId()).applyValue(values -> {
  *                         var project = values.t1;
  *                         var datasetId = values.t2;
- *                         return String.format("bq://%s.%s", project,datasetId);
+ *                         return String.format("bq://%s.%s", project, datasetId);
  *                     }))
  *                     .schemaConfig(FhirStoreStreamConfigBigqueryDestinationSchemaConfigArgs.builder()
  *                         .recursiveStructureDepth(3)

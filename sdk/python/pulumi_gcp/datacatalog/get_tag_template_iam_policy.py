@@ -142,8 +142,8 @@ def get_tag_template_iam_policy(project: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         region=pulumi.get(__ret__, 'region'),
         tag_template=pulumi.get(__ret__, 'tag_template'))
-def get_tag_template_iam_policy_output(project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                       region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_tag_template_iam_policy_output(project: pulumi.Input[Optional[_builtins.str]] = None,
+                                       region: pulumi.Input[Optional[_builtins.str]] = None,
                                        tag_template: pulumi.Input[Optional[_builtins.str]] = None,
                                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTagTemplateIamPolicyResult]:
     """

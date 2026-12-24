@@ -104,7 +104,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("my-lb-backend")
  *             .description("my description")
  *             .loadBalancingScheme("INTERNAL_SELF_MANAGED")
@@ -164,7 +164,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("my-lb-backend")
  *             .description("my description")
  *             .loadBalancingScheme("INTERNAL_SELF_MANAGED")
@@ -219,7 +219,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("my-regional-lb-backend")
  *             .region("us-central1")
  *             .description("my regional backend service")

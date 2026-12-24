@@ -366,7 +366,7 @@ public final class CloudrunFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CloudrunFunctions.getService(GetServiceArgs.builder()
+     *         final var default_ = CloudrunFunctions.getService(GetServiceArgs.builder()
      *             .location(defaultGoogleCloudRunService.get("location"))
      *             .name(defaultGoogleCloudRunService.get("name"))
      *             .build());
@@ -410,7 +410,7 @@ public final class CloudrunFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CloudrunFunctions.getService(GetServiceArgs.builder()
+     *         final var default_ = CloudrunFunctions.getService(GetServiceArgs.builder()
      *             .location(defaultGoogleCloudRunService.get("location"))
      *             .name(defaultGoogleCloudRunService.get("name"))
      *             .build());
@@ -454,7 +454,7 @@ public final class CloudrunFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CloudrunFunctions.getService(GetServiceArgs.builder()
+     *         final var default_ = CloudrunFunctions.getService(GetServiceArgs.builder()
      *             .location(defaultGoogleCloudRunService.get("location"))
      *             .name(defaultGoogleCloudRunService.get("name"))
      *             .build());
@@ -498,7 +498,7 @@ public final class CloudrunFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CloudrunFunctions.getService(GetServiceArgs.builder()
+     *         final var default_ = CloudrunFunctions.getService(GetServiceArgs.builder()
      *             .location(defaultGoogleCloudRunService.get("location"))
      *             .name(defaultGoogleCloudRunService.get("name"))
      *             .build());
@@ -542,7 +542,7 @@ public final class CloudrunFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CloudrunFunctions.getService(GetServiceArgs.builder()
+     *         final var default_ = CloudrunFunctions.getService(GetServiceArgs.builder()
      *             .location(defaultGoogleCloudRunService.get("location"))
      *             .name(defaultGoogleCloudRunService.get("name"))
      *             .build());

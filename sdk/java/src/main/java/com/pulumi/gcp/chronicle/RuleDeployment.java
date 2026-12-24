@@ -50,18 +50,16 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var my_rule = new Rule("my-rule", RuleArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
- *             .text("""
- * rule test_rule { meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }
- *             """)
+ *             .text("rule test_rule }{{@code  meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }}&#92;{@code n")
  *             .build());
  * 
  *         var example = new RuleDeployment("example", RuleDeploymentArgs.builder()
@@ -70,18 +68,18 @@ import javax.annotation.Nullable;
  *             .rule(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleRule.get("my-rule").get("name"))
- *                 .build()).result()[StdFunctions.split(SplitArgs.builder()
+ *                 .build()).result().get(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleRule.get("my-rule").get("name"))
- *                 .build()).result().size() - 1])
+ *                 .build()).result().size() - 1))
  *             .enabled(true)
  *             .alerting(true)
  *             .archived(false)
  *             .runFrequency("LIVE")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -107,18 +105,16 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var my_rule = new Rule("my-rule", RuleArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
- *             .text("""
- * rule test_rule { meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }
- *             """)
+ *             .text("rule test_rule }{{@code  meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }}&#92;{@code n")
  *             .build());
  * 
  *         var example = new RuleDeployment("example", RuleDeploymentArgs.builder()
@@ -127,16 +123,16 @@ import javax.annotation.Nullable;
  *             .rule(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleRule.get("my-rule").get("name"))
- *                 .build()).result()[StdFunctions.split(SplitArgs.builder()
+ *                 .build()).result().get(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleRule.get("my-rule").get("name"))
- *                 .build()).result().size() - 1])
+ *                 .build()).result().size() - 1))
  *             .enabled(false)
  *             .runFrequency("LIVE")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -162,18 +158,16 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var my_rule = new Rule("my-rule", RuleArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
- *             .text("""
- * rule test_rule { meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }
- *             """)
+ *             .text("rule test_rule }{{@code  meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }}&#92;{@code n")
  *             .build());
  * 
  *         var example = new RuleDeployment("example", RuleDeploymentArgs.builder()
@@ -182,17 +176,17 @@ import javax.annotation.Nullable;
  *             .rule(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleRule.get("my-rule").get("name"))
- *                 .build()).result()[StdFunctions.split(SplitArgs.builder()
+ *                 .build()).result().get(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleRule.get("my-rule").get("name"))
- *                 .build()).result().size() - 1])
+ *                 .build()).result().size() - 1))
  *             .enabled(true)
  *             .alerting(true)
  *             .archived(false)
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

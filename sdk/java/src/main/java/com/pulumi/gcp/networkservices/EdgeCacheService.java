@@ -80,7 +80,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var instanceEdgeCacheService = new EdgeCacheService("instanceEdgeCacheService", EdgeCacheServiceArgs.builder()
+ *         var instanceEdgeCacheService = new EdgeCacheService("instance", EdgeCacheServiceArgs.builder()
  *             .name("my-service")
  *             .description("some description")
  *             .routing(EdgeCacheServiceRoutingArgs.builder()
@@ -192,7 +192,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var instanceEdgeCacheService = new EdgeCacheService("instanceEdgeCacheService", EdgeCacheServiceArgs.builder()
+ *         var instanceEdgeCacheService = new EdgeCacheService("instance", EdgeCacheServiceArgs.builder()
  *             .name("my-service")
  *             .description("some description")
  *             .disableQuic(true)
@@ -432,7 +432,7 @@ import javax.annotation.Nullable;
  *             .description("The default bucket for media edge test")
  *             .build());
  * 
- *         var instanceEdgeCacheService = new EdgeCacheService("instanceEdgeCacheService", EdgeCacheServiceArgs.builder()
+ *         var instanceEdgeCacheService = new EdgeCacheService("instance", EdgeCacheServiceArgs.builder()
  *             .name("my-service")
  *             .description("some description")
  *             .routing(EdgeCacheServiceRoutingArgs.builder()

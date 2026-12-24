@@ -486,7 +486,7 @@ def get_table(dataset_id: Optional[_builtins.str] = None,
         type=pulumi.get(__ret__, 'type'),
         views=pulumi.get(__ret__, 'views'))
 def get_table_output(dataset_id: pulumi.Input[Optional[_builtins.str]] = None,
-                     project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                     project: pulumi.Input[Optional[_builtins.str]] = None,
                      table_id: pulumi.Input[Optional[_builtins.str]] = None,
                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTableResult]:
     """

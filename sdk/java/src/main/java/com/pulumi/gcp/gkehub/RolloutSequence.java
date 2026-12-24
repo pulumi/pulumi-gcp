@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // wait for API enablement
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(gkehub)
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(wait120Seconds)
  *                 .build());
  * 
- *         var rolloutSequence = new RolloutSequence("rolloutSequence", RolloutSequenceArgs.builder()
+ *         var rolloutSequence = new RolloutSequence("rollout_sequence", RolloutSequenceArgs.builder()
  *             .project(project.projectId())
  *             .rolloutSequenceId("rs-basic")
  *             .displayName("Basic Rollout Sequence")
@@ -176,7 +176,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // wait for API enablement
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(gkehub)
@@ -189,7 +189,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(wait120Seconds)
  *                 .build());
  * 
- *         var rolloutSequence = new RolloutSequence("rolloutSequence", RolloutSequenceArgs.builder()
+ *         var rolloutSequence = new RolloutSequence("rollout_sequence", RolloutSequenceArgs.builder()
  *             .project(project.projectId())
  *             .rolloutSequenceId("rs-basic")
  *             .displayName("Modified Rollout Sequence")
@@ -297,7 +297,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // wait for API enablement
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(compute)
@@ -334,7 +334,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var rolloutSequence = new RolloutSequence("rolloutSequence", RolloutSequenceArgs.builder()
+ *         var rolloutSequence = new RolloutSequence("rollout_sequence", RolloutSequenceArgs.builder()
  *             .project(project.projectId())
  *             .rolloutSequenceId("rs-user-triggered")
  *             .displayName("User Triggered Rollout Sequence")

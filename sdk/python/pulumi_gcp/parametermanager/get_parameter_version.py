@@ -193,7 +193,7 @@ def get_parameter_version(parameter: Optional[_builtins.str] = None,
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_parameter_version_output(parameter: pulumi.Input[Optional[_builtins.str]] = None,
                                  parameter_version_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                 project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 project: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetParameterVersionResult]:
     """
     Get the value and metadata from a Parameter Manager Parameter version. For more information see the [official documentation](https://cloud.google.com/secret-manager/parameter-manager/docs/overview)  and [API](https://cloud.google.com/secret-manager/parameter-manager/docs/reference/rest/v1/projects.locations.parameters.versions).

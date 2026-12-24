@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var apihubPluginFull = new Plugin("apihubPluginFull", PluginArgs.builder()
+ *         var apihubPluginFull = new Plugin("apihub_plugin_full", PluginArgs.builder()
  *             .location("us-central1")
  *             .displayName("Test Plugin")
  *             .description("Test description")

@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var serviceProject = new Project("serviceProject", ProjectArgs.builder()
+ *         var serviceProject = new Project("service_project", ProjectArgs.builder()
  *             .projectId("project-1")
  *             .name("Service Project")
  *             .orgId("123456789")
@@ -85,25 +85,25 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Enable Compute API
- *         var computeServiceProject = new com.pulumi.gcp.projects.Service("computeServiceProject", com.pulumi.gcp.projects.ServiceArgs.builder()
+ *         var computeServiceProject = new com.pulumi.gcp.projects.Service("compute_service_project", com.pulumi.gcp.projects.ServiceArgs.builder()
  *             .project(serviceProject.projectId())
  *             .service("compute.googleapis.com")
  *             .build());
  * 
- *         var wait120s = new Sleep("wait120s", SleepArgs.builder()
+ *         var wait120s = new Sleep("wait_120s", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(computeServiceProject)
  *                 .build());
  * 
- *         var serviceProjectAttachment = new ServiceProjectAttachment("serviceProjectAttachment", ServiceProjectAttachmentArgs.builder()
+ *         var serviceProjectAttachment = new ServiceProjectAttachment("service_project_attachment", ServiceProjectAttachmentArgs.builder()
  *             .serviceProjectAttachmentId(serviceProject.projectId())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(wait120s)
  *                 .build());
  * 
  *         // VPC network
- *         var ilbNetwork = new Network("ilbNetwork", NetworkArgs.builder()
+ *         var ilbNetwork = new Network("ilb_network", NetworkArgs.builder()
  *             .name("l7-ilb-network")
  *             .project(serviceProject.projectId())
  *             .autoCreateSubnetworks(false)
@@ -112,7 +112,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // backend subnet
- *         var ilbSubnet = new Subnetwork("ilbSubnet", SubnetworkArgs.builder()
+ *         var ilbSubnet = new Subnetwork("ilb_subnet", SubnetworkArgs.builder()
  *             .name("l7-ilb-subnet")
  *             .project(serviceProject.projectId())
  *             .ipCidrRange("10.0.1.0/24")
@@ -142,7 +142,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // forwarding rule
- *         var forwardingRule = new ForwardingRule("forwardingRule", ForwardingRuleArgs.builder()
+ *         var forwardingRule = new ForwardingRule("forwarding_rule", ForwardingRuleArgs.builder()
  *             .name("l7-ilb-forwarding-rule")
  *             .project(serviceProject.projectId())
  *             .region("us-central1")
@@ -155,12 +155,12 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // discovered service block
- *         final var catalog-service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
+ *         final var catalog_service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
  *             .location("us-central1")
  *             .serviceUri(forwardingRule.id().applyValue(_id -> String.format("//compute.googleapis.com/%s", _id)))
  *             .build());
  * 
- *         var wait120sForResourceIngestion = new Sleep("wait120sForResourceIngestion", SleepArgs.builder()
+ *         var wait120sForResourceIngestion = new Sleep("wait_120s_for_resource_ingestion", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(forwardingRule)
@@ -237,7 +237,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var serviceProject = new Project("serviceProject", ProjectArgs.builder()
+ *         var serviceProject = new Project("service_project", ProjectArgs.builder()
  *             .projectId("project-1")
  *             .name("Service Project")
  *             .orgId("123456789")
@@ -246,25 +246,25 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Enable Compute API
- *         var computeServiceProject = new com.pulumi.gcp.projects.Service("computeServiceProject", com.pulumi.gcp.projects.ServiceArgs.builder()
+ *         var computeServiceProject = new com.pulumi.gcp.projects.Service("compute_service_project", com.pulumi.gcp.projects.ServiceArgs.builder()
  *             .project(serviceProject.projectId())
  *             .service("compute.googleapis.com")
  *             .build());
  * 
- *         var wait120s = new Sleep("wait120s", SleepArgs.builder()
+ *         var wait120s = new Sleep("wait_120s", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(computeServiceProject)
  *                 .build());
  * 
- *         var serviceProjectAttachment = new ServiceProjectAttachment("serviceProjectAttachment", ServiceProjectAttachmentArgs.builder()
+ *         var serviceProjectAttachment = new ServiceProjectAttachment("service_project_attachment", ServiceProjectAttachmentArgs.builder()
  *             .serviceProjectAttachmentId(serviceProject.projectId())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(wait120s)
  *                 .build());
  * 
  *         // VPC network
- *         var ilbNetwork = new Network("ilbNetwork", NetworkArgs.builder()
+ *         var ilbNetwork = new Network("ilb_network", NetworkArgs.builder()
  *             .name("l7-ilb-network")
  *             .project(serviceProject.projectId())
  *             .autoCreateSubnetworks(false)
@@ -273,7 +273,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // backend subnet
- *         var ilbSubnet = new Subnetwork("ilbSubnet", SubnetworkArgs.builder()
+ *         var ilbSubnet = new Subnetwork("ilb_subnet", SubnetworkArgs.builder()
  *             .name("l7-ilb-subnet")
  *             .project(serviceProject.projectId())
  *             .ipCidrRange("10.0.1.0/24")
@@ -303,7 +303,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // forwarding rule
- *         var forwardingRule = new ForwardingRule("forwardingRule", ForwardingRuleArgs.builder()
+ *         var forwardingRule = new ForwardingRule("forwarding_rule", ForwardingRuleArgs.builder()
  *             .name("l7-ilb-forwarding-rule")
  *             .project(serviceProject.projectId())
  *             .region("us-central1")
@@ -316,12 +316,12 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // discovered service block
- *         final var catalog-service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
+ *         final var catalog_service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
  *             .location("us-central1")
  *             .serviceUri(forwardingRule.id().applyValue(_id -> String.format("//compute.googleapis.com/%s", _id)))
  *             .build());
  * 
- *         var wait120sForResourceIngestion = new Sleep("wait120sForResourceIngestion", SleepArgs.builder()
+ *         var wait120sForResourceIngestion = new Sleep("wait_120s_for_resource_ingestion", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(forwardingRule)

@@ -60,14 +60,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bucketForMyIcebergCatalog = new Bucket("bucketForMyIcebergCatalog", BucketArgs.builder()
+ *         var bucketForMyIcebergCatalog = new Bucket("bucket_for_my_iceberg_catalog", BucketArgs.builder()
  *             .name("my_iceberg_catalog")
  *             .location("us-central1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var myIcebergCatalog = new IcebergCatalog("myIcebergCatalog", IcebergCatalogArgs.builder()
+ *         var myIcebergCatalog = new IcebergCatalog("my_iceberg_catalog", IcebergCatalogArgs.builder()
  *             .name(bucketForMyIcebergCatalog.name())
  *             .catalogType("CATALOG_TYPE_GCS_BUCKET")
  *             .credentialMode("CREDENTIAL_MODE_VENDED_CREDENTIALS")
@@ -107,14 +107,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bucketForMyIcebergCatalog = new Bucket("bucketForMyIcebergCatalog", BucketArgs.builder()
+ *         var bucketForMyIcebergCatalog = new Bucket("bucket_for_my_iceberg_catalog", BucketArgs.builder()
  *             .name("my_iceberg_catalog")
  *             .location("us-central1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var myIcebergCatalog = new IcebergCatalog("myIcebergCatalog", IcebergCatalogArgs.builder()
+ *         var myIcebergCatalog = new IcebergCatalog("my_iceberg_catalog", IcebergCatalogArgs.builder()
  *             .name(bucketForMyIcebergCatalog.name())
  *             .catalogType("CATALOG_TYPE_GCS_BUCKET")
  *             .credentialMode("CREDENTIAL_MODE_VENDED_CREDENTIALS")
@@ -155,21 +155,21 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultBucket = new Bucket("defaultBucket", BucketArgs.builder()
+ *         var defaultBucket = new Bucket("default_bucket", BucketArgs.builder()
  *             .name("my_iceberg_catalog-default")
  *             .location("us-central1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var restrictedBucket = new Bucket("restrictedBucket", BucketArgs.builder()
+ *         var restrictedBucket = new Bucket("restricted_bucket", BucketArgs.builder()
  *             .name("my_iceberg_catalog-restricted")
  *             .location("us-central1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var myIcebergCatalog = new IcebergCatalog("myIcebergCatalog", IcebergCatalogArgs.builder()
+ *         var myIcebergCatalog = new IcebergCatalog("my_iceberg_catalog", IcebergCatalogArgs.builder()
  *             .name("my_iceberg_catalog")
  *             .catalogType("CATALOG_TYPE_BIGLAKE")
  *             .credentialMode("CREDENTIAL_MODE_VENDED_CREDENTIALS")
@@ -214,7 +214,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myIcebergCatalog = new IcebergCatalog("myIcebergCatalog", IcebergCatalogArgs.builder()
+ *         var myIcebergCatalog = new IcebergCatalog("my_iceberg_catalog", IcebergCatalogArgs.builder()
  *             .catalogType("CATALOG_TYPE_FEDERATED")
  *             .name("my_iceberg_catalog")
  *             .primaryLocation("us-central1")
@@ -265,7 +265,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myIcebergCatalog = new IcebergCatalog("myIcebergCatalog", IcebergCatalogArgs.builder()
+ *         var myIcebergCatalog = new IcebergCatalog("my_iceberg_catalog", IcebergCatalogArgs.builder()
  *             .catalogType("CATALOG_TYPE_FEDERATED")
  *             .name("my_iceberg_catalog")
  *             .primaryLocation("us-central1")

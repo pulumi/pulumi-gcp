@@ -72,7 +72,7 @@ import javax.annotation.Nullable;
  *             .project("my-project-name")
  *             .build());
  * 
- *         var exampleTask = new Task("exampleTask", TaskArgs.builder()
+ *         var exampleTask = new Task("example", TaskArgs.builder()
  *             .taskId("tf-test-task_12223")
  *             .location("us-central1")
  *             .lake(example.name())
@@ -149,13 +149,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var exampleSpark = new Lake("exampleSpark", LakeArgs.builder()
+ *         var exampleSpark = new Lake("example_spark", LakeArgs.builder()
  *             .name("tf-test-lake_48675")
  *             .location("us-central1")
  *             .project("my-project-name")
  *             .build());
  * 
- *         var exampleSparkTask = new Task("exampleSparkTask", TaskArgs.builder()
+ *         var exampleSparkTask = new Task("example_spark", TaskArgs.builder()
  *             .taskId("tf-test-task_42702")
  *             .location("us-central1")
  *             .lake(exampleSpark.name())
@@ -246,13 +246,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var exampleNotebook = new Lake("exampleNotebook", LakeArgs.builder()
+ *         var exampleNotebook = new Lake("example_notebook", LakeArgs.builder()
  *             .name("tf-test-lake_67903")
  *             .location("us-central1")
  *             .project("my-project-name")
  *             .build());
  * 
- *         var exampleNotebookTask = new Task("exampleNotebookTask", TaskArgs.builder()
+ *         var exampleNotebookTask = new Task("example_notebook", TaskArgs.builder()
  *             .taskId("tf-test-task_40816")
  *             .location("us-central1")
  *             .lake(exampleNotebook.name())

@@ -172,7 +172,7 @@ import javax.annotation.Nullable;
  *             .region(subnet.region())
  *             .build());
  * 
- *         var natRules = new RouterNat("natRules", RouterNatArgs.builder()
+ *         var natRules = new RouterNat("nat_rules", RouterNatArgs.builder()
  *             .name("my-router-nat")
  *             .router(router.name())
  *             .region(router.region())
@@ -275,7 +275,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var natType = new RouterNat("natType", RouterNatArgs.builder()
+ *         var natType = new RouterNat("nat_type", RouterNatArgs.builder()
  *             .name("my-router-nat")
  *             .router(router.name())
  *             .region(router.region())

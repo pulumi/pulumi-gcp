@@ -73,11 +73,11 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var vertexNetwork = new Network("vertexNetwork", NetworkArgs.builder()
+ *         var vertexNetwork = new Network("vertex_network", NetworkArgs.builder()
  *             .name("network-name")
  *             .build());
  * 
- *         var vertexRange = new GlobalAddress("vertexRange", GlobalAddressArgs.builder()
+ *         var vertexRange = new GlobalAddress("vertex_range", GlobalAddressArgs.builder()
  *             .name("address-name")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -85,13 +85,13 @@ import javax.annotation.Nullable;
  *             .network(vertexNetwork.id())
  *             .build());
  * 
- *         var vertexVpcConnection = new Connection("vertexVpcConnection", ConnectionArgs.builder()
+ *         var vertexVpcConnection = new Connection("vertex_vpc_connection", ConnectionArgs.builder()
  *             .network(vertexNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(vertexRange.name())
  *             .build());
  * 
- *         var bqDataset = new Dataset("bqDataset", DatasetArgs.builder()
+ *         var bqDataset = new Dataset("bq_dataset", DatasetArgs.builder()
  *             .datasetId("some_dataset")
  *             .friendlyName("logging dataset")
  *             .description("This is a dataset that requests are logged to")
@@ -109,13 +109,13 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .region("us-central1")
  *             .labels(Map.of("label-one", "value-one"))
- *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(),_name)))
+ *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(), _name)))
  *             .encryptionSpec(AiEndpointEncryptionSpecArgs.builder()
  *                 .kmsKeyName("kms-name")
  *                 .build())
  *             .predictRequestResponseLoggingConfig(AiEndpointPredictRequestResponseLoggingConfigArgs.builder()
  *                 .bigqueryDestination(AiEndpointPredictRequestResponseLoggingConfigBigqueryDestinationArgs.builder()
- *                     .outputUri(bqDataset.datasetId().applyValue(_datasetId -> String.format("bq://%s.%s.request_response_logging", project.projectId(),_datasetId)))
+ *                     .outputUri(bqDataset.datasetId().applyValue(_datasetId -> String.format("bq://%s.%s.request_response_logging", project.projectId(), _datasetId)))
  *                     .build())
  *                 .enabled(true)
  *                 .samplingRate(0.1)
@@ -128,7 +128,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(vertexVpcConnection)
  *                 .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("kms-name")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-aiplatform.iam.gserviceaccount.com", project.number()))

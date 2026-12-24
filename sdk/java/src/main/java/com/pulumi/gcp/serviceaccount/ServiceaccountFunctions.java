@@ -555,7 +555,7 @@ public final class ServiceaccountFunctions {
      *     }}{@code
      * 
      *     public static void stack(Context ctx) }{{@code
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var defaultGetAccountAccessToken = ServiceaccountFunctions.getAccountAccessToken(GetAccountAccessTokenArgs.builder()
      *             .targetServiceAccount("service_B}{@literal @}{@code projectB.iam.gserviceaccount.com")
@@ -651,7 +651,7 @@ public final class ServiceaccountFunctions {
      *     }}{@code
      * 
      *     public static void stack(Context ctx) }{{@code
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var defaultGetAccountAccessToken = ServiceaccountFunctions.getAccountAccessToken(GetAccountAccessTokenArgs.builder()
      *             .targetServiceAccount("service_B}{@literal @}{@code projectB.iam.gserviceaccount.com")
@@ -747,7 +747,7 @@ public final class ServiceaccountFunctions {
      *     }}{@code
      * 
      *     public static void stack(Context ctx) }{{@code
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var defaultGetAccountAccessToken = ServiceaccountFunctions.getAccountAccessToken(GetAccountAccessTokenArgs.builder()
      *             .targetServiceAccount("service_B}{@literal @}{@code projectB.iam.gserviceaccount.com")
@@ -843,7 +843,7 @@ public final class ServiceaccountFunctions {
      *     }}{@code
      * 
      *     public static void stack(Context ctx) }{{@code
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var defaultGetAccountAccessToken = ServiceaccountFunctions.getAccountAccessToken(GetAccountAccessTokenArgs.builder()
      *             .targetServiceAccount("service_B}{@literal @}{@code projectB.iam.gserviceaccount.com")
@@ -939,7 +939,7 @@ public final class ServiceaccountFunctions {
      *     }}{@code
      * 
      *     public static void stack(Context ctx) }{{@code
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var defaultGetAccountAccessToken = ServiceaccountFunctions.getAccountAccessToken(GetAccountAccessTokenArgs.builder()
      *             .targetServiceAccount("service_B}{@literal @}{@code projectB.iam.gserviceaccount.com")
@@ -1738,7 +1738,7 @@ public final class ServiceaccountFunctions {
      *             .accountId("dev-foo-account")
      *             .build());
      * 
-     *         var mykeyKey = new Key("mykeyKey", KeyArgs.builder()
+     *         var mykeyKey = new Key("mykey", KeyArgs.builder()
      *             .serviceAccountId(myaccount.name())
      *             .build());
      * 
@@ -1791,7 +1791,7 @@ public final class ServiceaccountFunctions {
      *             .accountId("dev-foo-account")
      *             .build());
      * 
-     *         var mykeyKey = new Key("mykeyKey", KeyArgs.builder()
+     *         var mykeyKey = new Key("mykey", KeyArgs.builder()
      *             .serviceAccountId(myaccount.name())
      *             .build());
      * 
@@ -1844,7 +1844,7 @@ public final class ServiceaccountFunctions {
      *             .accountId("dev-foo-account")
      *             .build());
      * 
-     *         var mykeyKey = new Key("mykeyKey", KeyArgs.builder()
+     *         var mykeyKey = new Key("mykey", KeyArgs.builder()
      *             .serviceAccountId(myaccount.name())
      *             .build());
      * 
@@ -1897,7 +1897,7 @@ public final class ServiceaccountFunctions {
      *             .accountId("dev-foo-account")
      *             .build());
      * 
-     *         var mykeyKey = new Key("mykeyKey", KeyArgs.builder()
+     *         var mykeyKey = new Key("mykey", KeyArgs.builder()
      *             .serviceAccountId(myaccount.name())
      *             .build());
      * 
@@ -1950,7 +1950,7 @@ public final class ServiceaccountFunctions {
      *             .accountId("dev-foo-account")
      *             .build());
      * 
-     *         var mykeyKey = new Key("mykeyKey", KeyArgs.builder()
+     *         var mykeyKey = new Key("mykey", KeyArgs.builder()
      *             .serviceAccountId(myaccount.name())
      *             .build());
      * 

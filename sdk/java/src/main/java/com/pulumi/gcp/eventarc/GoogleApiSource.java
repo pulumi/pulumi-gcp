@@ -78,13 +78,13 @@ import javax.annotation.Nullable;
  *             .keyRing(testKeyRing.id())
  *             .build());
  * 
- *         var keyMember = new CryptoKeyIAMMember("keyMember", CryptoKeyIAMMemberArgs.builder()
+ *         var keyMember = new CryptoKeyIAMMember("key_member", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(key.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-eventarc.iam.gserviceaccount.com", testProject.number()))
  *             .build());
  * 
- *         var messageBus = new MessageBus("messageBus", MessageBusArgs.builder()
+ *         var messageBus = new MessageBus("message_bus", MessageBusArgs.builder()
  *             .location("us-central1")
  *             .messageBusId("some-message-bus")
  *             .build());

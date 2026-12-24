@@ -167,7 +167,7 @@ import javax.annotation.Nullable;
  *             .name("tf-topic")
  *             .build());
  * 
- *         var secretsManagerAccess = new TopicIAMMember("secretsManagerAccess", TopicIAMMemberArgs.builder()
+ *         var secretsManagerAccess = new TopicIAMMember("secrets_manager_access", TopicIAMMemberArgs.builder()
  *             .topic(topic.name())
  *             .role("roles/pubsub.publisher")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-secretmanager.iam.gserviceaccount.com", project.number()))

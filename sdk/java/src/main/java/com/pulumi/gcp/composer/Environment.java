@@ -239,7 +239,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testAccount = new Account("testAccount", AccountArgs.builder()
+ *         var testAccount = new Account("test", AccountArgs.builder()
  *             .accountId("composer-env-account")
  *             .displayName("Test Service Account for Managed Airflow Environment")
  *             .build());
@@ -339,19 +339,19 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testNetwork = new Network("testNetwork", NetworkArgs.builder()
+ *         var testNetwork = new Network("test", NetworkArgs.builder()
  *             .name("composer-test-network3")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var testSubnetwork = new Subnetwork("testSubnetwork", SubnetworkArgs.builder()
+ *         var testSubnetwork = new Subnetwork("test", SubnetworkArgs.builder()
  *             .name("composer-test-subnetwork")
  *             .ipCidrRange("10.2.0.0/16")
  *             .region("us-central1")
  *             .network(testNetwork.id())
  *             .build());
  * 
- *         var testAccount = new Account("testAccount", AccountArgs.builder()
+ *         var testAccount = new Account("test", AccountArgs.builder()
  *             .accountId("composer-env-account")
  *             .displayName("Test Service Account for Managed Airflow")
  *             .build());
@@ -440,19 +440,19 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testNetwork = new Network("testNetwork", NetworkArgs.builder()
+ *         var testNetwork = new Network("test", NetworkArgs.builder()
  *             .name("composer-test-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var testSubnetwork = new Subnetwork("testSubnetwork", SubnetworkArgs.builder()
+ *         var testSubnetwork = new Subnetwork("test", SubnetworkArgs.builder()
  *             .name("composer-test-subnetwork")
  *             .ipCidrRange("10.2.0.0/16")
  *             .region("us-central1")
  *             .network(testNetwork.id())
  *             .build());
  * 
- *         var testAccount = new Account("testAccount", AccountArgs.builder()
+ *         var testAccount = new Account("test", AccountArgs.builder()
  *             .accountId("composer-env-account")
  *             .displayName("Test Service Account for Managed Airflow")
  *             .build());
@@ -657,7 +657,7 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         var example = new NetworkAttachment("example");
  * 
- *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+ *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
  *             .name("example-environment")
  *             .region("us-central1")
  *             .config(EnvironmentConfigArgs.builder()

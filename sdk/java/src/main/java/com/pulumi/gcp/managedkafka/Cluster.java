@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var caPool = new CaPool("caPool", CaPoolArgs.builder()
+ *         var caPool = new CaPool("ca_pool", CaPoolArgs.builder()
  *             .name("my-ca-pool")
  *             .location("us-central1")
  *             .tier("ENTERPRISE")
@@ -216,7 +216,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var kafkaServiceIdentity = new ServiceIdentity("kafkaServiceIdentity", ServiceIdentityArgs.builder()
+ *         var kafkaServiceIdentity = new ServiceIdentity("kafka_service_identity", ServiceIdentityArgs.builder()
  *             .project(project.projectId())
  *             .service("managedkafka.googleapis.com")
  *             .build());

@@ -45,37 +45,12 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var testAspectTypeBasic = new AspectType("testAspectTypeBasic", AspectTypeArgs.builder()
+ *         var testAspectTypeBasic = new AspectType("test_aspect_type_basic", AspectTypeArgs.builder()
  *             .aspectTypeId("aspect-type-basic")
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .dataClassification("DATA_CLASSIFICATION_UNSPECIFIED")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "tf-test-template}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *       }&#92;{@code "annotations}&#92;{@code ": }{{@code
- *         }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Type}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Specifies the type of view represented by the entry.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *         }&#92;{@code "required}&#92;{@code ": true
- *       }}{@code ,
- *       }&#92;{@code "enumValues}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "VIEW}&#92;{@code ",
- *           }&#92;{@code "index}&#92;{@code ": 1
- *         }}{@code
- *       ]
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "tf-test-template}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Type}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Specifies the type of view represented by the entry.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "VIEW}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n        }}&#92;{@code n      ]}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code
@@ -107,7 +82,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var testAspectTypeFull = new AspectType("testAspectTypeFull", AspectTypeArgs.builder()
+ *         var testAspectTypeFull = new AspectType("test_aspect_type_full", AspectTypeArgs.builder()
  *             .aspectTypeId("aspect-type-full")
  *             .project("my-project-name")
  *             .location("us-central1")
@@ -115,136 +90,7 @@ import javax.annotation.Nullable;
  *             .displayName("terraform aspect type")
  *             .description("data aspect type created by Terraform")
  *             .dataClassification("METADATA_AND_DATA")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "Schema}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "fields}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "array}&#92;{@code ",
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "arrayItems}&#92;{@code ": }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "field}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *         }&#92;{@code "typeId}&#92;{@code ": }&#92;{@code "field}&#92;{@code ",
- *         }&#92;{@code "recordFields}&#92;{@code ": [
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 1,
- *             }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *               }&#92;{@code "required}&#92;{@code ": true
- *             }}{@code
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "description}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 2
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "dataType}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 3,
- *             }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *               }&#92;{@code "required}&#92;{@code ": true
- *             }}{@code
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "metadataType}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 4,
- *             }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *               }&#92;{@code "required}&#92;{@code ": true
- *             }}{@code ,
- *             }&#92;{@code "enumValues}&#92;{@code ": [
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "BOOLEAN}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 1
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "NUMBER}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 2
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 3
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "BYTES}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 4
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "DATETIME}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 5
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "TIMESTAMP}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 6
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "GEOSPATIAL}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 7
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "STRUCT}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 8
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "OTHER}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 100
- *               }}{@code
- *             ]
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "mode}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 5,
- *             }&#92;{@code "enumValues}&#92;{@code ": [
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 1
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "REPEATED}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 2
- *               }}{@code ,
- *               }{{@code
- *                 }&#92;{@code "name}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code ",
- *                 }&#92;{@code "index}&#92;{@code ": 3
- *               }}{@code
- *             ]
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "defaultValue}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 6
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "annotations}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "map}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 7,
- *             }&#92;{@code "mapItems}&#92;{@code ": }{{@code
- *               }&#92;{@code "name}&#92;{@code ": }&#92;{@code "label}&#92;{@code ",
- *               }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *             }}{@code
- *           }}{@code ,
- *           }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "fields}&#92;{@code ",
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "array}&#92;{@code ",
- *             }&#92;{@code "index}&#92;{@code ": 20,
- *             }&#92;{@code "arrayItems}&#92;{@code ": }{{@code
- *               }&#92;{@code "name}&#92;{@code ": }&#92;{@code "field}&#92;{@code ",
- *               }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *               }&#92;{@code "typeRef}&#92;{@code ": }&#92;{@code "field}&#92;{@code "
- *             }}{@code
- *           }}{@code
- *         ]
- *       }}{@code
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Schema}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "fields}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "array}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "arrayItems}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "field}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "typeId}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "field}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n            }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n            }}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 2}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "dataType}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 3,}&#92;{@code n            }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n            }}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "metadataType}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 4,}&#92;{@code n            }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n            }}{@code ,}&#92;{@code n            }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "BOOLEAN}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NUMBER}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 2}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 3}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "BYTES}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 4}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "DATETIME}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 5}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "TIMESTAMP}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 6}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "GEOSPATIAL}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 7}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRUCT}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 8}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "OTHER}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 100}&#92;{@code n              }}&#92;{@code n            ]}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 5,}&#92;{@code n            }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REPEATED}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 2}&#92;{@code n              }}{@code ,}&#92;{@code n              }{&#92;{@code n                }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 3}&#92;{@code n              }}&#92;{@code n            ]}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "defaultValue}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 6}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "map}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 7,}&#92;{@code n            }&#92;&#92;&#92;{@code "mapItems}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "label}&#92;&#92;&#92;{@code ",}&#92;{@code n              }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n            }}&#92;{@code n          }}{@code ,}&#92;{@code n          }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "fields}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "array}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 20,}&#92;{@code n            }&#92;&#92;&#92;{@code "arrayItems}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "field}&#92;&#92;&#92;{@code ",}&#92;{@code n              }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n              }&#92;&#92;&#92;{@code "typeRef}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "field}&#92;&#92;&#92;{@code "}&#92;{@code n            }}&#92;{@code n          }}&#92;{@code n        ]}&#92;{@code n      }}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code

@@ -67,13 +67,13 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicAgent = new Agent("basicAgent", AgentArgs.builder()
+ *         var basicAgent = new Agent("basic_agent", AgentArgs.builder()
  *             .displayName("example_agent")
  *             .defaultLanguageCode("en")
  *             .timeZone("America/New_York")
  *             .build());
  * 
- *         var basicProfile = new ConversationProfile("basicProfile", ConversationProfileArgs.builder()
+ *         var basicProfile = new ConversationProfile("basic_profile", ConversationProfileArgs.builder()
  *             .displayName("dialogflow-profile")
  *             .location("global")
  *             .automatedAgentConfig(ConversationProfileAutomatedAgentConfigArgs.builder()
@@ -128,11 +128,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var recognitionResultNotificationProfileTopic = new Topic("recognitionResultNotificationProfileTopic", TopicArgs.builder()
+ *         var recognitionResultNotificationProfileTopic = new Topic("recognition_result_notification_profile", TopicArgs.builder()
  *             .name("recognition-result-notification")
  *             .build());
  * 
- *         var recognitionResultNotificationProfile = new ConversationProfile("recognitionResultNotificationProfile", ConversationProfileArgs.builder()
+ *         var recognitionResultNotificationProfile = new ConversationProfile("recognition_result_notification_profile", ConversationProfileArgs.builder()
  *             .displayName("dialogflow-profile")
  *             .location("global")
  *             .newRecognitionResultNotificationConfig(ConversationProfileNewRecognitionResultNotificationConfigArgs.builder()
@@ -175,7 +175,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForAgent = new App("cesAppForAgent", AppArgs.builder()
+ *         var cesAppForAgent = new App("ces_app_for_agent", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .displayName("my-app")
@@ -184,7 +184,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var bidiProfile = new ConversationProfile("bidiProfile", ConversationProfileArgs.builder()
+ *         var bidiProfile = new ConversationProfile("bidi_profile", ConversationProfileArgs.builder()
  *             .displayName("dialogflow-profile-bidi")
  *             .location("europe-west1")
  *             .languageCode("en-US")

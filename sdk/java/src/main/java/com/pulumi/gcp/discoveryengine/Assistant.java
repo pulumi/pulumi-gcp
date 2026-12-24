@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *             .createAdvancedSiteSearch(false)
  *             .build());
  * 
- *         var basicSearchEngine = new SearchEngine("basicSearchEngine", SearchEngineArgs.builder()
+ *         var basicSearchEngine = new SearchEngine("basic", SearchEngineArgs.builder()
  *             .location("global")
  *             .collectionId("default_collection")
  *             .engineId("example-engine-id")
@@ -79,7 +79,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var basicAssistant = new Assistant("basicAssistant", AssistantArgs.builder()
+ *         var basicAssistant = new Assistant("basic", AssistantArgs.builder()
  *             .location("global")
  *             .collectionId("default_collection")
  *             .engineId(basicSearchEngine.engineId())

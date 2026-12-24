@@ -83,7 +83,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var sourceCsql = new DatabaseInstance("sourceCsql", DatabaseInstanceArgs.builder()
+ *         var sourceCsql = new DatabaseInstance("source_csql", DatabaseInstanceArgs.builder()
  *             .name("source-csql")
  *             .databaseVersion("MYSQL_5_7")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -93,14 +93,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sourceSqlClientCert = new SslCert("sourceSqlClientCert", SslCertArgs.builder()
+ *         var sourceSqlClientCert = new SslCert("source_sql_client_cert", SslCertArgs.builder()
  *             .commonName("cert")
  *             .instance(sourceCsql.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(sourceCsql)
  *                 .build());
  * 
- *         var sourceSqldbUser = new User("sourceSqldbUser", UserArgs.builder()
+ *         var sourceSqldbUser = new User("source_sqldb_user", UserArgs.builder()
  *             .name("username")
  *             .instance(sourceCsql.name())
  *             .password("password")
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqlClientCert)
  *                 .build());
  * 
- *         var sourceCp = new ConnectionProfile("sourceCp", ConnectionProfileArgs.builder()
+ *         var sourceCp = new ConnectionProfile("source_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("source-cp")
  *             .displayName("source-cp-display")
@@ -130,7 +130,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqldbUser)
  *                 .build());
  * 
- *         var destinationCsql = new DatabaseInstance("destinationCsql", DatabaseInstanceArgs.builder()
+ *         var destinationCsql = new DatabaseInstance("destination_csql", DatabaseInstanceArgs.builder()
  *             .name("destination-csql")
  *             .databaseVersion("MYSQL_5_7")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -140,7 +140,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var destinationCp = new ConnectionProfile("destinationCp", ConnectionProfileArgs.builder()
+ *         var destinationCp = new ConnectionProfile("destination_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("destination-cp")
  *             .displayName("destination-cp-display")
@@ -226,7 +226,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var sourceCsql = new DatabaseInstance("sourceCsql", DatabaseInstanceArgs.builder()
+ *         var sourceCsql = new DatabaseInstance("source_csql", DatabaseInstanceArgs.builder()
  *             .name("source-csql")
  *             .databaseVersion("POSTGRES_15")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -236,14 +236,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sourceSqlClientCert = new SslCert("sourceSqlClientCert", SslCertArgs.builder()
+ *         var sourceSqlClientCert = new SslCert("source_sql_client_cert", SslCertArgs.builder()
  *             .commonName("cert")
  *             .instance(sourceCsql.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(sourceCsql)
  *                 .build());
  * 
- *         var sourceSqldbUser = new User("sourceSqldbUser", UserArgs.builder()
+ *         var sourceSqldbUser = new User("source_sqldb_user", UserArgs.builder()
  *             .name("username")
  *             .instance(sourceCsql.name())
  *             .password("password")
@@ -251,7 +251,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqlClientCert)
  *                 .build());
  * 
- *         var sourceCp = new ConnectionProfile("sourceCp", ConnectionProfileArgs.builder()
+ *         var sourceCp = new ConnectionProfile("source_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("source-cp")
  *             .displayName("source-cp-display")
@@ -274,7 +274,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqldbUser)
  *                 .build());
  * 
- *         var destinationCsql = new DatabaseInstance("destinationCsql", DatabaseInstanceArgs.builder()
+ *         var destinationCsql = new DatabaseInstance("destination_csql", DatabaseInstanceArgs.builder()
  *             .name("destination-csql")
  *             .databaseVersion("POSTGRES_15")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -284,7 +284,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var destinationCp = new ConnectionProfile("destinationCp", ConnectionProfileArgs.builder()
+ *         var destinationCp = new ConnectionProfile("destination_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("destination-cp")
  *             .displayName("destination-cp-display")
@@ -359,7 +359,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var sourceCsql = new DatabaseInstance("sourceCsql", DatabaseInstanceArgs.builder()
+ *         var sourceCsql = new DatabaseInstance("source_csql", DatabaseInstanceArgs.builder()
  *             .name("source-csql")
  *             .databaseVersion("POSTGRES_15")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -369,14 +369,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sourceSqlClientCert = new SslCert("sourceSqlClientCert", SslCertArgs.builder()
+ *         var sourceSqlClientCert = new SslCert("source_sql_client_cert", SslCertArgs.builder()
  *             .commonName("cert")
  *             .instance(sourceCsql.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(sourceCsql)
  *                 .build());
  * 
- *         var sourceSqldbUser = new User("sourceSqldbUser", UserArgs.builder()
+ *         var sourceSqldbUser = new User("source_sqldb_user", UserArgs.builder()
  *             .name("username")
  *             .instance(sourceCsql.name())
  *             .password("password")
@@ -384,7 +384,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqlClientCert)
  *                 .build());
  * 
- *         var sourceCp = new ConnectionProfile("sourceCp", ConnectionProfileArgs.builder()
+ *         var sourceCp = new ConnectionProfile("source_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("source-cp")
  *             .displayName("source-cp-display")
@@ -407,7 +407,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqldbUser)
  *                 .build());
  * 
- *         var destinationCsql = new DatabaseInstance("destinationCsql", DatabaseInstanceArgs.builder()
+ *         var destinationCsql = new DatabaseInstance("destination_csql", DatabaseInstanceArgs.builder()
  *             .name("destination-csql")
  *             .databaseVersion("POSTGRES_15")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -417,7 +417,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var destinationCp = new ConnectionProfile("destinationCp", ConnectionProfileArgs.builder()
+ *         var destinationCp = new ConnectionProfile("destination_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("destination-cp")
  *             .displayName("destination-cp-display")
@@ -514,7 +514,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var sourceCsql = new DatabaseInstance("sourceCsql", DatabaseInstanceArgs.builder()
+ *         var sourceCsql = new DatabaseInstance("source_csql", DatabaseInstanceArgs.builder()
  *             .name("source-csql")
  *             .databaseVersion("POSTGRES_15")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -524,14 +524,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sourceSqlClientCert = new SslCert("sourceSqlClientCert", SslCertArgs.builder()
+ *         var sourceSqlClientCert = new SslCert("source_sql_client_cert", SslCertArgs.builder()
  *             .commonName("cert")
  *             .instance(sourceCsql.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(sourceCsql)
  *                 .build());
  * 
- *         var sourceSqldbUser = new User("sourceSqldbUser", UserArgs.builder()
+ *         var sourceSqldbUser = new User("source_sqldb_user", UserArgs.builder()
  *             .name("username")
  *             .instance(sourceCsql.name())
  *             .password("password")
@@ -539,7 +539,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqlClientCert)
  *                 .build());
  * 
- *         var sourceCp = new ConnectionProfile("sourceCp", ConnectionProfileArgs.builder()
+ *         var sourceCp = new ConnectionProfile("source_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("source-cp")
  *             .displayName("source-cp-display")
@@ -562,11 +562,11 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceSqldbUser)
  *                 .build());
  * 
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("destination-alloydb")
  *             .build());
  * 
- *         var destinationAlloydb = new Cluster("destinationAlloydb", ClusterArgs.builder()
+ *         var destinationAlloydb = new Cluster("destination_alloydb", ClusterArgs.builder()
  *             .clusterId("destination-alloydb")
  *             .location("us-central1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -580,13 +580,13 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var destinationAlloydbPrimary = new Instance("destinationAlloydbPrimary", InstanceArgs.builder()
+ *         var destinationAlloydbPrimary = new Instance("destination_alloydb_primary", InstanceArgs.builder()
  *             .cluster(destinationAlloydb.name())
  *             .instanceId("destination-alloydb-primary")
  *             .instanceType("PRIMARY")
  *             .build());
  * 
- *         var destinationCp = new ConnectionProfile("destinationCp", ConnectionProfileArgs.builder()
+ *         var destinationCp = new ConnectionProfile("destination_cp", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("destination-cp")
  *             .displayName("destination-cp-display")

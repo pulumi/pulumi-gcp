@@ -350,7 +350,7 @@ import javax.annotation.Nullable;
  *             .description("my description")
  *             .build());
  * 
- *         var defaultHttpRoute = new HttpRoute("defaultHttpRoute", HttpRouteArgs.builder()
+ *         var defaultHttpRoute = new HttpRoute("default", HttpRouteArgs.builder()
  *             .name("my-http-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")

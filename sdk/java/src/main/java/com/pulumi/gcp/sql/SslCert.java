@@ -50,7 +50,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+ *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .build());
  * 
@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var clientCert = new SslCert("clientCert", SslCertArgs.builder()
+ *         var clientCert = new SslCert("client_cert", SslCertArgs.builder()
  *             .commonName("client-name")
  *             .instance(main.name())
  *             .build());

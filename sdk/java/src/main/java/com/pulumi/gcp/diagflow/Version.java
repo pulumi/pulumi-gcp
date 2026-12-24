@@ -72,13 +72,13 @@ import javax.annotation.Nullable;
  *             .service("dialogflow.googleapis.com")
  *             .build());
  * 
- *         var waitEnableServiceApi = new Sleep("waitEnableServiceApi", SleepArgs.builder()
+ *         var waitEnableServiceApi = new Sleep("wait_enable_service_api", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(dialogflow)
  *                 .build());
  * 
- *         var basicAgent = new Agent("basicAgent", AgentArgs.builder()
+ *         var basicAgent = new Agent("basic_agent", AgentArgs.builder()
  *             .displayName("example_agent")
  *             .defaultLanguageCode("en")
  *             .timeZone("America/New_York")
@@ -87,7 +87,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(waitEnableServiceApi)
  *                 .build());
  * 
- *         var fullVersion = new Version("fullVersion", VersionArgs.builder()
+ *         var fullVersion = new Version("full_version", VersionArgs.builder()
  *             .description("Dialogflow Version")
  *             .parent(project.projectId().applyValue(_projectId -> String.format("projects/%s/agent", _projectId)))
  *             .build(), CustomResourceOptions.builder()

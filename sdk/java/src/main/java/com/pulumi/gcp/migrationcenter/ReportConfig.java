@@ -55,12 +55,12 @@ import javax.annotation.Nullable;
  *             .groupId("group-test")
  *             .build());
  * 
- *         var defaultPreferenceSet = new PreferenceSet("defaultPreferenceSet", PreferenceSetArgs.builder()
+ *         var defaultPreferenceSet = new PreferenceSet("default", PreferenceSetArgs.builder()
  *             .location("us-central1")
  *             .preferenceSetId("pref-set-test")
  *             .build());
  * 
- *         var defaultReportConfig = new ReportConfig("defaultReportConfig", ReportConfigArgs.builder()
+ *         var defaultReportConfig = new ReportConfig("default", ReportConfigArgs.builder()
  *             .location("us-central1")
  *             .reportConfigId("report-config-test")
  *             .description("Terraform integration test description")

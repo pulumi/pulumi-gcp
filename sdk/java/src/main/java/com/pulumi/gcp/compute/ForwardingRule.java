@@ -139,12 +139,12 @@ import javax.annotation.Nullable;
  *             .healthChecks(hc.id())
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("website-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("website-net")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
@@ -194,7 +194,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultTargetPool = new TargetPool("defaultTargetPool", TargetPoolArgs.builder()
+ *         var defaultTargetPool = new TargetPool("default", TargetPoolArgs.builder()
  *             .name("website-target-pool")
  *             .build());
  * 
@@ -238,7 +238,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new RegionHealthCheck("healthCheck", RegionHealthCheckArgs.builder()
+ *         var healthCheck = new RegionHealthCheck("health_check", RegionHealthCheckArgs.builder()
  *             .name("health-check")
  *             .region("us-central1")
  *             .tcpHealthCheck(RegionHealthCheckTcpHealthCheckArgs.builder()
@@ -254,7 +254,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL")
  *             .build());
  * 
- *         var fwdRule = new ForwardingRule("fwdRule", ForwardingRuleArgs.builder()
+ *         var fwdRule = new ForwardingRule("fwd_rule", ForwardingRuleArgs.builder()
  *             .name("l3-forwarding-rule")
  *             .backendService(service.id())
  *             .ipProtocol("L3_DEFAULT")
@@ -314,12 +314,12 @@ import javax.annotation.Nullable;
  *             .healthChecks(hc.id())
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("website-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("website-net")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
@@ -399,20 +399,20 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("website-net")
  *             .autoCreateSubnetworks(false)
  *             .routingMode("REGIONAL")
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("website-net-default")
  *             .ipCidrRange("10.1.2.0/24")
  *             .region("us-central1")
  *             .network(defaultNetwork.id())
  *             .build());
  * 
- *         var instanceTemplate = new InstanceTemplate("instanceTemplate", InstanceTemplateArgs.builder()
+ *         var instanceTemplate = new InstanceTemplate("instance_template", InstanceTemplateArgs.builder()
  *             .name("website-backend-template")
  *             .machineType("e2-medium")
  *             .networkInterfaces(InstanceTemplateNetworkInterfaceArgs.builder()
@@ -509,7 +509,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(fw3)
  *                 .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .region("us-central1")
  *             .name("website-hc")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -519,7 +519,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(fw4)
  *                 .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .loadBalancingScheme("INTERNAL_MANAGED")
  *             .backends(RegionBackendServiceBackendArgs.builder()
  *                 .group(rigm.instanceGroup())
@@ -533,13 +533,13 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultRegionHealthCheck.id())
  *             .build());
  * 
- *         var defaultRegionUrlMap = new RegionUrlMap("defaultRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var defaultRegionUrlMap = new RegionUrlMap("default", RegionUrlMapArgs.builder()
  *             .region("us-central1")
  *             .name("website-map")
  *             .defaultService(defaultRegionBackendService.id())
  *             .build());
  * 
- *         var defaultRegionTargetHttpProxy = new RegionTargetHttpProxy("defaultRegionTargetHttpProxy", RegionTargetHttpProxyArgs.builder()
+ *         var defaultRegionTargetHttpProxy = new RegionTargetHttpProxy("default", RegionTargetHttpProxyArgs.builder()
  *             .region("us-central1")
  *             .name("website-proxy")
  *             .urlMap(defaultRegionUrlMap.id())
@@ -632,20 +632,20 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("website-net")
  *             .autoCreateSubnetworks(false)
  *             .routingMode("REGIONAL")
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("website-net-default")
  *             .ipCidrRange("10.1.2.0/24")
  *             .region("us-central1")
  *             .network(defaultNetwork.id())
  *             .build());
  * 
- *         var instanceTemplate = new InstanceTemplate("instanceTemplate", InstanceTemplateArgs.builder()
+ *         var instanceTemplate = new InstanceTemplate("instance_template", InstanceTemplateArgs.builder()
  *             .name("website-backend-template")
  *             .machineType("e2-medium")
  *             .networkInterfaces(InstanceTemplateNetworkInterfaceArgs.builder()
@@ -742,7 +742,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(fw3)
  *                 .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .region("us-central1")
  *             .name("website-hc")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -752,7 +752,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(fw4)
  *                 .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .backends(RegionBackendServiceBackendArgs.builder()
  *                 .group(rigm.instanceGroup())
@@ -766,19 +766,19 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultRegionHealthCheck.id())
  *             .build());
  * 
- *         var defaultRegionUrlMap = new RegionUrlMap("defaultRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var defaultRegionUrlMap = new RegionUrlMap("default", RegionUrlMapArgs.builder()
  *             .region("us-central1")
  *             .name("website-map")
  *             .defaultService(defaultRegionBackendService.id())
  *             .build());
  * 
- *         var defaultRegionTargetHttpProxy = new RegionTargetHttpProxy("defaultRegionTargetHttpProxy", RegionTargetHttpProxyArgs.builder()
+ *         var defaultRegionTargetHttpProxy = new RegionTargetHttpProxy("default", RegionTargetHttpProxyArgs.builder()
  *             .region("us-central1")
  *             .name("website-proxy")
  *             .urlMap(defaultRegionUrlMap.id())
  *             .build());
  * 
- *         var defaultAddress = new Address("defaultAddress", AddressArgs.builder()
+ *         var defaultAddress = new Address("default", AddressArgs.builder()
  *             .name("website-ip-1")
  *             .region("us-central1")
  *             .networkTier("STANDARD")
@@ -851,19 +851,19 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Consumer service endpoint
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("consumer-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("consumer-net")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
  *             .network(consumerNet.id())
  *             .build());
  * 
- *         var consumerAddress = new Address("consumerAddress", AddressArgs.builder()
+ *         var consumerAddress = new Address("consumer_address", AddressArgs.builder()
  *             .name("website-ip-1")
  *             .region("us-central1")
  *             .subnetwork(consumerSubnet.id())
@@ -871,12 +871,12 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Producer service attachment
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("producer-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscProducerSubnet = new Subnetwork("pscProducerSubnet", SubnetworkArgs.builder()
+ *         var pscProducerSubnet = new Subnetwork("psc_producer_subnet", SubnetworkArgs.builder()
  *             .name("producer-psc-net")
  *             .ipCidrRange("10.1.0.0/16")
  *             .region("us-central1")
@@ -884,14 +884,14 @@ import javax.annotation.Nullable;
  *             .network(producerNet.id())
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("producer-net")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
  *             .network(producerNet.id())
  *             .build());
  * 
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -900,13 +900,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service-backend")
  *             .region("us-central1")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var producerTargetService = new ForwardingRule("producerTargetService", ForwardingRuleArgs.builder()
+ *         var producerTargetService = new ForwardingRule("producer_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL")
@@ -916,7 +916,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(producerSubnet.name())
  *             .build());
  * 
- *         var producerServiceAttachment = new ServiceAttachment("producerServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var producerServiceAttachment = new ServiceAttachment("producer_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("producer-service")
  *             .region("us-central1")
  *             .description("A service attachment configured with Terraform")
@@ -979,31 +979,31 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("consumer-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("consumer-net")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
  *             .network(consumerNet.id())
  *             .build());
  * 
- *         var consumerAddress = new Address("consumerAddress", AddressArgs.builder()
+ *         var consumerAddress = new Address("consumer_address", AddressArgs.builder()
  *             .name("website-ip-1")
  *             .region("us-central1")
  *             .subnetwork(consumerSubnet.id())
  *             .addressType("INTERNAL")
  *             .build());
  * 
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("producer-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscProducerSubnet = new Subnetwork("pscProducerSubnet", SubnetworkArgs.builder()
+ *         var pscProducerSubnet = new Subnetwork("psc_producer_subnet", SubnetworkArgs.builder()
  *             .name("producer-psc-net")
  *             .ipCidrRange("10.1.0.0/16")
  *             .region("us-central1")
@@ -1011,14 +1011,14 @@ import javax.annotation.Nullable;
  *             .network(producerNet.id())
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("producer-net")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
  *             .network(producerNet.id())
  *             .build());
  * 
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -1027,13 +1027,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service-backend")
  *             .region("us-central1")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var producerTargetService = new ForwardingRule("producerTargetService", ForwardingRuleArgs.builder()
+ *         var producerTargetService = new ForwardingRule("producer_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL")
@@ -1043,7 +1043,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(producerSubnet.name())
  *             .build());
  * 
- *         var producerServiceAttachment = new ServiceAttachment("producerServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var producerServiceAttachment = new ServiceAttachment("producer_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("producer-service")
  *             .region("us-central1")
  *             .description("A service attachment configured with Terraform")
@@ -1109,7 +1109,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL")
  *             .build());
  * 
- *         var externalForwardingRule = new ForwardingRule("externalForwardingRule", ForwardingRuleArgs.builder()
+ *         var externalForwardingRule = new ForwardingRule("external", ForwardingRuleArgs.builder()
  *             .name("external-forwarding-rule")
  *             .region("us-central1")
  *             .ipAddress(basic.address())
@@ -1183,13 +1183,13 @@ import javax.annotation.Nullable;
  *             .healthChecks(hc.id())
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("net-ipv6")
  *             .autoCreateSubnetworks(false)
  *             .enableUlaInternalIpv6(true)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("subnet-internal-ipv6")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")

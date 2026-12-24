@@ -52,14 +52,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testFolder = new Folder("testFolder", FolderArgs.builder()
+ *         var testFolder = new Folder("test_folder", FolderArgs.builder()
  *             .displayName("tf-test-_91207")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
  *             .build());
  * 
  *         // Wait for the folder to be created and recognized by the Observability API
- *         var waitForSettingsPropagation = new Sleep("waitForSettingsPropagation", SleepArgs.builder()
+ *         var waitForSettingsPropagation = new Sleep("wait_for_settings_propagation", SleepArgs.builder()
  *             .createDuration("90s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(testFolder)
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Add a delay to allow the service account to propagate
- *         var waitForSaPropagation = new Sleep("waitForSaPropagation", SleepArgs.builder()
+ *         var waitForSaPropagation = new Sleep("wait_for_sa_propagation", SleepArgs.builder()
  *             .createDuration("90s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(settingsData)
@@ -129,14 +129,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testFolder = new Folder("testFolder", FolderArgs.builder()
+ *         var testFolder = new Folder("test_folder", FolderArgs.builder()
  *             .displayName("tf-test-_14939")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
  *             .build());
  * 
  *         // Wait for the folder to be created and recognized by the Observability API
- *         var waitForFolder = new Sleep("waitForFolder", SleepArgs.builder()
+ *         var waitForFolder = new Sleep("wait_for_folder", SleepArgs.builder()
  *             .createDuration("90s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(testFolder)
@@ -147,7 +147,7 @@ import javax.annotation.Nullable;
  *             .location("global")
  *             .build());
  * 
- *         var primaryGlobal = new FolderSettings("primaryGlobal", FolderSettingsArgs.builder()
+ *         var primaryGlobal = new FolderSettings("primary_global", FolderSettingsArgs.builder()
  *             .location("global")
  *             .folder(testFolder.folderId())
  *             .defaultStorageLocation("us")

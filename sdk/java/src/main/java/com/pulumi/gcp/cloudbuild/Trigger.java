@@ -253,17 +253,17 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var cloudbuildServiceAccount = new Account("cloudbuildServiceAccount", AccountArgs.builder()
+ *         var cloudbuildServiceAccount = new Account("cloudbuild_service_account", AccountArgs.builder()
  *             .accountId("cloud-sa")
  *             .build());
  * 
- *         var actAs = new IAMMember("actAs", IAMMemberArgs.builder()
+ *         var actAs = new IAMMember("act_as", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/iam.serviceAccountUser")
  *             .member(cloudbuildServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var logsWriter = new IAMMember("logsWriter", IAMMemberArgs.builder()
+ *         var logsWriter = new IAMMember("logs_writer", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/logging.logWriter")
  *             .member(cloudbuildServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
@@ -432,7 +432,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var webhookTriggerSecretKey = new Secret("webhookTriggerSecretKey", SecretArgs.builder()
+ *         var webhookTriggerSecretKey = new Secret("webhook_trigger_secret_key", SecretArgs.builder()
  *             .secretId("webhook-trigger-secret-key")
  *             .replication(SecretReplicationArgs.builder()
  *                 .userManaged(SecretReplicationUserManagedArgs.builder()
@@ -443,7 +443,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var webhookTriggerSecretKeyData = new SecretVersion("webhookTriggerSecretKeyData", SecretVersionArgs.builder()
+ *         var webhookTriggerSecretKeyData = new SecretVersion("webhook_trigger_secret_key_data", SecretVersionArgs.builder()
  *             .secret(webhookTriggerSecretKey.id())
  *             .secretData("secretkeygoeshere")
  *             .build());

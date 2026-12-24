@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var oidcProfile = new InboundOidcSsoProfile("oidcProfile", InboundOidcSsoProfileArgs.builder()
+ *         var oidcProfile = new InboundOidcSsoProfile("oidc_profile", InboundOidcSsoProfileArgs.builder()
  *             .customer("customers/A01b123xz")
  *             .displayName("oidc-profile")
  *             .idpConfig(InboundOidcSsoProfileIdpConfigArgs.builder()

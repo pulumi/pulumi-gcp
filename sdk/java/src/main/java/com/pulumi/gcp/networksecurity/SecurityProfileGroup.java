@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var securityProfile = new SecurityProfile("securityProfile", SecurityProfileArgs.builder()
+ *         var securityProfile = new SecurityProfile("security_profile", SecurityProfileArgs.builder()
  *             .name("sec-profile")
  *             .type("THREAT_PREVENTION")
  *             .parent("organizations/123456789")
@@ -112,19 +112,19 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("defaultMirroringDeploymentGroup", MirroringDeploymentGroupArgs.builder()
+ *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("default", MirroringDeploymentGroupArgs.builder()
  *             .mirroringDeploymentGroupId("deployment-group")
  *             .location("global")
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("defaultMirroringEndpointGroup", MirroringEndpointGroupArgs.builder()
+ *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("default", MirroringEndpointGroupArgs.builder()
  *             .mirroringEndpointGroupId("endpoint-group")
  *             .location("global")
  *             .mirroringDeploymentGroup(defaultMirroringDeploymentGroup.id())
  *             .build());
  * 
- *         var defaultSecurityProfile = new SecurityProfile("defaultSecurityProfile", SecurityProfileArgs.builder()
+ *         var defaultSecurityProfile = new SecurityProfile("default", SecurityProfileArgs.builder()
  *             .name("sec-profile")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -134,7 +134,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultSecurityProfileGroup = new SecurityProfileGroup("defaultSecurityProfileGroup", SecurityProfileGroupArgs.builder()
+ *         var defaultSecurityProfileGroup = new SecurityProfileGroup("default", SecurityProfileGroupArgs.builder()
  *             .name("sec-profile-group")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -184,19 +184,19 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultInterceptDeploymentGroup = new InterceptDeploymentGroup("defaultInterceptDeploymentGroup", InterceptDeploymentGroupArgs.builder()
+ *         var defaultInterceptDeploymentGroup = new InterceptDeploymentGroup("default", InterceptDeploymentGroupArgs.builder()
  *             .interceptDeploymentGroupId("deployment-group")
  *             .location("global")
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultInterceptEndpointGroup = new InterceptEndpointGroup("defaultInterceptEndpointGroup", InterceptEndpointGroupArgs.builder()
+ *         var defaultInterceptEndpointGroup = new InterceptEndpointGroup("default", InterceptEndpointGroupArgs.builder()
  *             .interceptEndpointGroupId("endpoint-group")
  *             .location("global")
  *             .interceptDeploymentGroup(defaultInterceptDeploymentGroup.id())
  *             .build());
  * 
- *         var defaultSecurityProfile = new SecurityProfile("defaultSecurityProfile", SecurityProfileArgs.builder()
+ *         var defaultSecurityProfile = new SecurityProfile("default", SecurityProfileArgs.builder()
  *             .name("sec-profile")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -206,7 +206,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultSecurityProfileGroup = new SecurityProfileGroup("defaultSecurityProfileGroup", SecurityProfileGroupArgs.builder()
+ *         var defaultSecurityProfileGroup = new SecurityProfileGroup("default", SecurityProfileGroupArgs.builder()
  *             .name("sec-profile-group")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -246,7 +246,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var securityProfile = new SecurityProfile("securityProfile", SecurityProfileArgs.builder()
+ *         var securityProfile = new SecurityProfile("security_profile", SecurityProfileArgs.builder()
  *             .name("sec-profile")
  *             .location("global")
  *             .type("URL_FILTERING")
@@ -304,14 +304,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var threatPreventionProfile = new SecurityProfile("threatPreventionProfile", SecurityProfileArgs.builder()
+ *         var threatPreventionProfile = new SecurityProfile("threat_prevention_profile", SecurityProfileArgs.builder()
  *             .name("tp-sec-profile")
  *             .type("THREAT_PREVENTION")
  *             .parent("projects/my-project-name")
  *             .location("global")
  *             .build());
  * 
- *         var wildfireProfile = new SecurityProfile("wildfireProfile", SecurityProfileArgs.builder()
+ *         var wildfireProfile = new SecurityProfile("wildfire_profile", SecurityProfileArgs.builder()
  *             .name("wf-sec-profile")
  *             .type("WILDFIRE_ANALYSIS")
  *             .parent("projects/my-project-name")

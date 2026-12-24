@@ -104,7 +104,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Grant the regional secret's principal the Cloud SQL permissions required for managed rotation.
- *         var secretCloudsqlAccess = new IAMMember("secretCloudsqlAccess", IAMMemberArgs.builder()
+ *         var secretCloudsqlAccess = new IAMMember("secret_cloudsql_access", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/cloudsql.admin")
  *             .member(secret.policyMembers().applyValue(_policyMembers -> _policyMembers.get(0).iamPolicyUidPrincipal()))
@@ -191,7 +191,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Grant the regional secret's principal the Cloud SQL permissions required for managed rotation.
- *         var secretCloudsqlAccess = new IAMMember("secretCloudsqlAccess", IAMMemberArgs.builder()
+ *         var secretCloudsqlAccess = new IAMMember("secret_cloudsql_access", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/cloudsql.admin")
  *             .member(secret.policyMembers().applyValue(_policyMembers -> _policyMembers.get(0).iamPolicyUidPrincipal()))

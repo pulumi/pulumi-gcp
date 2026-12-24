@@ -1144,10 +1144,10 @@ def get_cluster(location: Optional[_builtins.str] = None,
         vertical_pod_autoscalings=pulumi.get(__ret__, 'vertical_pod_autoscalings'),
         workload_alts_configs=pulumi.get(__ret__, 'workload_alts_configs'),
         workload_identity_configs=pulumi.get(__ret__, 'workload_identity_configs'))
-def get_cluster_output(location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_cluster_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                        name: pulumi.Input[Optional[_builtins.str]] = None,
-                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                       skip_node_pool_refresh: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
+                       project: pulumi.Input[Optional[_builtins.str]] = None,
+                       skip_node_pool_refresh: pulumi.Input[Optional[_builtins.bool]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetClusterResult]:
     """
     Get info about a GKE cluster from its name and location.

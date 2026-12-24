@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyRule = new RegionSecurityPolicyRule("policyRule", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRule = new RegionSecurityPolicyRule("policy_rule", RegionSecurityPolicyRuleArgs.builder()
  *             .region("us-west2")
  *             .securityPolicy(default_.name())
  *             .description("new rule")
@@ -121,7 +121,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyRuleOne = new RegionSecurityPolicyRule("policyRuleOne", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRuleOne = new RegionSecurityPolicyRule("policy_rule_one", RegionSecurityPolicyRuleArgs.builder()
  *             .region("us-west2")
  *             .securityPolicy(default_.name())
  *             .description("new rule one")
@@ -136,7 +136,7 @@ import javax.annotation.Nullable;
  *             .preview(true)
  *             .build());
  * 
- *         var policyRuleTwo = new RegionSecurityPolicyRule("policyRuleTwo", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRuleTwo = new RegionSecurityPolicyRule("policy_rule_two", RegionSecurityPolicyRuleArgs.builder()
  *             .region("us-west2")
  *             .securityPolicy(default_.name())
  *             .description("new rule two")
@@ -193,7 +193,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var defaultRule = new RegionSecurityPolicyRule("defaultRule", RegionSecurityPolicyRuleArgs.builder()
+ *         var defaultRule = new RegionSecurityPolicyRule("default_rule", RegionSecurityPolicyRuleArgs.builder()
  *             .region("us-west2")
  *             .securityPolicy(default_.name())
  *             .description("new rule")
@@ -207,7 +207,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var policyRule = new RegionSecurityPolicyRule("policyRule", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRule = new RegionSecurityPolicyRule("policy_rule", RegionSecurityPolicyRuleArgs.builder()
  *             .region("us-west2")
  *             .securityPolicy(default_.name())
  *             .description("new rule")
@@ -266,7 +266,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyRule = new RegionSecurityPolicyRule("policyRule", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRule = new RegionSecurityPolicyRule("policy_rule", RegionSecurityPolicyRuleArgs.builder()
  *             .region("asia-southeast1")
  *             .securityPolicy(default_.name())
  *             .description("new rule")
@@ -359,7 +359,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var edgeSecService = new NetworkEdgeSecurityService("edgeSecService", NetworkEdgeSecurityServiceArgs.builder()
+ *         var edgeSecService = new NetworkEdgeSecurityService("edge_sec_service", NetworkEdgeSecurityServiceArgs.builder()
  *             .region("us-west2")
  *             .name("edgesecservice")
  *             .description("linking policy to edge security service")
@@ -383,7 +383,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(edgeSecService)
  *                 .build());
  * 
- *         var policyRuleNetworkMatch = new RegionSecurityPolicyRule("policyRuleNetworkMatch", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRuleNetworkMatch = new RegionSecurityPolicyRule("policy_rule_network_match", RegionSecurityPolicyRuleArgs.builder()
  *             .region("us-west2")
  *             .securityPolicy(policynetworkmatch.name())
  *             .description("custom rule for network match")
@@ -460,14 +460,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("test-network-subnet")
  *             .region("us-west2")
  *             .network(default_.id())
  *             .ipCidrRange("10.10.0.0/24")
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("test-health-check")
  *             .region("us-west2")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -475,7 +475,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionSecurityPolicy = new RegionSecurityPolicy("defaultRegionSecurityPolicy", RegionSecurityPolicyArgs.builder()
+ *         var defaultRegionSecurityPolicy = new RegionSecurityPolicy("default", RegionSecurityPolicyArgs.builder()
  *             .name("policyruletest")
  *             .description("regional security policy with body inspection")
  *             .region("us-west2")
@@ -486,7 +486,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultInstanceTemplate = new InstanceTemplate("defaultInstanceTemplate", InstanceTemplateArgs.builder()
+ *         var defaultInstanceTemplate = new InstanceTemplate("default", InstanceTemplateArgs.builder()
  *             .networkInterfaces(InstanceTemplateNetworkInterfaceArgs.builder()
  *                 .accessConfigs(InstanceTemplateNetworkInterfaceAccessConfigArgs.builder()
  *                     .build())
@@ -501,7 +501,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionInstanceGroupManager = new RegionInstanceGroupManager("defaultRegionInstanceGroupManager", RegionInstanceGroupManagerArgs.builder()
+ *         var defaultRegionInstanceGroupManager = new RegionInstanceGroupManager("default", RegionInstanceGroupManagerArgs.builder()
  *             .name("backendpolicy")
  *             .region("us-west2")
  *             .baseInstanceName("backend")
@@ -511,7 +511,7 @@ import javax.annotation.Nullable;
  *             .targetSize(1)
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("backendpolicy")
  *             .region("us-west2")
  *             .protocol("HTTP")
@@ -525,7 +525,7 @@ import javax.annotation.Nullable;
  *             .securityPolicy(defaultRegionSecurityPolicy.id())
  *             .build());
  * 
- *         var policyRuleOne = new RegionSecurityPolicyRule("policyRuleOne", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRuleOne = new RegionSecurityPolicyRule("policy_rule_one", RegionSecurityPolicyRuleArgs.builder()
  *             .securityPolicy(defaultRegionSecurityPolicy.name())
  *             .description("waf body rule")
  *             .region("us-west2")
@@ -590,7 +590,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyRule = new RegionSecurityPolicyRule("policyRule", RegionSecurityPolicyRuleArgs.builder()
+ *         var policyRule = new RegionSecurityPolicyRule("policy_rule", RegionSecurityPolicyRuleArgs.builder()
  *             .securityPolicy(default_.name())
  *             .region("us-west2")
  *             .description("Deny requests containing specific body string")

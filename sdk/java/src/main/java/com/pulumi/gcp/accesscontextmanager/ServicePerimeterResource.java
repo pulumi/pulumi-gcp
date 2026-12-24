@@ -72,7 +72,7 @@ import javax.annotation.Nullable;
  *             .title("my policy")
  *             .build());
  * 
- *         var service_perimeter_resourceServicePerimeter = new ServicePerimeter("service-perimeter-resourceServicePerimeter", ServicePerimeterArgs.builder()
+ *         var service_perimeter_resourceServicePerimeter = new ServicePerimeter("service-perimeter-resource", ServicePerimeterArgs.builder()
  *             .parent(access_policy.name().applyValue(_name -> String.format("accessPolicies/%s", _name)))
  *             .name(access_policy.name().applyValue(_name -> String.format("accessPolicies/%s/servicePerimeters/restrict_all", _name)))
  *             .title("restrict_all")

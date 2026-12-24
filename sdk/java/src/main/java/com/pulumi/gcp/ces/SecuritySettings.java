@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var securitySettings = new SecuritySettings("securitySettings", SecuritySettingsArgs.builder()
+ *         var securitySettings = new SecuritySettings("security_settings", SecuritySettingsArgs.builder()
  *             .location("us")
  *             .endpointControlPolicy(SecuritySettingsEndpointControlPolicyArgs.builder()
  *                 .enforcementScope("ALWAYS")

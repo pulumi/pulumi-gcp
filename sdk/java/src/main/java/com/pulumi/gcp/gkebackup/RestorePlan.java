@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var allNs = new RestorePlan("allNs", RestorePlanArgs.builder()
+ *         var allNs = new RestorePlan("all_ns", RestorePlanArgs.builder()
  *             .name("restore-all-ns")
  *             .location("us-east1")
  *             .backupPlan(basic.id())
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var rollbackNs = new RestorePlan("rollbackNs", RestorePlanArgs.builder()
+ *         var rollbackNs = new RestorePlan("rollback_ns", RestorePlanArgs.builder()
  *             .name("rollback-ns-rp")
  *             .location("us-east1")
  *             .backupPlan(basic.id())
@@ -204,7 +204,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var rollbackApp = new RestorePlan("rollbackApp", RestorePlanArgs.builder()
+ *         var rollbackApp = new RestorePlan("rollback_app", RestorePlanArgs.builder()
  *             .name("rollback-app-rp")
  *             .location("us-east1")
  *             .backupPlan(basic.id())
@@ -269,7 +269,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var allClusterResources = new RestorePlan("allClusterResources", RestorePlanArgs.builder()
+ *         var allClusterResources = new RestorePlan("all_cluster_resources", RestorePlanArgs.builder()
  *             .name("all-groupkinds-rp")
  *             .location("us-east1")
  *             .backupPlan(basic.id())
@@ -334,7 +334,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var renameNs = new RestorePlan("renameNs", RestorePlanArgs.builder()
+ *         var renameNs = new RestorePlan("rename_ns", RestorePlanArgs.builder()
  *             .name("rename-ns-rp")
  *             .location("us-east1")
  *             .backupPlan(basic.id())
@@ -428,7 +428,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var transformRule = new RestorePlan("transformRule", RestorePlanArgs.builder()
+ *         var transformRule = new RestorePlan("transform_rule", RestorePlanArgs.builder()
  *             .name("transform-rule-rp")
  *             .description("copy nginx env variables")
  *             .labels(Map.of("app", "nginx"))
@@ -511,7 +511,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var gitopsMode = new RestorePlan("gitopsMode", RestorePlanArgs.builder()
+ *         var gitopsMode = new RestorePlan("gitops_mode", RestorePlanArgs.builder()
  *             .name("gitops-mode")
  *             .location("us-east1")
  *             .backupPlan(basic.id())
@@ -576,7 +576,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var restoreOrder = new RestorePlan("restoreOrder", RestorePlanArgs.builder()
+ *         var restoreOrder = new RestorePlan("restore_order", RestorePlanArgs.builder()
  *             .name("restore-order")
  *             .location("us-east1")
  *             .backupPlan(basic.id())
@@ -661,7 +661,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var volumeRes = new RestorePlan("volumeRes", RestorePlanArgs.builder()
+ *         var volumeRes = new RestorePlan("volume_res", RestorePlanArgs.builder()
  *             .name("volume-res")
  *             .location("us-east1")
  *             .backupPlan(basic.id())

@@ -55,12 +55,12 @@ import javax.annotation.Nullable;
  *             .disableOnDestroy(false)
  *             .build());
  * 
- *         var supportTopic = new Topic("supportTopic", TopicArgs.builder()
+ *         var supportTopic = new Topic("support_topic", TopicArgs.builder()
  *             .project("my-project-name")
  *             .name("test-topic")
  *             .build());
  * 
- *         var supportPublisher = new TopicIAMMember("supportPublisher", TopicIAMMemberArgs.builder()
+ *         var supportPublisher = new TopicIAMMember("support_publisher", TopicIAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .topic(supportTopic.id())
  *             .role("roles/pubsub.publisher")
@@ -118,12 +118,12 @@ import javax.annotation.Nullable;
  *             .disableOnDestroy(false)
  *             .build());
  * 
- *         var supportTopic2 = new Topic("supportTopic2", TopicArgs.builder()
+ *         var supportTopic2 = new Topic("support_topic_2", TopicArgs.builder()
  *             .project("my-project-name")
  *             .name("test-topic-2")
  *             .build());
  * 
- *         var supportPublisher2 = new TopicIAMMember("supportPublisher2", TopicIAMMemberArgs.builder()
+ *         var supportPublisher2 = new TopicIAMMember("support_publisher_2", TopicIAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .topic(supportTopic2.id())
  *             .role("roles/pubsub.publisher")

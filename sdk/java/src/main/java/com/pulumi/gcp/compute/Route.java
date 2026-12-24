@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("compute-network")
  *             .build());
  * 
@@ -134,7 +134,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("compute-subnet")
  *             .ipCidrRange("10.0.1.0/24")
  *             .region("us-central1")
@@ -156,7 +156,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(hc.id())
  *             .build());
  * 
- *         var defaultForwardingRule = new ForwardingRule("defaultForwardingRule", ForwardingRuleArgs.builder()
+ *         var defaultForwardingRule = new ForwardingRule("default", ForwardingRuleArgs.builder()
  *             .name("compute-forwarding-rule")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL")
@@ -222,7 +222,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var producerSubnetwork = new Subnetwork("producerSubnetwork", SubnetworkArgs.builder()
+ *         var producerSubnetwork = new Subnetwork("producer", SubnetworkArgs.builder()
  *             .name("producer-subnet")
  *             .ipCidrRange("10.0.1.0/24")
  *             .region("us-central1")
@@ -234,7 +234,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnetwork = new Subnetwork("consumerSubnetwork", SubnetworkArgs.builder()
+ *         var consumerSubnetwork = new Subnetwork("consumer", SubnetworkArgs.builder()
  *             .name("consumer-subnet")
  *             .ipCidrRange("10.0.2.0/24")
  *             .region("us-central1")

@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var securityPolicyTarget = new Folder("securityPolicyTarget", FolderArgs.builder()
+ *         var securityPolicyTarget = new Folder("security_policy_target", FolderArgs.builder()
  *             .displayName("tf-test-secpol")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyAssociation = new OrganizationSecurityPolicyAssociation("policyOrganizationSecurityPolicyAssociation", OrganizationSecurityPolicyAssociationArgs.builder()
+ *         var policyOrganizationSecurityPolicyAssociation = new OrganizationSecurityPolicyAssociation("policy", OrganizationSecurityPolicyAssociationArgs.builder()
  *             .name("tf-test")
  *             .attachmentId(policy.parent())
  *             .policyId(policy.id())
@@ -105,7 +105,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var securityPolicyTarget = new Folder("securityPolicyTarget", FolderArgs.builder()
+ *         var securityPolicyTarget = new Folder("security_policy_target", FolderArgs.builder()
  *             .displayName("tf-test-secpol-_74391")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
@@ -117,7 +117,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyOrganizationSecurityPolicyAssociation = new OrganizationSecurityPolicyAssociation("policyOrganizationSecurityPolicyAssociation", OrganizationSecurityPolicyAssociationArgs.builder()
+ *         var policyOrganizationSecurityPolicyAssociation = new OrganizationSecurityPolicyAssociation("policy", OrganizationSecurityPolicyAssociationArgs.builder()
  *             .name("tf-test")
  *             .attachmentId("organizations/123456789")
  *             .policyId(policy.id())

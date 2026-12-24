@@ -53,13 +53,13 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myFolder = new Folder("myFolder", FolderArgs.builder()
+ *         var myFolder = new Folder("my_folder", FolderArgs.builder()
  *             .displayName("folder-faaf")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var folderAccessApproval = new AccessApprovalSettings("folderAccessApproval", AccessApprovalSettingsArgs.builder()
+ *         var folderAccessApproval = new AccessApprovalSettings("folder_access_approval", AccessApprovalSettingsArgs.builder()
  *             .folderId(myFolder.folderId())
  *             .notificationEmails(            
  *                 "testuser}{@literal @}{@code example.com",
@@ -115,26 +115,26 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myFolder = new Folder("myFolder", FolderArgs.builder()
+ *         var myFolder = new Folder("my_folder", FolderArgs.builder()
  *             .displayName("folder-faak")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var myProject = new Project("myProject", ProjectArgs.builder()
+ *         var myProject = new Project("my_project", ProjectArgs.builder()
  *             .name("My Project")
  *             .projectId("your-project-id")
  *             .folderId(myFolder.name())
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("key-ring")
  *             .location("global")
  *             .project(myProject.projectId())
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("crypto-key")
  *             .keyRing(keyRing.id())
  *             .purpose("ASYMMETRIC_SIGN")
@@ -157,7 +157,7 @@ import javax.annotation.Nullable;
  *             .cryptoKey(cryptoKey.id())
  *             .build());
  * 
- *         var folderAccessApproval = new AccessApprovalSettings("folderAccessApproval", AccessApprovalSettingsArgs.builder()
+ *         var folderAccessApproval = new AccessApprovalSettings("folder_access_approval", AccessApprovalSettingsArgs.builder()
  *             .folderId(myFolder.folderId())
  *             .activeKeyVersion(cryptoKeyVersion.applyValue(_cryptoKeyVersion -> _cryptoKeyVersion.name()))
  *             .enrolledServices(AccessApprovalSettingsEnrolledServiceArgs.builder()

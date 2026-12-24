@@ -86,39 +86,21 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var subscriptionDataset = new Dataset("subscriptionDataset", DatasetArgs.builder()
+ *         var subscriptionDataset = new Dataset("subscription", DatasetArgs.builder()
  *             .datasetId("listing_src_dataset")
  *             .friendlyName("listing_src_dataset")
  *             .description("Dataset for Listing")
  *             .location("us")
  *             .build());
  * 
- *         var subscriptionTable = new Table("subscriptionTable", TableArgs.builder()
+ *         var subscriptionTable = new Table("subscription", TableArgs.builder()
  *             .deletionProtection(false)
  *             .tableId("listing_src_table")
  *             .datasetId(subscriptionDataset.datasetId())
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "post_abbr}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "date}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "DATE}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "post_abbr}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "date}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "DATE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
- *         var subscriptionListing = new Listing("subscriptionListing", ListingArgs.builder()
+ *         var subscriptionListing = new Listing("subscription", ListingArgs.builder()
  *             .location("us")
  *             .dataExchangeId(subscription.dataExchangeId())
  *             .listingId("my_test_listing")
@@ -135,7 +117,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var subscriptionDataExchangeSubscription = new DataExchangeSubscription("subscriptionDataExchangeSubscription", DataExchangeSubscriptionArgs.builder()
+ *         var subscriptionDataExchangeSubscription = new DataExchangeSubscription("subscription", DataExchangeSubscriptionArgs.builder()
  *             .project(subscriptionDataset.project())
  *             .location("us")
  *             .dataExchangeProject(subscription.project())

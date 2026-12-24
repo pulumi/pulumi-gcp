@@ -79,12 +79,12 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var targetForwardingRule = new Network("targetForwardingRule", NetworkArgs.builder()
+ *         var targetForwardingRule = new Network("target_forwarding_rule", NetworkArgs.builder()
  *             .name("tf-test-network-_75092")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var targetForwardingRuleProxySubnetwork = new Subnetwork("targetForwardingRuleProxySubnetwork", SubnetworkArgs.builder()
+ *         var targetForwardingRuleProxySubnetwork = new Subnetwork("target_forwarding_rule_proxy_subnetwork", SubnetworkArgs.builder()
  *             .name("tf-test-proxy-subnetwork-_2605")
  *             .region("us-west2")
  *             .network(targetForwardingRule.id())
@@ -93,14 +93,14 @@ import javax.annotation.Nullable;
  *             .role("ACTIVE")
  *             .build());
  * 
- *         var targetForwardingRuleDefaultSubnetwork = new Subnetwork("targetForwardingRuleDefaultSubnetwork", SubnetworkArgs.builder()
+ *         var targetForwardingRuleDefaultSubnetwork = new Subnetwork("target_forwarding_rule_default_subnetwork", SubnetworkArgs.builder()
  *             .name("tf-test-default-subnetwork-_34535")
  *             .region("us-west2")
  *             .network(targetForwardingRule.id())
  *             .ipCidrRange("10.10.0.0/24")
  *             .build());
  * 
- *         var targetForwardingRuleRegionHealthCheck = new RegionHealthCheck("targetForwardingRuleRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var targetForwardingRuleRegionHealthCheck = new RegionHealthCheck("target_forwarding_rule", RegionHealthCheckArgs.builder()
  *             .name("tf-test-health-check-_22375")
  *             .region("us-west2")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var targetForwardingRuleRegionBackendService = new RegionBackendService("targetForwardingRuleRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var targetForwardingRuleRegionBackendService = new RegionBackendService("target_forwarding_rule", RegionBackendServiceArgs.builder()
  *             .name("tf-test-backend-service-_29439")
  *             .region("us-west2")
  *             .protocol("HTTP")
@@ -116,19 +116,19 @@ import javax.annotation.Nullable;
  *             .healthChecks(targetForwardingRuleRegionHealthCheck.id())
  *             .build());
  * 
- *         var targetForwardingRuleRegionUrlMap = new RegionUrlMap("targetForwardingRuleRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var targetForwardingRuleRegionUrlMap = new RegionUrlMap("target_forwarding_rule", RegionUrlMapArgs.builder()
  *             .name("tf-test-url-map-_87786")
  *             .region("us-west2")
  *             .defaultService(targetForwardingRuleRegionBackendService.id())
  *             .build());
  * 
- *         var targetForwardingRuleRegionTargetHttpProxy = new RegionTargetHttpProxy("targetForwardingRuleRegionTargetHttpProxy", RegionTargetHttpProxyArgs.builder()
+ *         var targetForwardingRuleRegionTargetHttpProxy = new RegionTargetHttpProxy("target_forwarding_rule", RegionTargetHttpProxyArgs.builder()
  *             .name("tf-test-target-http-proxy-_2067")
  *             .region("us-west2")
  *             .urlMap(targetForwardingRuleRegionUrlMap.id())
  *             .build());
  * 
- *         var targetForwardingRuleForwardingRule = new ForwardingRule("targetForwardingRuleForwardingRule", ForwardingRuleArgs.builder()
+ *         var targetForwardingRuleForwardingRule = new ForwardingRule("target_forwarding_rule", ForwardingRuleArgs.builder()
  *             .name("tf-test-forwarding-rule-_40785")
  *             .region("us-west2")
  *             .network(targetForwardingRule.id())
@@ -141,7 +141,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(targetForwardingRuleProxySubnetwork)
  *                 .build());
  * 
- *         var addressGroup1 = new AddressGroup("addressGroup1", AddressGroupArgs.builder()
+ *         var addressGroup1 = new AddressGroup("address_group_1", AddressGroupArgs.builder()
  *             .name("address-group")
  *             .parent(project.id())
  *             .description("Regional address group")
@@ -151,7 +151,7 @@ import javax.annotation.Nullable;
  *             .capacity(100)
  *             .build());
  * 
- *         var secureTagKey1 = new TagKey("secureTagKey1", TagKeyArgs.builder()
+ *         var secureTagKey1 = new TagKey("secure_tag_key_1", TagKeyArgs.builder()
  *             .description("Tag key")
  *             .parent(project.id())
  *             .purpose("GCE_FIREWALL")
@@ -159,7 +159,7 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("network", String.format("%s/default", project.name())))
  *             .build());
  * 
- *         var secureTagValue1 = new TagValue("secureTagValue1", TagValueArgs.builder()
+ *         var secureTagValue1 = new TagValue("secure_tag_value_1", TagValueArgs.builder()
  *             .description("Tag value")
  *             .parent(secureTagKey1.id())
  *             .shortName("tag-value")

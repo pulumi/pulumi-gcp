@@ -67,7 +67,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var vertexaiSa = new ServiceIdentity("vertexaiSa", ServiceIdentityArgs.builder()
+ *         var vertexaiSa = new ServiceIdentity("vertexai_sa", ServiceIdentityArgs.builder()
  *             .service("aiplatform.googleapis.com")
  *             .build());
  * 
@@ -82,13 +82,10 @@ import javax.annotation.Nullable;
  *         var data = new BucketObject("data", BucketObjectArgs.builder()
  *             .name("contents/data.json")
  *             .bucket(bucket.name())
- *             .content("""
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "42}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.5, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "cat}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "feline}&#92;{@code "]}}{@code ]}}{@code
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "43}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.6, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "dog}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "canine}&#92;{@code "]}}{@code ]}}{@code
- *             """)
+ *             .content("}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "42}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.5, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "cat}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "feline}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "43}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.6, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "dog}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "canine}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n")
  *             .build());
  * 
- *         var vertexaiEncrypterdecrypter = new CryptoKeyIAMMember("vertexaiEncrypterdecrypter", CryptoKeyIAMMemberArgs.builder()
+ *         var vertexaiEncrypterdecrypter = new CryptoKeyIAMMember("vertexai_encrypterdecrypter", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("kms-name")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(vertexaiSa.member())
@@ -170,10 +167,7 @@ import javax.annotation.Nullable;
  *         var data = new BucketObject("data", BucketObjectArgs.builder()
  *             .name("contents/data.json")
  *             .bucket(bucket.name())
- *             .content("""
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "42}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.5, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "cat}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "feline}&#92;{@code "]}}{@code ]}}{@code
- * }{&#92;{@code "id}&#92;{@code ": }&#92;{@code "43}&#92;{@code ", }&#92;{@code "embedding}&#92;{@code ": [0.6, 1.0], }&#92;{@code "restricts}&#92;{@code ": [}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "class}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "dog}&#92;{@code ", }&#92;{@code "pet}&#92;{@code "]}}{@code ,}{&#92;{@code "namespace}&#92;{@code ": }&#92;{@code "category}&#92;{@code ", }&#92;{@code "allow}&#92;{@code ": [}&#92;{@code "canine}&#92;{@code "]}}{@code ]}}{@code
- *             """)
+ *             .content("}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "42}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.5, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "cat}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "feline}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n}{&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "43}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ": [0.6, 1.0], }&#92;&#92;&#92;{@code "restricts}&#92;&#92;&#92;{@code ": [}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "class}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "dog}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "pet}&#92;&#92;&#92;{@code "]}}{@code ,}{&#92;&#92;&#92;{@code "namespace}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "allow}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "canine}&#92;&#92;&#92;{@code "]}}{@code ]}}&#92;{@code n")
  *             .build());
  * 
  *         var index = new AiIndex("index", AiIndexArgs.builder()

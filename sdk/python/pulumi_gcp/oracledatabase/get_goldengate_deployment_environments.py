@@ -142,7 +142,7 @@ def get_goldengate_deployment_environments(location: Optional[_builtins.str] = N
         location=pulumi.get(__ret__, 'location'),
         project=pulumi.get(__ret__, 'project'))
 def get_goldengate_deployment_environments_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetGoldengateDeploymentEnvironmentsResult]:
     """
     List all GoldenGate Deployment Environments in a location.

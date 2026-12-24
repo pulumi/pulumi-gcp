@@ -142,8 +142,8 @@ def get_regional_secret_iam_policy(location: Optional[_builtins.str] = None,
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'),
         secret_id=pulumi.get(__ret__, 'secret_id'))
-def get_regional_secret_iam_policy_output(location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_regional_secret_iam_policy_output(location: pulumi.Input[Optional[_builtins.str]] = None,
+                                          project: pulumi.Input[Optional[_builtins.str]] = None,
                                           secret_id: pulumi.Input[Optional[_builtins.str]] = None,
                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegionalSecretIamPolicyResult]:
     """

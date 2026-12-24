@@ -118,7 +118,7 @@ def get_ca_certs(instance: Optional[_builtins.str] = None,
         instance=pulumi.get(__ret__, 'instance'),
         project=pulumi.get(__ret__, 'project'))
 def get_ca_certs_output(instance: pulumi.Input[Optional[_builtins.str]] = None,
-                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                        project: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCaCertsResult]:
     """
     Get all of the trusted Certificate Authorities (CAs) for the specified SQL database instance. For more information see the

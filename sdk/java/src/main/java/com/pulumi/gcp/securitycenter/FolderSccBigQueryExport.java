@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("env", "default"))
  *             .build());
  * 
- *         var customBigQueryExportConfig = new FolderSccBigQueryExport("customBigQueryExportConfig", FolderSccBigQueryExportArgs.builder()
+ *         var customBigQueryExportConfig = new FolderSccBigQueryExport("custom_big_query_export_config", FolderSccBigQueryExportArgs.builder()
  *             .bigQueryExportId("my-export")
  *             .folder(folder.folderId())
  *             .dataset(default_.id())

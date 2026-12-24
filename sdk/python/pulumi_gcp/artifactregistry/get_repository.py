@@ -327,7 +327,7 @@ def get_repository(location: Optional[_builtins.str] = None,
         virtual_repository_configs=pulumi.get(__ret__, 'virtual_repository_configs'),
         vulnerability_scanning_configs=pulumi.get(__ret__, 'vulnerability_scanning_configs'))
 def get_repository_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                          project: pulumi.Input[Optional[_builtins.str]] = None,
                           repository_id: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRepositoryResult]:
     """

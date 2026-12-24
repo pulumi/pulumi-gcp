@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myProject = new Project("myProject", ProjectArgs.builder()
+ *         var myProject = new Project("my_project", ProjectArgs.builder()
  *             .name("tf-test-project")
  *             .projectId("ae-project")
  *             .orgId("123456789")
@@ -72,7 +72,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Wait for 5 minutes seconds to ensure IAM permission propagation completes
- *         var wait300Seconds = new Sleep("wait300Seconds", SleepArgs.builder()
+ *         var wait300Seconds = new Sleep("wait_300_seconds", SleepArgs.builder()
  *             .createDuration("300s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(app)

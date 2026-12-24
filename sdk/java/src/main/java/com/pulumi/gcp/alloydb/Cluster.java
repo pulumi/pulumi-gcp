@@ -90,7 +90,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("alloydb-cluster")
  *             .build());
  * 
@@ -142,11 +142,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("alloydb-network")
  *             .build());
  * 
- *         var defaultCluster = new Cluster("defaultCluster", ClusterArgs.builder()
+ *         var defaultCluster = new Cluster("default", ClusterArgs.builder()
  *             .clusterId("alloydb-cluster")
  *             .location("us-east1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -159,7 +159,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .cluster(defaultCluster.name())
  *             .instanceId("alloydb-instance")
  *             .instanceType("PRIMARY")
@@ -204,11 +204,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("alloydb-network")
  *             .build());
  * 
- *         var defaultCluster = new Cluster("defaultCluster", ClusterArgs.builder()
+ *         var defaultCluster = new Cluster("default", ClusterArgs.builder()
  *             .clusterId("alloydb-cluster")
  *             .location("us-east1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -221,7 +221,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .cluster(defaultCluster.name())
  *             .instanceId("alloydb-instance")
  *             .instanceType("PRIMARY")
@@ -361,7 +361,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("alloydb-network")
  *             .build());
  * 
@@ -375,7 +375,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("alloydb-source-cluster")
  *             .addressType("INTERNAL")
  *             .purpose("VPC_PEERING")
@@ -383,13 +383,13 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var vpcConnection = new Connection("vpcConnection", ConnectionArgs.builder()
+ *         var vpcConnection = new Connection("vpc_connection", ConnectionArgs.builder()
  *             .network(default_.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(privateIpAlloc.name())
  *             .build());
  * 
- *         var sourceInstance = new Instance("sourceInstance", InstanceArgs.builder()
+ *         var sourceInstance = new Instance("source", InstanceArgs.builder()
  *             .cluster(source.name())
  *             .instanceId("alloydb-instance")
  *             .instanceType("PRIMARY")
@@ -400,7 +400,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(vpcConnection)
  *                 .build());
  * 
- *         var sourceBackup = new Backup("sourceBackup", BackupArgs.builder()
+ *         var sourceBackup = new Backup("source", BackupArgs.builder()
  *             .backupId("alloydb-backup")
  *             .location("us-east1")
  *             .clusterName(source.name())
@@ -408,7 +408,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sourceInstance)
  *                 .build());
  * 
- *         var restoredFromBackup = new Cluster("restoredFromBackup", ClusterArgs.builder()
+ *         var restoredFromBackup = new Cluster("restored_from_backup", ClusterArgs.builder()
  *             .clusterId("alloydb-backup-restored")
  *             .location("us-east1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -420,7 +420,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var restoredViaPitr = new Cluster("restoredViaPitr", ClusterArgs.builder()
+ *         var restoredViaPitr = new Cluster("restored_via_pitr", ClusterArgs.builder()
  *             .clusterId("alloydb-pitr-restored")
  *             .location("us-east1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -493,7 +493,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("alloydb-secondary-cluster")
  *             .addressType("INTERNAL")
  *             .purpose("VPC_PEERING")
@@ -501,13 +501,13 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var vpcConnection = new Connection("vpcConnection", ConnectionArgs.builder()
+ *         var vpcConnection = new Connection("vpc_connection", ConnectionArgs.builder()
  *             .network(default_.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(privateIpAlloc.name())
  *             .build());
  * 
- *         var primaryInstance = new Instance("primaryInstance", InstanceArgs.builder()
+ *         var primaryInstance = new Instance("primary", InstanceArgs.builder()
  *             .cluster(primary.name())
  *             .instanceId("alloydb-primary-instance")
  *             .instanceType("PRIMARY")

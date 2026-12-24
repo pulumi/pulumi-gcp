@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var exampleSaas = new SaaS("exampleSaas", SaaSArgs.builder()
+ *         var exampleSaas = new SaaS("example_saas", SaaSArgs.builder()
  *             .saasId("example-saas")
  *             .location("global")
  *             .locations(SaaSLocationArgs.builder()
@@ -66,13 +66,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleUnitkind = new UnitKind("exampleUnitkind", UnitKindArgs.builder()
+ *         var exampleUnitkind = new UnitKind("example_unitkind", UnitKindArgs.builder()
  *             .location("global")
  *             .unitKindId("example-unitkind")
  *             .saas(exampleSaas.id())
  *             .build());
  * 
- *         var examplePrevious = new Release("examplePrevious", ReleaseArgs.builder()
+ *         var examplePrevious = new Release("example_previous", ReleaseArgs.builder()
  *             .location("global")
  *             .releaseId("previous-release")
  *             .unitKind(exampleUnitkind.id())

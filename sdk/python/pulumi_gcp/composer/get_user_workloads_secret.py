@@ -169,8 +169,8 @@ def get_user_workloads_secret(environment: Optional[_builtins.str] = None,
         region=pulumi.get(__ret__, 'region'))
 def get_user_workloads_secret_output(environment: pulumi.Input[Optional[_builtins.str]] = None,
                                      name: pulumi.Input[Optional[_builtins.str]] = None,
-                                     project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                     region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                     project: pulumi.Input[Optional[_builtins.str]] = None,
+                                     region: pulumi.Input[Optional[_builtins.str]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetUserWorkloadsSecretResult]:
     """
     Provides access to Kubernetes Secret configuration for a given project, region

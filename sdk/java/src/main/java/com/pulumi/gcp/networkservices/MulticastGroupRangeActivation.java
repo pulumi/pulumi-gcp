@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var multicastDomain = new MulticastDomain("multicastDomain", MulticastDomainArgs.builder()
+ *         var multicastDomain = new MulticastDomain("multicast_domain", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-domain-mgra")
  *             .location("global")
  *             .adminNetwork(network.id())
@@ -80,7 +80,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(network)
  *                 .build());
  * 
- *         var internalRange = new InternalRange("internalRange", InternalRangeArgs.builder()
+ *         var internalRange = new InternalRange("internal_range", InternalRangeArgs.builder()
  *             .name("test-internal-range-mgra")
  *             .network(network.selfLink())
  *             .usage("FOR_VPC")
@@ -88,20 +88,20 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("224.2.0.2/32")
  *             .build());
  * 
- *         var groupRange = new MulticastGroupRange("groupRange", MulticastGroupRangeArgs.builder()
+ *         var groupRange = new MulticastGroupRange("group_range", MulticastGroupRangeArgs.builder()
  *             .multicastGroupRangeId("test-group-range-mgra")
  *             .location("global")
  *             .reservedInternalRange(internalRange.id())
  *             .multicastDomain(multicastDomain.id())
  *             .build());
  * 
- *         var multicastDomainActivation = new MulticastDomainActivation("multicastDomainActivation", MulticastDomainActivationArgs.builder()
+ *         var multicastDomainActivation = new MulticastDomainActivation("multicast_domain_activation", MulticastDomainActivationArgs.builder()
  *             .multicastDomainActivationId("test-domain-activation-mgra")
  *             .location("us-central1-b")
  *             .multicastDomain(multicastDomain.id())
  *             .build());
  * 
- *         var mgraTest = new MulticastGroupRangeActivation("mgraTest", MulticastGroupRangeActivationArgs.builder()
+ *         var mgraTest = new MulticastGroupRangeActivation("mgra_test", MulticastGroupRangeActivationArgs.builder()
  *             .multicastGroupRangeActivationId("test-mgra-mgra")
  *             .location("us-central1-b")
  *             .description("my description")

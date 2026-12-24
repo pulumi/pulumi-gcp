@@ -396,7 +396,7 @@ def get_backup_vault(backup_vault_id: Optional[_builtins.str] = None,
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_backup_vault_output(backup_vault_id: pulumi.Input[Optional[_builtins.str]] = None,
                             location: pulumi.Input[Optional[_builtins.str]] = None,
-                            project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            project: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackupVaultResult]:
     """
     A Backup and DRBackupVault.

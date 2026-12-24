@@ -66,13 +66,13 @@ import javax.annotation.Nullable;
  *             .location("us-east1")
  *             .build());
  * 
- *         var exampleKey = new CryptoKey("exampleKey", CryptoKeyArgs.builder()
+ *         var exampleKey = new CryptoKey("example_key", CryptoKeyArgs.builder()
  *             .name("example-crypto-key-name")
  *             .keyRing(keyring.id())
  *             .build());
  * 
  *         // Grant the Encrypter/Decrypter role to the Dataform service agent on the KMS key
- *         var cryptoKeyBinding = new CryptoKeyIAMMember("cryptoKeyBinding", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKeyBinding = new CryptoKeyIAMMember("crypto_key_binding", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(exampleKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-dataform.iam.gserviceaccount.com", project.number()))

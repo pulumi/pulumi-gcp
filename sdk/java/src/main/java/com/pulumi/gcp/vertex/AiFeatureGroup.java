@@ -58,34 +58,21 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var sampleDataset = new Dataset("sampleDataset", DatasetArgs.builder()
+ *         var sampleDataset = new Dataset("sample_dataset", DatasetArgs.builder()
  *             .datasetId("job_load_dataset")
  *             .friendlyName("test")
  *             .description("This is a test description")
  *             .location("US")
  *             .build());
  * 
- *         var sampleTable = new Table("sampleTable", TableArgs.builder()
+ *         var sampleTable = new Table("sample_table", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(sampleDataset.datasetId())
  *             .tableId("job_load_table")
- *             .schema("""
- * [
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_id}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_timestamp}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "TIMESTAMP}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_id}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_timestamp}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "TIMESTAMP}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
- *         var featureGroup = new AiFeatureGroup("featureGroup", AiFeatureGroupArgs.builder()
+ *         var featureGroup = new AiFeatureGroup("feature_group", AiFeatureGroupArgs.builder()
  *             .name("example_feature_group")
  *             .description("A sample feature group")
  *             .region("us-central1")
@@ -96,7 +83,7 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var datasetId = values.t2;
  *                         var tableId = values.t3;
- *                         return String.format("bq://%s.%s.%s", project,datasetId,tableId);
+ *                         return String.format("bq://%s.%s.%s", project, datasetId, tableId);
  *                     }}{@code ))
  *                     .build())
  *                 .entityIdColumns("feature_id")

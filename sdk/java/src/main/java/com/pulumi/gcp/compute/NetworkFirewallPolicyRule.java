@@ -65,7 +65,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var basicGlobalNetworksecurityAddressGroup = new AddressGroup("basicGlobalNetworksecurityAddressGroup", AddressGroupArgs.builder()
+ *         var basicGlobalNetworksecurityAddressGroup = new AddressGroup("basic_global_networksecurity_address_group", AddressGroupArgs.builder()
  *             .name("address-group")
  *             .parent("projects/my-project-name")
  *             .description("Sample global networksecurity_address_group")
@@ -75,17 +75,17 @@ import javax.annotation.Nullable;
  *             .capacity(100)
  *             .build());
  * 
- *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basicNetworkFirewallPolicy", NetworkFirewallPolicyArgs.builder()
+ *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basic_network_firewall_policy", NetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample global network firewall policy")
  *             .project("my-project-name")
  *             .build());
  * 
- *         var basicNetwork = new Network("basicNetwork", NetworkArgs.builder()
+ *         var basicNetwork = new Network("basic_network", NetworkArgs.builder()
  *             .name("network")
  *             .build());
  * 
- *         var basicKey = new TagKey("basicKey", TagKeyArgs.builder()
+ *         var basicKey = new TagKey("basic_key", TagKeyArgs.builder()
  *             .description("For keyname resources.")
  *             .parent("organizations/123456789")
  *             .purpose("GCE_FIREWALL")
@@ -93,7 +93,7 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("network", basicNetwork.name().applyValue(_name -> String.format("my-project-name/%s", _name))))
  *             .build());
  * 
- *         var basicValue = new TagValue("basicValue", TagValueArgs.builder()
+ *         var basicValue = new TagValue("basic_value", TagValueArgs.builder()
  *             .description("For valuename resources.")
  *             .parent(basicKey.id())
  *             .shortName("tag-value")
@@ -157,7 +157,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basicNetworkFirewallPolicy", NetworkFirewallPolicyArgs.builder()
+ *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basic_network_firewall_policy", NetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample global network firewall policy")
  *             .project("my-project-name")
@@ -216,7 +216,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basicNetworkFirewallPolicy", NetworkFirewallPolicyArgs.builder()
+ *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basic_network_firewall_policy", NetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample global network firewall policy")
  *             .project("my-project-name")
@@ -278,7 +278,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basicNetworkFirewallPolicy", NetworkFirewallPolicyArgs.builder()
+ *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basic_network_firewall_policy", NetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample global network firewall policy")
  *             .project("my-project-name")
@@ -337,7 +337,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basicNetworkFirewallPolicy", NetworkFirewallPolicyArgs.builder()
+ *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basic_network_firewall_policy", NetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample global network firewall policy")
  *             .project("my-project-name")
@@ -446,7 +446,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("backend-service")
  *             .region("us-central1")
  *             .protocol("HTTP")
@@ -454,13 +454,13 @@ import javax.annotation.Nullable;
  *             .healthChecks(default_.id())
  *             .build());
  * 
- *         var defaultRegionUrlMap = new RegionUrlMap("defaultRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var defaultRegionUrlMap = new RegionUrlMap("default", RegionUrlMapArgs.builder()
  *             .name("url-map")
  *             .region("us-central1")
  *             .defaultService(defaultRegionBackendService.id())
  *             .build());
  * 
- *         var defaultRegionTargetHttpProxy = new RegionTargetHttpProxy("defaultRegionTargetHttpProxy", RegionTargetHttpProxyArgs.builder()
+ *         var defaultRegionTargetHttpProxy = new RegionTargetHttpProxy("default", RegionTargetHttpProxyArgs.builder()
  *             .name("target-http-proxy")
  *             .region("us-central1")
  *             .urlMap(defaultRegionUrlMap.id())
@@ -479,7 +479,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(proxy)
  *                 .build());
  * 
- *         var fwPolicy = new NetworkFirewallPolicy("fwPolicy", NetworkFirewallPolicyArgs.builder()
+ *         var fwPolicy = new NetworkFirewallPolicy("fw_policy", NetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .project("my-project-name")
  *             .build());
@@ -499,7 +499,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var globalAssoc = new NetworkFirewallPolicyAssociation("globalAssoc", NetworkFirewallPolicyAssociationArgs.builder()
+ *         var globalAssoc = new NetworkFirewallPolicyAssociation("global_assoc", NetworkFirewallPolicyAssociationArgs.builder()
  *             .name("global-policy-assoc")
  *             .firewallPolicy(fwPolicy.id())
  *             .attachmentTarget(net.id())

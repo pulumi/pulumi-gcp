@@ -179,7 +179,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("kms-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-artifactregistry.iam.gserviceaccount.com", project.number()))
@@ -361,7 +361,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var example_remote_secretVersion = new SecretVersion("example-remote-secretVersion", SecretVersionArgs.builder()
+ *         var example_remote_secretVersion = new SecretVersion("example-remote-secret_version", SecretVersionArgs.builder()
  *             .secret(example_remote_secret.id())
  *             .secretData("remote-password")
  *             .build());
@@ -636,7 +636,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var example_remote_secretVersion = new SecretVersion("example-remote-secretVersion", SecretVersionArgs.builder()
+ *         var example_remote_secretVersion = new SecretVersion("example-remote-secret_version", SecretVersionArgs.builder()
  *             .secret(example_remote_secret.id())
  *             .secretData("remote-password")
  *             .build());
@@ -723,7 +723,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var example_remote_secretVersion = new SecretVersion("example-remote-secretVersion", SecretVersionArgs.builder()
+ *         var example_remote_secretVersion = new SecretVersion("example-remote-secret_version", SecretVersionArgs.builder()
  *             .secret(example_remote_secret.id())
  *             .secretData("remote-password")
  *             .build());
@@ -812,7 +812,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var example_remote_secretVersion = new SecretVersion("example-remote-secretVersion", SecretVersionArgs.builder()
+ *         var example_remote_secretVersion = new SecretVersion("example-remote-secret_version", SecretVersionArgs.builder()
  *             .secret(example_remote_secret.id())
  *             .secretData("remote-password")
  *             .build());
@@ -901,7 +901,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var example_remote_secretVersion = new SecretVersion("example-remote-secretVersion", SecretVersionArgs.builder()
+ *         var example_remote_secretVersion = new SecretVersion("example-remote-secret_version", SecretVersionArgs.builder()
  *             .secret(example_remote_secret.id())
  *             .secretData("remote-password")
  *             .build());
@@ -990,7 +990,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var example_remote_secretVersion = new SecretVersion("example-remote-secretVersion", SecretVersionArgs.builder()
+ *         var example_remote_secretVersion = new SecretVersion("example-remote-secret_version", SecretVersionArgs.builder()
  *             .secret(example_remote_secret.id())
  *             .secretData("remote-password")
  *             .build());
@@ -1055,7 +1055,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var upstreamRepo = new Repository("upstreamRepo", RepositoryArgs.builder()
+ *         var upstreamRepo = new Repository("upstream_repo", RepositoryArgs.builder()
  *             .location("us-central1")
  *             .repositoryId("example-upstream-repo")
  *             .description("example upstream repository")
@@ -1113,7 +1113,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var upstreamRepo = new Repository("upstreamRepo", RepositoryArgs.builder()
+ *         var upstreamRepo = new Repository("upstream_repo", RepositoryArgs.builder()
  *             .location("us-central1")
  *             .repositoryId("example-upstream-repo")
  *             .description("example upstream repository")
@@ -1190,7 +1190,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var example_remote_secretVersion = new SecretVersion("example-remote-secretVersion", SecretVersionArgs.builder()
+ *         var example_remote_secretVersion = new SecretVersion("example-remote-secret_version", SecretVersionArgs.builder()
  *             .secret(example_remote_secret.id())
  *             .secretData("remote-password")
  *             .build());

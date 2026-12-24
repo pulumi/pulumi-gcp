@@ -71,14 +71,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("test-health-source-bs")
  *             .region("us-central1")
  *             .healthChecks(default_.id())
  *             .loadBalancingScheme("INTERNAL")
  *             .build());
  * 
- *         var exampleTestHealthSource = new RegionHealthSource("exampleTestHealthSource", RegionHealthSourceArgs.builder()
+ *         var exampleTestHealthSource = new RegionHealthSource("example_test_health_source", RegionHealthSourceArgs.builder()
  *             .name("test-health-source")
  *             .description("Example health source basic")
  *             .region("us-central1")

@@ -96,7 +96,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultEdgeCacheService = new EdgeCacheService("defaultEdgeCacheService", EdgeCacheServiceArgs.builder()
+ *         var defaultEdgeCacheService = new EdgeCacheService("default", EdgeCacheServiceArgs.builder()
  *             .name("my-service")
  *             .description("my edge cache service")
  *             .routing(EdgeCacheServiceRoutingArgs.builder()
@@ -149,7 +149,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultCdnEdgeExtension = new CdnEdgeExtension("defaultCdnEdgeExtension", CdnEdgeExtensionArgs.builder()
+ *         var defaultCdnEdgeExtension = new CdnEdgeExtension("default", CdnEdgeExtensionArgs.builder()
  *             .name("my-cdn-edge-ext")
  *             .description("my cdn edge extension")
  *             .location("global")

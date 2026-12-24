@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .httpsHealthCheck(HealthCheckHttpsHealthCheckArgs.builder()
  *                 .port(443)
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("my-tls-route")
  *             .description("my description")
  *             .rules(TlsRouteRuleArgs.builder()
@@ -126,7 +126,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .region("europe-west4")
  *             .timeoutSec(1)
@@ -145,7 +145,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("my-tls-route")
  *             .location("europe-west4")
  *             .rules(TlsRouteRuleArgs.builder()
@@ -200,7 +200,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .httpsHealthCheck(HealthCheckHttpsHealthCheckArgs.builder()
  *                 .port(443)
@@ -213,13 +213,13 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultMesh = new Mesh("defaultMesh", MeshArgs.builder()
+ *         var defaultMesh = new Mesh("default", MeshArgs.builder()
  *             .name("my-tls-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("my-tls-route")
  *             .description("my description")
  *             .meshes(defaultMesh.id())
@@ -277,7 +277,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .httpsHealthCheck(HealthCheckHttpsHealthCheckArgs.builder()
  *                 .port(443)
@@ -290,7 +290,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultGateway = new Gateway("defaultGateway", GatewayArgs.builder()
+ *         var defaultGateway = new Gateway("default", GatewayArgs.builder()
  *             .name("my-tls-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")
@@ -299,7 +299,7 @@ import javax.annotation.Nullable;
  *             .ports(443)
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("my-tls-route")
  *             .description("my description")
  *             .gateways(defaultGateway.id())
@@ -357,7 +357,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("my-health-check")
  *             .httpsHealthCheck(HealthCheckHttpsHealthCheckArgs.builder()
  *                 .port(443)
@@ -371,12 +371,12 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultTargetTCPProxy = new TargetTCPProxy("defaultTargetTCPProxy", TargetTCPProxyArgs.builder()
+ *         var defaultTargetTCPProxy = new TargetTCPProxy("default", TargetTCPProxyArgs.builder()
  *             .name("my-target-tcp-proxy")
  *             .loadBalancingScheme("INTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("my-tls-route")
  *             .targetProxies(defaultTargetTCPProxy.id())
  *             .rules(TlsRouteRuleArgs.builder()
@@ -431,7 +431,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("my-health-check")
  *             .region("europe-west4")
  *             .timeoutSec(1)
@@ -450,13 +450,13 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultRegionTargetTcpProxy = new RegionTargetTcpProxy("defaultRegionTargetTcpProxy", RegionTargetTcpProxyArgs.builder()
+ *         var defaultRegionTargetTcpProxy = new RegionTargetTcpProxy("default", RegionTargetTcpProxyArgs.builder()
  *             .name("my-target-tcp-proxy")
  *             .region("europe-west4")
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("my-tls-route")
  *             .location("europe-west4")
  *             .targetProxies(defaultRegionTargetTcpProxy.selfLink())

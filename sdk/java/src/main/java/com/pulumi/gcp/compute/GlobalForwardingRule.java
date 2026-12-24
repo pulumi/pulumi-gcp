@@ -67,7 +67,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -85,7 +85,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("target-proxy-url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -103,7 +103,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTargetHttpProxy = new TargetHttpProxy("defaultTargetHttpProxy", TargetHttpProxyArgs.builder()
+ *         var defaultTargetHttpProxy = new TargetHttpProxy("default", TargetHttpProxyArgs.builder()
  *             .name("target-proxy")
  *             .description("a description")
  *             .urlMap(defaultURLMap.id())
@@ -173,7 +173,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var instanceTemplate = new InstanceTemplate("instanceTemplate", InstanceTemplateArgs.builder()
+ *         var instanceTemplate = new InstanceTemplate("instance_template", InstanceTemplateArgs.builder()
  *             .name("backend-template")
  *             .machineType("e2-medium")
  *             .networkInterfaces(InstanceTemplateNetworkInterfaceArgs.builder()
@@ -197,7 +197,7 @@ import javax.annotation.Nullable;
  *             .targetSize(1)
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -206,7 +206,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -221,7 +221,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("target-proxy-url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -239,7 +239,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTargetHttpProxy = new TargetHttpProxy("defaultTargetHttpProxy", TargetHttpProxyArgs.builder()
+ *         var defaultTargetHttpProxy = new TargetHttpProxy("default", TargetHttpProxyArgs.builder()
  *             .name("target-proxy")
  *             .description("a description")
  *             .urlMap(defaultURLMap.id())
@@ -298,7 +298,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -306,7 +306,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("target-proxy-url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -324,7 +324,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTargetHttpProxy = new TargetHttpProxy("defaultTargetHttpProxy", TargetHttpProxyArgs.builder()
+ *         var defaultTargetHttpProxy = new TargetHttpProxy("default", TargetHttpProxyArgs.builder()
  *             .name("target-proxy")
  *             .description("a description")
  *             .urlMap(defaultURLMap.id())
@@ -399,7 +399,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var internalSubnetwork = new Subnetwork("internalSubnetwork", SubnetworkArgs.builder()
+ *         var internalSubnetwork = new Subnetwork("internal", SubnetworkArgs.builder()
  *             .name("my-subnetwork")
  *             .network(internal.id())
  *             .ipCidrRange(subnetworkCidr)
@@ -408,7 +408,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Zonal NEG with GCE_VM_IP_PORT
- *         var defaultNetworkEndpointGroup = new NetworkEndpointGroup("defaultNetworkEndpointGroup", NetworkEndpointGroupArgs.builder()
+ *         var defaultNetworkEndpointGroup = new NetworkEndpointGroup("default", NetworkEndpointGroupArgs.builder()
  *             .name("default-neg")
  *             .network(default_.id())
  *             .defaultPort(90)
@@ -417,7 +417,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Zonal NEG with GCE_VM_IP
- *         var internalNetworkEndpointGroup = new NetworkEndpointGroup("internalNetworkEndpointGroup", NetworkEndpointGroupArgs.builder()
+ *         var internalNetworkEndpointGroup = new NetworkEndpointGroup("internal", NetworkEndpointGroupArgs.builder()
  *             .name("internal-neg")
  *             .network(internal.id())
  *             .subnetwork(internalSubnetwork.id())
@@ -440,7 +440,7 @@ import javax.annotation.Nullable;
  *             .ipAddress("127.0.0.1")
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .timeoutSec(1)
  *             .checkIntervalSec(1)
@@ -450,7 +450,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Backend service for Zonal NEG
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-default")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -464,7 +464,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Backgend service for Hybrid NEG
- *         var hybridBackendService = new BackendService("hybridBackendService", BackendServiceArgs.builder()
+ *         var hybridBackendService = new BackendService("hybrid", BackendServiceArgs.builder()
  *             .name("backend-hybrid")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -477,7 +477,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("target-proxy-url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -500,13 +500,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTargetHttpProxy = new TargetHttpProxy("defaultTargetHttpProxy", TargetHttpProxyArgs.builder()
+ *         var defaultTargetHttpProxy = new TargetHttpProxy("default", TargetHttpProxyArgs.builder()
  *             .name("target-proxy")
  *             .description("a description")
  *             .urlMap(defaultURLMap.id())
  *             .build());
  * 
- *         var defaultGlobalForwardingRule = new GlobalForwardingRule("defaultGlobalForwardingRule", GlobalForwardingRuleArgs.builder()
+ *         var defaultGlobalForwardingRule = new GlobalForwardingRule("default", GlobalForwardingRuleArgs.builder()
  *             .name("global-rule")
  *             .target(defaultTargetHttpProxy.id())
  *             .portRange("80")
@@ -554,7 +554,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var vpcSubnetwork = new Subnetwork("vpcSubnetwork", SubnetworkArgs.builder()
+ *         var vpcSubnetwork = new Subnetwork("vpc_subnetwork", SubnetworkArgs.builder()
  *             .project(network.project())
  *             .name("my-subnetwork")
  *             .ipCidrRange("10.2.0.0/16")
@@ -572,7 +572,7 @@ import javax.annotation.Nullable;
  *             .address("100.100.100.106")
  *             .build());
  * 
- *         var defaultGlobalForwardingRule = new GlobalForwardingRule("defaultGlobalForwardingRule", GlobalForwardingRuleArgs.builder()
+ *         var defaultGlobalForwardingRule = new GlobalForwardingRule("default", GlobalForwardingRuleArgs.builder()
  *             .project(network.project())
  *             .name("globalrule")
  *             .target("all-apis")
@@ -626,7 +626,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var vpcSubnetwork = new Subnetwork("vpcSubnetwork", SubnetworkArgs.builder()
+ *         var vpcSubnetwork = new Subnetwork("vpc_subnetwork", SubnetworkArgs.builder()
  *             .project(network.project())
  *             .name("my-subnetwork")
  *             .ipCidrRange("10.2.0.0/16")
@@ -644,7 +644,7 @@ import javax.annotation.Nullable;
  *             .address("100.100.100.106")
  *             .build());
  * 
- *         var defaultGlobalForwardingRule = new GlobalForwardingRule("defaultGlobalForwardingRule", GlobalForwardingRuleArgs.builder()
+ *         var defaultGlobalForwardingRule = new GlobalForwardingRule("default", GlobalForwardingRuleArgs.builder()
  *             .project(network.project())
  *             .name("globalrule")
  *             .target("all-apis")

@@ -125,7 +125,7 @@ def get_access_policy(parent: Optional[_builtins.str] = None,
         scopes=pulumi.get(__ret__, 'scopes'),
         title=pulumi.get(__ret__, 'title'))
 def get_access_policy_output(parent: pulumi.Input[Optional[_builtins.str]] = None,
-                             scopes: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
+                             scopes: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAccessPolicyResult]:
     """
     Get information about an Access Context Manager AccessPolicy.

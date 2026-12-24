@@ -71,13 +71,13 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait30Seconds = new Sleep("wait30Seconds", SleepArgs.builder()
+ *         var wait30Seconds = new Sleep("wait_30_seconds", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(database)
  *                 .build());
  * 
- *         var changeStream = new ChangeStream("changeStream", ChangeStreamArgs.builder()
+ *         var changeStream = new ChangeStream("change_stream", ChangeStreamArgs.builder()
  *             .project("my-project-name")
  *             .database(database.name())
  *             .name("my-change-stream")
@@ -132,13 +132,13 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait30Seconds = new Sleep("wait30Seconds", SleepArgs.builder()
+ *         var wait30Seconds = new Sleep("wait_30_seconds", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(database)
  *                 .build());
  * 
- *         var changeStream = new ChangeStream("changeStream", ChangeStreamArgs.builder()
+ *         var changeStream = new ChangeStream("change_stream", ChangeStreamArgs.builder()
  *             .project("my-project-name")
  *             .database(database.name())
  *             .name("my-change-stream")

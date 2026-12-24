@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *             .zone("us-central1-a")
  *             .build());
  * 
- *         var snapDisk = new Snapshot("snapDisk", SnapshotArgs.builder()
+ *         var snapDisk = new Snapshot("snap_disk", SnapshotArgs.builder()
  *             .name("snapDisk")
  *             .sourceDisk(disk.name())
  *             .zone("us-central1-a")
@@ -112,7 +112,7 @@ import javax.annotation.Nullable;
  *                 "us-central1-f")
  *             .build());
  * 
- *         var dailyBackup = new ResourcePolicy("dailyBackup", ResourcePolicyArgs.builder()
+ *         var dailyBackup = new ResourcePolicy("daily_backup", ResourcePolicyArgs.builder()
  *             .name("every-day-4am")
  *             .region("us-central1")
  *             .snapshotSchedulePolicy(ResourcePolicySnapshotSchedulePolicyArgs.builder()
@@ -125,7 +125,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionInstanceTemplate = new RegionInstanceTemplate("defaultRegionInstanceTemplate", RegionInstanceTemplateArgs.builder()
+ *         var defaultRegionInstanceTemplate = new RegionInstanceTemplate("default", RegionInstanceTemplateArgs.builder()
  *             .name("appserver-template")
  *             .description("This template is used to create app server instances.")
  *             .tags(            
@@ -197,7 +197,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+ *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
  *             .build());
  * 
  *         final var myImage = ComputeFunctions.getImage(GetImageArgs.builder()
@@ -225,42 +225,8 @@ import javax.annotation.Nullable;
  *                 .automaticRestart(true)
  *                 .build())
  *             .metadata(Map.ofEntries(
- *                 Map.entry("gce-software-declaration", """
- * }{{@code
- *   }&#92;{@code "softwareRecipes}&#92;{@code ": [}{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "install-gce-service-proxy-agent}&#92;{@code ",
- *     }&#92;{@code "desired_state}&#92;{@code ": }&#92;{@code "INSTALLED}&#92;{@code ",
- *     }&#92;{@code "installSteps}&#92;{@code ": [}{{@code
- *       }&#92;{@code "scriptRun}&#92;{@code ": }{{@code
- *         }&#92;{@code "script}&#92;{@code ": }&#92;{@code "#! /bin/bash}&#92;{@code
- * ZONE=$(curl --silent http://metadata.google.internal/computeMetadata/v1/instance/zone -H Metadata-Flavor:Google | cut -d/ -f4 )}&#92;{@code
- * export SERVICE_PROXY_AGENT_DIRECTORY=$(mktemp -d)}&#92;{@code
- * sudo gsutil cp   gs://gce-service-proxy-}&#92;{@code "$ZONE}&#92;{@code "/service-proxy-agent/releases/service-proxy-agent-0.2.tgz   }&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;{@code "   || sudo gsutil cp     gs://gce-service-proxy/service-proxy-agent/releases/service-proxy-agent-0.2.tgz     }&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;{@code "}&#92;{@code
- * sudo tar -xzf }&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;{@code "/service-proxy-agent-0.2.tgz -C }&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;{@code "}&#92;{@code
- * }&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;{@code "/service-proxy-agent/service-proxy-agent-bootstrap.sh}&#92;{@code "
- *       }}{@code
- *     }}{@code ]
- *   }}{@code ]
- * }}{@code
- *                 """),
- *                 Map.entry("gce-service-proxy", """
- * }{{@code
- *   }&#92;{@code "api-version}&#92;{@code ": }&#92;{@code "0.2}&#92;{@code ",
- *   }&#92;{@code "proxy-spec}&#92;{@code ": }{{@code
- *     }&#92;{@code "proxy-port}&#92;{@code ": 15001,
- *     }&#92;{@code "network}&#92;{@code ": }&#92;{@code "my-network}&#92;{@code ",
- *     }&#92;{@code "tracing}&#92;{@code ": }&#92;{@code "ON}&#92;{@code ",
- *     }&#92;{@code "access-log}&#92;{@code ": }&#92;{@code "/var/log/envoy/access.log}&#92;{@code "
- *   }}{@code
- *   }&#92;{@code "service}&#92;{@code ": }{{@code
- *     }&#92;{@code "serving-ports}&#92;{@code ": [80, 81]
- *   }}{@code ,
- *  }&#92;{@code "labels}&#92;{@code ": }{{@code
- *    }&#92;{@code "app_name}&#92;{@code ": }&#92;{@code "bookserver_app}&#92;{@code ",
- *    }&#92;{@code "app_version}&#92;{@code ": }&#92;{@code "STABLE}&#92;{@code "
- *   }}{@code
- * }}{@code
- *                 """),
+ *                 Map.entry("gce-software-declaration", "}{&#92;{@code n  }&#92;&#92;&#92;{@code "softwareRecipes}&#92;&#92;&#92;{@code ": [}{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "install-gce-service-proxy-agent}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "desired_state}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INSTALLED}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "installSteps}&#92;&#92;&#92;{@code ": [}{&#92;{@code n      }&#92;&#92;&#92;{@code "scriptRun}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "script}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "#! /bin/bash}&#92;&#92;&#92;{@code nZONE=$(curl --silent http://metadata.google.internal/computeMetadata/v1/instance/zone -H Metadata-Flavor:Google | cut -d/ -f4 )}&#92;&#92;&#92;{@code nexport SERVICE_PROXY_AGENT_DIRECTORY=$(mktemp -d)}&#92;&#92;&#92;{@code nsudo gsutil cp   gs://gce-service-proxy-}&#92;&#92;&#92;{@code "$ZONE}&#92;&#92;&#92;{@code "/service-proxy-agent/releases/service-proxy-agent-0.2.tgz   }&#92;&#92;&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;&#92;&#92;{@code "   || sudo gsutil cp     gs://gce-service-proxy/service-proxy-agent/releases/service-proxy-agent-0.2.tgz     }&#92;&#92;&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;&#92;&#92;{@code "}&#92;&#92;&#92;{@code nsudo tar -xzf }&#92;&#92;&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;&#92;&#92;{@code "/service-proxy-agent-0.2.tgz -C }&#92;&#92;&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;&#92;&#92;{@code "}&#92;&#92;&#92;{@code n}&#92;&#92;&#92;{@code "$SERVICE_PROXY_AGENT_DIRECTORY}&#92;&#92;&#92;{@code "/service-proxy-agent/service-proxy-agent-bootstrap.sh}&#92;&#92;&#92;{@code "}&#92;{@code n      }}&#92;{@code n    }}{@code ]}&#92;{@code n  }}{@code ]}&#92;{@code n}}&#92;{@code n"),
+ *                 Map.entry("gce-service-proxy", "}{&#92;{@code n  }&#92;&#92;&#92;{@code "api-version}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "0.2}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "proxy-spec}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "proxy-port}&#92;&#92;&#92;{@code ": 15001,}&#92;{@code n    }&#92;&#92;&#92;{@code "network}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "my-network}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "tracing}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ON}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "access-log}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "/var/log/envoy/access.log}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n  }&#92;&#92;&#92;{@code "service}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "serving-ports}&#92;&#92;&#92;{@code ": [80, 81]}&#92;{@code n  }}{@code ,}&#92;{@code n }&#92;&#92;&#92;{@code "labels}&#92;&#92;&#92;{@code ": }{&#92;{@code n   }&#92;&#92;&#92;{@code "app_name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "bookserver_app}&#92;&#92;&#92;{@code ",}&#92;{@code n   }&#92;&#92;&#92;{@code "app_version}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n"),
  *                 Map.entry("enable-guest-attributes", "true"),
  *                 Map.entry("enable-osconfig", "true")
  *             ))
@@ -323,7 +289,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var instanceTemplate = new RegionInstanceTemplate("instanceTemplate", RegionInstanceTemplateArgs.builder()
+ *         var instanceTemplate = new RegionInstanceTemplate("instance_template", RegionInstanceTemplateArgs.builder()
  *             .namePrefix("instance-template-")
  *             .machineType("e2-medium")
  *             .region("us-central1")
@@ -364,7 +330,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var instanceTemplate = new RegionInstanceTemplate("instanceTemplate", RegionInstanceTemplateArgs.builder()
+ *         var instanceTemplate = new RegionInstanceTemplate("instance_template", RegionInstanceTemplateArgs.builder()
  *             .namePrefix("instance-template-")
  *             .machineType("e2-medium")
  *             .region("us-central1")

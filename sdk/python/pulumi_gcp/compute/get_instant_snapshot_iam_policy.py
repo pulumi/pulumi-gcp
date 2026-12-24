@@ -142,8 +142,8 @@ def get_instant_snapshot_iam_policy(name: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         zone=pulumi.get(__ret__, 'zone'))
 def get_instant_snapshot_iam_policy_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                           zone: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                           project: pulumi.Input[Optional[_builtins.str]] = None,
+                                           zone: pulumi.Input[Optional[_builtins.str]] = None,
                                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetInstantSnapshotIamPolicyResult]:
     """
     Retrieves the current IAM policy data for instantsnapshot

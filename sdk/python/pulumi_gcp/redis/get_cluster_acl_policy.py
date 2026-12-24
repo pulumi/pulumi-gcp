@@ -162,8 +162,8 @@ def get_cluster_acl_policy(acl_policy_id: Optional[_builtins.str] = None,
         rules=pulumi.get(__ret__, 'rules'),
         state=pulumi.get(__ret__, 'state'))
 def get_cluster_acl_policy_output(acl_policy_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                  location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  location: pulumi.Input[Optional[_builtins.str]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetClusterAclPolicyResult]:
     """
     Get information about a Google Cloud Redis Cluster ACL policy. For more information see the [official documentation](https://cloud.google.com/memorystore/docs/redis) or the [API documentation](https://cloud.google.com/memorystore/docs/redis/reference/rest).

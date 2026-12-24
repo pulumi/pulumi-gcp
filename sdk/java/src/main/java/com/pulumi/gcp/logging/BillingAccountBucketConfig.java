@@ -51,7 +51,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = OrganizationsFunctions.getBillingAccount(GetBillingAccountArgs.builder()
+ *         final var default_ = OrganizationsFunctions.getBillingAccount(GetBillingAccountArgs.builder()
  *             .billingAccount("00AA00-000AAA-00AA0A")
  *             .build());
  * 

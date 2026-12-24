@@ -136,10 +136,10 @@ def get_control_project_intelligence_findings_summary(filter: Optional[_builtins
         location=pulumi.get(__ret__, 'location'),
         project=pulumi.get(__ret__, 'project'),
         resource_scope=pulumi.get(__ret__, 'resource_scope'))
-def get_control_project_intelligence_findings_summary_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                             location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                             project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                             resource_scope: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_control_project_intelligence_findings_summary_output(filter: pulumi.Input[Optional[_builtins.str]] = None,
+                                                             location: pulumi.Input[Optional[_builtins.str]] = None,
+                                                             project: pulumi.Input[Optional[_builtins.str]] = None,
+                                                             resource_scope: pulumi.Input[Optional[_builtins.str]] = None,
                                                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetControlProjectIntelligenceFindingsSummaryResult]:
     """
     Summarizes Cloud Storage intelligence findings in a specified project and location.

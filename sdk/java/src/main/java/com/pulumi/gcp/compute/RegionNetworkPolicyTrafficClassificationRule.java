@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicRegionalNetworkPolicy = new RegionNetworkPolicy("basicRegionalNetworkPolicy", RegionNetworkPolicyArgs.builder()
+ *         var basicRegionalNetworkPolicy = new RegionNetworkPolicy("basic_regional_network_policy", RegionNetworkPolicyArgs.builder()
  *             .name("nw-policy")
  *             .description("Sample regional network firewall policy")
  *             .project("my-project-name")

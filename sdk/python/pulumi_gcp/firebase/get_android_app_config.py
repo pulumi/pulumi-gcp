@@ -101,7 +101,7 @@ def get_android_app_config(app_id: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         project=pulumi.get(__ret__, 'project'))
 def get_android_app_config_output(app_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAndroidAppConfigResult]:
     """
     Use this data source to access information about an existing resource.

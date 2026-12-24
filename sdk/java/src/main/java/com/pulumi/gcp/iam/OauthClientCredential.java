@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var oauthClient = new OauthClient("oauthClient", OauthClientArgs.builder()
+ *         var oauthClient = new OauthClient("oauth_client", OauthClientArgs.builder()
  *             .oauthClientId("example-client-id")
  *             .location("global")
  *             .allowedGrantTypes("AUTHORIZATION_CODE_GRANT")

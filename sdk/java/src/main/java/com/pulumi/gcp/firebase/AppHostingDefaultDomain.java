@@ -47,14 +47,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .project("my-project-name")
  *             .accountId("service-account")
  *             .displayName("Firebase App Hosting compute service account")
  *             .createIgnoreAlreadyExists(true)
  *             .build());
  * 
- *         var exampleAppHostingBackend = new AppHostingBackend("exampleAppHostingBackend", AppHostingBackendArgs.builder()
+ *         var exampleAppHostingBackend = new AppHostingBackend("example", AppHostingBackendArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .backendId("dd-mini")
@@ -103,14 +103,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .project("my-project-name")
  *             .accountId("service-account")
  *             .displayName("Firebase App Hosting compute service account")
  *             .createIgnoreAlreadyExists(true)
  *             .build());
  * 
- *         var exampleAppHostingBackend = new AppHostingBackend("exampleAppHostingBackend", AppHostingBackendArgs.builder()
+ *         var exampleAppHostingBackend = new AppHostingBackend("example", AppHostingBackendArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .backendId("dd-full")
@@ -160,14 +160,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .project("my-project-name")
  *             .accountId("service-account")
  *             .displayName("Firebase App Hosting compute service account")
  *             .createIgnoreAlreadyExists(true)
  *             .build());
  * 
- *         var exampleAppHostingBackend = new AppHostingBackend("exampleAppHostingBackend", AppHostingBackendArgs.builder()
+ *         var exampleAppHostingBackend = new AppHostingBackend("example", AppHostingBackendArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .backendId("dd-disabled")

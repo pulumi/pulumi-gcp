@@ -158,8 +158,8 @@ def get_task_iam_policy(lake: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         task_id=pulumi.get(__ret__, 'task_id'))
 def get_task_iam_policy_output(lake: pulumi.Input[Optional[_builtins.str]] = None,
-                               location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                               project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                               location: pulumi.Input[Optional[_builtins.str]] = None,
+                               project: pulumi.Input[Optional[_builtins.str]] = None,
                                task_id: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTaskIamPolicyResult]:
     """

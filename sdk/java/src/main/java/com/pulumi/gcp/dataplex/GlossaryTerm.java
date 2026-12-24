@@ -47,16 +47,16 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var termTestId = new Glossary("termTestId", GlossaryArgs.builder()
+ *         var termTestId = new Glossary("term_test_id", GlossaryArgs.builder()
  *             .glossaryId("tf-test-glossary_40472")
  *             .location("us-central1")
  *             .build());
  * 
- *         var termTestIdGlossaryTerm = new GlossaryTerm("termTestIdGlossaryTerm", GlossaryTermArgs.builder()
+ *         var termTestIdGlossaryTerm = new GlossaryTerm("term_test_id", GlossaryTermArgs.builder()
  *             .parent(Output.tuple(termTestId.project(), termTestId.glossaryId()).applyValue(values -> {
  *                 var project = values.t1;
  *                 var glossaryId = values.t2;
- *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project,glossaryId);
+ *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project, glossaryId);
  *             }))
  *             .glossaryId(termTestId.glossaryId())
  *             .location("us-central1")
@@ -94,16 +94,16 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var termTestIdFull = new Glossary("termTestIdFull", GlossaryArgs.builder()
+ *         var termTestIdFull = new Glossary("term_test_id_full", GlossaryArgs.builder()
  *             .glossaryId("tf-test-glossary_34599")
  *             .location("us-central1")
  *             .build());
  * 
- *         var termTestIdFullGlossaryTerm = new GlossaryTerm("termTestIdFullGlossaryTerm", GlossaryTermArgs.builder()
+ *         var termTestIdFullGlossaryTerm = new GlossaryTerm("term_test_id_full", GlossaryTermArgs.builder()
  *             .parent(Output.tuple(termTestIdFull.project(), termTestIdFull.glossaryId()).applyValue(values -> {
  *                 var project = values.t1;
  *                 var glossaryId = values.t2;
- *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project,glossaryId);
+ *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project, glossaryId);
  *             }))
  *             .glossaryId(termTestIdFull.glossaryId())
  *             .location("us-central1")

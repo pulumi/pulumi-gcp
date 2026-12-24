@@ -614,7 +614,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultBucket = new Bucket("defaultBucket", BucketArgs.builder()
+ *         var defaultBucket = new Bucket("default", BucketArgs.builder()
  *             .name("cloudrun-worker-pool")
  *             .location("US")
  *             .uniformBucketLevelAccess(true)
@@ -739,7 +739,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .name("cloudrun-worker-pool")
  *             .location("us-central1-b")
  *             .tier("BASIC_HDD")
@@ -824,12 +824,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var customTest = new Network("customTest", NetworkArgs.builder()
+ *         var customTest = new Network("custom_test", NetworkArgs.builder()
  *             .name("wp-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var customTestSubnetwork = new Subnetwork("customTestSubnetwork", SubnetworkArgs.builder()
+ *         var customTestSubnetwork = new Subnetwork("custom_test", SubnetworkArgs.builder()
  *             .name("wp-subnet")
  *             .ipCidrRange("10.2.0.0/28")
  *             .region("us-central1")

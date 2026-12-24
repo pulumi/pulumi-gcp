@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gceReservation = new Reservation("gceReservation", ReservationArgs.builder()
+ *         var gceReservation = new Reservation("gce_reservation", ReservationArgs.builder()
  *             .name("gce-reservation")
  *             .zone("us-central1-a")
  *             .specificReservation(ReservationSpecificReservationArgs.builder()
@@ -109,7 +109,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gceReservation = new Reservation("gceReservation", ReservationArgs.builder()
+ *         var gceReservation = new Reservation("gce_reservation", ReservationArgs.builder()
  *             .name("gce-reservation")
  *             .zone("us-central1-a")
  *             .specificReservation(ReservationSpecificReservationArgs.builder()
@@ -195,7 +195,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("my_label", "foobar"))
  *             .build());
  * 
- *         var gceReservationSourceInstanceTemplate = new Reservation("gceReservationSourceInstanceTemplate", ReservationArgs.builder()
+ *         var gceReservationSourceInstanceTemplate = new Reservation("gce_reservation_source_instance_template", ReservationArgs.builder()
  *             .name("gce-reservation-source-instance-template")
  *             .zone("us-central1-a")
  *             .specificReservation(ReservationSpecificReservationArgs.builder()
@@ -277,7 +277,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("my_label", "foobar"))
  *             .build());
  * 
- *         var gceReservationSharingPolicy = new Reservation("gceReservationSharingPolicy", ReservationArgs.builder()
+ *         var gceReservationSharingPolicy = new Reservation("gce_reservation_sharing_policy", ReservationArgs.builder()
  *             .name("gce-reservation-sharing-policy")
  *             .zone("us-central1-b")
  *             .specificReservation(ReservationSpecificReservationArgs.builder()

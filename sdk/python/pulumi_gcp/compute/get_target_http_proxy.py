@@ -197,7 +197,7 @@ def get_target_http_proxy(name: Optional[_builtins.str] = None,
         self_link=pulumi.get(__ret__, 'self_link'),
         url_map=pulumi.get(__ret__, 'url_map'))
 def get_target_http_proxy_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                 project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 project: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTargetHttpProxyResult]:
     """
     Get information about a Compute Engine TargetHttpProxy.

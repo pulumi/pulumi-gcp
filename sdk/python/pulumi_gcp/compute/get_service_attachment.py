@@ -317,8 +317,8 @@ def get_service_attachment(name: Optional[_builtins.str] = None,
         target_service=pulumi.get(__ret__, 'target_service'),
         tunneling_configs=pulumi.get(__ret__, 'tunneling_configs'))
 def get_service_attachment_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
+                                  region: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceAttachmentResult]:
     """
     Get a specific [service attachment](https://cloud.google.com/vpc/docs/configure-private-service-connect-services) within a region. For more information see the

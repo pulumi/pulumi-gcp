@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *             .rotationPeriod("7776000s")
  *             .build());
  * 
- *         var myPassword = new SecretCiphertext("myPassword", SecretCiphertextArgs.builder()
+ *         var myPassword = new SecretCiphertext("my_password", SecretCiphertextArgs.builder()
  *             .cryptoKey(cryptokey.id())
  *             .plaintext("my-secret-password")
  *             .build());

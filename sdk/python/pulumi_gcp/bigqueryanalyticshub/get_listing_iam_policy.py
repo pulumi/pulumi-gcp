@@ -158,8 +158,8 @@ def get_listing_iam_policy(data_exchange_id: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'))
 def get_listing_iam_policy_output(data_exchange_id: pulumi.Input[Optional[_builtins.str]] = None,
                                   listing_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                  location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  location: pulumi.Input[Optional[_builtins.str]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetListingIamPolicyResult]:
     """
     Retrieves the current IAM policy data for listing

@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .tensorboardExperimentId("experiment")
  *             .build());
  * 
- *         var tensorboardRun = new AiTensorboardRun("tensorboardRun", AiTensorboardRunArgs.builder()
+ *         var tensorboardRun = new AiTensorboardRun("tensorboard_run", AiTensorboardRunArgs.builder()
  *             .location("us-central1")
  *             .displayName("sample run")
  *             .tensorboard(StdFunctions.basename(BasenameArgs.builder()

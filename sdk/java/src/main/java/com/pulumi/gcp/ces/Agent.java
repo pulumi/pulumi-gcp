@@ -84,13 +84,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var cesAppForAgent = new App("cesAppForAgent", AppArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var cesAppForAgent = new App("ces_app_for_agent", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Agent example")
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolForAgent = new Tool("cesToolForAgent", ToolArgs.builder()
+ *         var cesToolForAgent = new Tool("ces_tool_for_agent", ToolArgs.builder()
  *             .location("us")
  *             .app(cesAppForAgent.appId())
  *             .toolId("tool-1")
@@ -119,22 +119,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetForAgent = new Toolset("cesToolsetForAgent", ToolsetArgs.builder()
+ *         var cesToolsetForAgent = new Toolset("ces_toolset_for_agent", ToolsetArgs.builder()
  *             .toolsetId("toolset-id")
  *             .location("us")
  *             .app(cesAppForAgent.appId())
  *             .displayName("Basic toolset display name")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: My Sample API
- *   version: 1.0.0
- *   description: A simple API example
- * servers:
- *   - url: https://api.example.com/v1
- * paths: {}
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: My Sample API}&#92;{@code n  version: 1.0.0}&#92;{@code n  description: A simple API example}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .tlsConfig(ToolsetOpenApiToolsetTlsConfigArgs.builder()
  *                     .caCerts(ToolsetOpenApiToolsetTlsConfigCaCertArgs.builder()
@@ -152,7 +143,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesChildAgent = new Agent("cesChildAgent", AgentArgs.builder()
+ *         var cesChildAgent = new Agent("ces_child_agent", AgentArgs.builder()
  *             .agentId("child-agent-id")
  *             .location("us")
  *             .app(cesAppForAgent.appId())
@@ -166,7 +157,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailForAgent = new Guardrail("cesGuardrailForAgent", GuardrailArgs.builder()
+ *         var cesGuardrailForAgent = new Guardrail("ces_guardrail_for_agent", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForAgent.location())
  *             .app(cesAppForAgent.appId())
@@ -189,7 +180,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesAgentBasic = new Agent("cesAgentBasic", AgentArgs.builder()
+ *         var cesAgentBasic = new Agent("ces_agent_basic", AgentArgs.builder()
  *             .agentId("agent-id")
  *             .location("us")
  *             .app(cesAppForAgent.appId())
@@ -237,19 +228,19 @@ import javax.annotation.Nullable;
  *                 .toolset(cesToolsetForAgent.id())
  *                 .toolIds("testtoolid")
  *                 .build())
- *             .childAgents(Output.tuple(cesAppForAgent.project(), cesAppForAgent.appId(), cesChildAgent.agentId()).applyValue(values -> {
+ *             .childAgents(Output.tuple(cesAppForAgent.project(), cesAppForAgent.appId(), cesChildAgent.agentId()).applyValue(values -> }{{@code
  *                 var project = values.t1;
  *                 var appId = values.t2;
  *                 var agentId = values.t3;
- *                 return String.format("projects/%s/locations/us/apps/%s/agents/%s", project,appId,agentId);
- *             }))
+ *                 return String.format("projects/%s/locations/us/apps/%s/agents/%s", project, appId, agentId);
+ *             }}{@code ))
  *             .transferRules(AgentTransferRuleArgs.builder()
- *                 .childAgent(Output.tuple(cesAppForAgent.project(), cesAppForAgent.appId(), cesChildAgent.agentId()).applyValue(values -> {
+ *                 .childAgent(Output.tuple(cesAppForAgent.project(), cesAppForAgent.appId(), cesChildAgent.agentId()).applyValue(values -> }{{@code
  *                     var project = values.t1;
  *                     var appId = values.t2;
  *                     var agentId = values.t3;
- *                     return String.format("projects/%s/locations/us/apps/%s/agents/%s", project,appId,agentId);
- *                 }))
+ *                     return String.format("projects/%s/locations/us/apps/%s/agents/%s", project, appId, agentId);
+ *                 }}{@code ))
  *                 .direction("PARENT_TO_CHILD")
  *                 .deterministicTransfer(AgentTransferRuleDeterministicTransferArgs.builder()
  *                     .expressionCondition(AgentTransferRuleDeterministicTransferExpressionConditionArgs.builder()
@@ -261,8 +252,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -301,7 +292,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForAgent = new App("cesAppForAgent", AppArgs.builder()
+ *         var cesAppForAgent = new App("ces_app_for_agent", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Agent example")
@@ -319,7 +310,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesAgentRemoteA2aAgent = new Agent("cesAgentRemoteA2aAgent", AgentArgs.builder()
+ *         var cesAgentRemoteA2aAgent = new Agent("ces_agent_remote_a2a_agent", AgentArgs.builder()
  *             .agentId("agent-id")
  *             .location("us")
  *             .app(cesAppForAgent.appId())
@@ -395,7 +386,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForAgent = new App("cesAppForAgent", AppArgs.builder()
+ *         var cesAppForAgent = new App("ces_app_for_agent", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Agent example")
@@ -413,7 +404,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesAgentRemoteDialogflowAgent = new Agent("cesAgentRemoteDialogflowAgent", AgentArgs.builder()
+ *         var cesAgentRemoteDialogflowAgent = new Agent("ces_agent_remote_dialogflow_agent", AgentArgs.builder()
  *             .agentId("agent-id")
  *             .location("us")
  *             .app(cesAppForAgent.appId())
@@ -467,7 +458,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForAgent = new App("cesAppForAgent", AppArgs.builder()
+ *         var cesAppForAgent = new App("ces_app_for_agent", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Agent example")
@@ -485,7 +476,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesAgentRemoteDialogflowAgentInterruption = new Agent("cesAgentRemoteDialogflowAgentInterruption", AgentArgs.builder()
+ *         var cesAgentRemoteDialogflowAgentInterruption = new Agent("ces_agent_remote_dialogflow_agent_interruption", AgentArgs.builder()
  *             .agentId("agent-id")
  *             .location("us")
  *             .app(cesAppForAgent.appId())

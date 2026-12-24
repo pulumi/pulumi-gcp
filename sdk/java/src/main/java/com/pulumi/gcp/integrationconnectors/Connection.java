@@ -180,7 +180,7 @@ import javax.annotation.Nullable;
  *             .secretData("dummypassword")
  *             .build());
  * 
- *         var secretIam = new SecretIamMember("secretIam", SecretIamMemberArgs.builder()
+ *         var secretIam = new SecretIamMember("secret_iam", SecretIamMemberArgs.builder()
  *             .secretId(secret_basic.id())
  *             .role("roles/secretmanager.admin")
  *             .member(String.format("serviceAccount:%s-compute}{@literal @}{@code developer.gserviceaccount.com", testProject.number()))

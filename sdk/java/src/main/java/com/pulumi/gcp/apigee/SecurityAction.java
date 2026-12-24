@@ -77,11 +77,11 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("my-network")
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("my-address")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -89,13 +89,13 @@ import javax.annotation.Nullable;
  *             .network(apigeeNetwork.id())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
  *             .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(current.project())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -110,7 +110,7 @@ import javax.annotation.Nullable;
  *             .orgId(apigeeOrg.id())
  *             .build());
  * 
- *         var apigeeOrgSecurityAddonsConfig = new AddonsConfig("apigeeOrgSecurityAddonsConfig", AddonsConfigArgs.builder()
+ *         var apigeeOrgSecurityAddonsConfig = new AddonsConfig("apigee_org_security_addons_config", AddonsConfigArgs.builder()
  *             .org(apigeeOrg.name())
  *             .addonsConfig(AddonsConfigAddonsConfigArgs.builder()
  *                 .apiSecurityConfig(AddonsConfigAddonsConfigApiSecurityConfigArgs.builder()
@@ -119,7 +119,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var apigeeSecurityAction = new SecurityAction("apigeeSecurityAction", SecurityActionArgs.builder()
+ *         var apigeeSecurityAction = new SecurityAction("apigee_security_action", SecurityActionArgs.builder()
  *             .securityActionId("my-security-action")
  *             .orgId(apigeeOrg.name())
  *             .envId(env.name())

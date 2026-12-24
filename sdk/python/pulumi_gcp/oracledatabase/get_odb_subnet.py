@@ -235,7 +235,7 @@ def get_odb_subnet(location: Optional[_builtins.str] = None,
 def get_odb_subnet_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                           odb_subnet_id: pulumi.Input[Optional[_builtins.str]] = None,
                           odbnetwork: pulumi.Input[Optional[_builtins.str]] = None,
-                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                          project: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetOdbSubnetResult]:
     """
     Get information about an ODB Subnet.

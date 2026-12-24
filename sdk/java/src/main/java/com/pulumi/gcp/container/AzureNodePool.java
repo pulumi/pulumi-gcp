@@ -112,7 +112,7 @@ import javax.annotation.Nullable;
  *             .project("my-project-name")
  *             .build());
  * 
- *         var primaryAzureNodePool = new AzureNodePool("primaryAzureNodePool", AzureNodePoolArgs.builder()
+ *         var primaryAzureNodePool = new AzureNodePool("primary", AzureNodePoolArgs.builder()
  *             .autoscaling(AzureNodePoolAutoscalingArgs.builder()
  *                 .maxNodeCount(3)
  *                 .minNodeCount(2)

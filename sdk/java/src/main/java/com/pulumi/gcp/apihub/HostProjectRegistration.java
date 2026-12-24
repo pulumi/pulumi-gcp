@@ -60,21 +60,21 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
  *                 .build());
  * 
  *         // Enable API hub API
- *         var apihubService = new Service("apihubService", ServiceArgs.builder()
+ *         var apihubService = new Service("apihub_service", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("apihub.googleapis.com")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(wait60Seconds)
  *                 .build());
  * 
- *         var apihubHostProject = new HostProjectRegistration("apihubHostProject", HostProjectRegistrationArgs.builder()
+ *         var apihubHostProject = new HostProjectRegistration("apihub_host_project", HostProjectRegistrationArgs.builder()
  *             .project(project.projectId())
  *             .location("asia-south1")
  *             .hostProjectRegistrationId(project.projectId())

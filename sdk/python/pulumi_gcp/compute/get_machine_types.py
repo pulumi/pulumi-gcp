@@ -113,11 +113,12 @@ def get_machine_types(filter: Optional[_builtins.str] = None,
     from typing import Any
     import pulumi_gcp as gcp
     import pulumi_std as std
+    import typing
 
     example = gcp.compute.get_machine_types(filter="memoryMb = 16384 AND guestCpus = 8",
         zone=zone)
     example_instance_template: list[gcp.compute.InstanceTemplate] = []
-    for example_instance_template_range in [{"key": k, "value": v} for [k, v] in enumerate(std.toset(input=[__item.name for __item in example.machine_types]).result)]:
+    for example_instance_template_range in [{"key": k, "value": v} for [k, v] in enumerate(std.toset(input=[__item.name for __item in typing.cast(typing.Iterable, example.machine_types)]).result)]:
         example_instance_template.append(gcp.compute.InstanceTemplate(f"example-{example_instance_template_range['key']}",
             machine_type=example_instance_template_range["value"],
             disks=[{
@@ -172,9 +173,9 @@ def get_machine_types(filter: Optional[_builtins.str] = None,
         machine_types=pulumi.get(__ret__, 'machine_types'),
         project=pulumi.get(__ret__, 'project'),
         zone=pulumi.get(__ret__, 'zone'))
-def get_machine_types_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                             project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                             zone: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_machine_types_output(filter: pulumi.Input[Optional[_builtins.str]] = None,
+                             project: pulumi.Input[Optional[_builtins.str]] = None,
+                             zone: pulumi.Input[Optional[_builtins.str]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetMachineTypesResult]:
     """
     Provides access to available Google Compute machine types in a zone for a given project.
@@ -196,11 +197,12 @@ def get_machine_types_output(filter: pulumi.Input[Optional[Optional[_builtins.st
     from typing import Any
     import pulumi_gcp as gcp
     import pulumi_std as std
+    import typing
 
     example = gcp.compute.get_machine_types(filter="memoryMb = 16384 AND guestCpus = 8",
         zone=zone)
     example_instance_template: list[gcp.compute.InstanceTemplate] = []
-    for example_instance_template_range in [{"key": k, "value": v} for [k, v] in enumerate(std.toset(input=[__item.name for __item in example.machine_types]).result)]:
+    for example_instance_template_range in [{"key": k, "value": v} for [k, v] in enumerate(std.toset(input=[__item.name for __item in typing.cast(typing.Iterable, example.machine_types)]).result)]:
         example_instance_template.append(gcp.compute.InstanceTemplate(f"example-{example_instance_template_range['key']}",
             machine_type=example_instance_template_range["value"],
             disks=[{

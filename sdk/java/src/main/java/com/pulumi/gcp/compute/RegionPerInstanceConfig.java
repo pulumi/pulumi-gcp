@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *             .physicalBlockSizeBytes(4096)
  *             .build());
  * 
- *         var withDisk = new RegionPerInstanceConfig("withDisk", RegionPerInstanceConfigArgs.builder()
+ *         var withDisk = new RegionPerInstanceConfig("with_disk", RegionPerInstanceConfigArgs.builder()
  *             .region(igm.get("region"))
  *             .regionInstanceGroupManager(rigm.name())
  *             .name("instance-1")

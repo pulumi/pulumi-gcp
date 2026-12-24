@@ -109,7 +109,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var fakePrivateKeySecret = new Secret("fakePrivateKeySecret", SecretArgs.builder()
+ *         var fakePrivateKeySecret = new Secret("fake_private_key_secret", SecretArgs.builder()
  *             .secretId("fake-pk-secret-app-tf")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -117,21 +117,21 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var fakeSecretVersion = new SecretVersion("fakeSecretVersion", SecretVersionArgs.builder()
+ *         var fakeSecretVersion = new SecretVersion("fake_secret_version", SecretVersionArgs.builder()
  *             .secret(fakePrivateKeySecret.id())
  *             .secretData(StdFunctions.file(FileArgs.builder()
  *                 .input("test-fixtures/test.key")
  *                 .build()).result())
  *             .build());
  * 
- *         var privateKeyAccessor = new SecretIamMember("privateKeyAccessor", SecretIamMemberArgs.builder()
+ *         var privateKeyAccessor = new SecretIamMember("private_key_accessor", SecretIamMemberArgs.builder()
  *             .project(fakePrivateKeySecret.project())
  *             .secretId(fakePrivateKeySecret.secretId())
  *             .role("roles/secretmanager.secretAccessor")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-ces.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var cesAppBasic = new App("cesAppBasic", AppArgs.builder()
+ *         var cesAppBasic = new App("ces_app_basic", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("Basic CES App example")
@@ -364,7 +364,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppAmbientSoundGcsUri = new App("cesAppAmbientSoundGcsUri", AppArgs.builder()
+ *         var cesAppAmbientSoundGcsUri = new App("ces_app_ambient_sound_gcs_uri", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("Basic CES App example")

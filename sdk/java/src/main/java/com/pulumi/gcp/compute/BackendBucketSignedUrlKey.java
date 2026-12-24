@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var urlSignature = new Id("urlSignature", IdArgs.builder()
+ *         var urlSignature = new Id("url_signature", IdArgs.builder()
  *             .byteLength(16)
  *             .build());
  * 
@@ -64,14 +64,14 @@ import javax.annotation.Nullable;
  *             .location("EU")
  *             .build());
  * 
- *         var testBackend = new BackendBucket("testBackend", BackendBucketArgs.builder()
+ *         var testBackend = new BackendBucket("test_backend", BackendBucketArgs.builder()
  *             .name("test-signed-backend-bucket")
  *             .description("Contains beautiful images")
  *             .bucketName(bucket.name())
  *             .enableCdn(true)
  *             .build());
  * 
- *         var backendKey = new BackendBucketSignedUrlKey("backendKey", BackendBucketSignedUrlKeyArgs.builder()
+ *         var backendKey = new BackendBucketSignedUrlKey("backend_key", BackendBucketSignedUrlKeyArgs.builder()
  *             .name("test-key")
  *             .keyValue(urlSignature.get("b64Url"))
  *             .backendBucket(testBackend.name())

@@ -80,12 +80,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var tagKey1 = new TagKey("tagKey1", TagKeyArgs.builder()
+ *         var tagKey1 = new TagKey("tag_key1", TagKeyArgs.builder()
  *             .parent("organizations/123456789")
  *             .shortName("keyname")
  *             .build());
  * 
- *         var tagValue1 = new TagValue("tagValue1", TagValueArgs.builder()
+ *         var tagValue1 = new TagValue("tag_value1", TagValueArgs.builder()
  *             .parent(tagKey1.id())
  *             .shortName("valuename")
  *             .build());
@@ -95,14 +95,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-west4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
@@ -111,12 +111,12 @@ import javax.annotation.Nullable;
  *             .annotations(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var defaultAccount = new Account("defaultAccount", AccountArgs.builder()
+ *         var defaultAccount = new Account("default", AccountArgs.builder()
  *             .accountId("my-account")
  *             .displayName("Service Account")
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -206,12 +206,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var tagKey1 = new TagKey("tagKey1", TagKeyArgs.builder()
+ *         var tagKey1 = new TagKey("tag_key1", TagKeyArgs.builder()
  *             .parent("organizations/123456789")
  *             .shortName("keyname")
  *             .build());
  * 
- *         var tagValue1 = new TagValue("tagValue1", TagValueArgs.builder()
+ *         var tagValue1 = new TagValue("tag_value1", TagValueArgs.builder()
  *             .parent(tagKey1.id())
  *             .shortName("valuename")
  *             .build());
@@ -221,14 +221,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-west4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
@@ -237,12 +237,12 @@ import javax.annotation.Nullable;
  *             .annotations(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var defaultAccount = new Account("defaultAccount", AccountArgs.builder()
+ *         var defaultAccount = new Account("default", AccountArgs.builder()
  *             .accountId("my-account")
  *             .displayName("Service Account")
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -314,14 +314,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("europe-west4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
@@ -330,7 +330,7 @@ import javax.annotation.Nullable;
  *             .annotations(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("europe-west4")
@@ -402,14 +402,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("europe-west4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
@@ -418,7 +418,7 @@ import javax.annotation.Nullable;
  *             .annotations(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("europe-west4")
@@ -488,33 +488,33 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-west4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var mySourceDisk = new Disk("mySourceDisk", DiskArgs.builder()
+ *         var mySourceDisk = new Disk("my_source_disk", DiskArgs.builder()
  *             .name("workstation-config")
  *             .size(10)
  *             .type("pd-ssd")
  *             .zone("us-west4-a")
  *             .build());
  * 
- *         var mySourceSnapshot = new Snapshot("mySourceSnapshot", SnapshotArgs.builder()
+ *         var mySourceSnapshot = new Snapshot("my_source_snapshot", SnapshotArgs.builder()
  *             .name("workstation-config")
  *             .sourceDisk(mySourceDisk.name())
  *             .zone("us-west4-a")
  *             .build());
  * 
- *         var mySourceImage = new Image("mySourceImage", ImageArgs.builder()
+ *         var mySourceImage = new Image("my_source_image", ImageArgs.builder()
  *             .name("workstation-config")
  *             .sourceDisk(mySourceDisk.selfLink())
  *             .storageLocations("us-west4")
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
@@ -523,7 +523,7 @@ import javax.annotation.Nullable;
  *             .annotations(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -562,7 +562,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var ephemeralSnapshot = new WorkstationConfig("ephemeralSnapshot", WorkstationConfigArgs.builder()
+ *         var ephemeralSnapshot = new WorkstationConfig("ephemeral_snapshot", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config-eph-snap")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -575,7 +575,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var ephemeralImage = new WorkstationConfig("ephemeralImage", WorkstationConfigArgs.builder()
+ *         var ephemeralImage = new WorkstationConfig("ephemeral_image", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config-eph-img")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -641,39 +641,39 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-west4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var mySourceDisk = new Disk("mySourceDisk", DiskArgs.builder()
+ *         var mySourceDisk = new Disk("my_source_disk", DiskArgs.builder()
  *             .name("workstation-config")
  *             .size(10)
  *             .type("pd-ssd")
  *             .zone("us-west4-a")
  *             .build());
  * 
- *         var mySourceSnapshot = new Snapshot("mySourceSnapshot", SnapshotArgs.builder()
+ *         var mySourceSnapshot = new Snapshot("my_source_snapshot", SnapshotArgs.builder()
  *             .name("workstation-config")
  *             .sourceDisk(mySourceDisk.name())
  *             .zone("us-west4-a")
  *             .build());
  * 
- *         var mySourceSnapshot2 = new Snapshot("mySourceSnapshot2", SnapshotArgs.builder()
+ *         var mySourceSnapshot2 = new Snapshot("my_source_snapshot2", SnapshotArgs.builder()
  *             .name("workstation-config-2")
  *             .sourceDisk(mySourceDisk.name())
  *             .zone("us-west4-a")
  *             .build());
  * 
- *         var mySourceImage = new Image("mySourceImage", ImageArgs.builder()
+ *         var mySourceImage = new Image("my_source_image", ImageArgs.builder()
  *             .name("workstation-config")
  *             .sourceDisk(mySourceDisk.selfLink())
  *             .storageLocations("us-west4")
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
@@ -682,7 +682,7 @@ import javax.annotation.Nullable;
  *             .annotations(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -721,7 +721,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var ephemeralSnapshot = new WorkstationConfig("ephemeralSnapshot", WorkstationConfigArgs.builder()
+ *         var ephemeralSnapshot = new WorkstationConfig("ephemeral_snapshot", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config-eph-snap")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -734,7 +734,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var ephemeralImage = new WorkstationConfig("ephemeralImage", WorkstationConfigArgs.builder()
+ *         var ephemeralImage = new WorkstationConfig("ephemeral_image", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config-eph-img")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -799,14 +799,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-east5")
  *             .network(default_.name())
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
@@ -815,22 +815,22 @@ import javax.annotation.Nullable;
  *             .annotations(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var defaultKeyRing = new KeyRing("defaultKeyRing", KeyRingArgs.builder()
+ *         var defaultKeyRing = new KeyRing("default", KeyRingArgs.builder()
  *             .name("workstation-cluster")
  *             .location("us-east5")
  *             .build());
  * 
- *         var defaultCryptoKey = new CryptoKey("defaultCryptoKey", CryptoKeyArgs.builder()
+ *         var defaultCryptoKey = new CryptoKey("default", CryptoKeyArgs.builder()
  *             .name("workstation-cluster")
  *             .keyRing(defaultKeyRing.id())
  *             .build());
  * 
- *         var defaultAccount = new Account("defaultAccount", AccountArgs.builder()
+ *         var defaultAccount = new Account("default", AccountArgs.builder()
  *             .accountId("my-account")
  *             .displayName("Service Account")
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-east5")
@@ -893,21 +893,21 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-west4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
  *             .location("us-west4")
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-west4")
@@ -971,21 +971,21 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("workstation-cluster")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-east4")
  *             .network(default_.name())
  *             .build());
  * 
- *         var defaultWorkstationCluster = new WorkstationCluster("defaultWorkstationCluster", WorkstationClusterArgs.builder()
+ *         var defaultWorkstationCluster = new WorkstationCluster("default", WorkstationClusterArgs.builder()
  *             .workstationClusterId("workstation-cluster")
  *             .network(default_.id())
  *             .subnetwork(defaultSubnetwork.id())
  *             .location("us-east4")
  *             .build());
  * 
- *         var defaultReservation = new Reservation("defaultReservation", ReservationArgs.builder()
+ *         var defaultReservation = new Reservation("default", ReservationArgs.builder()
  *             .name("workstation-reservation")
  *             .zone("us-east4-a")
  *             .specificReservation(ReservationSpecificReservationArgs.builder()
@@ -997,7 +997,7 @@ import javax.annotation.Nullable;
  *             .specificReservationRequired(true)
  *             .build());
  * 
- *         var defaultWorkstationConfig = new WorkstationConfig("defaultWorkstationConfig", WorkstationConfigArgs.builder()
+ *         var defaultWorkstationConfig = new WorkstationConfig("default", WorkstationConfigArgs.builder()
  *             .workstationConfigId("workstation-config")
  *             .workstationClusterId(defaultWorkstationCluster.workstationClusterId())
  *             .location("us-east4")

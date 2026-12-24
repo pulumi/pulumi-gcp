@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var samlProfile = new InboundSamlSsoProfile("samlProfile", InboundSamlSsoProfileArgs.builder()
+ *         var samlProfile = new InboundSamlSsoProfile("saml_profile", InboundSamlSsoProfileArgs.builder()
  *             .customer("customers/A01b123xz")
  *             .displayName("saml-profile")
  *             .idpConfig(InboundSamlSsoProfileIdpConfigArgs.builder()

@@ -89,7 +89,7 @@ import (
 //						Members: []string{
 //							"user:jane@example.com",
 //						},
-//						Condition: {
+//						Condition: &organizations.GetIAMPolicyBindingCondition{
 //							Title:       "My Role",
 //							Description: pulumi.StringRef("Grant permissions on my_role"),
 //							Expression:  "(resource.type == \"spanner.googleapis.com/DatabaseRole\" && (resource.name.endsWith(\"/myrole\")))",
@@ -327,7 +327,7 @@ import (
 //						Members: []string{
 //							"user:jane@example.com",
 //						},
-//						Condition: {
+//						Condition: &organizations.GetIAMPolicyBindingCondition{
 //							Title:       "My Role",
 //							Description: pulumi.StringRef("Grant permissions on my_role"),
 //							Expression:  "(resource.type == \"spanner.googleapis.com/DatabaseRole\" && (resource.name.endsWith(\"/myrole\")))",

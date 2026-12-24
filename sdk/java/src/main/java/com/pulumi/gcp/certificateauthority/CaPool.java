@@ -122,11 +122,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var privatecaSa = new ServiceIdentity("privatecaSa", ServiceIdentityArgs.builder()
+ *         var privatecaSa = new ServiceIdentity("privateca_sa", ServiceIdentityArgs.builder()
  *             .service("privateca.googleapis.com")
  *             .build());
  * 
- *         var privatecaSaKeyuserEncrypterdecrypter = new CryptoKeyIAMMember("privatecaSaKeyuserEncrypterdecrypter", CryptoKeyIAMMemberArgs.builder()
+ *         var privatecaSaKeyuserEncrypterdecrypter = new CryptoKeyIAMMember("privateca_sa_keyuser_encrypterdecrypter", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("projects/keys-project/locations/us-central1/keyRings/key-ring/cryptoKeys/crypto-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(privatecaSa.member())

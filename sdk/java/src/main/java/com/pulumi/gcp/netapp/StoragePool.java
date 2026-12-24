@@ -84,13 +84,13 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Create a network or use function to reference existing network
- *         var peeringNetwork = new Network("peeringNetwork", NetworkArgs.builder()
+ *         var peeringNetwork = new Network("peering_network", NetworkArgs.builder()
  *             .name("test-network")
  *             .build());
  * 
  *         // Reserve a CIDR for NetApp Volumes to use
  *         // When using shared-VPCs, this resource needs to be created in host project
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("test-address")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  * 
  *         // Modify the PSA Connection to allow import/export of custom routes
  *         // When using shared-VPCs, this resource needs to be created in host project
- *         var routeUpdates = new NetworkPeeringRoutesConfig("routeUpdates", NetworkPeeringRoutesConfigArgs.builder()
+ *         var routeUpdates = new NetworkPeeringRoutesConfig("route_updates", NetworkPeeringRoutesConfigArgs.builder()
  *             .peering(default_.peering())
  *             .network(peeringNetwork.name())
  *             .importCustomRoutes(true)
@@ -117,7 +117,7 @@ import javax.annotation.Nullable;
  * 
  *         // Create a storage pool
  *         // Create this resource in the project which is expected to own the volumes
- *         var testPool = new StoragePool("testPool", StoragePoolArgs.builder()
+ *         var testPool = new StoragePool("test_pool", StoragePoolArgs.builder()
  *             .name("test-pool")
  *             .location("us-central1")
  *             .serviceLevel("PREMIUM")

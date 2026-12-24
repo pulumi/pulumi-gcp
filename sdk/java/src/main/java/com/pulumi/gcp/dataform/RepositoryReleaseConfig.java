@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gitRepository = new com.pulumi.gcp.sourcerepo.Repository("gitRepository", com.pulumi.gcp.sourcerepo.RepositoryArgs.builder()
+ *         var gitRepository = new com.pulumi.gcp.sourcerepo.Repository("git_repository", com.pulumi.gcp.sourcerepo.RepositoryArgs.builder()
  *             .name("my/repository")
  *             .build());
  * 
@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretVersion = new SecretVersion("secretVersion", SecretVersionArgs.builder()
+ *         var secretVersion = new SecretVersion("secret_version", SecretVersionArgs.builder()
  *             .secret(secret.id())
  *             .secretData("secret-data")
  *             .build());
@@ -151,7 +151,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gitRepository = new com.pulumi.gcp.sourcerepo.Repository("gitRepository", com.pulumi.gcp.sourcerepo.RepositoryArgs.builder()
+ *         var gitRepository = new com.pulumi.gcp.sourcerepo.Repository("git_repository", com.pulumi.gcp.sourcerepo.RepositoryArgs.builder()
  *             .name("my/repository")
  *             .build());
  * 
@@ -163,7 +163,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretVersion = new SecretVersion("secretVersion", SecretVersionArgs.builder()
+ *         var secretVersion = new SecretVersion("secret_version", SecretVersionArgs.builder()
  *             .secret(secret.id())
  *             .secretData("secret-data")
  *             .build());

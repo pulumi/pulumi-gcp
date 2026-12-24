@@ -48,7 +48,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
      *             .location("us-central1")
      *             .agentId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -89,7 +89,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
      *             .location("us-central1")
      *             .agentId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -130,7 +130,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
      *             .location("us-central1")
      *             .agentId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -171,7 +171,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
      *             .location("us-central1")
      *             .agentId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -212,7 +212,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
      *             .location("us-central1")
      *             .agentId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -253,7 +253,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
      *             .location("us-central1")
      *             .endpointId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -294,7 +294,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
      *             .location("us-central1")
      *             .endpointId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -335,7 +335,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
      *             .location("us-central1")
      *             .endpointId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -376,7 +376,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
      *             .location("us-central1")
      *             .endpointId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -417,7 +417,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getEndpoint(GetEndpointArgs.builder()
      *             .location("us-central1")
      *             .endpointId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -458,7 +458,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
      *             .location("us-central1")
      *             .mcpServerId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -499,7 +499,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
      *             .location("us-central1")
      *             .mcpServerId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -540,7 +540,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
      *             .location("us-central1")
      *             .mcpServerId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -581,7 +581,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
      *             .location("us-central1")
      *             .mcpServerId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());
@@ -622,7 +622,7 @@ public final class AgentregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
+     *         final var default_ = AgentregistryFunctions.getMcpServer(GetMcpServerArgs.builder()
      *             .location("us-central1")
      *             .mcpServerId("apphub-00000000-0000-0000-0000-000000000000")
      *             .build());

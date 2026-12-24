@@ -43,7 +43,7 @@ import (
 // if err != nil {
 // return err
 // }
-// ctx.Export("base64EncodedJsonContents", pulumi.StringArray(%!v(PANIC=Format method: fatal: A failure has occurred: unlowered splat expression @ example.pp:7,11-49)))
+// ctx.Export("base64EncodedJsonContents", pulumi.Array(%!v(PANIC=Format method: fatal: A failure has occurred: unlowered splat expression @ example.pp:7,11-49)))
 // return nil
 // })
 // }

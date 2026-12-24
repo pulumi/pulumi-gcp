@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var proxySubnetwork = new Subnetwork("proxySubnetwork", SubnetworkArgs.builder()
+ *         var proxySubnetwork = new Subnetwork("proxy_subnetwork", SubnetworkArgs.builder()
  *             .name("test-proxy-subnetwork")
  *             .network(network.id())
  *             .ipCidrRange("10.0.1.0/24")

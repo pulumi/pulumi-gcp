@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gceFutureReservation = new FutureReservation("gceFutureReservation", FutureReservationArgs.builder()
+ *         var gceFutureReservation = new FutureReservation("gce_future_reservation", FutureReservationArgs.builder()
  *             .name("gce-future-reservation")
  *             .project("my-project-name")
  *             .zone("us-central1-a")
@@ -125,7 +125,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gceFutureReservation = new FutureReservation("gceFutureReservation", FutureReservationArgs.builder()
+ *         var gceFutureReservation = new FutureReservation("gce_future_reservation", FutureReservationArgs.builder()
  *             .name("gce-future-reservation-aggregate-reservation")
  *             .project("my-project-name")
  *             .zone("us-central1-a")

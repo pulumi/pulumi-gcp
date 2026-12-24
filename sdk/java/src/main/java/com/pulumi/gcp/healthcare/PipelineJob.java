@@ -93,7 +93,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var mergeFile = new BucketObject("mergeFile", BucketObjectArgs.builder()
+ *         var mergeFile = new BucketObject("merge_file", BucketObjectArgs.builder()
  *             .name("merge.wstl")
  *             .content(" ")
  *             .bucket(bucket.name())
@@ -111,7 +111,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(bucket.name(), mergeFile.name()).applyValue(values -> }{{@code
  *                             var bucketName = values.t1;
  *                             var mergeFileName = values.t2;
- *                             return String.format("gs://%s/%s", bucketName,mergeFileName);
+ *                             return String.format("gs://%s/%s", bucketName, mergeFileName);
  *                         }}{@code ))
  *                         .importUriPrefix(bucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *                         .build())
@@ -120,7 +120,7 @@ import javax.annotation.Nullable;
  *                 .fhirStoreDestination(Output.tuple(dataset.id(), fhirstore.name()).applyValue(values -> }{{@code
  *                     var id = values.t1;
  *                     var name = values.t2;
- *                     return String.format("%s/fhirStores/%s", id,name);
+ *                     return String.format("%s/fhirStores/%s", id, name);
  *                 }}{@code ))
  *                 .build())
  *             .build());
@@ -230,7 +230,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var sourceFhirstore = new FhirStore("sourceFhirstore", FhirStoreArgs.builder()
+ *         var sourceFhirstore = new FhirStore("source_fhirstore", FhirStoreArgs.builder()
  *             .name("source_fhir_store")
  *             .dataset(dataset.id())
  *             .version("R4")
@@ -238,7 +238,7 @@ import javax.annotation.Nullable;
  *             .disableReferentialIntegrity(true)
  *             .build());
  * 
- *         var destFhirstore = new FhirStore("destFhirstore", FhirStoreArgs.builder()
+ *         var destFhirstore = new FhirStore("dest_fhirstore", FhirStoreArgs.builder()
  *             .name("dest_fhir_store")
  *             .dataset(dataset.id())
  *             .version("R4")
@@ -252,7 +252,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var mappingFile = new BucketObject("mappingFile", BucketObjectArgs.builder()
+ *         var mappingFile = new BucketObject("mapping_file", BucketObjectArgs.builder()
  *             .name("mapping.wstl")
  *             .content(" ")
  *             .bucket(bucket.name())
@@ -270,7 +270,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(bucket.name(), mappingFile.name()).applyValue(values -> }{{@code
  *                             var bucketName = values.t1;
  *                             var mappingFileName = values.t2;
- *                             return String.format("gs://%s/%s", bucketName,mappingFileName);
+ *                             return String.format("gs://%s/%s", bucketName, mappingFileName);
  *                         }}{@code ))
  *                         .importUriPrefix(bucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *                         .build())
@@ -280,14 +280,14 @@ import javax.annotation.Nullable;
  *                     .fhirStore(Output.tuple(dataset.id(), sourceFhirstore.name()).applyValue(values -> }{{@code
  *                         var id = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/fhirStores/%s", id,name);
+ *                         return String.format("%s/fhirStores/%s", id, name);
  *                     }}{@code ))
  *                     .description("example description for streaming fhirstore")
  *                     .build())
  *                 .fhirStoreDestination(Output.tuple(dataset.id(), destFhirstore.name()).applyValue(values -> }{{@code
  *                     var id = values.t1;
  *                     var name = values.t2;
- *                     return String.format("%s/fhirStores/%s", id,name);
+ *                     return String.format("%s/fhirStores/%s", id, name);
  *                 }}{@code ))
  *                 .build())
  *             .build());
@@ -355,7 +355,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var destFhirstore = new FhirStore("destFhirstore", FhirStoreArgs.builder()
+ *         var destFhirstore = new FhirStore("dest_fhirstore", FhirStoreArgs.builder()
  *             .name("dest_fhir_store")
  *             .dataset(dataset.id())
  *             .version("R4")
@@ -369,7 +369,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var mergeFile = new BucketObject("mergeFile", BucketObjectArgs.builder()
+ *         var mergeFile = new BucketObject("merge_file", BucketObjectArgs.builder()
  *             .name("merge.wstl")
  *             .content(" ")
  *             .bucket(bucket.name())
@@ -387,7 +387,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(bucket.name(), mergeFile.name()).applyValue(values -> }{{@code
  *                             var bucketName = values.t1;
  *                             var mergeFileName = values.t2;
- *                             return String.format("gs://%s/%s", bucketName,mergeFileName);
+ *                             return String.format("gs://%s/%s", bucketName, mergeFileName);
  *                         }}{@code ))
  *                         .importUriPrefix(bucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *                         .build())
@@ -396,12 +396,12 @@ import javax.annotation.Nullable;
  *                 .fhirStoreDestination(Output.tuple(dataset.id(), destFhirstore.name()).applyValue(values -> }{{@code
  *                     var id = values.t1;
  *                     var name = values.t2;
- *                     return String.format("%s/fhirStores/%s", id,name);
+ *                     return String.format("%s/fhirStores/%s", id, name);
  *                 }}{@code ))
  *                 .build())
  *             .build());
  * 
- *         var sourceFhirstore = new FhirStore("sourceFhirstore", FhirStoreArgs.builder()
+ *         var sourceFhirstore = new FhirStore("source_fhirstore", FhirStoreArgs.builder()
  *             .name("source_fhir_store")
  *             .dataset(dataset.id())
  *             .version("R4")
@@ -409,7 +409,7 @@ import javax.annotation.Nullable;
  *             .disableReferentialIntegrity(true)
  *             .build());
  * 
- *         var mappingFile = new BucketObject("mappingFile", BucketObjectArgs.builder()
+ *         var mappingFile = new BucketObject("mapping_file", BucketObjectArgs.builder()
  *             .name("mapping.wstl")
  *             .content(" ")
  *             .bucket(bucket.name())
@@ -427,7 +427,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(bucket.name(), mappingFile.name()).applyValue(values -> }{{@code
  *                             var bucketName = values.t1;
  *                             var mappingFileName = values.t2;
- *                             return String.format("gs://%s/%s", bucketName,mappingFileName);
+ *                             return String.format("gs://%s/%s", bucketName, mappingFileName);
  *                         }}{@code ))
  *                         .importUriPrefix(bucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *                         .build())
@@ -437,7 +437,7 @@ import javax.annotation.Nullable;
  *                     .fhirStore(Output.tuple(dataset.id(), sourceFhirstore.name()).applyValue(values -> }{{@code
  *                         var id = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/fhirStores/%s", id,name);
+ *                         return String.format("%s/fhirStores/%s", id, name);
  *                     }}{@code ))
  *                     .description("example description for streaming fhirstore")
  *                     .build())

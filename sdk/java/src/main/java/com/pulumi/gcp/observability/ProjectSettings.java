@@ -57,20 +57,20 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var observabilityApi = new Service("observabilityApi", ServiceArgs.builder()
+ *         var observabilityApi = new Service("observability_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("observability.googleapis.com")
  *             .disableOnDestroy(false)
  *             .build());
  * 
  *         // Wait for the project to be created and recognized by the Observability API
- *         var waitForSettingsPropagation = new Sleep("waitForSettingsPropagation", SleepArgs.builder()
+ *         var waitForSettingsPropagation = new Sleep("wait_for_settings_propagation", SleepArgs.builder()
  *             .createDuration("90s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(observabilityApi)
  *                 .build());
  * 
- *         var primaryGlobal = new ProjectSettings("primaryGlobal", ProjectSettingsArgs.builder()
+ *         var primaryGlobal = new ProjectSettings("primary_global", ProjectSettingsArgs.builder()
  *             .location("global")
  *             .project(project.projectId())
  *             .defaultStorageLocation("eu")

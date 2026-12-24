@@ -56,12 +56,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
+ *         final var default_ = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
  *             .location("us-central1")
  *             .filter("displayName:Workspace Agent")
  *             .build());
  * 
- *         var defaultAuthProvider = new AuthProvider("defaultAuthProvider", AuthProviderArgs.builder()
+ *         var defaultAuthProvider = new AuthProvider("default", AuthProviderArgs.builder()
  *             .location("us-central1")
  *             .authProviderId("ar-binding")
  *             .authProviderTypeParams(AuthProviderAuthProviderTypeParamsArgs.builder()
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBinding = new Binding("defaultBinding", BindingArgs.builder()
+ *         var defaultBinding = new Binding("default", BindingArgs.builder()
  *             .location("us-central1")
  *             .bindingId("ar-binding")
  *             .displayName("My Binding")
@@ -129,12 +129,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
+ *         final var default_ = AgentregistryFunctions.getAgent(GetAgentArgs.builder()
  *             .location("us-central1")
  *             .filter("displayName:Workspace Agent")
  *             .build());
  * 
- *         var defaultAuthProvider = new AuthProvider("defaultAuthProvider", AuthProviderArgs.builder()
+ *         var defaultAuthProvider = new AuthProvider("default", AuthProviderArgs.builder()
  *             .location("us-central1")
  *             .authProviderId("ar-binding")
  *             .authProviderTypeParams(AuthProviderAuthProviderTypeParamsArgs.builder()
@@ -144,7 +144,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBinding = new Binding("defaultBinding", BindingArgs.builder()
+ *         var defaultBinding = new Binding("default", BindingArgs.builder()
  *             .location("us-central1")
  *             .bindingId("ar-binding")
  *             .displayName("Target Only Binding")

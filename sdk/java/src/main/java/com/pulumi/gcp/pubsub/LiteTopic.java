@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .throughputCapacity(2)
  *             .build());
  * 
- *         var exampleLiteTopic = new LiteTopic("exampleLiteTopic", LiteTopicArgs.builder()
+ *         var exampleLiteTopic = new LiteTopic("example", LiteTopicArgs.builder()
  *             .name("example-topic")
  *             .project(project.number())
  *             .partitionConfig(LiteTopicPartitionConfigArgs.builder()

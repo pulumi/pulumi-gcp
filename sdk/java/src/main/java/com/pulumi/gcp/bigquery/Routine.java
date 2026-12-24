@@ -152,12 +152,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var test = new Dataset("test", DatasetArgs.builder()
  *             .datasetId("dataset_id")
  *             .build());
@@ -167,9 +167,7 @@ import javax.annotation.Nullable;
  *             .routineId("routine_id")
  *             .routineType("TABLE_VALUED_FUNCTION")
  *             .language("SQL")
- *             .definitionBody("""
- * SELECT 1 + value AS value
- *             """)
+ *             .definitionBody("SELECT 1 + value AS value}&#92;{@code n")
  *             .arguments(RoutineArgumentArgs.builder()
  *                 .name("value")
  *                 .argumentKind("FIXED_TYPE")
@@ -189,8 +187,8 @@ import javax.annotation.Nullable;
  *                 )))
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -338,7 +336,7 @@ import javax.annotation.Nullable;
  *             .datasetId("dataset_id")
  *             .build());
  * 
- *         var testConnection = new Connection("testConnection", ConnectionArgs.builder()
+ *         var testConnection = new Connection("test", ConnectionArgs.builder()
  *             .connectionId("connection_id")
  *             .location("US")
  *             .spark(ConnectionSparkArgs.builder()
@@ -350,27 +348,7 @@ import javax.annotation.Nullable;
  *             .routineId("routine_id")
  *             .routineType("PROCEDURE")
  *             .language("PYTHON")
- *             .definitionBody("""
- * from pyspark.sql import SparkSession
- * 
- * spark = SparkSession.builder.appName(}&#92;{@code "spark-bigquery-demo}&#92;{@code ").getOrCreate()
- *     
- * # Load data from BigQuery.
- * words = spark.read.format(}&#92;{@code "bigquery}&#92;{@code ") }&#92;&#92;{@code
- *   .option(}&#92;{@code "table}&#92;{@code ", }&#92;{@code "bigquery-public-data:samples.shakespeare}&#92;{@code ") }&#92;&#92;{@code
- *   .load()
- * words.createOrReplaceTempView(}&#92;{@code "words}&#92;{@code ")
- *     
- * # Perform word count.
- * word_count = words.select('word', 'word_count').groupBy('word').sum('word_count').withColumnRenamed(}&#92;{@code "sum(word_count)}&#92;{@code ", }&#92;{@code "sum_word_count}&#92;{@code ")
- * word_count.show()
- * word_count.printSchema()
- *     
- * # Saving the data to BigQuery
- * word_count.write.format(}&#92;{@code "bigquery}&#92;{@code ") }&#92;&#92;{@code
- *   .option(}&#92;{@code "writeMethod}&#92;{@code ", }&#92;{@code "direct}&#92;{@code ") }&#92;&#92;{@code
- *   .save(}&#92;{@code "wordcount_dataset.wordcount_output}&#92;{@code ")
- *             """)
+ *             .definitionBody("from pyspark.sql import SparkSession}&#92;{@code n}&#92;{@code nspark = SparkSession.builder.appName(}&#92;&#92;&#92;{@code "spark-bigquery-demo}&#92;&#92;&#92;{@code ").getOrCreate()}&#92;{@code n    }&#92;{@code n# Load data from BigQuery.}&#92;{@code nwords = spark.read.format(}&#92;&#92;&#92;{@code "bigquery}&#92;&#92;&#92;{@code ") }&#92;&#92;&#92;&#92;&#92;{@code n  .option(}&#92;&#92;&#92;{@code "table}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "bigquery-public-data:samples.shakespeare}&#92;&#92;&#92;{@code ") }&#92;&#92;&#92;&#92;&#92;{@code n  .load()}&#92;{@code nwords.createOrReplaceTempView(}&#92;&#92;&#92;{@code "words}&#92;&#92;&#92;{@code ")}&#92;{@code n    }&#92;{@code n# Perform word count.}&#92;{@code nword_count = words.select('word', 'word_count').groupBy('word').sum('word_count').withColumnRenamed(}&#92;&#92;&#92;{@code "sum(word_count)}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "sum_word_count}&#92;&#92;&#92;{@code ")}&#92;{@code nword_count.show()}&#92;{@code nword_count.printSchema()}&#92;{@code n    }&#92;{@code n# Saving the data to BigQuery}&#92;{@code nword_count.write.format(}&#92;&#92;&#92;{@code "bigquery}&#92;&#92;&#92;{@code ") }&#92;&#92;&#92;&#92;&#92;{@code n  .option(}&#92;&#92;&#92;{@code "writeMethod}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "direct}&#92;&#92;&#92;{@code ") }&#92;&#92;&#92;&#92;&#92;{@code n  .save(}&#92;&#92;&#92;{@code "wordcount_dataset.wordcount_output}&#92;&#92;&#92;{@code ")}&#92;{@code n")
  *             .sparkOptions(RoutineSparkOptionsArgs.builder()
  *                 .connection(testConnection.name())
  *                 .runtimeVersion("2.1")
@@ -416,14 +394,14 @@ import javax.annotation.Nullable;
  *             .datasetId("dataset_id")
  *             .build());
  * 
- *         var testConnection = new Connection("testConnection", ConnectionArgs.builder()
+ *         var testConnection = new Connection("test", ConnectionArgs.builder()
  *             .connectionId("connection_id")
  *             .location("US")
  *             .spark(ConnectionSparkArgs.builder()
  *                 .build())
  *             .build());
  * 
- *         var pysparkMainfile = new Routine("pysparkMainfile", RoutineArgs.builder()
+ *         var pysparkMainfile = new Routine("pyspark_mainfile", RoutineArgs.builder()
  *             .datasetId(test.datasetId())
  *             .routineId("routine_id")
  *             .routineType("PROCEDURE")
@@ -478,14 +456,14 @@ import javax.annotation.Nullable;
  *             .datasetId("dataset_id")
  *             .build());
  * 
- *         var testConnection = new Connection("testConnection", ConnectionArgs.builder()
+ *         var testConnection = new Connection("test", ConnectionArgs.builder()
  *             .connectionId("connection_id")
  *             .location("US")
  *             .spark(ConnectionSparkArgs.builder()
  *                 .build())
  *             .build());
  * 
- *         var sparkJar = new Routine("sparkJar", RoutineArgs.builder()
+ *         var sparkJar = new Routine("spark_jar", RoutineArgs.builder()
  *             .datasetId(test.datasetId())
  *             .routineId("routine_id")
  *             .routineType("PROCEDURE")
@@ -540,7 +518,7 @@ import javax.annotation.Nullable;
  *             .datasetId("tf_test_dataset_id_22811")
  *             .build());
  * 
- *         var customMaskingRoutine = new Routine("customMaskingRoutine", RoutineArgs.builder()
+ *         var customMaskingRoutine = new Routine("custom_masking_routine", RoutineArgs.builder()
  *             .datasetId(test.datasetId())
  *             .routineId("custom_masking_routine")
  *             .routineType("SCALAR_FUNCTION")
@@ -593,14 +571,14 @@ import javax.annotation.Nullable;
  *             .datasetId("dataset_id")
  *             .build());
  * 
- *         var testConnection = new Connection("testConnection", ConnectionArgs.builder()
+ *         var testConnection = new Connection("test", ConnectionArgs.builder()
  *             .connectionId("connection_id")
  *             .location("US")
  *             .cloudResource(ConnectionCloudResourceArgs.builder()
  *                 .build())
  *             .build());
  * 
- *         var remoteFunction = new Routine("remoteFunction", RoutineArgs.builder()
+ *         var remoteFunction = new Routine("remote_function", RoutineArgs.builder()
  *             .datasetId(test.datasetId())
  *             .routineId("routine_id")
  *             .routineType("SCALAR_FUNCTION")
@@ -652,7 +630,7 @@ import javax.annotation.Nullable;
  *             .datasetId("dataset_id")
  *             .build());
  * 
- *         var pythonFunction = new Routine("pythonFunction", RoutineArgs.builder()
+ *         var pythonFunction = new Routine("python_function", RoutineArgs.builder()
  *             .datasetId(test.datasetId())
  *             .routineId("routine_id")
  *             .routineType("SCALAR_FUNCTION")
@@ -666,10 +644,7 @@ import javax.annotation.Nullable;
  *                     .name("y")
  *                     .dataType("}{&#92;{@code "typeKind}&#92;{@code " :  }&#92;{@code "FLOAT64}&#92;{@code "}}{@code ")
  *                     .build())
- *             .definitionBody("""
- * def multiply(x, y):
- *   return x * y
- *             """)
+ *             .definitionBody("def multiply(x, y):}&#92;{@code n  return x * y}&#92;{@code n")
  *             .returnType("}{&#92;{@code "typeKind}&#92;{@code " :  }&#92;{@code "FLOAT64}&#92;{@code "}}{@code ")
  *             .pythonOptions(RoutinePythonOptionsArgs.builder()
  *                 .entryPoint("multiply")

@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  * 
  *         final var tenantProjectId = "tenant";
  * 
- *         var exampleSaas = new SaaS("exampleSaas", SaaSArgs.builder()
+ *         var exampleSaas = new SaaS("example_saas", SaaSArgs.builder()
  *             .saasId("example-saas")
  *             .location(location)
  *             .locations(SaaSLocationArgs.builder()
@@ -84,13 +84,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var clusterUnitKind = new UnitKind("clusterUnitKind", UnitKindArgs.builder()
+ *         var clusterUnitKind = new UnitKind("cluster_unit_kind", UnitKindArgs.builder()
  *             .location(location)
  *             .unitKindId("vm-unitkind")
  *             .saas(exampleSaas.id())
  *             .build());
  * 
- *         var exampleRelease = new Release("exampleRelease", ReleaseArgs.builder()
+ *         var exampleRelease = new Release("example_release", ReleaseArgs.builder()
  *             .location(location)
  *             .releaseId("example-release")
  *             .unitKind(clusterUnitKind.id())
@@ -99,13 +99,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleUnit = new Unit("exampleUnit", UnitArgs.builder()
+ *         var exampleUnit = new Unit("example_unit", UnitArgs.builder()
  *             .location(location)
  *             .unitId("example-unit")
  *             .unitKind(clusterUnitKind.id())
  *             .build());
  * 
- *         var tenantProject = new Project("tenantProject", ProjectArgs.builder()
+ *         var tenantProject = new Project("tenant_project", ProjectArgs.builder()
  *             .projectId(tenantProjectId)
  *             .name(tenantProjectId)
  *             .billingAccount("000000-0000000-0000000-000000")
@@ -113,49 +113,49 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var saasServices = new Service("saasServices", ServiceArgs.builder()
+ *         var saasServices = new Service("saas_services", ServiceArgs.builder()
  *             .project(tenantProject.projectId())
  *             .service("compute.googleapis.com")
  *             .disableDependentServices(true)
  *             .build());
  * 
- *         var actuationServiceAccount = new Account("actuationServiceAccount", AccountArgs.builder()
+ *         var actuationServiceAccount = new Account("actuation_service_account", AccountArgs.builder()
  *             .accountId("actuator")
  *             .displayName("SaaS Actuation Service Account")
  *             .build());
  * 
- *         var tenantConfigAdmin = new com.pulumi.gcp.projects.IAMMember("tenantConfigAdmin", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var tenantConfigAdmin = new com.pulumi.gcp.projects.IAMMember("tenant_config_admin", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project(tenantProject.projectId())
  *             .role("roles/config.admin")
  *             .member(actuationServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var tenantStorageAdmin = new com.pulumi.gcp.projects.IAMMember("tenantStorageAdmin", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var tenantStorageAdmin = new com.pulumi.gcp.projects.IAMMember("tenant_storage_admin", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project(tenantProject.projectId())
  *             .role("roles/storage.admin")
  *             .member(actuationServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var tenantComputeAdmin = new com.pulumi.gcp.projects.IAMMember("tenantComputeAdmin", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var tenantComputeAdmin = new com.pulumi.gcp.projects.IAMMember("tenant_compute_admin", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project(tenantProject.projectId())
  *             .role("roles/compute.admin")
  *             .member(actuationServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var actuationTokenCreator = new com.pulumi.gcp.serviceaccount.IAMMember("actuationTokenCreator", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
+ *         var actuationTokenCreator = new com.pulumi.gcp.serviceaccount.IAMMember("actuation_token_creator", com.pulumi.gcp.serviceaccount.IAMMemberArgs.builder()
  *             .serviceAccountId(actuationServiceAccount.name())
  *             .role("roles/iam.serviceAccountTokenCreator")
  *             .member("serviceAccount:service-1111111111111}{@literal @}{@code gcp-sa-saasservicemgmt.iam.gserviceaccount.com")
  *             .build());
  * 
  *         // Infra Manager engine: actuation SA needs config.agent in the producer project.
- *         var producerConfigAgent = new com.pulumi.gcp.projects.IAMMember("producerConfigAgent", com.pulumi.gcp.projects.IAMMemberArgs.builder()
+ *         var producerConfigAgent = new com.pulumi.gcp.projects.IAMMember("producer_config_agent", com.pulumi.gcp.projects.IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/config.agent")
  *             .member(actuationServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var provisionUnitOperation = new UnitOperation("provisionUnitOperation", UnitOperationArgs.builder()
+ *         var provisionUnitOperation = new UnitOperation("provision_unit_operation", UnitOperationArgs.builder()
  *             .location(location)
  *             .unitOperationId("provision-unit-operation")
  *             .unit(exampleUnit.id())
@@ -201,7 +201,7 @@ import javax.annotation.Nullable;
  *                     producerConfigAgent)
  *                 .build());
  * 
- *         var noopUpgradeUnitOperation = new UnitOperation("noopUpgradeUnitOperation", UnitOperationArgs.builder()
+ *         var noopUpgradeUnitOperation = new UnitOperation("noop_upgrade_unit_operation", UnitOperationArgs.builder()
  *             .location(location)
  *             .unitOperationId("upgrade-unit-operation")
  *             .unit(exampleUnit.id())
@@ -239,7 +239,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(provisionUnitOperation)
  *                 .build());
  * 
- *         var deprovisionOperation = new UnitOperation("deprovisionOperation", UnitOperationArgs.builder()
+ *         var deprovisionOperation = new UnitOperation("deprovision_operation", UnitOperationArgs.builder()
  *             .location(location)
  *             .unitOperationId("deprovision-unit-operation")
  *             .unit(exampleUnit.id())

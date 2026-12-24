@@ -244,11 +244,11 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var lookerNetwork = new Network("lookerNetwork", NetworkArgs.builder()
+ *         var lookerNetwork = new Network("looker_network", NetworkArgs.builder()
  *             .name("looker-network")
  *             .build());
  * 
- *         var lookerRange = new GlobalAddress("lookerRange", GlobalAddressArgs.builder()
+ *         var lookerRange = new GlobalAddress("looker_range", GlobalAddressArgs.builder()
  *             .name("looker-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -256,7 +256,7 @@ import javax.annotation.Nullable;
  *             .network(lookerNetwork.id())
  *             .build());
  * 
- *         var lookerVpcConnection = new Connection("lookerVpcConnection", ConnectionArgs.builder()
+ *         var lookerVpcConnection = new Connection("looker_vpc_connection", ConnectionArgs.builder()
  *             .network(lookerNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(lookerRange.name())
@@ -318,7 +318,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("looker-kms-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-looker.iam.gserviceaccount.com", project.number()))

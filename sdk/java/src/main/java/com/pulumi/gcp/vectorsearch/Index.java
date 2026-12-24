@@ -69,19 +69,7 @@ import javax.annotation.Nullable;
  *             .collectionId("example-collection")
  *             .displayName("My Awesome Collection")
  *             .description("This collection stores important data.")
- *             .dataSchema("""
- * }{{@code
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *   }&#92;{@code "properties}&#92;{@code ": }{{@code
- *     }&#92;{@code "title}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code ,
- *     }&#92;{@code "plot}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code
- *   }}{@code
- * }}{@code
- *             """)
+ *             .dataSchema("}{&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }&#92;&#92;&#92;{@code "plot}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n")
  *             .vectorSchemas(CollectionVectorSchemaArgs.builder()
  *                 .fieldName("text_embedding")
  *                 .denseVector(CollectionVectorSchemaDenseVectorArgs.builder()
@@ -159,19 +147,7 @@ import javax.annotation.Nullable;
  *             .collectionId("example-dedicated-collection")
  *             .displayName("My Awesome Collection")
  *             .description("Parent collection for a dedicated-infrastructure index.")
- *             .dataSchema("""
- * }{{@code
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *   }&#92;{@code "properties}&#92;{@code ": }{{@code
- *     }&#92;{@code "title}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code ,
- *     }&#92;{@code "category}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code
- *   }}{@code
- * }}{@code
- *             """)
+ *             .dataSchema("}{&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }&#92;&#92;&#92;{@code "category}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n")
  *             .vectorSchemas(CollectionVectorSchemaArgs.builder()
  *                 .fieldName("text_embedding")
  *                 .denseVector(CollectionVectorSchemaDenseVectorArgs.builder()
@@ -253,19 +229,7 @@ import javax.annotation.Nullable;
  *             .collectionId("example-skip-wait-collection")
  *             .displayName("Collection for a skip_wait ANN index")
  *             .description("Parent collection for the skip_wait index example.")
- *             .dataSchema("""
- * }{{@code
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *   }&#92;{@code "properties}&#92;{@code ": }{{@code
- *     }&#92;{@code "title}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code ,
- *     }&#92;{@code "plot}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code
- *   }}{@code
- * }}{@code
- *             """)
+ *             .dataSchema("}{&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }&#92;&#92;&#92;{@code "plot}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n")
  *             .vectorSchemas(CollectionVectorSchemaArgs.builder()
  *                 .fieldName("text_embedding")
  *                 .denseVector(CollectionVectorSchemaDenseVectorArgs.builder()

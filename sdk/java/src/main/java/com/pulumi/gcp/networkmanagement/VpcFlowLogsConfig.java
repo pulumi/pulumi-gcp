@@ -81,7 +81,7 @@ import javax.annotation.Nullable;
  *         var interconnect_test = new VpcFlowLogsConfig("interconnect-test", VpcFlowLogsConfigArgs.builder()
  *             .vpcFlowLogsConfigId("basic-interconnect-test-id")
  *             .location("global")
- *             .interconnectAttachment(attachment.name().applyValue(_name -> String.format("projects/%s/regions/us-east4/interconnectAttachments/%s", project.number(),_name)))
+ *             .interconnectAttachment(attachment.name().applyValue(_name -> String.format("projects/%s/regions/us-east4/interconnectAttachments/%s", project.number(), _name)))
  *             .build());
  * 
  *     }
@@ -135,23 +135,23 @@ import javax.annotation.Nullable;
  *             .name("basic-test-network")
  *             .build());
  * 
- *         var targetGateway = new VPNGateway("targetGateway", VPNGatewayArgs.builder()
+ *         var targetGateway = new VPNGateway("target_gateway", VPNGatewayArgs.builder()
  *             .name("basic-test-gateway")
  *             .network(network.id())
  *             .build());
  * 
- *         var vpnStaticIp = new Address("vpnStaticIp", AddressArgs.builder()
+ *         var vpnStaticIp = new Address("vpn_static_ip", AddressArgs.builder()
  *             .name("basic-test-address")
  *             .build());
  * 
- *         var frEsp = new ForwardingRule("frEsp", ForwardingRuleArgs.builder()
+ *         var frEsp = new ForwardingRule("fr_esp", ForwardingRuleArgs.builder()
  *             .name("basic-test-fresp")
  *             .ipProtocol("ESP")
  *             .ipAddress(vpnStaticIp.address())
  *             .target(targetGateway.id())
  *             .build());
  * 
- *         var frUdp500 = new ForwardingRule("frUdp500", ForwardingRuleArgs.builder()
+ *         var frUdp500 = new ForwardingRule("fr_udp500", ForwardingRuleArgs.builder()
  *             .name("basic-test-fr500")
  *             .ipProtocol("UDP")
  *             .portRange("500")
@@ -159,7 +159,7 @@ import javax.annotation.Nullable;
  *             .target(targetGateway.id())
  *             .build());
  * 
- *         var frUdp4500 = new ForwardingRule("frUdp4500", ForwardingRuleArgs.builder()
+ *         var frUdp4500 = new ForwardingRule("fr_udp4500", ForwardingRuleArgs.builder()
  *             .name("basic-test-fr4500")
  *             .ipProtocol("UDP")
  *             .portRange("4500")
@@ -182,7 +182,7 @@ import javax.annotation.Nullable;
  *         var vpn_test = new VpcFlowLogsConfig("vpn-test", VpcFlowLogsConfigArgs.builder()
  *             .vpcFlowLogsConfigId("basic-test-id")
  *             .location("global")
- *             .vpnTunnel(tunnel.name().applyValue(_name -> String.format("projects/%s/regions/us-central1/vpnTunnels/%s", project.number(),_name)))
+ *             .vpnTunnel(tunnel.name().applyValue(_name -> String.format("projects/%s/regions/us-central1/vpnTunnels/%s", project.number(), _name)))
  *             .build());
  * 
  *         var route = new Route("route", RouteArgs.builder()
@@ -236,7 +236,7 @@ import javax.annotation.Nullable;
  *         var network_test = new VpcFlowLogsConfig("network-test", VpcFlowLogsConfigArgs.builder()
  *             .vpcFlowLogsConfigId("basic-network-test-id")
  *             .location("global")
- *             .network(network.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(),_name)))
+ *             .network(network.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(), _name)))
  *             .build());
  * 
  *     }
@@ -292,7 +292,7 @@ import javax.annotation.Nullable;
  *         var subnet_test = new VpcFlowLogsConfig("subnet-test", VpcFlowLogsConfigArgs.builder()
  *             .vpcFlowLogsConfigId("basic-subnet-test-id")
  *             .location("global")
- *             .subnet(subnetwork.name().applyValue(_name -> String.format("projects/%s/regions/us-central1/subnetworks/%s", project.number(),_name)))
+ *             .subnet(subnetwork.name().applyValue(_name -> String.format("projects/%s/regions/us-central1/subnetworks/%s", project.number(), _name)))
  *             .build());
  * 
  *     }

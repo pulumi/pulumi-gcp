@@ -302,7 +302,7 @@ def get_regional_secret(location: Optional[_builtins.str] = None,
         version_aliases=pulumi.get(__ret__, 'version_aliases'),
         version_destroy_ttl=pulumi.get(__ret__, 'version_destroy_ttl'))
 def get_regional_secret_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                               project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                               project: pulumi.Input[Optional[_builtins.str]] = None,
                                secret_id: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegionalSecretResult]:
     """

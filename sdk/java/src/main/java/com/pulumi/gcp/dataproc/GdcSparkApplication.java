@@ -102,7 +102,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var appEnv = new GdcApplicationEnvironment("appEnv", GdcApplicationEnvironmentArgs.builder()
+ *         var appEnv = new GdcApplicationEnvironment("app_env", GdcApplicationEnvironmentArgs.builder()
  *             .applicationEnvironmentId("tf-e2e-spark-app-env")
  *             .serviceinstance("do-not-delete-dataproc-gdc-instance")
  *             .project("my-project")

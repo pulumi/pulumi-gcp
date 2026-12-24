@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var schemaBundle = new SchemaBundle("schemaBundle", SchemaBundleArgs.builder()
+ *         var schemaBundle = new SchemaBundle("schema_bundle", SchemaBundleArgs.builder()
  *             .schemaBundleId("bt-schema-bundle")
  *             .instance(instance.name())
  *             .table(table.name())

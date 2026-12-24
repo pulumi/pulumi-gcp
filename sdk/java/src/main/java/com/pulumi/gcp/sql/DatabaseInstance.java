@@ -83,6 +83,90 @@ import javax.annotation.Nullable;
  * 
  * ### Granular restriction of network access
  * 
+ * <pre>
+ * {@code
+ * package generated_program;
+ * 
+ * import com.pulumi.Context;
+ * import com.pulumi.Pulumi;
+ * import com.pulumi.core.Output;
+ * import com.pulumi.gcp.compute.Instance;
+ * import com.pulumi.gcp.compute.InstanceArgs;
+ * import com.pulumi.gcp.compute.inputs.InstanceNetworkInterfaceArgs;
+ * import com.pulumi.gcp.compute.inputs.InstanceNetworkInterfaceAccessConfigArgs;
+ * import com.pulumi.gcp.compute.inputs.InstanceBootDiskArgs;
+ * import com.pulumi.gcp.compute.inputs.InstanceBootDiskInitializeParamsArgs;
+ * import com.pulumi.random.Id;
+ * import com.pulumi.random.IdArgs;
+ * import com.pulumi.gcp.sql.DatabaseInstance;
+ * import com.pulumi.gcp.sql.DatabaseInstanceArgs;
+ * import com.pulumi.gcp.sql.inputs.DatabaseInstanceSettingsArgs;
+ * import com.pulumi.gcp.sql.inputs.DatabaseInstanceSettingsIpConfigurationArgs;
+ * import com.pulumi.codegen.internal.KeyedValue;
+ * import java.util.stream.Collectors;
+ * import java.util.stream.IntStream;
+ * import java.util.ArrayList;
+ * import java.util.Arrays;
+ * import java.util.Map;
+ * import java.io.File;
+ * import java.nio.file.Files;
+ * import java.nio.file.Paths;
+ * 
+ * public class App {
+ *     public static void main(String[] args) {
+ *         Pulumi.run(App::stack);
+ *     }
+ * 
+ *     public static void stack(Context ctx) {
+ *         for (var i = 0; i < 8; i++) {
+ *             new Instance("apps-" + i, InstanceArgs.builder()
+ *                 .networkInterfaces(InstanceNetworkInterfaceArgs.builder()
+ *                     .accessConfigs(InstanceNetworkInterfaceAccessConfigArgs.builder()
+ *                         .build())
+ *                     .network("default")
+ *                     .build())
+ *                 .name(String.format("apps-%s", i + 1))
+ *                 .machineType("f1-micro")
+ *                 .bootDisk(InstanceBootDiskArgs.builder()
+ *                     .initializeParams(InstanceBootDiskInitializeParamsArgs.builder()
+ *                         .image("ubuntu-os-cloud/ubuntu-1804-lts")
+ *                         .build())
+ *                     .build())
+ *                 .build());
+ * 
+ *         
+ * }
+ *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
+ *             .byteLength(4)
+ *             .build());
+ * 
+ *         final var onprem = Arrays.asList(        
+ *             "192.168.1.2",
+ *             "192.168.2.3");
+ * 
+ *         var postgres = new DatabaseInstance("postgres", DatabaseInstanceArgs.builder()
+ *             .name(String.format("postgres-instance-%s", dbNameSuffix.get("hex")))
+ *             .databaseVersion("POSTGRES_15")
+ *             .settings(DatabaseInstanceSettingsArgs.builder()
+ *                 .tier("db-f1-micro")
+ *                 .ipConfiguration(DatabaseInstanceSettingsIpConfigurationArgs.builder()
+ *                     .authorizedNetworks(entries(apps).applyValue(_entries -> _entries.stream().map(entry -> com.pulumi.gcp.sql.inputs.DatabaseInstanceSettingsIpConfigurationAuthorizedNetworkArgs.builder()
+ *                         .name(entry.value().name())
+ *                         .value(entry.value().networkInterface()[0].get("accessConfig")[0].get("natIp"))
+ *                         .build()).collect(Collectors.toList())))
+ *                     .authorizedNetworks(onprem.Select((v, k) => new { Key = k, Value = v }).stream().map(entry2 -> com.pulumi.gcp.sql.inputs.DatabaseInstanceSettingsIpConfigurationAuthorizedNetworkArgs.builder()
+ *                         .name(String.format("onprem-%s", entry2.key()))
+ *                         .value(entry2.value())
+ *                         .build()).collect(Collectors.toList()))
+ *                     .build())
+ *                 .build())
+ *             .build());
+ * 
+ *     }
+ * }
+ * }
+ * </pre>
+ * 
  * ### Private IP Instance
  * &gt; **NOTE:** For private IP instance setup, note that the `gcp.sql.DatabaseInstance` does not actually interpolate values from `gcp.servicenetworking.Connection`. You must explicitly add a `dependsOn`reference as shown below.
  * 
@@ -119,11 +203,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var privateNetwork = new Network("privateNetwork", NetworkArgs.builder()
+ *         var privateNetwork = new Network("private_network", NetworkArgs.builder()
  *             .name("private-network")
  *             .build());
  * 
- *         var privateIpAddress = new GlobalAddress("privateIpAddress", GlobalAddressArgs.builder()
+ *         var privateIpAddress = new GlobalAddress("private_ip_address", GlobalAddressArgs.builder()
  *             .name("private-ip-address")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -131,13 +215,13 @@ import javax.annotation.Nullable;
  *             .network(privateNetwork.id())
  *             .build());
  * 
- *         var privateVpcConnection = new Connection("privateVpcConnection", ConnectionArgs.builder()
+ *         var privateVpcConnection = new Connection("private_vpc_connection", ConnectionArgs.builder()
  *             .network(privateNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(privateIpAddress.name())
  *             .build());
  * 
- *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+ *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .build());
  * 

@@ -48,7 +48,7 @@ public final class SourcerepoFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
      *             .name("my-repository")
      *             .build());
      * 
@@ -91,7 +91,7 @@ public final class SourcerepoFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
      *             .name("my-repository")
      *             .build());
      * 
@@ -134,7 +134,7 @@ public final class SourcerepoFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
      *             .name("my-repository")
      *             .build());
      * 
@@ -177,7 +177,7 @@ public final class SourcerepoFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
      *             .name("my-repository")
      *             .build());
      * 
@@ -220,7 +220,7 @@ public final class SourcerepoFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = SourcerepoFunctions.getRepository(GetRepositoryArgs.builder()
      *             .name("my-repository")
      *             .build());
      * 

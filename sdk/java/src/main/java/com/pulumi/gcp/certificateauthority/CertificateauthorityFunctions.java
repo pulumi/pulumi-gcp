@@ -48,7 +48,7 @@ public final class CertificateauthorityFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
+     *         final var default_ = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
      *             .location("us-west1")
      *             .pool("pool-name")
      *             .certificateAuthorityId("ca-id")
@@ -91,7 +91,7 @@ public final class CertificateauthorityFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
+     *         final var default_ = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
      *             .location("us-west1")
      *             .pool("pool-name")
      *             .certificateAuthorityId("ca-id")
@@ -134,7 +134,7 @@ public final class CertificateauthorityFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
+     *         final var default_ = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
      *             .location("us-west1")
      *             .pool("pool-name")
      *             .certificateAuthorityId("ca-id")
@@ -177,7 +177,7 @@ public final class CertificateauthorityFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
+     *         final var default_ = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
      *             .location("us-west1")
      *             .pool("pool-name")
      *             .certificateAuthorityId("ca-id")
@@ -220,7 +220,7 @@ public final class CertificateauthorityFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
+     *         final var default_ = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
      *             .location("us-west1")
      *             .pool("pool-name")
      *             .certificateAuthorityId("ca-id")
@@ -263,7 +263,7 @@ public final class CertificateauthorityFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
+     *         final var default_ = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
      *             .location("us-west1")
      *             .pool("pool-name")
      *             .certificateAuthorityId("ca-id")
@@ -306,7 +306,7 @@ public final class CertificateauthorityFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
+     *         final var default_ = CertificateauthorityFunctions.getAuthority(GetAuthorityArgs.builder()
      *             .location("us-west1")
      *             .pool("pool-name")
      *             .certificateAuthorityId("ca-id")

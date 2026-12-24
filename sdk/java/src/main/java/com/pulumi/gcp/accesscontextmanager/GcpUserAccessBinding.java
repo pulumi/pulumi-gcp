@@ -78,7 +78,7 @@ import javax.annotation.Nullable;
  *             .title("my policy")
  *             .build());
  * 
- *         var accessLevelIdForUserAccessBinding = new AccessLevel("accessLevelIdForUserAccessBinding", AccessLevelArgs.builder()
+ *         var accessLevelIdForUserAccessBinding = new AccessLevel("access_level_id_for_user_access_binding", AccessLevelArgs.builder()
  *             .parent(access_policy.name().applyValue(_name -> String.format("accessPolicies/%s", _name)))
  *             .name(access_policy.name().applyValue(_name -> String.format("accessPolicies/%s/accessLevels/chromeos_no_lock", _name)))
  *             .title("chromeos_no_lock")
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var gcpUserAccessBinding = new GcpUserAccessBinding("gcpUserAccessBinding", GcpUserAccessBindingArgs.builder()
+ *         var gcpUserAccessBinding = new GcpUserAccessBinding("gcp_user_access_binding", GcpUserAccessBindingArgs.builder()
  *             .organizationId("123456789")
  *             .groupKey(StdFunctions.trimprefix(TrimprefixArgs.builder()
  *                 .input(group.id())

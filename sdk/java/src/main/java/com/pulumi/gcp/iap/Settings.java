@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("iap-bs-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -90,8 +90,8 @@ import javax.annotation.Nullable;
  *             .sessionAffinity("CLIENT_IP")
  *             .build());
  * 
- *         var iapSettings = new Settings("iapSettings", SettingsArgs.builder()
- *             .name(default_.name().applyValue(_name -> String.format("projects/%s/iap_web/compute-us-central1/services/%s", project.number(),_name)))
+ *         var iapSettings = new Settings("iap_settings", SettingsArgs.builder()
+ *             .name(default_.name().applyValue(_name -> String.format("projects/%s/iap_web/compute-us-central1/services/%s", project.number(), _name)))
  *             .accessSettings(SettingsAccessSettingsArgs.builder()
  *                 .identitySources("WORKFORCE_IDENTITY_FEDERATION")
  *                 .allowedDomainsSettings(SettingsAccessSettingsAllowedDomainsSettingsArgs.builder()
@@ -179,7 +179,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("iap-bs-health-check-oauth")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -196,8 +196,8 @@ import javax.annotation.Nullable;
  *             .sessionAffinity("CLIENT_IP")
  *             .build());
  * 
- *         var iapSettingsOauth = new Settings("iapSettingsOauth", SettingsArgs.builder()
- *             .name(default_.name().applyValue(_name -> String.format("projects/%s/iap_web/compute-us-central1/services/%s", project.number(),_name)))
+ *         var iapSettingsOauth = new Settings("iap_settings_oauth", SettingsArgs.builder()
+ *             .name(default_.name().applyValue(_name -> String.format("projects/%s/iap_web/compute-us-central1/services/%s", project.number(), _name)))
  *             .accessSettings(SettingsAccessSettingsArgs.builder()
  *                 .oauthSettings(SettingsAccessSettingsOauthSettingsArgs.builder()
  *                     .clientId("test-client-id")

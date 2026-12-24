@@ -48,7 +48,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cloudArmorTierConfig = new ProjectCloudArmorTier("cloudArmorTierConfig", ProjectCloudArmorTierArgs.builder()
+ *         var cloudArmorTierConfig = new ProjectCloudArmorTier("cloud_armor_tier_config", ProjectCloudArmorTierArgs.builder()
  *             .cloudArmorTier("CA_STANDARD")
  *             .build());
  * 
@@ -99,7 +99,7 @@ import javax.annotation.Nullable;
  *             .service("compute.googleapis.com")
  *             .build());
  * 
- *         var cloudArmorTierConfig = new ProjectCloudArmorTier("cloudArmorTierConfig", ProjectCloudArmorTierArgs.builder()
+ *         var cloudArmorTierConfig = new ProjectCloudArmorTier("cloud_armor_tier_config", ProjectCloudArmorTierArgs.builder()
  *             .project(project.projectId())
  *             .cloudArmorTier("CA_STANDARD")
  *             .build(), CustomResourceOptions.builder()

@@ -477,8 +477,8 @@ def get_region_disk(name: Optional[_builtins.str] = None,
         type=pulumi.get(__ret__, 'type'),
         users=pulumi.get(__ret__, 'users'))
 def get_region_disk_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           project: pulumi.Input[Optional[_builtins.str]] = None,
+                           region: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegionDiskResult]:
     """
     Get information about a Google Compute Regional Persistent disks.

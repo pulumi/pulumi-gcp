@@ -221,7 +221,7 @@ def get_istio_canonical_service(canonical_service: Optional[_builtins.str] = Non
 def get_istio_canonical_service_output(canonical_service: pulumi.Input[Optional[_builtins.str]] = None,
                                        canonical_service_namespace: pulumi.Input[Optional[_builtins.str]] = None,
                                        mesh_uid: pulumi.Input[Optional[_builtins.str]] = None,
-                                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                       project: pulumi.Input[Optional[_builtins.str]] = None,
                                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetIstioCanonicalServiceResult]:
     """
     A Monitoring Service is the root resource under which operational aspects of a

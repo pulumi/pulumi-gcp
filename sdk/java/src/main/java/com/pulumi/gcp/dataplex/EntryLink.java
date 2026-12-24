@@ -87,7 +87,7 @@ import javax.annotation.Nullable;
  *             .project("1111111111111")
  *             .build());
  * 
- *         var basicEntryLink = new EntryLink("basicEntryLink", EntryLinkArgs.builder()
+ *         var basicEntryLink = new EntryLink("basic_entry_link", EntryLinkArgs.builder()
  *             .project("1111111111111")
  *             .location("us-central1")
  *             .entryGroupId(entry_group_basic.entryGroupId())
@@ -165,16 +165,16 @@ import javax.annotation.Nullable;
  *             .project("1111111111111")
  *             .build());
  * 
- *         var termTestIdFull = new Glossary("termTestIdFull", GlossaryArgs.builder()
+ *         var termTestIdFull = new Glossary("term_test_id_full", GlossaryArgs.builder()
  *             .glossaryId("tf-test-glossary_15022")
  *             .location("us-central1")
  *             .build());
  * 
- *         var termTestIdFullGlossaryTerm = new GlossaryTerm("termTestIdFullGlossaryTerm", GlossaryTermArgs.builder()
+ *         var termTestIdFullGlossaryTerm = new GlossaryTerm("term_test_id_full", GlossaryTermArgs.builder()
  *             .parent(Output.tuple(termTestIdFull.project(), termTestIdFull.glossaryId()).applyValue(values -> }{{@code
  *                 var project = values.t1;
  *                 var glossaryId = values.t2;
- *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project,glossaryId);
+ *                 return String.format("projects/%s/locations/us-central1/glossaries/%s", project, glossaryId);
  *             }}{@code ))
  *             .glossaryId(termTestIdFull.glossaryId())
  *             .location("us-central1")
@@ -191,7 +191,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(termTestIdFullGlossaryTerm)
  *                 .build());
  * 
- *         var fullEntryLink = new EntryLink("fullEntryLink", EntryLinkArgs.builder()
+ *         var fullEntryLink = new EntryLink("full_entry_link", EntryLinkArgs.builder()
  *             .project("1111111111111")
  *             .location("us-central1")
  *             .entryGroupId(entry_group_full.entryGroupId())
@@ -208,7 +208,7 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var glossaryId = values.t2;
  *                         var termId = values.t3;
- *                         return String.format("projects/%s/locations/us-central1/entryGroups/}{@literal @}{@code dataplex/entries/projects/%s/locations/us-central1/glossaries/%s/terms/%s", project,project,glossaryId,termId);
+ *                         return String.format("projects/%s/locations/us-central1/entryGroups/}{@literal @}{@code dataplex/entries/projects/%s/locations/us-central1/glossaries/%s/terms/%s", project, project, glossaryId, termId);
  *                     }}{@code ))
  *                     .type("TARGET")
  *                     .build())

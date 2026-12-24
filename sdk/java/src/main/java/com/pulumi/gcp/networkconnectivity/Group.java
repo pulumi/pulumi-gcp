@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("network-connectivity-hub1")
  *             .description("A sample hub")
  *             .labels(Map.of("label-one", "value-one"))

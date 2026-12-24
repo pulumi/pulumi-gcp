@@ -233,7 +233,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var network1 = new Network("network1", NetworkArgs.builder()
+ *         var network1 = new Network("network_1", NetworkArgs.builder()
  *             .name("network-1")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -557,7 +557,7 @@ import javax.annotation.Nullable;
  *             .description("Example zone for IAM conditions")
  *             .build());
  * 
- *         var conditionTest = new DnsManagedZoneIamMember("conditionTest", DnsManagedZoneIamMemberArgs.builder()
+ *         var conditionTest = new DnsManagedZoneIamMember("condition_test", DnsManagedZoneIamMemberArgs.builder()
  *             .project(default_.project())
  *             .managedZone(default_.name())
  *             .role("roles/dns.admin")

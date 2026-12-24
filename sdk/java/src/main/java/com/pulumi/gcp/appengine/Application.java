@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myProject = new Project("myProject", ProjectArgs.builder()
+ *         var myProject = new Project("my_project", ProjectArgs.builder()
  *             .name("My Project")
  *             .projectId("your-project-id")
  *             .orgId("1234567")

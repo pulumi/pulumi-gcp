@@ -126,7 +126,7 @@ def get_goldengate_connection_types(location: Optional[_builtins.str] = None,
         location=pulumi.get(__ret__, 'location'),
         project=pulumi.get(__ret__, 'project'))
 def get_goldengate_connection_types_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                           project: pulumi.Input[Optional[_builtins.str]] = None,
                                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetGoldengateConnectionTypesResult]:
     """
     List all GoldenGate Connection Types in a location.

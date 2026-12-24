@@ -75,14 +75,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var subnetNetwork1 = new Subnetwork("subnetNetwork1", SubnetworkArgs.builder()
+ *         var subnetNetwork1 = new Subnetwork("subnet_network1", SubnetworkArgs.builder()
  *             .name("subnet-net1")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
  *             .network(network1.id())
  *             .build());
  * 
- *         var ip1Network1 = new Address("ip1Network1", AddressArgs.builder()
+ *         var ip1Network1 = new Address("ip1_network1", AddressArgs.builder()
  *             .name("ip1-net1")
  *             .region("northamerica-south1")
  *             .subnetwork(subnetNetwork1.id())
@@ -91,7 +91,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // redis cluster without endpoint
- *         var cluster_user_connCluster = new Cluster("cluster-user-connCluster", ClusterArgs.builder()
+ *         var cluster_user_connCluster = new Cluster("cluster-user-conn", ClusterArgs.builder()
  *             .name("cluster-user-conn")
  *             .shardCount(1)
  *             .nodeType("REDIS_SHARED_CORE_NANO")
@@ -100,7 +100,7 @@ import javax.annotation.Nullable;
  *             .deletionProtectionEnabled(false)
  *             .build());
  * 
- *         var forwardingRule1Network1 = new ForwardingRule("forwardingRule1Network1", ForwardingRuleArgs.builder()
+ *         var forwardingRule1Network1 = new ForwardingRule("forwarding_rule1_network1", ForwardingRuleArgs.builder()
  *             .name("fwd1-net1")
  *             .region("northamerica-south1")
  *             .ipAddress(ip1Network1.id())
@@ -109,7 +109,7 @@ import javax.annotation.Nullable;
  *             .target(cluster_user_connCluster.pscServiceAttachments().applyValue(_pscServiceAttachments -> _pscServiceAttachments.get(0).serviceAttachment()))
  *             .build());
  * 
- *         var ip2Network1 = new Address("ip2Network1", AddressArgs.builder()
+ *         var ip2Network1 = new Address("ip2_network1", AddressArgs.builder()
  *             .name("ip2-net1")
  *             .region("northamerica-south1")
  *             .subnetwork(subnetNetwork1.id())
@@ -117,7 +117,7 @@ import javax.annotation.Nullable;
  *             .purpose("GCE_ENDPOINT")
  *             .build());
  * 
- *         var forwardingRule2Network1 = new ForwardingRule("forwardingRule2Network1", ForwardingRuleArgs.builder()
+ *         var forwardingRule2Network1 = new ForwardingRule("forwarding_rule2_network1", ForwardingRuleArgs.builder()
  *             .name("fwd2-net1")
  *             .region("northamerica-south1")
  *             .ipAddress(ip2Network1.id())
@@ -131,14 +131,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var subnetNetwork2 = new Subnetwork("subnetNetwork2", SubnetworkArgs.builder()
+ *         var subnetNetwork2 = new Subnetwork("subnet_network2", SubnetworkArgs.builder()
  *             .name("subnet-net2")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
  *             .network(network2.id())
  *             .build());
  * 
- *         var ip1Network2 = new Address("ip1Network2", AddressArgs.builder()
+ *         var ip1Network2 = new Address("ip1_network2", AddressArgs.builder()
  *             .name("ip1-net2")
  *             .region("northamerica-south1")
  *             .subnetwork(subnetNetwork2.id())
@@ -146,7 +146,7 @@ import javax.annotation.Nullable;
  *             .purpose("GCE_ENDPOINT")
  *             .build());
  * 
- *         var forwardingRule1Network2 = new ForwardingRule("forwardingRule1Network2", ForwardingRuleArgs.builder()
+ *         var forwardingRule1Network2 = new ForwardingRule("forwarding_rule1_network2", ForwardingRuleArgs.builder()
  *             .name("fwd1-net2")
  *             .region("northamerica-south1")
  *             .ipAddress(ip1Network2.id())
@@ -155,7 +155,7 @@ import javax.annotation.Nullable;
  *             .target(cluster_user_connCluster.pscServiceAttachments().applyValue(_pscServiceAttachments -> _pscServiceAttachments.get(0).serviceAttachment()))
  *             .build());
  * 
- *         var ip2Network2 = new Address("ip2Network2", AddressArgs.builder()
+ *         var ip2Network2 = new Address("ip2_network2", AddressArgs.builder()
  *             .name("ip2-net2")
  *             .region("northamerica-south1")
  *             .subnetwork(subnetNetwork2.id())
@@ -163,7 +163,7 @@ import javax.annotation.Nullable;
  *             .purpose("GCE_ENDPOINT")
  *             .build());
  * 
- *         var forwardingRule2Network2 = new ForwardingRule("forwardingRule2Network2", ForwardingRuleArgs.builder()
+ *         var forwardingRule2Network2 = new ForwardingRule("forwarding_rule2_network2", ForwardingRuleArgs.builder()
  *             .name("fwd2-net2")
  *             .region("northamerica-south1")
  *             .ipAddress(ip2Network2.id())
@@ -276,14 +276,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var subnetNetwork2 = new Subnetwork("subnetNetwork2", SubnetworkArgs.builder()
+ *         var subnetNetwork2 = new Subnetwork("subnet_network2", SubnetworkArgs.builder()
  *             .name("subnet-net2")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
  *             .network(network2.id())
  *             .build());
  * 
- *         var ip1Network2 = new Address("ip1Network2", AddressArgs.builder()
+ *         var ip1Network2 = new Address("ip1_network2", AddressArgs.builder()
  *             .name("ip1-net2")
  *             .region("northamerica-south1")
  *             .subnetwork(subnetNetwork2.id())
@@ -296,7 +296,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var subnetNetwork1 = new Subnetwork("subnetNetwork1", SubnetworkArgs.builder()
+ *         var subnetNetwork1 = new Subnetwork("subnet_network1", SubnetworkArgs.builder()
  *             .name("subnet-net1")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -315,7 +315,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // redis cluster without endpoint
- *         var cluster_user_auto_connCluster = new Cluster("cluster-user-auto-connCluster", ClusterArgs.builder()
+ *         var cluster_user_auto_connCluster = new Cluster("cluster-user-auto-conn", ClusterArgs.builder()
  *             .name("cluster-user-auto-conn")
  *             .shardCount(1)
  *             .nodeType("REDIS_SHARED_CORE_NANO")
@@ -329,7 +329,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var forwardingRule1Network2 = new ForwardingRule("forwardingRule1Network2", ForwardingRuleArgs.builder()
+ *         var forwardingRule1Network2 = new ForwardingRule("forwarding_rule1_network2", ForwardingRuleArgs.builder()
  *             .name("fwd1-net2")
  *             .region("northamerica-south1")
  *             .ipAddress(ip1Network2.id())
@@ -338,7 +338,7 @@ import javax.annotation.Nullable;
  *             .target(cluster_user_auto_connCluster.pscServiceAttachments().applyValue(_pscServiceAttachments -> _pscServiceAttachments.get(0).serviceAttachment()))
  *             .build());
  * 
- *         var ip2Network2 = new Address("ip2Network2", AddressArgs.builder()
+ *         var ip2Network2 = new Address("ip2_network2", AddressArgs.builder()
  *             .name("ip2-net2")
  *             .region("northamerica-south1")
  *             .subnetwork(subnetNetwork2.id())
@@ -346,7 +346,7 @@ import javax.annotation.Nullable;
  *             .purpose("GCE_ENDPOINT")
  *             .build());
  * 
- *         var forwardingRule2Network2 = new ForwardingRule("forwardingRule2Network2", ForwardingRuleArgs.builder()
+ *         var forwardingRule2Network2 = new ForwardingRule("forwarding_rule2_network2", ForwardingRuleArgs.builder()
  *             .name("fwd2-net2")
  *             .region("northamerica-south1")
  *             .ipAddress(ip2Network2.id())

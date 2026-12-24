@@ -128,7 +128,7 @@ def get_machine_image_iam_policy(machine_image: Optional[_builtins.str] = None,
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'))
 def get_machine_image_iam_policy_output(machine_image: pulumi.Input[Optional[_builtins.str]] = None,
-                                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                        project: pulumi.Input[Optional[_builtins.str]] = None,
                                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetMachineImageIamPolicyResult]:
     """
     Retrieves the current IAM policy data for machineimage

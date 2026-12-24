@@ -51,7 +51,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultMetastoreService = new MetastoreService("defaultMetastoreService", MetastoreServiceArgs.builder()
+ *         var defaultMetastoreService = new MetastoreService("default", MetastoreServiceArgs.builder()
  *             .serviceId("metastore-service")
  *             .location("us-central1")
  *             .tier("DEVELOPER")
@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultMetastoreService = new MetastoreService("defaultMetastoreService", MetastoreServiceArgs.builder()
+ *         var defaultMetastoreService = new MetastoreService("default", MetastoreServiceArgs.builder()
  *             .serviceId("metastore-service")
  *             .location("us-central1")
  *             .tier("DEVELOPER")

@@ -79,7 +79,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var basicIntent = new CxIntent("basicIntent", CxIntentArgs.builder()
+ *         var basicIntent = new CxIntent("basic_intent", CxIntentArgs.builder()
  *             .parent(agent.id())
  *             .displayName("Example")
  *             .priority(1)

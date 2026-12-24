@@ -51,7 +51,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var usageExport = new UsageExportBucket("usageExport", UsageExportBucketArgs.builder()
+ *         var usageExport = new UsageExportBucket("usage_export", UsageExportBucketArgs.builder()
  *             .project("development-project")
  *             .bucketName("usage-tracking-bucket")
  *             .build());

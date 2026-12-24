@@ -70,7 +70,7 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var pipelineJob = new AiPipelineJob("pipelineJob", AiPipelineJobArgs.builder()
+ *         var pipelineJob = new AiPipelineJob("pipeline_job", AiPipelineJobArgs.builder()
  *             .displayName("example-pipeline-job")
  *             .pipelineJobId("example-pipeline-job")
  *             .region("us-central1")
@@ -217,12 +217,12 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var vertexNetwork = new Network("vertexNetwork", NetworkArgs.builder()
+ *         var vertexNetwork = new Network("vertex_network", NetworkArgs.builder()
  *             .name("vertex-pipeline-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var vertexRange = new GlobalAddress("vertexRange", GlobalAddressArgs.builder()
+ *         var vertexRange = new GlobalAddress("vertex_range", GlobalAddressArgs.builder()
  *             .name("vertex-pipeline-ip-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -230,40 +230,40 @@ import javax.annotation.Nullable;
  *             .network(vertexNetwork.id())
  *             .build());
  * 
- *         var vertexVpcConnection = new Connection("vertexVpcConnection", ConnectionArgs.builder()
+ *         var vertexVpcConnection = new Connection("vertex_vpc_connection", ConnectionArgs.builder()
  *             .network(vertexNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(vertexRange.name())
  *             .build());
  * 
- *         var pscSubnetwork = new Subnetwork("pscSubnetwork", SubnetworkArgs.builder()
+ *         var pscSubnetwork = new Subnetwork("psc_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-pipeline-subnetwork")
  *             .region("us-central1")
  *             .ipCidrRange("10.0.0.0/16")
  *             .network(vertexNetwork.id())
  *             .build());
  * 
- *         var pscAttachment = new NetworkAttachment("pscAttachment", NetworkAttachmentArgs.builder()
+ *         var pscAttachment = new NetworkAttachment("psc_attachment", NetworkAttachmentArgs.builder()
  *             .name("psc-pipeline-attachment")
  *             .region("us-central1")
  *             .connectionPreference("ACCEPT_MANUAL")
  *             .subnetworks(pscSubnetwork.id())
  *             .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("example-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-aiplatform.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var pipelineJob = new AiPipelineJob("pipelineJob", AiPipelineJobArgs.builder()
+ *         var pipelineJob = new AiPipelineJob("pipeline_job", AiPipelineJobArgs.builder()
  *             .displayName("example-pipeline-job-full")
  *             .pipelineJobId("example-pipeline-job-full")
  *             .region("us-central1")
  *             .preflightValidations(false)
  *             .deletionPolicy("FORCE")
  *             .serviceAccount(String.format("%s-compute}{@literal @}{@code developer.gserviceaccount.com", project.number()))
- *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(),_name)))
+ *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(), _name)))
  *             .reservedIpRanges(vertexRange.name())
  *             .templateUri("https://us-kfp.pkg.dev/ml-pipeline/google-cloud-registry/hello-world/sha256:1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef")
  *             .pipelineSpec(serializeJson(
@@ -411,7 +411,7 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var pipelineJob = new AiPipelineJob("pipelineJob", AiPipelineJobArgs.builder()
+ *         var pipelineJob = new AiPipelineJob("pipeline_job", AiPipelineJobArgs.builder()
  *             .displayName("example-pipeline-job-pr")
  *             .pipelineJobId("example-pipeline-job-pr")
  *             .region("us-central1")

@@ -173,7 +173,7 @@ def get_kms_crypto_key_version(crypto_key: Optional[_builtins.str] = None,
         state=pulumi.get(__ret__, 'state'),
         version=pulumi.get(__ret__, 'version'))
 def get_kms_crypto_key_version_output(crypto_key: pulumi.Input[Optional[_builtins.str]] = None,
-                                      version: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+                                      version: pulumi.Input[Optional[_builtins.int]] = None,
                                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKMSCryptoKeyVersionResult]:
     """
     Provides access to a Google Cloud Platform KMS CryptoKeyVersion. For more information see

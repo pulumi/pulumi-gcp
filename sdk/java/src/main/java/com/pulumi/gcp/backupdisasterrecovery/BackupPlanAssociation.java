@@ -171,7 +171,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myFilestoreInstance = new Instance("myFilestoreInstance", InstanceArgs.builder()
+ *         var myFilestoreInstance = new Instance("my_filestore_instance", InstanceArgs.builder()
  *             .name("test-instance-bpa")
  *             .location("us-central1")
  *             .tier("ENTERPRISE")
@@ -185,14 +185,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("bv-bpa-filestore")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
  *             .forceDelete(true)
  *             .build());
  * 
- *         var myBackupPlan = new BackupPlan("myBackupPlan", BackupPlanArgs.builder()
+ *         var myBackupPlan = new BackupPlan("my_backup_plan", BackupPlanArgs.builder()
  *             .location("us-central1")
  *             .backupPlanId("bp-bpa-filestore")
  *             .resourceType("file.googleapis.com/Instance")
@@ -262,11 +262,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("test-network-bpa")
  *             .build());
  * 
- *         var defaultStoragePool = new StoragePool("defaultStoragePool", StoragePoolArgs.builder()
+ *         var defaultStoragePool = new StoragePool("default", StoragePoolArgs.builder()
  *             .name("test-pool-bpa")
  *             .location("us-central1-a")
  *             .serviceLevel("FLEX")
@@ -275,7 +275,7 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var myVolume = new Volume("myVolume", VolumeArgs.builder()
+ *         var myVolume = new Volume("my_volume", VolumeArgs.builder()
  *             .location("us-central1-a")
  *             .name("test-volume-bpa")
  *             .capacityGib("100")
@@ -285,14 +285,14 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("FORCE")
  *             .build());
  * 
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("bv-bpa-netapp")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
  *             .forceDelete(true)
  *             .build());
  * 
- *         var myBackupPlan = new BackupPlan("myBackupPlan", BackupPlanArgs.builder()
+ *         var myBackupPlan = new BackupPlan("my_backup_plan", BackupPlanArgs.builder()
  *             .location("us-central1")
  *             .backupPlanId("bp-bpa-netapp")
  *             .resourceType("netapp.googleapis.com/Volume")

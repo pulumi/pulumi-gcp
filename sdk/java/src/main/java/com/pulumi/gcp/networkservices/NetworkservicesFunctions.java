@@ -42,7 +42,7 @@ public final class NetworkservicesFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
+     *         final var default_ = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
      *             .location(defaultGoogleNetworkServicesGateway.get("location"))
      *             .name(defaultGoogleNetworkServicesGateway.get("name"))
      *             .build());
@@ -83,7 +83,7 @@ public final class NetworkservicesFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
+     *         final var default_ = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
      *             .location(defaultGoogleNetworkServicesGateway.get("location"))
      *             .name(defaultGoogleNetworkServicesGateway.get("name"))
      *             .build());
@@ -124,7 +124,7 @@ public final class NetworkservicesFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
+     *         final var default_ = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
      *             .location(defaultGoogleNetworkServicesGateway.get("location"))
      *             .name(defaultGoogleNetworkServicesGateway.get("name"))
      *             .build());
@@ -165,7 +165,7 @@ public final class NetworkservicesFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
+     *         final var default_ = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
      *             .location(defaultGoogleNetworkServicesGateway.get("location"))
      *             .name(defaultGoogleNetworkServicesGateway.get("name"))
      *             .build());
@@ -206,7 +206,7 @@ public final class NetworkservicesFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
+     *         final var default_ = NetworkservicesFunctions.getGateway(GetGatewayArgs.builder()
      *             .location(defaultGoogleNetworkServicesGateway.get("location"))
      *             .name(defaultGoogleNetworkServicesGateway.get("name"))
      *             .build());

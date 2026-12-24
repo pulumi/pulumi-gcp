@@ -355,7 +355,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var noauthIamPolicy = new IamPolicy("noauthIamPolicy", IamPolicyArgs.builder()
+ *         var noauthIamPolicy = new IamPolicy("noauth", IamPolicyArgs.builder()
  *             .location(default_.location())
  *             .project(default_.project())
  *             .service(default_.name())

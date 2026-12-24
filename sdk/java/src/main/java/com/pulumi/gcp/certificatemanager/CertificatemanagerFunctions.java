@@ -48,7 +48,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
      *             .name("cert-map")
      *             .build());
      * 
@@ -88,7 +88,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
      *             .name("cert-map")
      *             .build());
      * 
@@ -128,7 +128,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
      *             .name("cert-map")
      *             .build());
      * 
@@ -168,7 +168,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
      *             .name("cert-map")
      *             .build());
      * 
@@ -208,7 +208,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getCertificateMap(GetCertificateMapArgs.builder()
      *             .name("cert-map")
      *             .build());
      * 
@@ -226,9 +226,111 @@ public final class CertificatemanagerFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### With A Filter
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### Regional Certificates With A Filter
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .region("REGION")
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetCertificatesResult> getCertificates() {
@@ -239,9 +341,111 @@ public final class CertificatemanagerFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### With A Filter
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### Regional Certificates With A Filter
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .region("REGION")
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetCertificatesResult> getCertificatesPlain() {
@@ -252,9 +456,111 @@ public final class CertificatemanagerFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### With A Filter
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### Regional Certificates With A Filter
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .region("REGION")
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetCertificatesResult> getCertificates(GetCertificatesArgs args) {
@@ -265,9 +571,111 @@ public final class CertificatemanagerFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### With A Filter
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### Regional Certificates With A Filter
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .region("REGION")
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetCertificatesResult> getCertificatesPlain(GetCertificatesPlainArgs args) {
@@ -278,9 +686,111 @@ public final class CertificatemanagerFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### With A Filter
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### Regional Certificates With A Filter
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .region("REGION")
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetCertificatesResult> getCertificates(GetCertificatesArgs args, InvokeOptions options) {
@@ -291,9 +801,111 @@ public final class CertificatemanagerFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### With A Filter
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### Regional Certificates With A Filter
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .region("REGION")
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetCertificatesResult> getCertificates(GetCertificatesArgs args, InvokeOutputOptions options) {
@@ -304,9 +916,111 @@ public final class CertificatemanagerFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### With A Filter
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      * ### Regional Certificates With A Filter
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.certificatemanager.CertificatemanagerFunctions;
+     * import com.pulumi.gcp.certificatemanager.inputs.GetCertificatesArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var default_ = CertificatemanagerFunctions.getCertificates(GetCertificatesArgs.builder()
+     *             .region("REGION")
+     *             .filter("name:projects/PROJECT_ID/locations/REGION/certificates/certificate-name-*")
+     *             .build());
+     * 
+     *         ctx.export("certificatesNames", default_.certificates().stream().map(cert -> cert.name()).collect(Collectors.toList()));
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetCertificatesResult> getCertificatesPlain(GetCertificatesPlainArgs args, InvokeOptions options) {
@@ -339,7 +1053,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
      *             .name("my-dns-auth")
      *             .location("global")
      *             .build());
@@ -380,7 +1094,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
      *             .name("my-dns-auth")
      *             .location("global")
      *             .build());
@@ -421,7 +1135,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
      *             .name("my-dns-auth")
      *             .location("global")
      *             .build());
@@ -462,7 +1176,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
      *             .name("my-dns-auth")
      *             .location("global")
      *             .build());
@@ -503,7 +1217,7 @@ public final class CertificatemanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
+     *         final var default_ = CertificatemanagerFunctions.getDnsAuthorization(GetDnsAuthorizationArgs.builder()
      *             .name("my-dns-auth")
      *             .location("global")
      *             .build());

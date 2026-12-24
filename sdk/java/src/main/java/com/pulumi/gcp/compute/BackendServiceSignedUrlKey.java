@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var urlSignature = new Id("urlSignature", IdArgs.builder()
+ *         var urlSignature = new Id("url_signature", IdArgs.builder()
  *             .byteLength(16)
  *             .build());
  * 
@@ -102,7 +102,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleBackend = new BackendService("exampleBackend", BackendServiceArgs.builder()
+ *         var exampleBackend = new BackendService("example_backend", BackendServiceArgs.builder()
  *             .name("my-backend-service")
  *             .description("Our company website")
  *             .portName("http")
@@ -115,7 +115,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(default_.id())
  *             .build());
  * 
- *         var backendKey = new BackendServiceSignedUrlKey("backendKey", BackendServiceSignedUrlKeyArgs.builder()
+ *         var backendKey = new BackendServiceSignedUrlKey("backend_key", BackendServiceSignedUrlKeyArgs.builder()
  *             .name("test-key")
  *             .keyValue(urlSignature.get("b64Url"))
  *             .backendService(exampleBackend.name())

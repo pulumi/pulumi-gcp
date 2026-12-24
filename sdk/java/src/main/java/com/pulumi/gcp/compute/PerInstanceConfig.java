@@ -115,7 +115,7 @@ import javax.annotation.Nullable;
  *             .physicalBlockSizeBytes(4096)
  *             .build());
  * 
- *         var withDisk = new PerInstanceConfig("withDisk", PerInstanceConfigArgs.builder()
+ *         var withDisk = new PerInstanceConfig("with_disk", PerInstanceConfigArgs.builder()
  *             .zone(igm.get("zone"))
  *             .instanceGroupManager(igm.get("name"))
  *             .name("instance-1")

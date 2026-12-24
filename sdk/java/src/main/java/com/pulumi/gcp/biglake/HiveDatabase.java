@@ -65,7 +65,7 @@ import javax.annotation.Nullable;
  *             .locationUri(bucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *             .build());
  * 
- *         var myHiveDatabase = new HiveDatabase("myHiveDatabase", HiveDatabaseArgs.builder()
+ *         var myHiveDatabase = new HiveDatabase("my_hive_database", HiveDatabaseArgs.builder()
  *             .catalog(catalog.name())
  *             .name("tf_test_database_88717")
  *             .locationUri(bucket.name().applyValue(_name -> String.format("gs://%s", _name)))

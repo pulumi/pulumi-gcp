@@ -299,7 +299,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backupplan-association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
+     *         final var my_backupplan_association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
      *             .location("us-central1")
      *             .backupPlanAssociationId("bpa-id")
      *             .build());
@@ -340,7 +340,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backupplan-association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
+     *         final var my_backupplan_association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
      *             .location("us-central1")
      *             .backupPlanAssociationId("bpa-id")
      *             .build());
@@ -381,7 +381,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backupplan-association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
+     *         final var my_backupplan_association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
      *             .location("us-central1")
      *             .backupPlanAssociationId("bpa-id")
      *             .build());
@@ -422,7 +422,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backupplan-association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
+     *         final var my_backupplan_association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
      *             .location("us-central1")
      *             .backupPlanAssociationId("bpa-id")
      *             .build());
@@ -463,7 +463,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backupplan-association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
+     *         final var my_backupplan_association = BackupdisasterrecoveryFunctions.getBackupPlanAssociation(GetBackupPlanAssociationArgs.builder()
      *             .location("us-central1")
      *             .backupPlanAssociationId("bpa-id")
      *             .build());
@@ -704,7 +704,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
+     *         final var my_backup_vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
      *             .location("us-central1")
      *             .backupVaultId("bv-1")
      *             .build());
@@ -745,7 +745,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
+     *         final var my_backup_vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
      *             .location("us-central1")
      *             .backupVaultId("bv-1")
      *             .build());
@@ -786,7 +786,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
+     *         final var my_backup_vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
      *             .location("us-central1")
      *             .backupVaultId("bv-1")
      *             .build());
@@ -827,7 +827,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
+     *         final var my_backup_vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
      *             .location("us-central1")
      *             .backupVaultId("bv-1")
      *             .build());
@@ -868,7 +868,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
+     *         final var my_backup_vault = BackupdisasterrecoveryFunctions.getBackupVault(GetBackupVaultArgs.builder()
      *             .location("us-central1")
      *             .backupVaultId("bv-1")
      *             .build());
@@ -1407,7 +1407,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-dr-management-server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
+     *         final var my_backup_dr_management_server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1450,7 +1450,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-dr-management-server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
+     *         final var my_backup_dr_management_server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1493,7 +1493,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-dr-management-server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
+     *         final var my_backup_dr_management_server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1536,7 +1536,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-dr-management-server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
+     *         final var my_backup_dr_management_server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1579,7 +1579,7 @@ public final class BackupdisasterrecoveryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backup-dr-management-server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
+     *         final var my_backup_dr_management_server = BackupdisasterrecoveryFunctions.getManagementServer(GetManagementServerArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 

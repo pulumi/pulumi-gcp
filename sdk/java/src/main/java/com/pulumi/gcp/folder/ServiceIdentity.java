@@ -60,12 +60,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myFolder = new Folder("myFolder", FolderArgs.builder()
+ *         var myFolder = new Folder("my_folder", FolderArgs.builder()
  *             .parent("organizations/1234567")
  *             .displayName("my-folder")
  *             .build());
  * 
- *         var osconfigSa = new ServiceIdentity("osconfigSa", ServiceIdentityArgs.builder()
+ *         var osconfigSa = new ServiceIdentity("osconfig_sa", ServiceIdentityArgs.builder()
  *             .folder(myFolder.folderId())
  *             .service("osconfig.googleapis.com")
  *             .build());

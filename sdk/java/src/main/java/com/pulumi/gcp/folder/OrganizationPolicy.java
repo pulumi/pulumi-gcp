@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serialPortPolicy = new OrganizationPolicy("serialPortPolicy", OrganizationPolicyArgs.builder()
+ *         var serialPortPolicy = new OrganizationPolicy("serial_port_policy", OrganizationPolicyArgs.builder()
  *             .folder("folders/123456789")
  *             .constraint("compute.disableSerialPortAccess")
  *             .booleanPolicy(OrganizationPolicyBooleanPolicyArgs.builder()
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var servicesPolicy = new OrganizationPolicy("servicesPolicy", OrganizationPolicyArgs.builder()
+ *         var servicesPolicy = new OrganizationPolicy("services_policy", OrganizationPolicyArgs.builder()
  *             .folder("folders/123456789")
  *             .constraint("serviceuser.services")
  *             .listPolicy(OrganizationPolicyListPolicyArgs.builder()
@@ -136,7 +136,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var servicesPolicy = new OrganizationPolicy("servicesPolicy", OrganizationPolicyArgs.builder()
+ *         var servicesPolicy = new OrganizationPolicy("services_policy", OrganizationPolicyArgs.builder()
  *             .folder("folders/123456789")
  *             .constraint("serviceuser.services")
  *             .listPolicy(OrganizationPolicyListPolicyArgs.builder()
@@ -177,7 +177,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var servicesPolicy = new OrganizationPolicy("servicesPolicy", OrganizationPolicyArgs.builder()
+ *         var servicesPolicy = new OrganizationPolicy("services_policy", OrganizationPolicyArgs.builder()
  *             .folder("folders/123456789")
  *             .constraint("serviceuser.services")
  *             .restorePolicy(OrganizationPolicyRestorePolicyArgs.builder()

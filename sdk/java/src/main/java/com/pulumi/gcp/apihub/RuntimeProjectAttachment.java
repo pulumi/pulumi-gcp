@@ -51,7 +51,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var hostProject = new Project("hostProject", ProjectArgs.builder()
+ *         var hostProject = new Project("host_project", ProjectArgs.builder()
  *             .name("h-ah-proj")
  *             .projectId("h-ah-proj")
  *             .orgId("123456789")
@@ -59,21 +59,21 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(hostProject)
  *                 .build());
  * 
  *         // Enable API hub API on host project
- *         var apihubService = new Service("apihubService", ServiceArgs.builder()
+ *         var apihubService = new Service("apihub_service", ServiceArgs.builder()
  *             .project(hostProject.projectId())
  *             .service("apihub.googleapis.com")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(wait60Seconds)
  *                 .build());
  * 
- *         var hostProjectReg = new HostProjectRegistration("hostProjectReg", HostProjectRegistrationArgs.builder()
+ *         var hostProjectReg = new HostProjectRegistration("host_project_reg", HostProjectRegistrationArgs.builder()
  *             .project(hostProject.projectId())
  *             .location("asia-south1")
  *             .hostProjectRegistrationId(hostProject.projectId())
@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apihubService)
  *                 .build());
  * 
- *         var runtimeProject = new Project("runtimeProject", ProjectArgs.builder()
+ *         var runtimeProject = new Project("runtime_project", ProjectArgs.builder()
  *             .name("r-ah-proj")
  *             .projectId("r-ah-proj")
  *             .orgId("123456789")
@@ -91,14 +91,14 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Enable API hub API on runtime project
- *         var apihubServiceRuntime = new Service("apihubServiceRuntime", ServiceArgs.builder()
+ *         var apihubServiceRuntime = new Service("apihub_service_runtime", ServiceArgs.builder()
  *             .project(runtimeProject.projectId())
  *             .service("apihub.googleapis.com")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(wait60Seconds)
  *                 .build());
  * 
- *         var apihubRuntimeProjectAttachment = new RuntimeProjectAttachment("apihubRuntimeProjectAttachment", RuntimeProjectAttachmentArgs.builder()
+ *         var apihubRuntimeProjectAttachment = new RuntimeProjectAttachment("apihub_runtime_project_attachment", RuntimeProjectAttachmentArgs.builder()
  *             .project(hostProject.projectId())
  *             .location("asia-south1")
  *             .runtimeProjectAttachmentId(runtimeProject.projectId())

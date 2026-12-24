@@ -116,12 +116,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var app = new App("app", AppArgs.builder()
  *             .location("us")
  *             .appId("ces-app")
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var tool1 = new Tool("tool1", ToolArgs.builder()
+ *         var tool1 = new Tool("tool_1", ToolArgs.builder()
  *             .location("us")
  *             .app(app.name())
  *             .toolId("ces-tool-1")
@@ -142,34 +142,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var toolset1 = new Toolset("toolset1", ToolsetArgs.builder()
+ *         var toolset1 = new Toolset("toolset_1", ToolsetArgs.builder()
  *             .location("us")
  *             .app(app.name())
  *             .toolsetId("ces-toolset-1")
  *             .displayName("ces-toolset-1")
  *             .executionType("SYNCHRONOUS")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: Order API
- *   version: 1.0.0
- * servers:
- *   - url: https://api.example.com/v1
- * paths:
- *   /orders:
- *     get:
- *       operationId: getOrder
- *       parameters:
- *         - name: order_id
- *           in: query
- *           required: true
- *           schema:
- *             type: string
- *       responses:
- *         '200':
- *           description: OK
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: Order API}&#92;{@code n  version: 1.0.0}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths:}&#92;{@code n  /orders:}&#92;{@code n    get:}&#92;{@code n      operationId: getOrder}&#92;{@code n      parameters:}&#92;{@code n        - name: order_id}&#92;{@code n          in: query}&#92;{@code n          required: true}&#92;{@code n          schema:}&#92;{@code n            type: string}&#92;{@code n      responses:}&#92;{@code n        '200':}&#92;{@code n          description: OK}&#92;{@code n")
  *                 .build())
  *             .build());
  * 
@@ -203,8 +183,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

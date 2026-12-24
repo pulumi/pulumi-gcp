@@ -69,14 +69,14 @@ import javax.annotation.Nullable;
  *             .description("example data exchange")
  *             .build());
  * 
- *         var listingDataset = new Dataset("listingDataset", DatasetArgs.builder()
+ *         var listingDataset = new Dataset("listing", DatasetArgs.builder()
  *             .datasetId("my_listing")
  *             .friendlyName("my_listing")
  *             .description("example data exchange")
  *             .location("US")
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(listing.dataExchangeId())
  *             .listingId("my_listing")
@@ -129,14 +129,14 @@ import javax.annotation.Nullable;
  *             .description("example data exchange")
  *             .build());
  * 
- *         var listingDataset = new Dataset("listingDataset", DatasetArgs.builder()
+ *         var listingDataset = new Dataset("listing", DatasetArgs.builder()
  *             .datasetId("my_listing")
  *             .friendlyName("my_listing")
  *             .description("example data exchange")
  *             .location("US")
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(listing.dataExchangeId())
  *             .listingId("my_listing")
@@ -202,39 +202,21 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var listingDataset = new Dataset("listingDataset", DatasetArgs.builder()
+ *         var listingDataset = new Dataset("listing", DatasetArgs.builder()
  *             .datasetId("dcr_listing")
  *             .friendlyName("dcr_listing")
  *             .description("example dcr data exchange")
  *             .location("US")
  *             .build());
  * 
- *         var listingTable = new Table("listingTable", TableArgs.builder()
+ *         var listingTable = new Table("listing", TableArgs.builder()
  *             .deletionProtection(false)
  *             .tableId("dcr_listing")
  *             .datasetId(listingDataset.datasetId())
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "post_abbr}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "date}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "DATE}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "post_abbr}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "date}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "DATE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(listing.dataExchangeId())
  *             .listingId("dcr_listing")
@@ -285,14 +267,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var listingLogEmail = new DataExchange("listingLogEmail", DataExchangeArgs.builder()
+ *         var listingLogEmail = new DataExchange("listing_log_email", DataExchangeArgs.builder()
  *             .location("US")
  *             .dataExchangeId("tf_test_log_email_de")
  *             .displayName("tf_test_log_email_de")
  *             .description("Example for log email test")
  *             .build());
  * 
- *         var listingLogEmailDataset = new Dataset("listingLogEmailDataset", DatasetArgs.builder()
+ *         var listingLogEmailDataset = new Dataset("listing_log_email", DatasetArgs.builder()
  *             .datasetId("tf_test_log_email_ds")
  *             .friendlyName("tf_test_log_email_ds")
  *             .description("Example for log email test")
@@ -352,11 +334,11 @@ import javax.annotation.Nullable;
  *             .description("Example for pubsub topic source")
  *             .build());
  * 
- *         var tfTestPubsubTopic = new Topic("tfTestPubsubTopic", TopicArgs.builder()
+ *         var tfTestPubsubTopic = new Topic("tf_test_pubsub_topic", TopicArgs.builder()
  *             .name("test_pubsub")
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(listing.dataExchangeId())
  *             .listingId("tf_test_pubsub_listing")
@@ -406,13 +388,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var dcrDataExchangeExample = new DataExchange("dcrDataExchangeExample", DataExchangeArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var dcrDataExchangeExample = new DataExchange("dcr_data_exchange_example", DataExchangeArgs.builder()
  *             .location("us")
  *             .dataExchangeId("tf_test_data_exchange")
  *             .displayName("tf_test_data_exchange")
@@ -430,15 +412,13 @@ import javax.annotation.Nullable;
  *             .location("us")
  *             .build());
  * 
- *         var listingRoutine = new Routine("listingRoutine", RoutineArgs.builder()
+ *         var listingRoutine = new Routine("listing", RoutineArgs.builder()
  *             .datasetId(listing.datasetId())
  *             .routineId("tf_test_routine")
  *             .routineType("TABLE_VALUED_FUNCTION")
  *             .language("SQL")
  *             .description("A DCR routine example.")
- *             .definitionBody("""
- * SELECT 1 + value AS value
- *             """)
+ *             .definitionBody("SELECT 1 + value AS value}&#92;{@code n")
  *             .arguments(RoutineArgumentArgs.builder()
  *                 .name("value")
  *                 .argumentKind("FIXED_TYPE")
@@ -458,7 +438,7 @@ import javax.annotation.Nullable;
  *                 )))
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(dcrDataExchangeExample.dataExchangeId())
  *             .listingId("tf_test_listing_routine")
@@ -475,8 +455,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -517,14 +497,14 @@ import javax.annotation.Nullable;
  *             .discoveryType("DISCOVERY_TYPE_PUBLIC")
  *             .build());
  * 
- *         var listingDataset = new Dataset("listingDataset", DatasetArgs.builder()
+ *         var listingDataset = new Dataset("listing", DatasetArgs.builder()
  *             .datasetId("my_listing")
  *             .friendlyName("my_listing")
  *             .description("example public listing")
  *             .location("US")
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(listing.dataExchangeId())
  *             .listingId("my_listing")
@@ -578,14 +558,14 @@ import javax.annotation.Nullable;
  *             .description("example data exchange")
  *             .build());
  * 
- *         var listingDataset = new Dataset("listingDataset", DatasetArgs.builder()
+ *         var listingDataset = new Dataset("listing", DatasetArgs.builder()
  *             .datasetId("my_listing")
  *             .friendlyName("my_listing")
  *             .description("example data exchange")
  *             .location("US")
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("US")
  *             .dataExchangeId(listing.dataExchangeId())
  *             .listingId("my_listing")
@@ -635,7 +615,7 @@ import javax.annotation.Nullable;
  *             .displayName("my_data_exchange")
  *             .build());
  * 
- *         var listingListing = new Listing("listingListing", ListingArgs.builder()
+ *         var listingListing = new Listing("listing", ListingArgs.builder()
  *             .location("us")
  *             .dataExchangeId(listing.dataExchangeId())
  *             .listingId("my_listing")

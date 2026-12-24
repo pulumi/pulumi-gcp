@@ -162,12 +162,12 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var myPage2 = new CxPage("myPage2", CxPageArgs.builder()
+ *         var myPage2 = new CxPage("my_page2", CxPageArgs.builder()
  *             .parent(agent.startFlow())
  *             .displayName("MyPage2")
  *             .build());
  * 
- *         var myWebhook = new CxWebhook("myWebhook", CxWebhookArgs.builder()
+ *         var myWebhook = new CxWebhook("my_webhook", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyWebhook")
  *             .genericWebService(CxWebhookGenericWebServiceArgs.builder()
@@ -178,7 +178,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var basicPage = new CxPage("basicPage", CxPageArgs.builder()
+ *         var basicPage = new CxPage("basic_page", CxPageArgs.builder()
  *             .parent(agent.startFlow())
  *             .displayName("MyPage")
  *             .entryFulfillment(CxPageEntryFulfillmentArgs.builder()
@@ -190,15 +190,11 @@ import javax.annotation.Nullable;
  *                             .build())
  *                         .build(),
  *                     CxPageEntryFulfillmentMessageArgs.builder()
- *                         .payload("""
- *         }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                         """)
+ *                         .payload("        }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                         .build(),
  *                     CxPageEntryFulfillmentMessageArgs.builder()
  *                         .conversationSuccess(CxPageEntryFulfillmentMessageConversationSuccessArgs.builder()
- *                             .metadata("""
- *           }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                             """)
+ *                             .metadata("          }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                             .build())
  *                         .build(),
  *                     CxPageEntryFulfillmentMessageArgs.builder()
@@ -208,16 +204,12 @@ import javax.annotation.Nullable;
  *                         .build(),
  *                     CxPageEntryFulfillmentMessageArgs.builder()
  *                         .outputAudioText(CxPageEntryFulfillmentMessageOutputAudioTextArgs.builder()
- *                             .ssml("""
- *           <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                             """)
+ *                             .ssml("          <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                             .build())
  *                         .build(),
  *                     CxPageEntryFulfillmentMessageArgs.builder()
  *                         .liveAgentHandoff(CxPageEntryFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                             .metadata("""
- *           }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                             """)
+ *                             .metadata("          }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                             .build())
  *                         .build(),
  *                     CxPageEntryFulfillmentMessageArgs.builder()
@@ -298,15 +290,11 @@ import javax.annotation.Nullable;
  *                                 .build())
  *                             .build(),
  *                         CxPageEventHandlerTriggerFulfillmentMessageArgs.builder()
- *                             .payload("""
- *           }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                             """)
+ *                             .payload("          }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                             .build(),
  *                         CxPageEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                             .conversationSuccess(CxPageEventHandlerTriggerFulfillmentMessageConversationSuccessArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageEventHandlerTriggerFulfillmentMessageArgs.builder()
@@ -316,16 +304,12 @@ import javax.annotation.Nullable;
  *                             .build(),
  *                         CxPageEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                             .outputAudioText(CxPageEventHandlerTriggerFulfillmentMessageOutputAudioTextArgs.builder()
- *                                 .ssml("""
- *             <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                 """)
+ *                                 .ssml("            <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                             .liveAgentHandoff(CxPageEventHandlerTriggerFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageEventHandlerTriggerFulfillmentMessageArgs.builder()
@@ -411,15 +395,11 @@ import javax.annotation.Nullable;
  *                                         .build())
  *                                     .build(),
  *                                 CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageArgs.builder()
- *                                     .payload("""
- *               }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                                     """)
+ *                                     .payload("              }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                                     .build(),
  *                                 CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageArgs.builder()
  *                                     .conversationSuccess(CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageConversationSuccessArgs.builder()
- *                                         .metadata("""
- *                 }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                         """)
+ *                                         .metadata("                }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                         .build())
  *                                     .build(),
  *                                 CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageArgs.builder()
@@ -429,16 +409,12 @@ import javax.annotation.Nullable;
  *                                     .build(),
  *                                 CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageArgs.builder()
  *                                     .outputAudioText(CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageOutputAudioTextArgs.builder()
- *                                         .ssml("""
- *                 <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                         """)
+ *                                         .ssml("                <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                         .build())
  *                                     .build(),
  *                                 CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageArgs.builder()
  *                                     .liveAgentHandoff(CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                         .metadata("""
- *                 }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                         """)
+ *                                         .metadata("                }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                         .build())
  *                                     .build(),
  *                                 CxPageFormParameterFillBehaviorInitialPromptFulfillmentMessageArgs.builder()
@@ -522,15 +498,11 @@ import javax.annotation.Nullable;
  *                                                 .build())
  *                                             .build(),
  *                                         CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageArgs.builder()
- *                                             .payload("""
- *                 }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                                             """)
+ *                                             .payload("                }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                                             .build(),
  *                                         CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                                             .conversationSuccess(CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageConversationSuccessArgs.builder()
- *                                                 .metadata("""
- *                   }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                                 """)
+ *                                                 .metadata("                  }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                                 .build())
  *                                             .build(),
  *                                         CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageArgs.builder()
@@ -540,16 +512,12 @@ import javax.annotation.Nullable;
  *                                             .build(),
  *                                         CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                                             .outputAudioText(CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageOutputAudioTextArgs.builder()
- *                                                 .ssml("""
- *                   <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                                 """)
+ *                                                 .ssml("                  <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                                 .build())
  *                                             .build(),
  *                                         CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                                             .liveAgentHandoff(CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                                 .metadata("""
- *                   }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                                 """)
+ *                                                 .metadata("                  }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                                 .build())
  *                                             .build(),
  *                                         CxPageFormParameterFillBehaviorRepromptEventHandlerTriggerFulfillmentMessageArgs.builder()
@@ -650,15 +618,11 @@ import javax.annotation.Nullable;
  *                                 .build())
  *                             .build(),
  *                         CxPageTransitionRouteTriggerFulfillmentMessageArgs.builder()
- *                             .payload("""
- *           }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                             """)
+ *                             .payload("          }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                             .build(),
  *                         CxPageTransitionRouteTriggerFulfillmentMessageArgs.builder()
  *                             .conversationSuccess(CxPageTransitionRouteTriggerFulfillmentMessageConversationSuccessArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageTransitionRouteTriggerFulfillmentMessageArgs.builder()
@@ -668,16 +632,12 @@ import javax.annotation.Nullable;
  *                             .build(),
  *                         CxPageTransitionRouteTriggerFulfillmentMessageArgs.builder()
  *                             .outputAudioText(CxPageTransitionRouteTriggerFulfillmentMessageOutputAudioTextArgs.builder()
- *                                 .ssml("""
- *             <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                 """)
+ *                                 .ssml("            <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageTransitionRouteTriggerFulfillmentMessageArgs.builder()
  *                             .liveAgentHandoff(CxPageTransitionRouteTriggerFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageTransitionRouteTriggerFulfillmentMessageArgs.builder()
@@ -771,15 +731,11 @@ import javax.annotation.Nullable;
  *                                 .build())
  *                             .build(),
  *                         CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
- *                             .payload("""
- *           }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                             """)
+ *                             .payload("          }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                             .build(),
  *                         CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
  *                             .conversationSuccess(CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageConversationSuccessArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
@@ -789,16 +745,12 @@ import javax.annotation.Nullable;
  *                             .build(),
  *                         CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
  *                             .outputAudioText(CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageOutputAudioTextArgs.builder()
- *                                 .ssml("""
- *             <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                 """)
+ *                                 .ssml("            <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
  *                             .liveAgentHandoff(CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxPageKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
@@ -870,14 +822,14 @@ import javax.annotation.Nullable;
  *                     .build())
  *                 .dataStoreConnections(CxPageKnowledgeConnectorSettingsDataStoreConnectionArgs.builder()
  *                     .dataStoreType("PUBLIC_WEB")
- *                     .dataStore(agent.location().applyValue(_location -> String.format("projects/%s/locations/%s/collections/default_collection/dataStores/datastore-page-full", project.number(),_location)))
+ *                     .dataStore(agent.location().applyValue(_location -> String.format("projects/%s/locations/%s/collections/default_collection/dataStores/datastore-page-full", project.number(), _location)))
  *                     .documentProcessingMode("CHUNKS")
  *                     .build())
  *                 .targetPage(myPage2.id())
  *                 .build())
  *             .build());
  * 
- *         var myDatastore = new DataStore("myDatastore", DataStoreArgs.builder()
+ *         var myDatastore = new DataStore("my_datastore", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("datastore-page-full")
  *             .displayName("datastore-page-full")

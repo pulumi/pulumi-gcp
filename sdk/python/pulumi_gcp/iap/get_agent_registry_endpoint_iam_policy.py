@@ -142,8 +142,8 @@ def get_agent_registry_endpoint_iam_policy(endpoint_id: Optional[_builtins.str] 
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'))
 def get_agent_registry_endpoint_iam_policy_output(endpoint_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                  location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                  location: pulumi.Input[Optional[_builtins.str]] = None,
+                                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAgentRegistryEndpointIamPolicyResult]:
     """
     Retrieves the current IAM policy data for agentregistryendpoint

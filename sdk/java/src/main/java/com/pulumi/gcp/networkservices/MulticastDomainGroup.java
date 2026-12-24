@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var mdgTest = new MulticastDomainGroup("mdgTest", MulticastDomainGroupArgs.builder()
+ *         var mdgTest = new MulticastDomainGroup("mdg_test", MulticastDomainGroupArgs.builder()
  *             .multicastDomainGroupId("test-mdg-resource")
  *             .location("global")
  *             .description("my description")
@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var multicastDomainA = new MulticastDomain("multicastDomainA", MulticastDomainArgs.builder()
+ *         var multicastDomainA = new MulticastDomain("multicast_domain_a", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-mdg-domain-a")
  *             .location("global")
  *             .adminNetwork(network.id())
@@ -81,7 +81,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(network)
  *                 .build());
  * 
- *         var multicastDomainB = new MulticastDomain("multicastDomainB", MulticastDomainArgs.builder()
+ *         var multicastDomainB = new MulticastDomain("multicast_domain_b", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-mdg-domain-b")
  *             .location("global")
  *             .adminNetwork(network.id())

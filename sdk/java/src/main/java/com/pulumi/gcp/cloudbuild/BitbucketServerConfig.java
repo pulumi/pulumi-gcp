@@ -156,12 +156,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
@@ -169,13 +169,13 @@ import javax.annotation.Nullable;
  *             .service("servicenetworking.googleapis.com")
  *             .build());
  * 
- *         var vpcNetwork = new Network("vpcNetwork", NetworkArgs.builder()
+ *         var vpcNetwork = new Network("vpc_network", NetworkArgs.builder()
  *             .name("vpc-network")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(servicenetworking)
  *                 .build());
  * 
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("private-ip-alloc")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -207,18 +207,13 @@ import javax.annotation.Nullable;
  *                 .search(project.name())
  *                 .replace(project.number())
  *                 .build()).applyValue(_invoke -> _invoke.result()))
- *             .sslCa("""
- * -----BEGIN CERTIFICATE-----
- * -----END CERTIFICATE-----
- * -----BEGIN CERTIFICATE-----
- * -----END CERTIFICATE-----
- *             """)
+ *             .sslCa("-----BEGIN CERTIFICATE-----}&#92;{@code n-----END CERTIFICATE-----}&#92;{@code n-----BEGIN CERTIFICATE-----}&#92;{@code n-----END CERTIFICATE-----}&#92;{@code n")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

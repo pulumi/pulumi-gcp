@@ -46,7 +46,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var glossaryTestId = new Glossary("glossaryTestId", GlossaryArgs.builder()
+ *         var glossaryTestId = new Glossary("glossary_test_id", GlossaryArgs.builder()
  *             .glossaryId("glossary-basic")
  *             .location("us-central1")
  *             .build());
@@ -80,7 +80,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var glossaryTestIdFull = new Glossary("glossaryTestIdFull", GlossaryArgs.builder()
+ *         var glossaryTestIdFull = new Glossary("glossary_test_id_full", GlossaryArgs.builder()
  *             .glossaryId("glossary-full")
  *             .location("us-central1")
  *             .labels(Map.of("tag", "test-tf"))

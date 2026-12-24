@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var foobarNetwork = new Network("foobarNetwork", NetworkArgs.builder()
+ *         var foobarNetwork = new Network("foobar", NetworkArgs.builder()
  *             .name("network-1")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var onPrem = new InterconnectAttachment("onPrem", InterconnectAttachmentArgs.builder()
+ *         var onPrem = new InterconnectAttachment("on_prem", InterconnectAttachmentArgs.builder()
  *             .name("on-prem-attachment")
  *             .edgeAvailabilityDomain("AVAILABILITY_DOMAIN_1")
  *             .type("PARTNER")
@@ -186,7 +186,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var foobarNetwork = new Network("foobarNetwork", NetworkArgs.builder()
+ *         var foobarNetwork = new Network("foobar", NetworkArgs.builder()
  *             .name("test-network")
  *             .autoCreateSubnetworks(false)
  *             .build());

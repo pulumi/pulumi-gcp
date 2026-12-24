@@ -188,7 +188,7 @@ def get_python_package(location: Optional[_builtins.str] = None,
         version=pulumi.get(__ret__, 'version'))
 def get_python_package_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                               package_name: pulumi.Input[Optional[_builtins.str]] = None,
-                              project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                              project: pulumi.Input[Optional[_builtins.str]] = None,
                               repository_id: pulumi.Input[Optional[_builtins.str]] = None,
                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPythonPackageResult]:
     """

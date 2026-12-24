@@ -166,12 +166,7 @@ import javax.annotation.Nullable;
  *             .displayName("Name of provider")
  *             .description("GitHub Actions identity pool provider for automated test")
  *             .disabled(true)
- *             .attributeCondition("""
- *     assertion.repository_owner_id == }&#92;{@code "123456789}&#92;{@code " &&
- *     attribute.repository == }&#92;{@code "gh-org/gh-repo}&#92;{@code " &&
- *     assertion.ref == }&#92;{@code "refs/heads/main}&#92;{@code " &&
- *     assertion.ref_type == }&#92;{@code "branch}&#92;{@code "
- *             """)
+ *             .attributeCondition("    assertion.repository_owner_id == }&#92;&#92;&#92;{@code "123456789}&#92;&#92;&#92;{@code " &&}&#92;{@code n    attribute.repository == }&#92;&#92;&#92;{@code "gh-org/gh-repo}&#92;&#92;&#92;{@code " &&}&#92;{@code n    assertion.ref == }&#92;&#92;&#92;{@code "refs/heads/main}&#92;&#92;&#92;{@code " &&}&#92;{@code n    assertion.ref_type == }&#92;&#92;&#92;{@code "branch}&#92;&#92;&#92;{@code "}&#92;{@code n")
  *             .attributeMapping(Map.ofEntries(
  *                 Map.entry("google.subject", "assertion.sub"),
  *                 Map.entry("attribute.actor", "assertion.actor"),
@@ -283,12 +278,7 @@ import javax.annotation.Nullable;
  *             .attributeMapping(Map.ofEntries(
  *                 Map.entry("google.subject", "}&#92;{@code "azure::}&#92;{@code " + assertion.tid + }&#92;{@code "::}&#92;{@code " + assertion.sub"),
  *                 Map.entry("attribute.tid", "assertion.tid"),
- *                 Map.entry("attribute.managed_identity_name", """
- *       }{{@code
- *         }&#92;{@code "8bb39bdb-1cc5-4447-b7db-a19e920eb111}&#92;{@code ":}&#92;{@code "workload1}&#92;{@code ",
- *         }&#92;{@code "55d36609-9bcf-48e0-a366-a3cf19027d2a}&#92;{@code ":}&#92;{@code "workload2}&#92;{@code "
- *       }}{@code [assertion.oid]
- *                 """)
+ *                 Map.entry("attribute.managed_identity_name", "      }{&#92;{@code n        }&#92;&#92;&#92;{@code "8bb39bdb-1cc5-4447-b7db-a19e920eb111}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "workload1}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "55d36609-9bcf-48e0-a366-a3cf19027d2a}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "workload2}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code [assertion.oid]}&#92;{@code n")
  *             ))
  *             .oidc(WorkloadIdentityPoolProviderOidcArgs.builder()
  *                 .allowedAudiences(                
@@ -455,12 +445,7 @@ import javax.annotation.Nullable;
  *             .attributeMapping(Map.ofEntries(
  *                 Map.entry("google.subject", "}&#92;{@code "azure::}&#92;{@code " + assertion.tid + }&#92;{@code "::}&#92;{@code " + assertion.sub"),
  *                 Map.entry("attribute.tid", "assertion.tid"),
- *                 Map.entry("attribute.managed_identity_name", """
- *       }{{@code
- *         }&#92;{@code "8bb39bdb-1cc5-4447-b7db-a19e920eb111}&#92;{@code ":}&#92;{@code "workload1}&#92;{@code ",
- *         }&#92;{@code "55d36609-9bcf-48e0-a366-a3cf19027d2a}&#92;{@code ":}&#92;{@code "workload2}&#92;{@code "
- *       }}{@code [assertion.oid]
- *                 """)
+ *                 Map.entry("attribute.managed_identity_name", "      }{&#92;{@code n        }&#92;&#92;&#92;{@code "8bb39bdb-1cc5-4447-b7db-a19e920eb111}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "workload1}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "55d36609-9bcf-48e0-a366-a3cf19027d2a}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "workload2}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code [assertion.oid]}&#92;{@code n")
  *             ))
  *             .oidc(WorkloadIdentityPoolProviderOidcArgs.builder()
  *                 .allowedAudiences(                

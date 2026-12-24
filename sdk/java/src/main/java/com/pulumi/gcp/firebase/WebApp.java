@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicWebApp = new WebApp("basicWebApp", WebAppArgs.builder()
+ *         var basicWebApp = new WebApp("basic", WebAppArgs.builder()
  *             .project("my-project-name")
  *             .displayName("Display Name Basic")
  *             .build());
@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *             .location("US")
  *             .build());
  * 
- *         var defaultBucketObject = new BucketObject("defaultBucketObject", BucketObjectArgs.builder()
+ *         var defaultBucketObject = new BucketObject("default", BucketObjectArgs.builder()
  *             .bucket(default_.name())
  *             .name("firebase-config.json")
  *             .content(Output.tuple(basicWebApp.appId(), basic, StdFunctions.lookup(LookupArgs.builder()

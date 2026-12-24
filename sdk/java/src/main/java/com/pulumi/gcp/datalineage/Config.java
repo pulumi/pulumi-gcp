@@ -70,13 +70,13 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var waitForProject = new Sleep("waitForProject", SleepArgs.builder()
+ *         var waitForProject = new Sleep("wait_for_project", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var datalineageApi = new Service("datalineageApi", ServiceArgs.builder()
+ *         var datalineageApi = new Service("datalineage_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("datalineage.googleapis.com")
  *             .build(), CustomResourceOptions.builder()
@@ -146,13 +146,13 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var datalineageAdmin = new IAMMember("datalineageAdmin", IAMMemberArgs.builder()
+ *         var datalineageAdmin = new IAMMember("datalineage_admin", IAMMemberArgs.builder()
  *             .folder(integration.folderId())
  *             .role("roles/datalineage.admin")
  *             .member("serviceAccount:my}{@literal @}{@code service-account.com")
  *             .build());
  * 
- *         var waitForFolderIam = new Sleep("waitForFolderIam", SleepArgs.builder()
+ *         var waitForFolderIam = new Sleep("wait_for_folder_iam", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(datalineageAdmin)

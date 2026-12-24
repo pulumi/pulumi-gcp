@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var kmsKeyName = new DataStore("kmsKeyName", DataStoreArgs.builder()
+ *         var kmsKeyName = new DataStore("kms_key_name", DataStoreArgs.builder()
  *             .location("us")
  *             .dataStoreId("data-store-id")
  *             .displayName("tf-test-structured-datastore")
@@ -141,7 +141,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var documentProcessingConfig = new DataStore("documentProcessingConfig", DataStoreArgs.builder()
+ *         var documentProcessingConfig = new DataStore("document_processing_config", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("data-store-id")
  *             .displayName("tf-test-structured-datastore")
@@ -193,7 +193,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var advancedSiteSearchConfig = new DataStore("advancedSiteSearchConfig", DataStoreArgs.builder()
+ *         var advancedSiteSearchConfig = new DataStore("advanced_site_search_config", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("data-store-id")
  *             .displayName("tf-test-advanced-site-search-config-datastore")

@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *             .location("us-west1")
  *             .build());
  * 
- *         var basicExample = new AuthConfig("basicExample", AuthConfigArgs.builder()
+ *         var basicExample = new AuthConfig("basic_example", AuthConfigArgs.builder()
  *             .location("us-west1")
  *             .displayName("test-authconfig")
  *             .description("Test auth config created via terraform")

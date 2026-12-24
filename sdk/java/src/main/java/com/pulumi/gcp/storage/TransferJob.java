@@ -79,7 +79,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+ *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
  *             .project(project)
  *             .build());
  * 
@@ -90,7 +90,7 @@ import javax.annotation.Nullable;
  *             .location("US")
  *             .build());
  * 
- *         var s3_backup_bucketBucketIAMMember = new BucketIAMMember("s3-backup-bucketBucketIAMMember", BucketIAMMemberArgs.builder()
+ *         var s3_backup_bucketBucketIAMMember = new BucketIAMMember("s3-backup-bucket", BucketIAMMemberArgs.builder()
  *             .bucket(s3_backup_bucket.name())
  *             .role("roles/storage.admin")
  *             .member(String.format("serviceAccount:%s", default_.email()))
@@ -102,7 +102,7 @@ import javax.annotation.Nullable;
  *             .name(pubsubTopicName)
  *             .build());
  * 
- *         var notificationConfig = new TopicIAMMember("notificationConfig", TopicIAMMemberArgs.builder()
+ *         var notificationConfig = new TopicIAMMember("notification_config", TopicIAMMemberArgs.builder()
  *             .topic(topic.id())
  *             .role("roles/pubsub.publisher")
  *             .member(String.format("serviceAccount:%s", default_.email()))

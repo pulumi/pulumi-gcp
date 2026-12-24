@@ -70,7 +70,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesEvaluationBasic = new Evaluation("cesEvaluationBasic", EvaluationArgs.builder()
+ *         var cesEvaluationBasic = new Evaluation("ces_evaluation_basic", EvaluationArgs.builder()
  *             .evaluationId("eval-basic")
  *             .displayName("my-evaluation-basic")
  *             .location("us")
@@ -161,7 +161,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesEvaluationFull = new Evaluation("cesEvaluationFull", EvaluationArgs.builder()
+ *         var cesEvaluationFull = new Evaluation("ces_evaluation_full", EvaluationArgs.builder()
  *             .evaluationId("evaluation-id-full")
  *             .displayName("my-evaluation-full")
  *             .location("us")
@@ -174,7 +174,7 @@ import javax.annotation.Nullable;
  *                 .evaluationExpectations(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                     var project = values.t1;
  *                     var appId = values.t2;
- *                     return String.format("projects/%s/locations/us/apps/%s/evaluationExpectations/dummy-exp", project,appId);
+ *                     return String.format("projects/%s/locations/us/apps/%s/evaluationExpectations/dummy-exp", project, appId);
  *                 }))
  *                 .turns(EvaluationGoldenTurnArgs.builder()
  *                     .steps(                    
@@ -198,7 +198,7 @@ import javax.annotation.Nullable;
  *                                         var project = values.t1;
  *                                         var appId = values.t2;
  *                                         var toolId = values.t3;
- *                                         return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                         return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                     }))
  *                                     .args(Map.of("param", "value"))
  *                                     .build())
@@ -218,7 +218,7 @@ import javax.annotation.Nullable;
  *                                                 .targetAgent(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                                     var project = values.t1;
  *                                                     var appId = values.t2;
- *                                                     return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project,appId);
+ *                                                     return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project, appId);
  *                                                 }))
  *                                                 .build())
  *                                             .build(),
@@ -229,7 +229,7 @@ import javax.annotation.Nullable;
  *                                                     var project = values.t1;
  *                                                     var appId = values.t2;
  *                                                     var toolId = values.t3;
- *                                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                                 }))
  *                                                 .build())
  *                                             .build(),
@@ -241,7 +241,7 @@ import javax.annotation.Nullable;
  *                                                     var project = values.t1;
  *                                                     var appId = values.t2;
  *                                                     var toolId = values.t3;
- *                                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                                 }))
  *                                                 .build())
  *                                             .build())
@@ -257,7 +257,7 @@ import javax.annotation.Nullable;
  *                                         .toolset(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
- *                                             return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project,appId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project, appId);
  *                                         }))
  *                                         .toolId("dummy-tool")
  *                                         .build())
@@ -269,7 +269,7 @@ import javax.annotation.Nullable;
  *                                 .targetAgent(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                     var project = values.t1;
  *                                     var appId = values.t2;
- *                                     return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project,appId);
+ *                                     return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project, appId);
  *                                 }))
  *                                 .build())
  *                             .build(),
@@ -279,7 +279,7 @@ import javax.annotation.Nullable;
  *                                     .targetAgent(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                         var project = values.t1;
  *                                         var appId = values.t2;
- *                                         return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project,appId);
+ *                                         return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project, appId);
  *                                     }))
  *                                     .displayName("dummy-agent")
  *                                     .build())
@@ -295,7 +295,7 @@ import javax.annotation.Nullable;
  *                                         var project = values.t1;
  *                                         var appId = values.t2;
  *                                         var toolId = values.t3;
- *                                         return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                         return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                     }))
  *                                     .build())
  *                                 .build())
@@ -308,7 +308,7 @@ import javax.annotation.Nullable;
  *                                         .toolset(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
- *                                             return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project,appId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project, appId);
  *                                         }))
  *                                         .toolId("dummy-tool")
  *                                         .build())
@@ -333,7 +333,7 @@ import javax.annotation.Nullable;
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
  *                                             var toolId = values.t3;
- *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                         }))
  *                                         .build())
  *                                     .build())
@@ -382,7 +382,7 @@ import javax.annotation.Nullable;
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
  *                                             var toolId = values.t3;
- *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                         }))
  *                                         .build())
  *                                     .build())
@@ -398,7 +398,7 @@ import javax.annotation.Nullable;
  *                                         var project = values.t1;
  *                                         var appId = values.t2;
  *                                         var toolId = values.t3;
- *                                         return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                         return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                     }))
  *                                     .build())
  *                                 .build())
@@ -434,7 +434,7 @@ import javax.annotation.Nullable;
  *                                                     var project = values.t1;
  *                                                     var appId = values.t2;
  *                                                     var toolId = values.t3;
- *                                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                                 }))
  *                                                 .args(Map.of("param", "value"))
  *                                                 .build())
@@ -507,7 +507,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesEvaluationToolset = new Evaluation("cesEvaluationToolset", EvaluationArgs.builder()
+ *         var cesEvaluationToolset = new Evaluation("ces_evaluation_toolset", EvaluationArgs.builder()
  *             .evaluationId("eval-toolset")
  *             .displayName("my-evaluation-toolset")
  *             .location("us")
@@ -527,7 +527,7 @@ import javax.annotation.Nullable;
  *                                                 .toolset(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                                     var project = values.t1;
  *                                                     var appId = values.t2;
- *                                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project,appId);
+ *                                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project, appId);
  *                                                 }))
  *                                                 .toolId("dummy-tool")
  *                                                 .build())
@@ -549,7 +549,7 @@ import javax.annotation.Nullable;
  *                                                 .toolset(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                                     var project = values.t1;
  *                                                     var appId = values.t2;
- *                                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project,appId);
+ *                                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project, appId);
  *                                                 }))
  *                                                 .toolId("dummy-tool")
  *                                                 .build())
@@ -568,7 +568,7 @@ import javax.annotation.Nullable;
  *                                         .toolset(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
- *                                             return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project,appId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project, appId);
  *                                         }))
  *                                         .toolId("dummy-tool")
  *                                         .build())
@@ -585,7 +585,7 @@ import javax.annotation.Nullable;
  *                                             .toolset(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                                 var project = values.t1;
  *                                                 var appId = values.t2;
- *                                                 return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project,appId);
+ *                                                 return String.format("projects/%s/locations/us/apps/%s/toolsets/dummy-toolset", project, appId);
  *                                             }))
  *                                             .toolId("dummy-tool")
  *                                             .build())
@@ -669,7 +669,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesEvaluationScenarioFull = new Evaluation("cesEvaluationScenarioFull", EvaluationArgs.builder()
+ *         var cesEvaluationScenarioFull = new Evaluation("ces_evaluation_scenario_full", EvaluationArgs.builder()
  *             .evaluationId("eval-scenario-full")
  *             .displayName("my-evaluation-scenario-full")
  *             .location("us")
@@ -685,7 +685,7 @@ import javax.annotation.Nullable;
  *                 .rubrics(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                     var project = values.t1;
  *                     var appId = values.t2;
- *                     return String.format("projects/%s/locations/us/apps/%s/rubrics/dummy-rubric", project,appId);
+ *                     return String.format("projects/%s/locations/us/apps/%s/rubrics/dummy-rubric", project, appId);
  *                 }))
  *                 .userGoalBehavior("USER_GOAL_SATISFIED")
  *                 .taskCompletionBehavior("TASK_SATISFIED")
@@ -693,7 +693,7 @@ import javax.annotation.Nullable;
  *                 .evaluationExpectations(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                     var project = values.t1;
  *                     var appId = values.t2;
- *                     return String.format("projects/%s/locations/us/apps/%s/evaluationExpectations/dummy-exp", project,appId);
+ *                     return String.format("projects/%s/locations/us/apps/%s/evaluationExpectations/dummy-exp", project, appId);
  *                 }))
  *                 .userFacts(EvaluationScenarioUserFactArgs.builder()
  *                     .name("user_name")
@@ -708,7 +708,7 @@ import javax.annotation.Nullable;
  *                                     var project = values.t1;
  *                                     var appId = values.t2;
  *                                     var toolId = values.t3;
- *                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                 }))
  *                                 .args(Map.of("param", "value"))
  *                                 .build())
@@ -719,7 +719,7 @@ import javax.annotation.Nullable;
  *                                     var project = values.t1;
  *                                     var appId = values.t2;
  *                                     var toolId = values.t3;
- *                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                     return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                 }))
  *                                 .build())
  *                             .build())
@@ -753,7 +753,7 @@ import javax.annotation.Nullable;
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
  *                                             var toolId = values.t3;
- *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                         }))
  *                                         .args(Map.of("param", "value"))
  *                                         .build())
@@ -766,7 +766,7 @@ import javax.annotation.Nullable;
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
  *                                             var toolId = values.t3;
- *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
  *                                         }))
  *                                         .build())
  *                                     .build(),
@@ -775,7 +775,7 @@ import javax.annotation.Nullable;
  *                                         .targetAgent(Output.tuple(app.project(), app.appId()).applyValue(values -> {
  *                                             var project = values.t1;
  *                                             var appId = values.t2;
- *                                             return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project,appId);
+ *                                             return String.format("projects/%s/locations/us/apps/%s/agents/dummy-agent", project, appId);
  *                                         }))
  *                                         .build())
  *                                     .build())
@@ -828,12 +828,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var app = new App("app", AppArgs.builder()
  *             .appId("app-id-scenario-ts")
  *             .location("us")
@@ -854,21 +854,12 @@ import javax.annotation.Nullable;
  *             .description("Test description")
  *             .executionType("SYNCHRONOUS")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: My Sample API
- *   version: 1.0.0
- *   description: A simple API example
- * servers:
- *   - url: https://api.example.com/v1
- * paths: {}
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: My Sample API}&#92;{@code n  version: 1.0.0}&#92;{@code n  description: A simple API example}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .build())
  *             .build());
  * 
- *         var cesEvaluationScenarioToolset = new Evaluation("cesEvaluationScenarioToolset", EvaluationArgs.builder()
+ *         var cesEvaluationScenarioToolset = new Evaluation("ces_evaluation_scenario_toolset", EvaluationArgs.builder()
  *             .evaluationId("eval-scen-ts")
  *             .displayName("my-evaluation-scenario-toolset")
  *             .location("us")
@@ -882,19 +873,19 @@ import javax.annotation.Nullable;
  *             .scenario(EvaluationScenarioArgs.builder()
  *                 .task("Test task")
  *                 .maxTurns(5)
- *                 .rubrics(Output.tuple(app.project(), app.appId()).applyValue(values -> {
+ *                 .rubrics(Output.tuple(app.project(), app.appId()).applyValue(values -> }{{@code
  *                     var project = values.t1;
  *                     var appId = values.t2;
- *                     return String.format("projects/%s/locations/us/apps/%s/rubrics/dummy-rubric", project,appId);
- *                 }))
+ *                     return String.format("projects/%s/locations/us/apps/%s/rubrics/dummy-rubric", project, appId);
+ *                 }}{@code ))
  *                 .userGoalBehavior("USER_GOAL_SATISFIED")
  *                 .taskCompletionBehavior("TASK_SATISFIED")
  *                 .variableOverrides(Map.of("key", "value"))
- *                 .evaluationExpectations(Output.tuple(app.project(), app.appId()).applyValue(values -> {
+ *                 .evaluationExpectations(Output.tuple(app.project(), app.appId()).applyValue(values -> }{{@code
  *                     var project = values.t1;
  *                     var appId = values.t2;
- *                     return String.format("projects/%s/locations/us/apps/%s/evaluationExpectations/dummy-exp", project,appId);
- *                 }))
+ *                     return String.format("projects/%s/locations/us/apps/%s/evaluationExpectations/dummy-exp", project, appId);
+ *                 }}{@code ))
  *                 .userFacts(EvaluationScenarioUserFactArgs.builder()
  *                     .name("user_name")
  *                     .value("John Doe")
@@ -905,12 +896,12 @@ import javax.annotation.Nullable;
  *                             .expectedToolCall(EvaluationScenarioScenarioExpectationToolExpectationExpectedToolCallArgs.builder()
  *                                 .id("tool-call-id")
  *                                 .toolsetTool(EvaluationScenarioScenarioExpectationToolExpectationExpectedToolCallToolsetToolArgs.builder()
- *                                     .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> {
+ *                                     .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> }{{@code
  *                                         var project = values.t1;
  *                                         var appId = values.t2;
  *                                         var toolsetId = values.t3;
- *                                         return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project,appId,toolsetId);
- *                                     }))
+ *                                         return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project, appId, toolsetId);
+ *                                     }}{@code ))
  *                                     .toolId("dummy-tool")
  *                                     .build())
  *                                 .args(Map.of("param", "value"))
@@ -919,12 +910,12 @@ import javax.annotation.Nullable;
  *                                 .id("tool-call-id")
  *                                 .response(Map.of("result", "mocked"))
  *                                 .toolsetTool(EvaluationScenarioScenarioExpectationToolExpectationMockToolResponseToolsetToolArgs.builder()
- *                                     .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> {
+ *                                     .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> }{{@code
  *                                         var project = values.t1;
  *                                         var appId = values.t2;
  *                                         var toolsetId = values.t3;
- *                                         return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project,appId,toolsetId);
- *                                     }))
+ *                                         return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project, appId, toolsetId);
+ *                                     }}{@code ))
  *                                     .toolId("dummy-tool")
  *                                     .build())
  *                                 .build())
@@ -941,12 +932,12 @@ import javax.annotation.Nullable;
  *                                     .toolCall(EvaluationScenarioScenarioExpectationAgentResponseChunkToolCallArgs.builder()
  *                                         .id("tool-call-id-3")
  *                                         .toolsetTool(EvaluationScenarioScenarioExpectationAgentResponseChunkToolCallToolsetToolArgs.builder()
- *                                             .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> {
+ *                                             .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> }{{@code
  *                                                 var project = values.t1;
  *                                                 var appId = values.t2;
  *                                                 var toolsetId = values.t3;
- *                                                 return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project,appId,toolsetId);
- *                                             }))
+ *                                                 return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project, appId, toolsetId);
+ *                                             }}{@code ))
  *                                             .toolId("dummy-tool")
  *                                             .build())
  *                                         .args(Map.of("param", "value"))
@@ -957,12 +948,12 @@ import javax.annotation.Nullable;
  *                                         .id("tool-call-id-3")
  *                                         .response(Map.of("result", "success"))
  *                                         .toolsetTool(EvaluationScenarioScenarioExpectationAgentResponseChunkToolResponseToolsetToolArgs.builder()
- *                                             .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> {
+ *                                             .toolset(Output.tuple(app.project(), app.appId(), toolset.toolsetId()).applyValue(values -> }{{@code
  *                                                 var project = values.t1;
  *                                                 var appId = values.t2;
  *                                                 var toolsetId = values.t3;
- *                                                 return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project,appId,toolsetId);
- *                                             }))
+ *                                                 return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project, appId, toolsetId);
+ *                                             }}{@code ))
  *                                             .toolId("dummy-tool")
  *                                             .build())
  *                                         .build())
@@ -972,8 +963,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

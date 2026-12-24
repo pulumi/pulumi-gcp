@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *             .scopeId("tf-test-scope_89239")
  *             .build());
  * 
- *         var scopeRbacRoleBinding = new ScopeRbacRoleBinding("scopeRbacRoleBinding", ScopeRbacRoleBindingArgs.builder()
+ *         var scopeRbacRoleBinding = new ScopeRbacRoleBinding("scope_rbac_role_binding", ScopeRbacRoleBindingArgs.builder()
  *             .scopeRbacRoleBindingId("tf-test-scope-rbac-role-binding_41898")
  *             .scopeId(scope.scopeId())
  *             .user("test-email}{@literal @}{@code gmail.com")
@@ -120,7 +120,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var scopeRbacRoleBinding = new ScopeRbacRoleBinding("scopeRbacRoleBinding", ScopeRbacRoleBindingArgs.builder()
+ *         var scopeRbacRoleBinding = new ScopeRbacRoleBinding("scope_rbac_role_binding", ScopeRbacRoleBindingArgs.builder()
  *             .scopeRbacRoleBindingId("tf-test-scope-rbac-role-binding_97523")
  *             .scopeId(scope.scopeId())
  *             .user("test-email}{@literal @}{@code gmail.com")

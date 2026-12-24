@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNode = new BlockchainNodes("defaultNode", BlockchainNodesArgs.builder()
+ *         var defaultNode = new BlockchainNodes("default_node", BlockchainNodesArgs.builder()
  *             .location("us-central1")
  *             .blockchainType("ETHEREUM")
  *             .blockchainNodeId("blockchain_basic_node")
@@ -107,7 +107,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNodeGeth = new BlockchainNodes("defaultNodeGeth", BlockchainNodesArgs.builder()
+ *         var defaultNodeGeth = new BlockchainNodes("default_node_geth", BlockchainNodesArgs.builder()
  *             .location("us-central1")
  *             .blockchainType("ETHEREUM")
  *             .blockchainNodeId("blockchain_geth_node")
@@ -161,7 +161,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNodeBeaconFee = new BlockchainNodes("defaultNodeBeaconFee", BlockchainNodesArgs.builder()
+ *         var defaultNodeBeaconFee = new BlockchainNodes("default_node_beacon_fee", BlockchainNodesArgs.builder()
  *             .location("us-central1")
  *             .blockchainType("ETHEREUM")
  *             .blockchainNodeId("beacon_fee_node")

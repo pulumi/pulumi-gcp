@@ -80,13 +80,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("bv-app-binding")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
  *             .build());
  * 
- *         var myBackupPlan = new BackupPlan("myBackupPlan", BackupPlanArgs.builder()
+ *         var myBackupPlan = new BackupPlan("my_backup_plan", BackupPlanArgs.builder()
  *             .location("us-central1")
  *             .backupPlanId("bp-app-binding")
  *             .resourceType("compute.googleapis.com/Instance")
@@ -106,7 +106,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var myPolicy = new AutoProtectionPolicy("myPolicy", AutoProtectionPolicyArgs.builder()
+ *         var myPolicy = new AutoProtectionPolicy("my_policy", AutoProtectionPolicyArgs.builder()
  *             .location("us-central1")
  *             .autoProtectionPolicyId("app-binding")
  *             .criteria(AutoProtectionPolicyCriteriaArgs.builder()

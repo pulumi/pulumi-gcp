@@ -120,12 +120,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("example-keyring")
  *             .location("us")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("example-key")
  *             .keyRing(keyRing.id())
  *             .build());
@@ -264,14 +264,12 @@ import javax.annotation.Nullable;
  *             .description("This dataset is public")
  *             .build());
  * 
- *         var publicRoutine = new Routine("publicRoutine", RoutineArgs.builder()
+ *         var publicRoutine = new Routine("public", RoutineArgs.builder()
  *             .datasetId(public_.datasetId())
  *             .routineId("public_routine")
  *             .routineType("TABLE_VALUED_FUNCTION")
  *             .language("SQL")
- *             .definitionBody("""
- * SELECT 1 + value AS value
- *             """)
+ *             .definitionBody("SELECT 1 + value AS value}&#92;{@code n")
  *             .arguments(RoutineArgumentArgs.builder()
  *                 .name("value")
  *                 .argumentKind("FIXED_TYPE")

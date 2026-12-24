@@ -140,7 +140,7 @@ def get_app_engine_service_iam_policy(app_id: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         service=pulumi.get(__ret__, 'service'))
 def get_app_engine_service_iam_policy_output(app_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                             project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                             project: pulumi.Input[Optional[_builtins.str]] = None,
                                              service: pulumi.Input[Optional[_builtins.str]] = None,
                                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAppEngineServiceIamPolicyResult]:
     """

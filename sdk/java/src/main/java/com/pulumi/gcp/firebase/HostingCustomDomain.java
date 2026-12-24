@@ -101,7 +101,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-id-full")
  *             .build());
  * 
- *         var defaultHostingCustomDomain = new HostingCustomDomain("defaultHostingCustomDomain", HostingCustomDomainArgs.builder()
+ *         var defaultHostingCustomDomain = new HostingCustomDomain("default", HostingCustomDomainArgs.builder()
  *             .project("my-project-name")
  *             .siteId(default_.siteId())
  *             .customDomain("source.domain.com")
@@ -157,7 +157,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-id")
  *             .build());
  * 
- *         var defaultService = new Service("defaultService", ServiceArgs.builder()
+ *         var defaultService = new Service("default", ServiceArgs.builder()
  *             .project("my-project-name")
  *             .name("cloud-run-service-via-hosting")
  *             .location("us-central1")
@@ -170,7 +170,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var defaultHostingVersion = new HostingVersion("defaultHostingVersion", HostingVersionArgs.builder()
+ *         var defaultHostingVersion = new HostingVersion("default", HostingVersionArgs.builder()
  *             .siteId(default_.siteId())
  *             .config(HostingVersionConfigArgs.builder()
  *                 .rewrites(HostingVersionConfigRewriteArgs.builder()
@@ -183,13 +183,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingRelease = new HostingRelease("defaultHostingRelease", HostingReleaseArgs.builder()
+ *         var defaultHostingRelease = new HostingRelease("default", HostingReleaseArgs.builder()
  *             .siteId(default_.siteId())
  *             .versionName(defaultHostingVersion.name())
  *             .message("Cloud Run Integration")
  *             .build());
  * 
- *         var defaultHostingCustomDomain = new HostingCustomDomain("defaultHostingCustomDomain", HostingCustomDomainArgs.builder()
+ *         var defaultHostingCustomDomain = new HostingCustomDomain("default", HostingCustomDomainArgs.builder()
  *             .project("my-project-name")
  *             .siteId(default_.siteId())
  *             .customDomain("run.custom.domain.com")

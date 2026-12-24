@@ -67,7 +67,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var addressGroup1 = new AddressGroup("addressGroup1", AddressGroupArgs.builder()
+ *         var addressGroup1 = new AddressGroup("address_group_1", AddressGroupArgs.builder()
  *             .name("address-group")
  *             .parent(project.id())
  *             .description("Global address group")
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *             .capacity(100)
  *             .build());
  * 
- *         var secureTagKey1 = new TagKey("secureTagKey1", TagKeyArgs.builder()
+ *         var secureTagKey1 = new TagKey("secure_tag_key_1", TagKeyArgs.builder()
  *             .description("Tag key")
  *             .parent(project.id())
  *             .purpose("GCE_FIREWALL")
@@ -85,20 +85,20 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("network", String.format("%s/default", project.name())))
  *             .build());
  * 
- *         var secureTagValue1 = new TagValue("secureTagValue1", TagValueArgs.builder()
+ *         var secureTagValue1 = new TagValue("secure_tag_value_1", TagValueArgs.builder()
  *             .description("Tag value")
  *             .parent(secureTagKey1.id())
  *             .shortName("tag-value")
  *             .build());
  * 
- *         var securityProfile1 = new SecurityProfile("securityProfile1", SecurityProfileArgs.builder()
+ *         var securityProfile1 = new SecurityProfile("security_profile_1", SecurityProfileArgs.builder()
  *             .name("sp")
  *             .type("THREAT_PREVENTION")
  *             .parent("organizations/123456789")
  *             .location("global")
  *             .build());
  * 
- *         var securityProfileGroup1 = new SecurityProfileGroup("securityProfileGroup1", SecurityProfileGroupArgs.builder()
+ *         var securityProfileGroup1 = new SecurityProfileGroup("security_profile_group_1", SecurityProfileGroupArgs.builder()
  *             .name("spg")
  *             .parent("organizations/123456789")
  *             .description("my description")

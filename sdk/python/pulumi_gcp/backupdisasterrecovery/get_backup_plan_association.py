@@ -214,7 +214,7 @@ def get_backup_plan_association(backup_plan_association_id: Optional[_builtins.s
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_backup_plan_association_output(backup_plan_association_id: pulumi.Input[Optional[_builtins.str]] = None,
                                        location: pulumi.Input[Optional[_builtins.str]] = None,
-                                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                       project: pulumi.Input[Optional[_builtins.str]] = None,
                                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackupPlanAssociationResult]:
     """
     A Backup and DR BackupPlanAssociation.

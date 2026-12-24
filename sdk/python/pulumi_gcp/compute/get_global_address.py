@@ -219,7 +219,7 @@ def get_global_address(name: Optional[_builtins.str] = None,
         subnetwork=pulumi.get(__ret__, 'subnetwork'),
         users=pulumi.get(__ret__, 'users'))
 def get_global_address_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                              project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                              project: pulumi.Input[Optional[_builtins.str]] = None,
                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetGlobalAddressResult]:
     """
     Get the IP address from a static address reserved for a Global Forwarding Rule which are only used for HTTP load balancing. For more information see

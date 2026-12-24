@@ -192,7 +192,7 @@ import javax.annotation.Nullable;
  *             .rotationPeriod("7776000s")
  *             .build());
  * 
- *         var cryptoKeyBinding = new CryptoKeyIAMBinding("cryptoKeyBinding", CryptoKeyIAMBindingArgs.builder()
+ *         var cryptoKeyBinding = new CryptoKeyIAMBinding("crypto_key_binding", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId(key.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .members(String.format("serviceAccount:%s", cmekSettings.serviceAccountId()))

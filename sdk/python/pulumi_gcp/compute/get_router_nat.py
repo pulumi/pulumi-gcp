@@ -363,8 +363,8 @@ def get_router_nat(name: Optional[_builtins.str] = None,
         type=pulumi.get(__ret__, 'type'),
         udp_idle_timeout_sec=pulumi.get(__ret__, 'udp_idle_timeout_sec'))
 def get_router_nat_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                          region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                          project: pulumi.Input[Optional[_builtins.str]] = None,
+                          region: pulumi.Input[Optional[_builtins.str]] = None,
                           router: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRouterNatResult]:
     """

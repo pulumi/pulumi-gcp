@@ -52,7 +52,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var proxyDeploymentBasic = new EnvironmentApiRevisionDeployment("proxyDeploymentBasic", EnvironmentApiRevisionDeploymentArgs.builder()
+ *         var proxyDeploymentBasic = new EnvironmentApiRevisionDeployment("proxy_deployment_basic", EnvironmentApiRevisionDeploymentArgs.builder()
  *             .orgId("my-org")
  *             .environment("dev")
  *             .api("hello-proxy")

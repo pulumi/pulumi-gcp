@@ -74,14 +74,11 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var logicalView = new LogicalView("logicalView", LogicalViewArgs.builder()
+ *         var logicalView = new LogicalView("logical_view", LogicalViewArgs.builder()
  *             .logicalViewId("bt-logical-view")
  *             .instance(instance.name())
  *             .deletionProtection(false)
- *             .query("""
- * SELECT _key, CF
- * FROM ` + }&#92;{@code "`bt-table`}&#92;{@code " + `
- *             """)
+ *             .query("SELECT _key, CF}&#92;{@code nFROM ` + }&#92;&#92;&#92;{@code "`bt-table`}&#92;&#92;&#92;{@code " + `}&#92;{@code n")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(table)
  *                 .build());

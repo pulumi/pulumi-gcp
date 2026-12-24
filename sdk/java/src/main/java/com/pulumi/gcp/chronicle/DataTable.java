@@ -112,7 +112,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testScopeAllowEveryone = new DataAccessScope("testScopeAllowEveryone", DataAccessScopeArgs.builder()
+ *         var testScopeAllowEveryone = new DataAccessScope("test_scope_allow_everyone", DataAccessScopeArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataAccessScopeId("tf-scope-opt")
@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleDt = new DataTable("exampleDt", DataTableArgs.builder()
+ *         var exampleDt = new DataTable("example_dt", DataTableArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataTableId("tf_test_full")

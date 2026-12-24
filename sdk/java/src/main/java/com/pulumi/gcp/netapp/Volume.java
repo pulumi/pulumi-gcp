@@ -72,11 +72,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("test-network")
  *             .build());
  * 
- *         var defaultStoragePool = new StoragePool("defaultStoragePool", StoragePoolArgs.builder()
+ *         var defaultStoragePool = new StoragePool("default", StoragePoolArgs.builder()
  *             .name("test-pool")
  *             .location("us-west2")
  *             .serviceLevel("PREMIUM")
@@ -84,7 +84,7 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var testVolume = new Volume("testVolume", VolumeArgs.builder()
+ *         var testVolume = new Volume("test_volume", VolumeArgs.builder()
  *             .location("us-west2")
  *             .name("test-volume")
  *             .capacityGib("100")

@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myFolder = new Folder("myFolder", FolderArgs.builder()
+ *         var myFolder = new Folder("my_folder", FolderArgs.builder()
  *             .displayName("folder-name")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)

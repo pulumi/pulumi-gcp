@@ -82,14 +82,14 @@ import javax.annotation.Nullable;
  *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
  *                         var bucketName = values.t1;
  *                         var objectName = values.t2;
- *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+ *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
  *                     }))
  *                     .build())
  *                 .build())
  *             .envVariables(Map.of("port", "8080"))
  *             .build());
  * 
- *         var internalappServiceNetworkSettings = new ServiceNetworkSettings("internalappServiceNetworkSettings", ServiceNetworkSettingsArgs.builder()
+ *         var internalappServiceNetworkSettings = new ServiceNetworkSettings("internalapp", ServiceNetworkSettingsArgs.builder()
  *             .service(internalapp.service())
  *             .networkSettings(ServiceNetworkSettingsNetworkSettingsArgs.builder()
  *                 .ingressTrafficAllowed("INGRESS_TRAFFIC_ALLOWED_INTERNAL_ONLY")

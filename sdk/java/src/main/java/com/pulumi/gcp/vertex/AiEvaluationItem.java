@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var evaluationItem = new AiEvaluationItem("evaluationItem", AiEvaluationItemArgs.builder()
+ *         var evaluationItem = new AiEvaluationItem("evaluation_item", AiEvaluationItemArgs.builder()
  *             .region("us-central1")
  *             .displayName("eval-item")
  *             .evaluationItemType("REQUEST")
@@ -195,14 +195,14 @@ import javax.annotation.Nullable;
  *                 )))
  *             .build());
  * 
- *         var evaluationItemGcs = new AiEvaluationItem("evaluationItemGcs", AiEvaluationItemArgs.builder()
+ *         var evaluationItemGcs = new AiEvaluationItem("evaluation_item_gcs", AiEvaluationItemArgs.builder()
  *             .region("us-central1")
  *             .displayName("eval-item")
  *             .evaluationItemType("REQUEST")
  *             .gcsUri(Output.tuple(bucket.name(), object.name()).applyValue(values -> }{{@code
  *                 var bucketName = values.t1;
  *                 var objectName = values.t2;
- *                 return String.format("gs://%s/%s", bucketName,objectName);
+ *                 return String.format("gs://%s/%s", bucketName, objectName);
  *             }}{@code ))
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                

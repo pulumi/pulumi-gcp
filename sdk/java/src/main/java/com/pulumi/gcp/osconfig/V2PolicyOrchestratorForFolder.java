@@ -73,23 +73,23 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myFolder = new Folder("myFolder", FolderArgs.builder()
+ *         var myFolder = new Folder("my_folder", FolderArgs.builder()
  *             .displayName("po-folder")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var osconfigSa = new ServiceIdentity("osconfigSa", ServiceIdentityArgs.builder()
+ *         var osconfigSa = new ServiceIdentity("osconfig_sa", ServiceIdentityArgs.builder()
  *             .folder(myFolder.folderId())
  *             .service("osconfig.googleapis.com")
  *             .build());
  * 
- *         var rippleSa = new ServiceIdentity("rippleSa", ServiceIdentityArgs.builder()
+ *         var rippleSa = new ServiceIdentity("ripple_sa", ServiceIdentityArgs.builder()
  *             .folder(myFolder.folderId())
  *             .service("progressiverollout.googleapis.com")
  *             .build());
  * 
- *         var wait30Sec = new Sleep("wait30Sec", SleepArgs.builder()
+ *         var wait30Sec = new Sleep("wait_30_sec", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -97,7 +97,7 @@ import javax.annotation.Nullable;
  *                     rippleSa)
  *                 .build());
  * 
- *         var iamOsconfigServiceAgent = new IAMMember("iamOsconfigServiceAgent", IAMMemberArgs.builder()
+ *         var iamOsconfigServiceAgent = new IAMMember("iam_osconfig_service_agent", IAMMemberArgs.builder()
  *             .folder(myFolder.folderId())
  *             .role("roles/osconfig.serviceAgent")
  *             .member(osconfigSa.member())
@@ -105,7 +105,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(wait30Sec)
  *                 .build());
  * 
- *         var iamOsconfigRolloutServiceAgent = new IAMMember("iamOsconfigRolloutServiceAgent", IAMMemberArgs.builder()
+ *         var iamOsconfigRolloutServiceAgent = new IAMMember("iam_osconfig_rollout_service_agent", IAMMemberArgs.builder()
  *             .folder(myFolder.folderId())
  *             .role("roles/osconfig.rolloutServiceAgent")
  *             .member(myFolder.folderId().applyValue(_folderId -> String.format("serviceAccount:service-folder-%s}{@literal @}{@code gcp-sa-osconfig-rollout.iam.gserviceaccount.com", _folderId)))
@@ -113,7 +113,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(iamOsconfigServiceAgent)
  *                 .build());
  * 
- *         var iamProgressiverolloutServiceAgent = new IAMMember("iamProgressiverolloutServiceAgent", IAMMemberArgs.builder()
+ *         var iamProgressiverolloutServiceAgent = new IAMMember("iam_progressiverollout_service_agent", IAMMemberArgs.builder()
  *             .folder(myFolder.folderId())
  *             .role("roles/progressiverollout.serviceAgent")
  *             .member(rippleSa.member())
@@ -121,13 +121,13 @@ import javax.annotation.Nullable;
  *                 .dependsOn(iamOsconfigRolloutServiceAgent)
  *                 .build());
  * 
- *         var wait3Min = new Sleep("wait3Min", SleepArgs.builder()
+ *         var wait3Min = new Sleep("wait_3_min", SleepArgs.builder()
  *             .createDuration("180s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(iamProgressiverolloutServiceAgent)
  *                 .build());
  * 
- *         var policyOrchestratorForFolder = new V2PolicyOrchestratorForFolder("policyOrchestratorForFolder", V2PolicyOrchestratorForFolderArgs.builder()
+ *         var policyOrchestratorForFolder = new V2PolicyOrchestratorForFolder("policy_orchestrator_for_folder", V2PolicyOrchestratorForFolderArgs.builder()
  *             .policyOrchestratorId("po-folder")
  *             .folderId(myFolder.folderId())
  *             .state("ACTIVE")

@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleBatchSpark = new Batch("exampleBatchSpark", BatchArgs.builder()
+ *         var exampleBatchSpark = new Batch("example_batch_spark", BatchArgs.builder()
  *             .batchId("tf-test-batch_94690")
  *             .location("us-east1")
  *             .labels(Map.of("batch_test", "terraform"))
@@ -158,7 +158,7 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var cryptoKeyMember1 = new CryptoKeyIAMMember("cryptoKeyMember1", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKeyMember1 = new CryptoKeyIAMMember("crypto_key_member_1", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("example-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code dataproc-accounts.iam.gserviceaccount.com", project.number()))
@@ -205,7 +205,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleBatchSpark = new Batch("exampleBatchSpark", BatchArgs.builder()
+ *         var exampleBatchSpark = new Batch("example_batch_spark", BatchArgs.builder()
  *             .batchId("dataproc-batch")
  *             .location("us-east1")
  *             .labels(Map.of("batch_test", "terraform"))
@@ -277,7 +277,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleBatchSparsql = new Batch("exampleBatchSparsql", BatchArgs.builder()
+ *         var exampleBatchSparsql = new Batch("example_batch_sparsql", BatchArgs.builder()
  *             .batchId("tf-test-batch_29947")
  *             .location("us-east1")
  *             .runtimeConfig(BatchRuntimeConfigArgs.builder()
@@ -331,7 +331,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleBatchPyspark = new Batch("exampleBatchPyspark", BatchArgs.builder()
+ *         var exampleBatchPyspark = new Batch("example_batch_pyspark", BatchArgs.builder()
  *             .batchId("tf-test-batch_28257")
  *             .location("us-east1")
  *             .runtimeConfig(BatchRuntimeConfigArgs.builder()
@@ -391,7 +391,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleBatchSparkr = new Batch("exampleBatchSparkr", BatchArgs.builder()
+ *         var exampleBatchSparkr = new Batch("example_batch_sparkr", BatchArgs.builder()
  *             .batchId("tf-test-batch_49175")
  *             .location("us-east1")
  *             .labels(Map.of("batch_test", "terraform"))
@@ -448,7 +448,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleBatchAutotuning = new Batch("exampleBatchAutotuning", BatchArgs.builder()
+ *         var exampleBatchAutotuning = new Batch("example_batch_autotuning", BatchArgs.builder()
  *             .batchId("tf-test-batch_79411")
  *             .location("us-east1")
  *             .labels(Map.of("batch_test", "terraform"))

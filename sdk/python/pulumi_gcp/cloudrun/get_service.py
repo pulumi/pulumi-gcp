@@ -180,7 +180,7 @@ def get_service(location: Optional[_builtins.str] = None,
         traffics=pulumi.get(__ret__, 'traffics'))
 def get_service_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                        name: pulumi.Input[Optional[_builtins.str]] = None,
-                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       project: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceResult]:
     """
     Get information about a Cloud Run Service.

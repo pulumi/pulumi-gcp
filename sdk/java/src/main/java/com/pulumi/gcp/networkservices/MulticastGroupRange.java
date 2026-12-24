@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var multicastDomain = new MulticastDomain("multicastDomain", MulticastDomainArgs.builder()
+ *         var multicastDomain = new MulticastDomain("multicast_domain", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-mgr-domain")
  *             .location("global")
  *             .adminNetwork(network.id())
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(network)
  *                 .build());
  * 
- *         var internalRange = new InternalRange("internalRange", InternalRangeArgs.builder()
+ *         var internalRange = new InternalRange("internal_range", InternalRangeArgs.builder()
  *             .name("test-mgr-internal-range")
  *             .network(network.selfLink())
  *             .usage("FOR_VPC")
@@ -85,7 +85,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("224.2.0.2/32")
  *             .build());
  * 
- *         var mgrTest = new MulticastGroupRange("mgrTest", MulticastGroupRangeArgs.builder()
+ *         var mgrTest = new MulticastGroupRange("mgr_test", MulticastGroupRangeArgs.builder()
  *             .multicastGroupRangeId("test-mgr-group-range")
  *             .location("global")
  *             .reservedInternalRange(internalRange.id())

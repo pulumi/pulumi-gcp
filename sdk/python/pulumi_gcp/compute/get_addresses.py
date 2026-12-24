@@ -106,6 +106,7 @@ def get_addresses(filter: Optional[_builtins.str] = None,
     ```python
     import pulumi
     import pulumi_gcp as gcp
+    import typing
 
     test = gcp.compute.get_addresses(filter="name:test-*")
     prod = gcp.dns.ManagedZone("prod",
@@ -116,7 +117,7 @@ def get_addresses(filter: Optional[_builtins.str] = None,
         type="A",
         ttl=300,
         managed_zone=prod.name,
-        rrdatas=[__item.address for __item in test.addresses])
+        rrdatas=[__item.address for __item in typing.cast(typing.Iterable, test.addresses)])
     ```
 
 
@@ -160,9 +161,9 @@ def get_addresses(filter: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         project=pulumi.get(__ret__, 'project'),
         region=pulumi.get(__ret__, 'region'))
-def get_addresses_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                         project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                         region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_addresses_output(filter: pulumi.Input[Optional[_builtins.str]] = None,
+                         project: pulumi.Input[Optional[_builtins.str]] = None,
+                         region: pulumi.Input[Optional[_builtins.str]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAddressesResult]:
     """
     List IP addresses in a project. For more information see
@@ -174,6 +175,7 @@ def get_addresses_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]]
     ```python
     import pulumi
     import pulumi_gcp as gcp
+    import typing
 
     test = gcp.compute.get_addresses(filter="name:test-*")
     prod = gcp.dns.ManagedZone("prod",
@@ -184,7 +186,7 @@ def get_addresses_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]]
         type="A",
         ttl=300,
         managed_zone=prod.name,
-        rrdatas=[__item.address for __item in test.addresses])
+        rrdatas=[__item.address for __item in typing.cast(typing.Iterable, test.addresses)])
     ```
 
 

@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *             .network(network.selfLink())
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("hub")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))

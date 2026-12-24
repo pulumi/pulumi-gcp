@@ -55,20 +55,20 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         // The topic where the resource change notifications will be sent.
- *         var feedOutput = new Topic("feedOutput", TopicArgs.builder()
+ *         var feedOutput = new Topic("feed_output", TopicArgs.builder()
  *             .project("my-project-name")
  *             .name("network-updates")
  *             .build());
  * 
  *         // The folder that will be monitored for resource updates.
- *         var myFolder = new Folder("myFolder", FolderArgs.builder()
+ *         var myFolder = new Folder("my_folder", FolderArgs.builder()
  *             .displayName("Networking")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  * 
  *         // Create a feed that sends notifications about network resource updates under a
  *         // particular folder.
- *         var folderFeed = new FolderFeed("folderFeed", FolderFeedArgs.builder()
+ *         var folderFeed = new FolderFeed("folder_feed", FolderFeedArgs.builder()
  *             .billingProject("my-project-name")
  *             .folder(myFolder.folderId())
  *             .feedId("network-updates")
@@ -90,10 +90,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *                 .build())
  *             .condition(FolderFeedConditionArgs.builder()
- *                 .expression("""
- * !temporal_asset.deleted &&
- * temporal_asset.prior_asset_state == google.cloud.asset.v1.TemporalAsset.PriorAssetState.DOES_NOT_EXIST
- *                 """)
+ *                 .expression("!temporal_asset.deleted &&}&#92;{@code ntemporal_asset.prior_asset_state == google.cloud.asset.v1.TemporalAsset.PriorAssetState.DOES_NOT_EXIST}&#92;{@code n")
  *                 .title("created")
  *                 .description("Send notifications on creation events")
  *                 .build())
@@ -105,8 +102,8 @@ import javax.annotation.Nullable;
  *             .projectId("my-project-name")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

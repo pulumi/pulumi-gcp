@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var basicGlobalNetworksecurityAddressGroup = new AddressGroup("basicGlobalNetworksecurityAddressGroup", AddressGroupArgs.builder()
+ *         var basicGlobalNetworksecurityAddressGroup = new AddressGroup("basic_global_networksecurity_address_group", AddressGroupArgs.builder()
  *             .name("address-group")
  *             .parent("organizations/123456789")
  *             .description("Sample global networksecurity_address_group")
@@ -114,7 +114,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var basicKey = new TagKey("basicKey", TagKeyArgs.builder()
+ *         var basicKey = new TagKey("basic_key", TagKeyArgs.builder()
  *             .description("For keyname resources.")
  *             .parent("organizations/123456789")
  *             .purpose("GCE_FIREWALL")
@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("organization", "auto"))
  *             .build());
  * 
- *         var basicValue = new TagValue("basicValue", TagValueArgs.builder()
+ *         var basicValue = new TagValue("basic_value", TagValueArgs.builder()
  *             .description("For valuename resources.")
  *             .parent(basicKey.id())
  *             .shortName("tag-value")
@@ -359,7 +359,7 @@ import javax.annotation.Nullable;
  *             .description("Resource created for Terraform acceptance testing")
  *             .build());
  * 
- *         var basicKey = new TagKey("basicKey", TagKeyArgs.builder()
+ *         var basicKey = new TagKey("basic_key", TagKeyArgs.builder()
  *             .description("For keyname resources.")
  *             .parent("organizations/123456789")
  *             .purpose("GCE_FIREWALL")
@@ -367,7 +367,7 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("organization", "auto"))
  *             .build());
  * 
- *         var basicValue = new TagValue("basicValue", TagValueArgs.builder()
+ *         var basicValue = new TagValue("basic_value", TagValueArgs.builder()
  *             .description("For valuename resources.")
  *             .parent(basicKey.id())
  *             .shortName("tag-value")

@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-with-channel")
  *             .build());
  * 
- *         var defaultHostingChannel = new HostingChannel("defaultHostingChannel", HostingChannelArgs.builder()
+ *         var defaultHostingChannel = new HostingChannel("default", HostingChannelArgs.builder()
  *             .siteId(default_.siteId())
  *             .channelId("channel-basic")
  *             .build());

@@ -1581,7 +1581,7 @@ public final class ParametermanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var regional-parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
+     *         final var regional_parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1621,7 +1621,7 @@ public final class ParametermanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var regional-parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
+     *         final var regional_parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1661,7 +1661,7 @@ public final class ParametermanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var regional-parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
+     *         final var regional_parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1701,7 +1701,7 @@ public final class ParametermanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var regional-parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
+     *         final var regional_parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 
@@ -1741,7 +1741,7 @@ public final class ParametermanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var regional-parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
+     *         final var regional_parameters = ParametermanagerFunctions.getRegionalParameters(GetRegionalParametersArgs.builder()
      *             .location("us-central1")
      *             .build());
      * 

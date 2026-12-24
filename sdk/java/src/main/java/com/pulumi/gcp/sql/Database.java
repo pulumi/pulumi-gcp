@@ -105,7 +105,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var databaseDeletionPolicy = new Database("databaseDeletionPolicy", DatabaseArgs.builder()
+ *         var databaseDeletionPolicy = new Database("database_deletion_policy", DatabaseArgs.builder()
  *             .name("my-database")
  *             .instance(instance.name())
  *             .deletionPolicy("ABANDON")

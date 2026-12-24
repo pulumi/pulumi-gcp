@@ -48,7 +48,7 @@ public final class BeyondcorpFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-beyondcorp-security-gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
+     *         final var my_beyondcorp_security_gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
      *             .securityGatewayId("my-beyondcorp-security-gateway")
      *             .build());
      * 
@@ -88,7 +88,7 @@ public final class BeyondcorpFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-beyondcorp-security-gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
+     *         final var my_beyondcorp_security_gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
      *             .securityGatewayId("my-beyondcorp-security-gateway")
      *             .build());
      * 
@@ -128,7 +128,7 @@ public final class BeyondcorpFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-beyondcorp-security-gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
+     *         final var my_beyondcorp_security_gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
      *             .securityGatewayId("my-beyondcorp-security-gateway")
      *             .build());
      * 
@@ -168,7 +168,7 @@ public final class BeyondcorpFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-beyondcorp-security-gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
+     *         final var my_beyondcorp_security_gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
      *             .securityGatewayId("my-beyondcorp-security-gateway")
      *             .build());
      * 
@@ -208,7 +208,7 @@ public final class BeyondcorpFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-beyondcorp-security-gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
+     *         final var my_beyondcorp_security_gateway = BeyondcorpFunctions.getSecurityGateway(GetSecurityGatewayArgs.builder()
      *             .securityGatewayId("my-beyondcorp-security-gateway")
      *             .build());
      * 

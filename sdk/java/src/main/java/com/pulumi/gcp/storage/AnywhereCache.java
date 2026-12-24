@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *             .location("US")
  *             .build());
  * 
- *         var destroyWait5000Seconds = new Sleep("destroyWait5000Seconds", SleepArgs.builder()
+ *         var destroyWait5000Seconds = new Sleep("destroy_wait_5000_seconds", SleepArgs.builder()
  *             .destroyDuration("5000s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(bucket)

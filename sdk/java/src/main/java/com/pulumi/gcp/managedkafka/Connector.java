@@ -65,7 +65,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var mkcSecondarySubnet = new Subnetwork("mkcSecondarySubnet", SubnetworkArgs.builder()
+ *         var mkcSecondarySubnet = new Subnetwork("mkc_secondary_subnet", SubnetworkArgs.builder()
  *             .project(project.projectId())
  *             .name("my-secondary-subnetwork-00")
  *             .ipCidrRange("10.5.0.0/16")
@@ -73,13 +73,13 @@ import javax.annotation.Nullable;
  *             .network("default")
  *             .build());
  * 
- *         var cpsTopic = new com.pulumi.gcp.pubsub.Topic("cpsTopic", com.pulumi.gcp.pubsub.TopicArgs.builder()
+ *         var cpsTopic = new com.pulumi.gcp.pubsub.Topic("cps_topic", com.pulumi.gcp.pubsub.TopicArgs.builder()
  *             .project(project.projectId())
  *             .name("my-cps-topic")
  *             .messageRetentionDuration("86600s")
  *             .build());
  * 
- *         var gmkCluster = new Cluster("gmkCluster", ClusterArgs.builder()
+ *         var gmkCluster = new Cluster("gmk_cluster", ClusterArgs.builder()
  *             .clusterId("my-cluster")
  *             .location("us-central1")
  *             .capacityConfig(ClusterCapacityConfigArgs.builder()
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var gmkTopic = new com.pulumi.gcp.managedkafka.Topic("gmkTopic", com.pulumi.gcp.managedkafka.TopicArgs.builder()
+ *         var gmkTopic = new com.pulumi.gcp.managedkafka.Topic("gmk_topic", com.pulumi.gcp.managedkafka.TopicArgs.builder()
  *             .topicId("my-topic")
  *             .cluster(gmkCluster.clusterId())
  *             .location("us-central1")
@@ -103,9 +103,9 @@ import javax.annotation.Nullable;
  *             .replicationFactor(3)
  *             .build());
  * 
- *         var mkcCluster = new ConnectCluster("mkcCluster", ConnectClusterArgs.builder()
+ *         var mkcCluster = new ConnectCluster("mkc_cluster", ConnectClusterArgs.builder()
  *             .connectClusterId("my-connect-cluster")
- *             .kafkaCluster(gmkCluster.clusterId().applyValue(_clusterId -> String.format("projects/%s/locations/us-central1/clusters/%s", project.projectId(),_clusterId)))
+ *             .kafkaCluster(gmkCluster.clusterId().applyValue(_clusterId -> String.format("projects/%s/locations/us-central1/clusters/%s", project.projectId(), _clusterId)))
  *             .location("us-central1")
  *             .capacityConfig(ConnectClusterCapacityConfigArgs.builder()
  *                 .vcpuCount("12")
@@ -116,7 +116,7 @@ import javax.annotation.Nullable;
  *                     .networkConfigs(ConnectClusterGcpConfigAccessConfigNetworkConfigArgs.builder()
  *                         .primarySubnet(String.format("projects/%s/regions/us-central1/subnetworks/default", project.number()))
  *                         .additionalSubnets(mkcSecondarySubnet.id())
- *                         .dnsDomainNames(gmkCluster.clusterId().applyValue(_clusterId -> String.format("%s.us-central1.managedkafka.%s.cloud.goog", _clusterId,project.projectId())))
+ *                         .dnsDomainNames(gmkCluster.clusterId().applyValue(_clusterId -> String.format("%s.us-central1.managedkafka.%s.cloud.goog", _clusterId, project.projectId())))
  *                         .build())
  *                     .build())
  *                 .build())

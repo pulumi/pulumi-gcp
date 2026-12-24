@@ -157,12 +157,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -257,12 +257,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -353,12 +353,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -450,19 +450,19 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("mynetwork")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var primaryClusterConsumerSubnet = new Subnetwork("primaryClusterConsumerSubnet", SubnetworkArgs.builder()
+ *         var primaryClusterConsumerSubnet = new Subnetwork("primary_cluster_consumer_subnet", SubnetworkArgs.builder()
  *             .name("mysubnet-primary-cluster")
  *             .ipCidrRange("10.0.1.0/29")
  *             .region("northamerica-south1")
  *             .network(consumerNet.id())
  *             .build());
  * 
- *         var primaryClusterRegionScp = new ServiceConnectionPolicy("primaryClusterRegionScp", ServiceConnectionPolicyArgs.builder()
+ *         var primaryClusterRegionScp = new ServiceConnectionPolicy("primary_cluster_region_scp", ServiceConnectionPolicyArgs.builder()
  *             .name("mypolicy-primary-cluster")
  *             .location("northamerica-south1")
  *             .serviceClass("gcp-memorystore-redis")
@@ -474,7 +474,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Primary cluster
- *         var primaryCluster = new Cluster("primaryCluster", ClusterArgs.builder()
+ *         var primaryCluster = new Cluster("primary_cluster", ClusterArgs.builder()
  *             .name("my-primary-cluster")
  *             .region("northamerica-south1")
  *             .pscConfigs(ClusterPscConfigArgs.builder()
@@ -512,14 +512,14 @@ import javax.annotation.Nullable;
  *                 .dependsOn(primaryClusterRegionScp)
  *                 .build());
  * 
- *         var secondaryClusterConsumerSubnet = new Subnetwork("secondaryClusterConsumerSubnet", SubnetworkArgs.builder()
+ *         var secondaryClusterConsumerSubnet = new Subnetwork("secondary_cluster_consumer_subnet", SubnetworkArgs.builder()
  *             .name("mysubnet-secondary-cluster")
  *             .ipCidrRange("10.0.2.0/29")
  *             .region("europe-west1")
  *             .network(consumerNet.id())
  *             .build());
  * 
- *         var secondaryClusterRegionScp = new ServiceConnectionPolicy("secondaryClusterRegionScp", ServiceConnectionPolicyArgs.builder()
+ *         var secondaryClusterRegionScp = new ServiceConnectionPolicy("secondary_cluster_region_scp", ServiceConnectionPolicyArgs.builder()
  *             .name("mypolicy-secondary-cluster")
  *             .location("europe-west1")
  *             .serviceClass("gcp-memorystore-redis")
@@ -531,7 +531,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Secondary cluster
- *         var secondaryCluster = new Cluster("secondaryCluster", ClusterArgs.builder()
+ *         var secondaryCluster = new Cluster("secondary_cluster", ClusterArgs.builder()
  *             .name("my-secondary-cluster")
  *             .region("europe-west1")
  *             .pscConfigs(ClusterPscConfigArgs.builder()
@@ -619,12 +619,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -724,12 +724,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -824,12 +824,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -921,7 +921,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .pool(default_.name())
  *             .certificateAuthorityId("ca-auth")
  *             .location("northamerica-south1")
@@ -955,19 +955,19 @@ import javax.annotation.Nullable;
  *             .skipGracePeriod(true)
  *             .build());
  * 
- *         var consumerNet = new Network("consumerNet", NetworkArgs.builder()
+ *         var consumerNet = new Network("consumer_net", NetworkArgs.builder()
  *             .name("ca-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerSubnet = new Subnetwork("consumerSubnet", SubnetworkArgs.builder()
+ *         var consumerSubnet = new Subnetwork("consumer_subnet", SubnetworkArgs.builder()
  *             .name("ca-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
  *             .network(consumerNet.id())
  *             .build());
  * 
- *         var defaultServiceConnectionPolicy = new ServiceConnectionPolicy("defaultServiceConnectionPolicy", ServiceConnectionPolicyArgs.builder()
+ *         var defaultServiceConnectionPolicy = new ServiceConnectionPolicy("default", ServiceConnectionPolicyArgs.builder()
  *             .name("ca-policy")
  *             .location("northamerica-south1")
  *             .serviceClass("gcp-memorystore-redis")

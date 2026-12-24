@@ -65,7 +65,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var ipAddress = new Address("ipAddress", AddressArgs.builder()
+ *         var ipAddress = new Address("ip_address", AddressArgs.builder()
  *             .name("my-address")
  *             .build());
  * 
@@ -106,14 +106,14 @@ import javax.annotation.Nullable;
  *             .name("my-network")
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
  *             .network(default_.id())
  *             .build());
  * 
- *         var internalWithSubnetAndAddress = new Address("internalWithSubnetAndAddress", AddressArgs.builder()
+ *         var internalWithSubnetAndAddress = new Address("internal_with_subnet_and_address", AddressArgs.builder()
  *             .name("my-internal-address")
  *             .subnetwork(defaultSubnetwork.id())
  *             .addressType("INTERNAL")
@@ -150,7 +150,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var internalWithGceEndpoint = new Address("internalWithGceEndpoint", AddressArgs.builder()
+ *         var internalWithGceEndpoint = new Address("internal_with_gce_endpoint", AddressArgs.builder()
  *             .name("my-internal-address-")
  *             .addressType("INTERNAL")
  *             .purpose("GCE_ENDPOINT")
@@ -202,7 +202,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var instanceWithIp = new Instance("instanceWithIp", InstanceArgs.builder()
+ *         var instanceWithIp = new Instance("instance_with_ip", InstanceArgs.builder()
  *             .name("vm-instance")
  *             .machineType("f1-micro")
  *             .zone("us-central1-a")

@@ -60,12 +60,12 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var exampleService = new Service("exampleService", ServiceArgs.builder()
+ *         var exampleService = new Service("example", ServiceArgs.builder()
  *             .serviceId("example-service")
  *             .namespace(example.id())
  *             .build());
  * 
- *         var exampleEndpoint = new Endpoint("exampleEndpoint", EndpointArgs.builder()
+ *         var exampleEndpoint = new Endpoint("example", EndpointArgs.builder()
  *             .endpointId("example-endpoint")
  *             .service(exampleService.id())
  *             .metadata(Map.ofEntries(
@@ -120,24 +120,24 @@ import javax.annotation.Nullable;
  *             .name("example-network")
  *             .build());
  * 
- *         var exampleNamespace = new Namespace("exampleNamespace", NamespaceArgs.builder()
+ *         var exampleNamespace = new Namespace("example", NamespaceArgs.builder()
  *             .namespaceId("example-namespace")
  *             .location("us-central1")
  *             .build());
  * 
- *         var exampleService = new Service("exampleService", ServiceArgs.builder()
+ *         var exampleService = new Service("example", ServiceArgs.builder()
  *             .serviceId("example-service")
  *             .namespace(exampleNamespace.id())
  *             .build());
  * 
- *         var exampleEndpoint = new Endpoint("exampleEndpoint", EndpointArgs.builder()
+ *         var exampleEndpoint = new Endpoint("example", EndpointArgs.builder()
  *             .endpointId("example-endpoint")
  *             .service(exampleService.id())
  *             .metadata(Map.ofEntries(
  *                 Map.entry("stage", "prod"),
  *                 Map.entry("region", "us-central1")
  *             ))
- *             .network(example.name().applyValue(_name -> String.format("projects/%s/locations/global/networks/%s", project.number(),_name)))
+ *             .network(example.name().applyValue(_name -> String.format("projects/%s/locations/global/networks/%s", project.number(), _name)))
  *             .address("1.2.3.4")
  *             .port(5353)
  *             .build());

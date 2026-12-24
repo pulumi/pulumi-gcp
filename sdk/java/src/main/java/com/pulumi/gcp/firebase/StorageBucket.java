@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var defaultStorageBucket = new StorageBucket("defaultStorageBucket", StorageBucketArgs.builder()
+ *         var defaultStorageBucket = new StorageBucket("default", StorageBucketArgs.builder()
  *             .project("my-project-name")
  *             .bucketId(default_.name())
  *             .build());

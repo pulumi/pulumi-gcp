@@ -70,7 +70,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var addressGroup1 = new AddressGroup("addressGroup1", AddressGroupArgs.builder()
+ *         var addressGroup1 = new AddressGroup("address_group_1", AddressGroupArgs.builder()
  *             .name("address-group")
  *             .parent("organizations/123456789")
  *             .description("Global address group")
@@ -80,14 +80,14 @@ import javax.annotation.Nullable;
  *             .capacity(100)
  *             .build());
  * 
- *         var securityProfile1 = new SecurityProfile("securityProfile1", SecurityProfileArgs.builder()
+ *         var securityProfile1 = new SecurityProfile("security_profile_1", SecurityProfileArgs.builder()
  *             .name("sp")
  *             .type("THREAT_PREVENTION")
  *             .parent("organizations/123456789")
  *             .location("global")
  *             .build());
  * 
- *         var securityProfileGroup1 = new SecurityProfileGroup("securityProfileGroup1", SecurityProfileGroupArgs.builder()
+ *         var securityProfileGroup1 = new SecurityProfileGroup("security_profile_group_1", SecurityProfileGroupArgs.builder()
  *             .name("spg")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -99,7 +99,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var basicKey = new TagKey("basicKey", TagKeyArgs.builder()
+ *         var basicKey = new TagKey("basic_key", TagKeyArgs.builder()
  *             .description("For keyname resources.")
  *             .parent("organizations/123456789")
  *             .purpose("GCE_FIREWALL")
@@ -107,7 +107,7 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("organization", "auto"))
  *             .build());
  * 
- *         var basicValue = new TagValue("basicValue", TagValueArgs.builder()
+ *         var basicValue = new TagValue("basic_value", TagValueArgs.builder()
  *             .description("For valuename resources.")
  *             .parent(basicKey.id())
  *             .shortName("tag-value")

@@ -106,7 +106,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var withAlert = new MetricDescriptor("withAlert", MetricDescriptorArgs.builder()
+ *         var withAlert = new MetricDescriptor("with_alert", MetricDescriptorArgs.builder()
  *             .description("Daily sales records from all branch stores.")
  *             .displayName("metric-descriptor")
  *             .type("custom.googleapis.com/stores/daily_sales")
@@ -115,7 +115,7 @@ import javax.annotation.Nullable;
  *             .unit("}{{@code USD}}{@code ")
  *             .build());
  * 
- *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+ *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
  *             .displayName("metric-descriptor")
  *             .combiner("OR")
  *             .conditions(AlertPolicyConditionArgs.builder()

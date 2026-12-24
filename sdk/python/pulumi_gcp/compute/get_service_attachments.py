@@ -147,9 +147,9 @@ def get_service_attachments(filter: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         region=pulumi.get(__ret__, 'region'),
         service_attachments=pulumi.get(__ret__, 'service_attachments'))
-def get_service_attachments_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_service_attachments_output(filter: pulumi.Input[Optional[_builtins.str]] = None,
+                                   project: pulumi.Input[Optional[_builtins.str]] = None,
+                                   region: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceAttachmentsResult]:
     """
     List all service attachments in a given project and region. For more information see

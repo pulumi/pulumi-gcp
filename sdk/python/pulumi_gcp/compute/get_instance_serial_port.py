@@ -188,8 +188,8 @@ def get_instance_serial_port(instance: Optional[_builtins.str] = None,
         zone=pulumi.get(__ret__, 'zone'))
 def get_instance_serial_port_output(instance: pulumi.Input[Optional[_builtins.str]] = None,
                                     port: pulumi.Input[Optional[_builtins.int]] = None,
-                                    project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                    zone: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                    project: pulumi.Input[Optional[_builtins.str]] = None,
+                                    zone: pulumi.Input[Optional[_builtins.str]] = None,
                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetInstanceSerialPortResult]:
     """
     Get the serial port output from a Compute Instance. For more information see

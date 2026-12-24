@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *             .catalogType("CATALOG_TYPE_GCS_BUCKET")
  *             .build());
  * 
- *         var myIcebergNamespace = new IcebergNamespace("myIcebergNamespace", IcebergNamespaceArgs.builder()
+ *         var myIcebergNamespace = new IcebergNamespace("my_iceberg_namespace", IcebergNamespaceArgs.builder()
  *             .catalog(catalog.name())
  *             .namespaceId("my_iceberg_namespace")
  *             .properties(Map.of("key", "value"))

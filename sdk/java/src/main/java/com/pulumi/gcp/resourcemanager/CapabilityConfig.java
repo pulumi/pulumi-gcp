@@ -68,24 +68,24 @@ import javax.annotation.Nullable;
  *             .description("Partitioning tag key used by boundaries.")
  *             .build());
  * 
- *         var boundary1 = new TagValue("boundary1", TagValueArgs.builder()
+ *         var boundary1 = new TagValue("boundary_1", TagValueArgs.builder()
  *             .parent(boundary.id())
  *             .shortName("bndval-1")
  *             .description("Tag value for the first boundary.")
  *             .build());
  * 
- *         var boundary2 = new TagValue("boundary2", TagValueArgs.builder()
+ *         var boundary2 = new TagValue("boundary_2", TagValueArgs.builder()
  *             .parent(boundary.id())
  *             .shortName("bndval-2")
  *             .description("Tag value for the second boundary.")
  *             .build());
  * 
- *         var boundaryBoundaryConfig = new BoundaryConfig("boundaryBoundaryConfig", BoundaryConfigArgs.builder()
+ *         var boundaryBoundaryConfig = new BoundaryConfig("boundary", BoundaryConfigArgs.builder()
  *             .parent("organizations/123456789")
  *             .tagKey(boundary.namespacedName())
  *             .build());
  * 
- *         var boundary1Boundary = new Boundary("boundary1Boundary", BoundaryArgs.builder()
+ *         var boundary1Boundary = new Boundary("boundary_1", BoundaryArgs.builder()
  *             .parent("organizations/123456789")
  *             .boundaryId("boundary-1")
  *             .displayName("Boundary 1")
@@ -97,7 +97,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var boundary2Boundary = new Boundary("boundary2Boundary", BoundaryArgs.builder()
+ *         var boundary2Boundary = new Boundary("boundary_2", BoundaryArgs.builder()
  *             .parent("organizations/123456789")
  *             .boundaryId("boundary-2")
  *             .displayName("Boundary 2")
@@ -109,7 +109,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var capabilityConfig = new CapabilityConfig("capabilityConfig", CapabilityConfigArgs.builder()
+ *         var capabilityConfig = new CapabilityConfig("capability_config", CapabilityConfigArgs.builder()
  *             .parent("organizations/123456789")
  *             .capabilityConfigId("capcfg")
  *             .displayName("capdisp")
@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  * 
  *         // An existing project can be supplied as the management project. If
  *         // management_project is omitted, the API creates one automatically.
- *         var managementProject = new Project("managementProject", ProjectArgs.builder()
+ *         var managementProject = new Project("management_project", ProjectArgs.builder()
  *             .projectId("capcfg-mgmt")
  *             .name("capcfg-mgmt")
  *             .folderId(folder.folderId())
@@ -174,13 +174,13 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // wait for project creation
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(managementProject)
  *                 .build());
  * 
- *         var capabilityConfig = new CapabilityConfig("capabilityConfig", CapabilityConfigArgs.builder()
+ *         var capabilityConfig = new CapabilityConfig("capability_config", CapabilityConfigArgs.builder()
  *             .parent(folder.name())
  *             .capabilityConfigId("capcfg")
  *             .displayName("Folder capability config")
@@ -233,13 +233,13 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // wait for project creation
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var capabilityConfig = new CapabilityConfig("capabilityConfig", CapabilityConfigArgs.builder()
+ *         var capabilityConfig = new CapabilityConfig("capability_config", CapabilityConfigArgs.builder()
  *             .parent(project.number().applyValue(_number -> String.format("projects/%s", _number)))
  *             .capabilityConfigId("capcfg")
  *             .displayName("Project capability config")

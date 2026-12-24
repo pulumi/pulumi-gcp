@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleSaasRegional = new SaaS("exampleSaasRegional", SaaSArgs.builder()
+ *         var exampleSaasRegional = new SaaS("example_saas_regional", SaaSArgs.builder()
  *             .saasId("example-saas")
  *             .location("us-central1")
  *             .locations(SaaSLocationArgs.builder()
@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleUnitKind = new UnitKind("exampleUnitKind", UnitKindArgs.builder()
+ *         var exampleUnitKind = new UnitKind("example_unit_kind", UnitKindArgs.builder()
  *             .location("us-central1")
  *             .unitKindId("example-unitkind")
  *             .saas(exampleSaasRegional.id())

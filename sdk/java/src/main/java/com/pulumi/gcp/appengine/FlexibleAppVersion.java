@@ -96,7 +96,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myProject = new Project("myProject", ProjectArgs.builder()
+ *         var myProject = new Project("my_project", ProjectArgs.builder()
  *             .name("appeng-flex")
  *             .projectId("appeng-flex")
  *             .orgId("123456789")
@@ -115,25 +115,25 @@ import javax.annotation.Nullable;
  *             .disableDependentServices(false)
  *             .build());
  * 
- *         var customServiceAccount = new Account("customServiceAccount", AccountArgs.builder()
+ *         var customServiceAccount = new Account("custom_service_account", AccountArgs.builder()
  *             .project(service.project())
  *             .accountId("my-account")
  *             .displayName("Custom Service Account")
  *             .build());
  * 
- *         var gaeApi = new IAMMember("gaeApi", IAMMemberArgs.builder()
+ *         var gaeApi = new IAMMember("gae_api", IAMMemberArgs.builder()
  *             .project(service.project())
  *             .role("roles/compute.networkUser")
  *             .member(customServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var logsWriter = new IAMMember("logsWriter", IAMMemberArgs.builder()
+ *         var logsWriter = new IAMMember("logs_writer", IAMMemberArgs.builder()
  *             .project(service.project())
  *             .role("roles/logging.logWriter")
  *             .member(customServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var storageViewer = new IAMMember("storageViewer", IAMMemberArgs.builder()
+ *         var storageViewer = new IAMMember("storage_viewer", IAMMemberArgs.builder()
  *             .project(service.project())
  *             .role("roles/storage.objectViewer")
  *             .member(customServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
@@ -151,7 +151,7 @@ import javax.annotation.Nullable;
  *             .source(new FileAsset("./test-fixtures/hello-world.zip"))
  *             .build());
  * 
- *         var myappV1 = new FlexibleAppVersion("myappV1", FlexibleAppVersionArgs.builder()
+ *         var myappV1 = new FlexibleAppVersion("myapp_v1", FlexibleAppVersionArgs.builder()
  *             .versionId("v1")
  *             .project(gaeApi.project())
  *             .service("default")
@@ -168,7 +168,7 @@ import javax.annotation.Nullable;
  *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> }{{@code
  *                         var bucketName = values.t1;
  *                         var objectName = values.t2;
- *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+ *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
  *                     }}{@code ))
  *                     .build())
  *                 .build())

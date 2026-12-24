@@ -61,11 +61,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var vertexNetwork = new Network("vertexNetwork", NetworkArgs.builder()
+ *         var vertexNetwork = new Network("vertex_network", NetworkArgs.builder()
  *             .name("network-name")
  *             .build());
  * 
- *         var vertexRange = new GlobalAddress("vertexRange", GlobalAddressArgs.builder()
+ *         var vertexRange = new GlobalAddress("vertex_range", GlobalAddressArgs.builder()
  *             .name("address-name")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *             .network(vertexNetwork.id())
  *             .build());
  * 
- *         var vertexVpcConnection = new Connection("vertexVpcConnection", ConnectionArgs.builder()
+ *         var vertexVpcConnection = new Connection("vertex_vpc_connection", ConnectionArgs.builder()
  *             .network(vertexNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(vertexRange.name())
@@ -82,12 +82,12 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var indexEndpoint = new AiIndexEndpoint("indexEndpoint", AiIndexEndpointArgs.builder()
+ *         var indexEndpoint = new AiIndexEndpoint("index_endpoint", AiIndexEndpointArgs.builder()
  *             .displayName("sample-endpoint")
  *             .description("A sample vertex endpoint")
  *             .region("us-central1")
  *             .labels(Map.of("label-one", "value-one"))
- *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(),_name)))
+ *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(), _name)))
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(vertexVpcConnection)
  *                 .build());
@@ -127,7 +127,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var indexEndpoint = new AiIndexEndpoint("indexEndpoint", AiIndexEndpointArgs.builder()
+ *         var indexEndpoint = new AiIndexEndpoint("index_endpoint", AiIndexEndpointArgs.builder()
  *             .displayName("sample-endpoint")
  *             .description("A sample vertex endpoint")
  *             .region("us-central1")
@@ -167,7 +167,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var indexEndpoint = new AiIndexEndpoint("indexEndpoint", AiIndexEndpointArgs.builder()
+ *         var indexEndpoint = new AiIndexEndpoint("index_endpoint", AiIndexEndpointArgs.builder()
  *             .displayName("sample-endpoint")
  *             .description("A sample vertex endpoint with an public endpoint")
  *             .region("us-central1")

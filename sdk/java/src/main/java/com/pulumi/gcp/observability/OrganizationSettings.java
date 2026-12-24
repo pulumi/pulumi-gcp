@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Add a delay to allow the service account to propagate
- *         var waitForSaPropagation = new Sleep("waitForSaPropagation", SleepArgs.builder()
+ *         var waitForSaPropagation = new Sleep("wait_for_sa_propagation", SleepArgs.builder()
  *             .createDuration("90s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(settingsData)
@@ -114,7 +114,7 @@ import javax.annotation.Nullable;
  *             .location("global")
  *             .build());
  * 
- *         var primaryGlobal = new OrganizationSettings("primaryGlobal", OrganizationSettingsArgs.builder()
+ *         var primaryGlobal = new OrganizationSettings("primary_global", OrganizationSettingsArgs.builder()
  *             .location("global")
  *             .organization("123456789")
  *             .defaultStorageLocation("us")

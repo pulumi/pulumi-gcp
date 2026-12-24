@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *             .skipDefaultSchemaCreation(false)
  *             .build());
  * 
- *         var genericRecommendationEngine = new RecommendationEngine("genericRecommendationEngine", RecommendationEngineArgs.builder()
+ *         var genericRecommendationEngine = new RecommendationEngine("generic", RecommendationEngineArgs.builder()
  *             .engineId("recommendation-engine-id")
  *             .location(generic.location())
  *             .displayName("Example Recommendation Engine")
@@ -123,7 +123,7 @@ import javax.annotation.Nullable;
  *             .skipDefaultSchemaCreation(false)
  *             .build());
  * 
- *         var mediaRecommendationEngine = new RecommendationEngine("mediaRecommendationEngine", RecommendationEngineArgs.builder()
+ *         var mediaRecommendationEngine = new RecommendationEngine("media", RecommendationEngineArgs.builder()
  *             .engineId("recommendation-engine-id")
  *             .location(media.location())
  *             .displayName("Example Media Recommendation Engine")

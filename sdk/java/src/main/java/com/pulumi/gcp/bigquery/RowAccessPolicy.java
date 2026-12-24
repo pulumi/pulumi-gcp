@@ -53,21 +53,14 @@ import javax.annotation.Nullable;
  *             .location("US")
  *             .build());
  * 
- *         var exampleTable = new Table("exampleTable", TableArgs.builder()
+ *         var exampleTable = new Table("example", TableArgs.builder()
  *             .deletionProtection(false)
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "nullable_field}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "nullable_field}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .datasetId(example.datasetId())
  *             .tableId("table_id")
  *             .build());
  * 
- *         var exampleRowAccessPolicy = new RowAccessPolicy("exampleRowAccessPolicy", RowAccessPolicyArgs.builder()
+ *         var exampleRowAccessPolicy = new RowAccessPolicy("example", RowAccessPolicyArgs.builder()
  *             .datasetId(example.datasetId())
  *             .tableId(exampleTable.tableId())
  *             .policyId("policy_id")

@@ -256,7 +256,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var notificationChannel = new NotificationChannel("notificationChannel", NotificationChannelArgs.builder()
+ *         var notificationChannel = new NotificationChannel("notification_channel", NotificationChannelArgs.builder()
  *             .displayName("Example Notification Channel")
  *             .type("email")
  *             .labels(Map.of("email_address", "address}{@literal @}{@code example.com"))

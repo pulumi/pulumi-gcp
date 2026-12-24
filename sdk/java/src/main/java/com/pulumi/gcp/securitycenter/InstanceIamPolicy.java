@@ -48,7 +48,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicInstance = new Instance("basicInstance", InstanceArgs.builder()
+ *         var basicInstance = new Instance("basic_instance", InstanceArgs.builder()
  *             .name("my-instance")
  *             .region("us-central1")
  *             .type("BASIC")
@@ -91,14 +91,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = AppengineFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+ *         final var default_ = AppengineFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
  *             .build());
  * 
  *         var network = new Network("network", NetworkArgs.builder()
  *             .name("datafusion-full-network")
  *             .build());
  * 
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("datafusion-ip-alloc")
  *             .addressType("INTERNAL")
  *             .purpose("VPC_PEERING")
@@ -106,7 +106,7 @@ import javax.annotation.Nullable;
  *             .network(network.id())
  *             .build());
  * 
- *         var extendedInstance = new Instance("extendedInstance", InstanceArgs.builder()
+ *         var extendedInstance = new Instance("extended_instance", InstanceArgs.builder()
  *             .name("my-instance")
  *             .description("My Data Fusion instance")
  *             .displayName("My Data Fusion instance")
@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *                 .ipAllocation(Output.tuple(privateIpAlloc.address(), privateIpAlloc.prefixLength()).applyValue(values -> {
  *                     var address = values.t1;
  *                     var prefixLength = values.t2;
- *                     return String.format("%s/%s", address,prefixLength);
+ *                     return String.format("%s/%s", address, prefixLength);
  *                 }))
  *                 .build())
  *             .accelerators(InstanceAcceleratorArgs.builder()
@@ -173,21 +173,21 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscSubnetwork = new Subnetwork("pscSubnetwork", SubnetworkArgs.builder()
+ *         var pscSubnetwork = new Subnetwork("psc", SubnetworkArgs.builder()
  *             .name("datafusion-psc-subnet")
  *             .region("us-central1")
  *             .network(psc.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var pscNetworkAttachment = new NetworkAttachment("pscNetworkAttachment", NetworkAttachmentArgs.builder()
+ *         var pscNetworkAttachment = new NetworkAttachment("psc", NetworkAttachmentArgs.builder()
  *             .name("datafusion-psc-attachment")
  *             .region("us-central1")
  *             .connectionPreference("ACCEPT_AUTOMATIC")
  *             .subnetworks(pscSubnetwork.selfLink())
  *             .build());
  * 
- *         var pscInstance = new Instance("pscInstance", InstanceArgs.builder()
+ *         var pscInstance = new Instance("psc_instance", InstanceArgs.builder()
  *             .name("psc-instance")
  *             .region("us-central1")
  *             .type("BASIC")
@@ -240,12 +240,12 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("my-instance")
  *             .location("us-central1")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("my-instance")
  *             .keyRing(keyRing.id())
  *             .build());
@@ -253,13 +253,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var cryptoKeyMemberCdfSa = new CryptoKeyIAMMember("cryptoKeyMemberCdfSa", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKeyMemberCdfSa = new CryptoKeyIAMMember("crypto_key_member_cdf_sa", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(cryptoKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-datafusion.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var cryptoKeyMemberGcsSa = new CryptoKeyIAMMember("cryptoKeyMemberGcsSa", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKeyMemberGcsSa = new CryptoKeyIAMMember("crypto_key_member_gcs_sa", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(cryptoKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gs-project-accounts.iam.gserviceaccount.com", project.number()))
@@ -307,7 +307,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var enterpriseInstance = new Instance("enterpriseInstance", InstanceArgs.builder()
+ *         var enterpriseInstance = new Instance("enterprise_instance", InstanceArgs.builder()
  *             .name("my-instance")
  *             .region("us-central1")
  *             .type("ENTERPRISE")
@@ -346,7 +346,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var eventTopic = new Topic("eventTopic", TopicArgs.builder()
+ *         var eventTopic = new Topic("event", TopicArgs.builder()
  *             .name("my-instance")
  *             .build());
  * 
@@ -425,7 +425,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataFusionInstancePatchRevision = new Instance("dataFusionInstancePatchRevision", InstanceArgs.builder()
+ *         var dataFusionInstancePatchRevision = new Instance("data_fusion_instance_patch_revision", InstanceArgs.builder()
  *             .name("my-instance")
  *             .region("us-central1")
  *             .type("BASIC")

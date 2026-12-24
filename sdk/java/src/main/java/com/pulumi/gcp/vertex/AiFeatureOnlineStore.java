@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var featureOnlineStore = new AiFeatureOnlineStore("featureOnlineStore", AiFeatureOnlineStoreArgs.builder()
+ *         var featureOnlineStore = new AiFeatureOnlineStore("feature_online_store", AiFeatureOnlineStoreArgs.builder()
  *             .name("example_feature_online_store")
  *             .labels(Map.of("foo", "bar"))
  *             .region("us-central1")

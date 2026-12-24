@@ -29,7 +29,7 @@ import * as utilities from "../utilities";
  *     type: "A",
  *     ttl: 300,
  *     managedZone: prod.name,
- *     rrdatas: test.then(test => test.addresses.map(__item => __item.address)),
+ *     rrdatas: test.then(test => test.addresses!.map(__item => __item.address)),
  * });
  * ```
  */
@@ -126,7 +126,7 @@ export interface GetAddressesResult {
  *     type: "A",
  *     ttl: 300,
  *     managedZone: prod.name,
- *     rrdatas: test.then(test => test.addresses.map(__item => __item.address)),
+ *     rrdatas: test.then(test => test.addresses!.map(__item => __item.address)),
  * });
  * ```
  */

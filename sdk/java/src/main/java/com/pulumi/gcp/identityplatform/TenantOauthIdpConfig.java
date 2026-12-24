@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *             .displayName("tenant")
  *             .build());
  * 
- *         var tenantOauthIdpConfig = new TenantOauthIdpConfig("tenantOauthIdpConfig", TenantOauthIdpConfigArgs.builder()
+ *         var tenantOauthIdpConfig = new TenantOauthIdpConfig("tenant_oauth_idp_config", TenantOauthIdpConfigArgs.builder()
  *             .name("oidc.oauth-idp-config")
  *             .tenant(tenant.name())
  *             .displayName("Display Name")

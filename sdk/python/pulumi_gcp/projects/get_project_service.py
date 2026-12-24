@@ -151,7 +151,7 @@ def get_project_service(project: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         project=pulumi.get(__ret__, 'project'),
         service=pulumi.get(__ret__, 'service'))
-def get_project_service_output(project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_project_service_output(project: pulumi.Input[Optional[_builtins.str]] = None,
                                service: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetProjectServiceResult]:
     """

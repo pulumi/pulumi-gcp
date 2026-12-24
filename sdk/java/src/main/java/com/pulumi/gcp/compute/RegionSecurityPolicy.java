@@ -270,14 +270,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("test-network-subnet")
  *             .region("us-west2")
  *             .network(default_.id())
  *             .ipCidrRange("10.10.0.0/24")
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("test-health-check")
  *             .region("us-west2")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -285,7 +285,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var policyRuleOne = new RegionSecurityPolicy("policyRuleOne", RegionSecurityPolicyArgs.builder()
+ *         var policyRuleOne = new RegionSecurityPolicy("policy_rule_one", RegionSecurityPolicyArgs.builder()
  *             .name("policyruletest")
  *             .description("regional security policy with body inspection")
  *             .region("us-west2")
@@ -328,7 +328,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var defaultInstanceTemplate = new InstanceTemplate("defaultInstanceTemplate", InstanceTemplateArgs.builder()
+ *         var defaultInstanceTemplate = new InstanceTemplate("default", InstanceTemplateArgs.builder()
  *             .networkInterfaces(InstanceTemplateNetworkInterfaceArgs.builder()
  *                 .accessConfigs(InstanceTemplateNetworkInterfaceAccessConfigArgs.builder()
  *                     .build())
@@ -343,7 +343,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionInstanceGroupManager = new RegionInstanceGroupManager("defaultRegionInstanceGroupManager", RegionInstanceGroupManagerArgs.builder()
+ *         var defaultRegionInstanceGroupManager = new RegionInstanceGroupManager("default", RegionInstanceGroupManagerArgs.builder()
  *             .name("backendpolicy")
  *             .region("us-west2")
  *             .baseInstanceName("backend")
@@ -353,7 +353,7 @@ import javax.annotation.Nullable;
  *             .targetSize(1)
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("backendpolicy")
  *             .region("us-west2")
  *             .protocol("HTTP")
@@ -400,7 +400,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var policyRule = new RegionSecurityPolicy("policyRule", RegionSecurityPolicyArgs.builder()
+ *         var policyRule = new RegionSecurityPolicy("policy_rule", RegionSecurityPolicyArgs.builder()
  *             .name("policyruletest")
  *             .description("Policy with Request Body inspection")
  *             .region("us-west2")

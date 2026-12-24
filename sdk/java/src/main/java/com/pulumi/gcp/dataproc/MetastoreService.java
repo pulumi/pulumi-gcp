@@ -160,12 +160,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("example-keyring")
  *             .location("us-central1")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("example-key")
  *             .keyRing(keyRing.id())
  *             .purpose("ENCRYPT_DECRYPT")
@@ -383,7 +383,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dpms2ScalingFactor = new MetastoreService("dpms2ScalingFactor", MetastoreServiceArgs.builder()
+ *         var dpms2ScalingFactor = new MetastoreService("dpms2_scaling_factor", MetastoreServiceArgs.builder()
  *             .serviceId("ms-dpms2sf")
  *             .location("us-central1")
  *             .databaseType("SPANNER")
@@ -488,7 +488,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testResource = new MetastoreService("testResource", MetastoreServiceArgs.builder()
+ *         var testResource = new MetastoreService("test_resource", MetastoreServiceArgs.builder()
  *             .serviceId("test-service")
  *             .location("us-central1")
  *             .databaseType("SPANNER")
@@ -538,7 +538,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testResource = new MetastoreService("testResource", MetastoreServiceArgs.builder()
+ *         var testResource = new MetastoreService("test_resource", MetastoreServiceArgs.builder()
  *             .serviceId("test-service")
  *             .location("us-central1")
  *             .databaseType("SPANNER")
@@ -589,7 +589,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testResource = new MetastoreService("testResource", MetastoreServiceArgs.builder()
+ *         var testResource = new MetastoreService("test_resource", MetastoreServiceArgs.builder()
  *             .serviceId("test-service")
  *             .location("us-central1")
  *             .databaseType("SPANNER")
@@ -638,7 +638,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testResource = new MetastoreService("testResource", MetastoreServiceArgs.builder()
+ *         var testResource = new MetastoreService("test_resource", MetastoreServiceArgs.builder()
  *             .serviceId("test-service")
  *             .location("us-central1")
  *             .databaseType("SPANNER")

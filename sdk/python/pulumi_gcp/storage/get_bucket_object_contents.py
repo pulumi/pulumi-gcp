@@ -110,11 +110,12 @@ def get_bucket_object_contents(bucket: Optional[_builtins.str] = None,
     ```python
     import pulumi
     import pulumi_gcp as gcp
+    import typing
 
     example = gcp.storage.get_bucket_object_contents(bucket="example-bucket",
         match_glob="example-{foo,bar}.json",
         prefix="example")
-    pulumi.export("base64EncodedJsonContents", [__item.content_base64 for __item in example.bucket_objects])
+    pulumi.export("base64EncodedJsonContents", [__item.content_base64 for __item in typing.cast(typing.Iterable, example.bucket_objects)])
     ```
 
 
@@ -136,8 +137,8 @@ def get_bucket_object_contents(bucket: Optional[_builtins.str] = None,
         match_glob=pulumi.get(__ret__, 'match_glob'),
         prefix=pulumi.get(__ret__, 'prefix'))
 def get_bucket_object_contents_output(bucket: pulumi.Input[Optional[_builtins.str]] = None,
-                                      match_glob: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                      prefix: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                      match_glob: pulumi.Input[Optional[_builtins.str]] = None,
+                                      prefix: pulumi.Input[Optional[_builtins.str]] = None,
                                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBucketObjectContentsResult]:
     """
     Gets existing object contents inside an existing bucket in Google Cloud Storage service (GCS).
@@ -156,11 +157,12 @@ def get_bucket_object_contents_output(bucket: pulumi.Input[Optional[_builtins.st
     ```python
     import pulumi
     import pulumi_gcp as gcp
+    import typing
 
     example = gcp.storage.get_bucket_object_contents(bucket="example-bucket",
         match_glob="example-{foo,bar}.json",
         prefix="example")
-    pulumi.export("base64EncodedJsonContents", [__item.content_base64 for __item in example.bucket_objects])
+    pulumi.export("base64EncodedJsonContents", [__item.content_base64 for __item in typing.cast(typing.Iterable, example.bucket_objects)])
     ```
 
 

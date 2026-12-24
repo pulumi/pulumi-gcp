@@ -76,13 +76,13 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var folderEditor = new IAMMember("folderEditor", IAMMemberArgs.builder()
+ *         var folderEditor = new IAMMember("folder_editor", IAMMemberArgs.builder()
  *             .folder(folder.folderId())
  *             .role("roles/resourcemanager.editor")
  *             .member("serviceAccount:my}{@literal @}{@code service-account.com")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(folderEditor)
@@ -94,13 +94,13 @@ import javax.annotation.Nullable;
  *             .description("Partitioning tag key used by boundaries under this folder.")
  *             .build());
  * 
- *         var boundaryTagValue = new TagValue("boundaryTagValue", TagValueArgs.builder()
+ *         var boundaryTagValue = new TagValue("boundary", TagValueArgs.builder()
  *             .parent(boundary.id())
  *             .shortName("bndval")
  *             .description("Tag value selecting the projects inside the boundary.")
  *             .build());
  * 
- *         var boundaryUpdated = new TagValue("boundaryUpdated", TagValueArgs.builder()
+ *         var boundaryUpdated = new TagValue("boundary_updated", TagValueArgs.builder()
  *             .parent(boundary.id())
  *             .shortName("bndval-updated")
  *             .description("Updated tag value selecting the projects inside the boundary.")
@@ -108,14 +108,14 @@ import javax.annotation.Nullable;
  * 
  *         // A BoundaryConfig naming the partitioning tag key must exist on the parent
  *         // before any Boundary can be created under it.
- *         var boundaryBoundaryConfig = new BoundaryConfig("boundaryBoundaryConfig", BoundaryConfigArgs.builder()
+ *         var boundaryBoundaryConfig = new BoundaryConfig("boundary", BoundaryConfigArgs.builder()
  *             .parent(folder.name())
  *             .tagKey(boundary.namespacedName())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(wait60Seconds)
  *                 .build());
  * 
- *         var boundaryBoundary = new Boundary("boundaryBoundary", BoundaryArgs.builder()
+ *         var boundaryBoundary = new Boundary("boundary", BoundaryArgs.builder()
  *             .parent(folder.name())
  *             .boundaryId("bnd")
  *             .displayName("Example boundary")

@@ -123,7 +123,7 @@ import javax.annotation.Nullable;
  *             .gcsUri("gs://eval-metric-test-bucket/metric-spec.json")
  *             .build());
  * 
- *         var metricBucket = new Bucket("metricBucket", BucketArgs.builder()
+ *         var metricBucket = new Bucket("metric_bucket", BucketArgs.builder()
  *             .name("eval-metric-test-bucket")
  *             .location("us-central1")
  *             .uniformBucketLevelAccess(true)

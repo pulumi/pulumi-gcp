@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var iamApi = new Service("iamApi", ServiceArgs.builder()
+ *         var iamApi = new Service("iam_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("iam.googleapis.com")
  *             .disableOnDestroy(false)
@@ -79,13 +79,13 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var waitForPropagation = new Sleep("waitForPropagation", SleepArgs.builder()
+ *         var waitForPropagation = new Sleep("wait_for_propagation", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(iamApi)
  *                 .build());
  * 
- *         var testSa = new Account("testSa", AccountArgs.builder()
+ *         var testSa = new Account("test_sa", AccountArgs.builder()
  *             .accountId("svc-acc-")
  *             .displayName("Org Access Policy Test SA")
  *             .project(project.projectId())

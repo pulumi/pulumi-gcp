@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var multicastDomain = new MulticastDomain("multicastDomain", MulticastDomainArgs.builder()
+ *         var multicastDomain = new MulticastDomain("multicast_domain", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-domain-mda")
  *             .location("global")
  *             .adminNetwork(network.id())
@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(network)
  *                 .build());
  * 
- *         var mdaTest = new MulticastDomainActivation("mdaTest", MulticastDomainActivationArgs.builder()
+ *         var mdaTest = new MulticastDomainActivation("mda_test", MulticastDomainActivationArgs.builder()
  *             .multicastDomainActivationId("test-domain-activation-mda")
  *             .location("us-central1-b")
  *             .multicastDomain(multicastDomain.id())

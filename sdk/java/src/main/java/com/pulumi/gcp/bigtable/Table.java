@@ -78,20 +78,7 @@ import javax.annotation.Nullable;
  *                     .build(),
  *                 TableColumnFamilyArgs.builder()
  *                     .family("family-third")
- *                     .type("""
- *         }{{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code "aggregateType}&#92;{@code ": }{{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code "max}&#92;{@code ": }{}{@code ,
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code "inputType}&#92;{@code ": }{{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code "int64Type}&#92;{@code ": }{{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code "encoding}&#92;{@code ": }{{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code "bigEndianBytes}&#92;{@code ": }{}{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}}{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}}{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}}{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}}{@code
- * }&#92;{@code t}&#92;{@code t}&#92;{@code t}&#92;{@code t}}{@code
- *                     """)
+ *                     .type("        }{&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;&#92;{@code "aggregateType}&#92;&#92;&#92;{@code ": }{&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;&#92;{@code "max}&#92;&#92;&#92;{@code ": }{}{@code ,}&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;&#92;{@code "inputType}&#92;&#92;&#92;{@code ": }{&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;&#92;{@code "int64Type}&#92;&#92;&#92;{@code ": }{&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;&#92;{@code "encoding}&#92;&#92;&#92;{@code ": }{&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;&#92;{@code "bigEndianBytes}&#92;&#92;&#92;{@code ": }{}&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}}&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}}&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}}&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}}&#92;{@code n}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}&#92;&#92;{@code t}}&#92;{@code n")
  *                     .build())
  *             .changeStreamRetention("24h0m0s")
  *             .automatedBackupPolicy(TableAutomatedBackupPolicyArgs.builder()

@@ -261,7 +261,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
+     *         final var my_pubsub_subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
      *             .name("my-pubsub-subscription")
      *             .build());
      * 
@@ -303,7 +303,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
+     *         final var my_pubsub_subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
      *             .name("my-pubsub-subscription")
      *             .build());
      * 
@@ -345,7 +345,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
+     *         final var my_pubsub_subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
      *             .name("my-pubsub-subscription")
      *             .build());
      * 
@@ -387,7 +387,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
+     *         final var my_pubsub_subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
      *             .name("my-pubsub-subscription")
      *             .build());
      * 
@@ -429,7 +429,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
+     *         final var my_pubsub_subscription = PubsubFunctions.getSubscription(GetSubscriptionArgs.builder()
      *             .name("my-pubsub-subscription")
      *             .build());
      * 
@@ -671,7 +671,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
+     *         final var my_pubsub_topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
      *             .name("my-pubsub-topic")
      *             .build());
      * 
@@ -713,7 +713,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
+     *         final var my_pubsub_topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
      *             .name("my-pubsub-topic")
      *             .build());
      * 
@@ -755,7 +755,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
+     *         final var my_pubsub_topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
      *             .name("my-pubsub-topic")
      *             .build());
      * 
@@ -797,7 +797,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
+     *         final var my_pubsub_topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
      *             .name("my-pubsub-topic")
      *             .build());
      * 
@@ -839,7 +839,7 @@ public final class PubsubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-pubsub-topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
+     *         final var my_pubsub_topic = PubsubFunctions.getTopic(GetTopicArgs.builder()
      *             .name("my-pubsub-topic")
      *             .build());
      * 
