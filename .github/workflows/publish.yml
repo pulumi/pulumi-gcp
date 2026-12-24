@@ -79,7 +79,7 @@ jobs:
         private-key: ${{ steps.esc-secrets.outputs.PULUMI_PROVIDER_AUTOMATION_PRIVATE_KEY }}
         owner: ${{ github.repository_owner }}
     - name: Setup mise
-      uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
       with:
@@ -169,7 +169,7 @@ jobs:
         sparse-checkout-cone-mode: false
         persist-credentials: false
     - name: Setup mise
-      uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
         # The postinstall hook runs `mise deps`, which needs experimental features. With
@@ -230,7 +230,7 @@ jobs:
         export-environment-variables: "false"
         pulumi-access-token: ${{ steps.esc-auth.outputs.pulumi-access-token }}
     - name: Setup mise
-      uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
         # The postinstall hook runs `mise deps`, which needs experimental features. With
@@ -274,7 +274,7 @@ jobs:
         sparse-checkout-cone-mode: false
         persist-credentials: false
     - name: Setup mise
-      uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
         # The postinstall hook runs `mise deps`, which needs experimental features. With
@@ -339,7 +339,7 @@ jobs:
         export-environment-variables: "false"
         pulumi-access-token: ${{ steps.esc-auth.outputs.pulumi-access-token }}
     - name: Setup mise
-      uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
         # The postinstall hook runs `mise deps`, which needs experimental features. With
@@ -408,7 +408,7 @@ jobs:
         private-key: ${{ steps.esc-secrets.outputs.PULUMI_PROVIDER_AUTOMATION_PRIVATE_KEY }}
         owner: ${{ github.repository_owner }}
     - name: Setup mise
-      uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
       with:
