@@ -73,14 +73,14 @@ import javax.annotation.Nullable;
  *             .namespaceId("my_namespace")
  *             .build());
  * 
- *         var myIcebergTable = new IcebergTable("myIcebergTable", IcebergTableArgs.builder()
+ *         var myIcebergTable = new IcebergTable("my_iceberg_table", IcebergTableArgs.builder()
  *             .catalog(catalog.name())
  *             .namespace(namespace.namespaceId())
  *             .name("my_table")
  *             .location(Output.tuple(bucket.name(), namespace.namespaceId()).applyValue(values -> {
  *                 var name = values.t1;
  *                 var namespaceId = values.t2;
- *                 return String.format("gs://%s/%s/my_table", name,namespaceId);
+ *                 return String.format("gs://%s/%s/my_table", name, namespaceId);
  *             }))
  *             .schema(IcebergTableSchemaArgs.builder()
  *                 .type("struct")
@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  *             .namespaceId("my_namespace")
  *             .build());
  * 
- *         var myIcebergTable = new IcebergTable("myIcebergTable", IcebergTableArgs.builder()
+ *         var myIcebergTable = new IcebergTable("my_iceberg_table", IcebergTableArgs.builder()
  *             .catalog(catalog.name())
  *             .namespace(namespace.namespaceId())
  *             .name("my_table")
@@ -243,7 +243,7 @@ import javax.annotation.Nullable;
  *             .namespaceId("my_namespace")
  *             .build());
  * 
- *         var myIcebergTable = new IcebergTable("myIcebergTable", IcebergTableArgs.builder()
+ *         var myIcebergTable = new IcebergTable("my_iceberg_table", IcebergTableArgs.builder()
  *             .catalog(catalog.name())
  *             .namespace(namespace.namespaceId())
  *             .name("my_table")
@@ -362,7 +362,7 @@ import javax.annotation.Nullable;
  *             .namespaceId("my_namespace")
  *             .build());
  * 
- *         var myIcebergTable = new IcebergTable("myIcebergTable", IcebergTableArgs.builder()
+ *         var myIcebergTable = new IcebergTable("my_iceberg_table", IcebergTableArgs.builder()
  *             .catalog(catalog.name())
  *             .namespace(namespace.namespaceId())
  *             .name("my_table")

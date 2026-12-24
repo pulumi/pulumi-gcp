@@ -46,7 +46,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testEntryTypeBasic = new EntryType("testEntryTypeBasic", EntryTypeArgs.builder()
+ *         var testEntryTypeBasic = new EntryType("test_entry_type_basic", EntryTypeArgs.builder()
  *             .entryTypeId("entry-type-basic")
  *             .project("my-project-name")
  *             .location("us-central1")
@@ -84,39 +84,14 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var testEntryTypeFull = new AspectType("testEntryTypeFull", AspectTypeArgs.builder()
+ *         var testEntryTypeFull = new AspectType("test_entry_type_full", AspectTypeArgs.builder()
  *             .aspectTypeId("tf-test-aspect-type_45397")
  *             .location("us-central1")
  *             .project("my-project-name")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "tf-test-template}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *       }&#92;{@code "annotations}&#92;{@code ": }{{@code
- *         }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Type}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Specifies the type of view represented by the entry.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *         }&#92;{@code "required}&#92;{@code ": true
- *       }}{@code ,
- *       }&#92;{@code "enumValues}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "VIEW}&#92;{@code ",
- *           }&#92;{@code "index}&#92;{@code ": 1
- *         }}{@code
- *       ]
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "tf-test-template}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Type}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Specifies the type of view represented by the entry.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "VIEW}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n        }}&#92;{@code n      ]}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
- *         var testEntryTypeFullEntryType = new EntryType("testEntryTypeFullEntryType", EntryTypeArgs.builder()
+ *         var testEntryTypeFullEntryType = new EntryType("test_entry_type_full", EntryTypeArgs.builder()
  *             .entryTypeId("entry-type-full")
  *             .project("my-project-name")
  *             .location("us-central1")

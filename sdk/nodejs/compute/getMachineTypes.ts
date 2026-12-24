@@ -33,7 +33,7 @@ import * as utilities from "../utilities";
  *     });
  *     const exampleInstanceTemplate: gcp.compute.InstanceTemplate[] = [];
  *     for (const range of std.toset({
- *         input: example.machineTypes.map(__item => __item.name),
+ *         input: example.machineTypes!.map(__item => __item.name),
  *     }).result.map((v, k) => ({key: k, value: v}))) {
  *         exampleInstanceTemplate.push(new gcp.compute.InstanceTemplate(`example-${range.key}`, {
  *             machineType: range.value,
@@ -156,7 +156,7 @@ export interface GetMachineTypesResult {
  *     });
  *     const exampleInstanceTemplate: gcp.compute.InstanceTemplate[] = [];
  *     for (const range of std.toset({
- *         input: example.machineTypes.map(__item => __item.name),
+ *         input: example.machineTypes!.map(__item => __item.name),
  *     }).result.map((v, k) => ({key: k, value: v}))) {
  *         exampleInstanceTemplate.push(new gcp.compute.InstanceTemplate(`example-${range.key}`, {
  *             machineType: range.value,

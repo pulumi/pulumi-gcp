@@ -206,7 +206,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var guestProject = new Project("guestProject", ProjectArgs.builder()
+ *         var guestProject = new Project("guest_project", ProjectArgs.builder()
  *             .projectId("project-id")
  *             .name("project-name")
  *             .orgId("123456789")

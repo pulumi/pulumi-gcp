@@ -53,7 +53,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var certificateMap = new CertificateMap("certificateMap", CertificateMapArgs.builder()
+ *         var certificateMap = new CertificateMap("certificate_map", CertificateMapArgs.builder()
  *             .name("cert-map-entry")
  *             .description("My acceptance test certificate map")
  *             .labels(Map.ofEntries(

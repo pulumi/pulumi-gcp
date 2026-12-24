@@ -85,25 +85,25 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basicNetworkFirewallPolicy", NetworkFirewallPolicyArgs.builder()
+ *         var basicNetworkFirewallPolicy = new NetworkFirewallPolicy("basic_network_firewall_policy", NetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample global network firewall policy")
  *             .project("my-project-name")
  *             .build());
  * 
- *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("defaultMirroringDeploymentGroup", MirroringDeploymentGroupArgs.builder()
+ *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("default", MirroringDeploymentGroupArgs.builder()
  *             .mirroringDeploymentGroupId("deployment-group")
  *             .location("global")
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("defaultMirroringEndpointGroup", MirroringEndpointGroupArgs.builder()
+ *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("default", MirroringEndpointGroupArgs.builder()
  *             .mirroringEndpointGroupId("endpoint-group")
  *             .location("global")
  *             .mirroringDeploymentGroup(defaultMirroringDeploymentGroup.id())
  *             .build());
  * 
- *         var defaultSecurityProfile = new SecurityProfile("defaultSecurityProfile", SecurityProfileArgs.builder()
+ *         var defaultSecurityProfile = new SecurityProfile("default", SecurityProfileArgs.builder()
  *             .name("sec-profile")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -113,14 +113,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var securityProfileGroup1 = new SecurityProfileGroup("securityProfileGroup1", SecurityProfileGroupArgs.builder()
+ *         var securityProfileGroup1 = new SecurityProfileGroup("security_profile_group_1", SecurityProfileGroupArgs.builder()
  *             .name("sec-profile-group")
  *             .parent("organizations/123456789")
  *             .description("my description")
  *             .customMirroringProfile(defaultSecurityProfile.id())
  *             .build());
  * 
- *         var secureTagKey1 = new TagKey("secureTagKey1", TagKeyArgs.builder()
+ *         var secureTagKey1 = new TagKey("secure_tag_key_1", TagKeyArgs.builder()
  *             .description("Test tag key description")
  *             .parent("organizations/123456789")
  *             .purpose("GCE_FIREWALL")
@@ -128,7 +128,7 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("network", default_.name().applyValue(_name -> String.format("my-project-name/%s", _name))))
  *             .build());
  * 
- *         var secureTagValue1 = new TagValue("secureTagValue1", TagValueArgs.builder()
+ *         var secureTagValue1 = new TagValue("secure_tag_value_1", TagValueArgs.builder()
  *             .description("Test tag value description.")
  *             .parent(secureTagKey1.id())
  *             .shortName("tag-value")

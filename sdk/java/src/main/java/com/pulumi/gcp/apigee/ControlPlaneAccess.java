@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *             .service("apigee.googleapis.com")
  *             .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(project.projectId())
  *             .runtimeType("HYBRID")
@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigee)
  *                 .build());
  * 
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .accountId("my-account")
  *             .displayName("Service Account")
  *             .build());
@@ -93,7 +93,7 @@ import javax.annotation.Nullable;
  *             .member(serviceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var apigeeControlPlaneAccess = new ControlPlaneAccess("apigeeControlPlaneAccess", ControlPlaneAccessArgs.builder()
+ *         var apigeeControlPlaneAccess = new ControlPlaneAccess("apigee_control_plane_access", ControlPlaneAccessArgs.builder()
  *             .name(apigeeOrg.name())
  *             .synchronizerIdentities(serviceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .analyticsPublisherIdentities(serviceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))

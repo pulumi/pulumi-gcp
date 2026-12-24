@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var primaryPreemptibleNodes = new NodePool("primaryPreemptibleNodes", NodePoolArgs.builder()
+ *         var primaryPreemptibleNodes = new NodePool("primary_preemptible_nodes", NodePoolArgs.builder()
  *             .name("my-node-pool")
  *             .cluster(primary.id())
  *             .nodeCount(1)

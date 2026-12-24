@@ -385,7 +385,7 @@ def get_metastore_service(location: Optional[_builtins.str] = None,
         uid=pulumi.get(__ret__, 'uid'),
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_metastore_service_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                                 project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 project: pulumi.Input[Optional[_builtins.str]] = None,
                                  service_id: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetMetastoreServiceResult]:
     """

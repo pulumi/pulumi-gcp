@@ -101,20 +101,20 @@ import javax.annotation.Nullable;
  *                 .dependsOn(servicenetworking)
  *                 .build());
  * 
- *         var wait300Seconds = new Sleep("wait300Seconds", SleepArgs.builder()
+ *         var wait300Seconds = new Sleep("wait_300_seconds", SleepArgs.builder()
  *             .createDuration("300s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(compute)
  *                 .build());
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .project(project.projectId())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(wait300Seconds)
  *                 .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -123,7 +123,7 @@ import javax.annotation.Nullable;
  *             .project(project.projectId())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(servicenetworking)
  *                 .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(project.projectId())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -141,19 +141,19 @@ import javax.annotation.Nullable;
  *                     apigee)
  *                 .build());
  * 
- *         var apigeeEnvironmentKeystoreSsAlias = new Environment("apigeeEnvironmentKeystoreSsAlias", EnvironmentArgs.builder()
+ *         var apigeeEnvironmentKeystoreSsAlias = new Environment("apigee_environment_keystore_ss_alias", EnvironmentArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .name("env-name")
  *             .description("Apigee Environment")
  *             .displayName("environment-1")
  *             .build());
  * 
- *         var apigeeEnvironmentKeystoreAlias = new EnvKeystore("apigeeEnvironmentKeystoreAlias", EnvKeystoreArgs.builder()
+ *         var apigeeEnvironmentKeystoreAlias = new EnvKeystore("apigee_environment_keystore_alias", EnvKeystoreArgs.builder()
  *             .name("env-keystore")
  *             .envId(apigeeEnvironmentKeystoreSsAlias.id())
  *             .build());
  * 
- *         var apigeeEnvironmentKeystoreSsAliasKeystoresAliasesSelfSignedCert = new KeystoresAliasesSelfSignedCert("apigeeEnvironmentKeystoreSsAliasKeystoresAliasesSelfSignedCert", KeystoresAliasesSelfSignedCertArgs.builder()
+ *         var apigeeEnvironmentKeystoreSsAliasKeystoresAliasesSelfSignedCert = new KeystoresAliasesSelfSignedCert("apigee_environment_keystore_ss_alias", KeystoresAliasesSelfSignedCertArgs.builder()
  *             .environment(apigeeEnvironmentKeystoreSsAlias.name())
  *             .orgId(apigeeOrg.name())
  *             .keystore(apigeeEnvironmentKeystoreAlias.name())

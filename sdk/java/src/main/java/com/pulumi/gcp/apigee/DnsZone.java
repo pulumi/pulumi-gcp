@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .build());
  * 
@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .disableVpcPeering(true)
  *             .build());
  * 
- *         var apigeeDnsZone = new DnsZone("apigeeDnsZone", DnsZoneArgs.builder()
+ *         var apigeeDnsZone = new DnsZone("apigee_dns_zone", DnsZoneArgs.builder()
  *             .orgId(apigeeOrg.get("id"))
  *             .dnsZoneId("test1")
  *             .domain("foo.com")

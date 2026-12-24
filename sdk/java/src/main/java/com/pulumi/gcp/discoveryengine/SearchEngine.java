@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .createAdvancedSiteSearch(false)
  *             .build());
  * 
- *         var basicSearchEngine = new SearchEngine("basicSearchEngine", SearchEngineArgs.builder()
+ *         var basicSearchEngine = new SearchEngine("basic", SearchEngineArgs.builder()
  *             .engineId("example-engine-id")
  *             .collectionId("default_collection")
  *             .location(basic.location())
@@ -111,7 +111,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var agentspaceBasic = new DataStore("agentspaceBasic", DataStoreArgs.builder()
+ *         var agentspaceBasic = new DataStore("agentspace_basic", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("example-datastore-id")
  *             .displayName("tf-test-structured-datastore")
@@ -121,7 +121,7 @@ import javax.annotation.Nullable;
  *             .createAdvancedSiteSearch(false)
  *             .build());
  * 
- *         var agentspaceBasicSearchEngine = new SearchEngine("agentspaceBasicSearchEngine", SearchEngineArgs.builder()
+ *         var agentspaceBasicSearchEngine = new SearchEngine("agentspace_basic", SearchEngineArgs.builder()
  *             .engineId("example-engine-id")
  *             .collectionId("default_collection")
  *             .location(agentspaceBasic.location())

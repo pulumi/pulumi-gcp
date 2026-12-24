@@ -141,9 +141,9 @@ def get_pipeline_iam_policy(location: Optional[_builtins.str] = None,
         pipeline_id=pulumi.get(__ret__, 'pipeline_id'),
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'))
-def get_pipeline_iam_policy_output(location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_pipeline_iam_policy_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                                    pipeline_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                   project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   project: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPipelineIamPolicyResult]:
     """
     Retrieves the current IAM policy data for pipeline

@@ -155,33 +155,7 @@ import javax.annotation.Nullable;
  *             .name("some-workflow")
  *             .deletionProtection(false)
  *             .region("us-central1")
- *             .sourceContents("""
- * # This is a sample workflow, feel free to replace it with your source code
- * #
- * # This workflow does the following:
- * # - reads current time and date information from an external API and stores
- * #   the response in CurrentDateTime variable
- * # - retrieves a list of Wikipedia articles related to the day of the week
- * #   from CurrentDateTime
- * # - returns the list of articles as an output of the workflow
- * # FYI, In terraform you need to escape the $$ or it will cause errors.
- * 
- * - getCurrentTime:
- *     call: http.get
- *     args:
- *         url: $}{{@code sys.get_env(}&#92;{@code "url}&#92;{@code ")}}{@code
- *     result: CurrentDateTime
- * - readWikipedia:
- *     call: http.get
- *     args:
- *         url: https://en.wikipedia.org/w/api.php
- *         query:
- *             action: opensearch
- *             search: $}{{@code CurrentDateTime.body.dayOfTheWeek}}{@code
- *     result: WikiResult
- * - returnOutput:
- *     return: $}{{@code WikiResult.body[1]}}{@code
- *             """)
+ *             .sourceContents("# This is a sample workflow, feel free to replace it with your source code}&#92;{@code n#}&#92;{@code n# This workflow does the following:}&#92;{@code n# - reads current time and date information from an external API and stores}&#92;{@code n#   the response in CurrentDateTime variable}&#92;{@code n# - retrieves a list of Wikipedia articles related to the day of the week}&#92;{@code n#   from CurrentDateTime}&#92;{@code n# - returns the list of articles as an output of the workflow}&#92;{@code n# FYI, In terraform you need to escape the $$ or it will cause errors.}&#92;{@code n}&#92;{@code n- getCurrentTime:}&#92;{@code n    call: http.get}&#92;{@code n    args:}&#92;{@code n        url: $}{{@code sys.get_env(}&#92;&#92;&#92;{@code "url}&#92;&#92;&#92;{@code ")}}&#92;{@code n    result: CurrentDateTime}&#92;{@code n- readWikipedia:}&#92;{@code n    call: http.get}&#92;{@code n    args:}&#92;{@code n        url: https://en.wikipedia.org/w/api.php}&#92;{@code n        query:}&#92;{@code n            action: opensearch}&#92;{@code n            search: $}{{@code CurrentDateTime.body.dayOfTheWeek}}&#92;{@code n    result: WikiResult}&#92;{@code n- returnOutput:}&#92;{@code n    return: $}{{@code WikiResult.body[1]}}&#92;{@code n")
  *             .build());
  * 
  *         var primary = new Pipeline("primary", PipelineArgs.builder()
@@ -267,13 +241,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .mediations(PipelineMediationArgs.builder()
  *                 .transformation(PipelineMediationTransformationArgs.builder()
- *                     .transformationTemplate("""
- * }{{@code
- * }&#92;{@code "id}&#92;{@code ": message.id,
- * }&#92;{@code "datacontenttype}&#92;{@code ": }&#92;{@code "application/json}&#92;{@code ",
- * }&#92;{@code "data}&#92;{@code ": }&#92;{@code "}{{@code  }&#92;&#92;&#92;{@code "scrubbed}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "true}&#92;&#92;&#92;{@code " }}&#92;{@code "
- * }}{@code
- *                     """)
+ *                     .transformationTemplate("}{&#92;{@code n}&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": message.id,}&#92;{@code n}&#92;&#92;&#92;{@code "datacontenttype}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "application/json}&#92;&#92;&#92;{@code ",}&#92;{@code n}&#92;&#92;&#92;{@code "data}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "}{{@code  }&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "scrubbed}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "true}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code " }}&#92;&#92;&#92;{@code "}&#92;{@code n}}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .loggingConfig(PipelineLoggingConfigArgs.builder()
@@ -342,25 +310,13 @@ import javax.annotation.Nullable;
  *                     .build())
  *                 .outputPayloadFormat(PipelineDestinationOutputPayloadFormatArgs.builder()
  *                     .protobuf(PipelineDestinationOutputPayloadFormatProtobufArgs.builder()
- *                         .schemaDefinition("""
- * syntax = }&#92;{@code "proto3}&#92;{@code ";
- * message schema }{{@code
- * string name = 1;
- * string severity = 2;
- * }}{@code
- *                         """)
+ *                         .schemaDefinition("syntax = }&#92;&#92;&#92;{@code "proto3}&#92;&#92;&#92;{@code ";}&#92;{@code nmessage schema }{&#92;{@code nstring name = 1;}&#92;{@code nstring severity = 2;}&#92;{@code n}}&#92;{@code n")
  *                         .build())
  *                     .build())
  *                 .build())
  *             .inputPayloadFormat(PipelineInputPayloadFormatArgs.builder()
  *                 .protobuf(PipelineInputPayloadFormatProtobufArgs.builder()
- *                     .schemaDefinition("""
- * syntax = }&#92;{@code "proto3}&#92;{@code ";
- * message schema }{{@code
- * string name = 1;
- * string severity = 2;
- * }}{@code
- *                     """)
+ *                     .schemaDefinition("syntax = }&#92;&#92;&#92;{@code "proto3}&#92;&#92;&#92;{@code ";}&#92;{@code nmessage schema }{&#92;{@code nstring name = 1;}&#92;{@code nstring severity = 2;}&#92;{@code n}}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .retryPolicy(PipelineRetryPolicyArgs.builder()
@@ -370,13 +326,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .mediations(PipelineMediationArgs.builder()
  *                 .transformation(PipelineMediationTransformationArgs.builder()
- *                     .transformationTemplate("""
- * }{{@code
- * }&#92;{@code "id}&#92;{@code ": message.id,
- * }&#92;{@code "datacontenttype}&#92;{@code ": }&#92;{@code "application/json}&#92;{@code ",
- * }&#92;{@code "data}&#92;{@code ": }&#92;{@code "}{{@code  }&#92;&#92;&#92;{@code "scrubbed}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "true}&#92;&#92;&#92;{@code " }}&#92;{@code "
- * }}{@code
- *                     """)
+ *                     .transformationTemplate("}{&#92;{@code n}&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": message.id,}&#92;{@code n}&#92;&#92;&#92;{@code "datacontenttype}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "application/json}&#92;&#92;&#92;{@code ",}&#92;{@code n}&#92;&#92;&#92;{@code "data}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "}{{@code  }&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "scrubbed}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "true}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code " }}&#92;&#92;&#92;{@code "}&#92;{@code n}}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .loggingConfig(PipelineLoggingConfigArgs.builder()
@@ -454,13 +404,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .mediations(PipelineMediationArgs.builder()
  *                 .transformation(PipelineMediationTransformationArgs.builder()
- *                     .transformationTemplate("""
- * }{{@code
- * }&#92;{@code "id}&#92;{@code ": message.id,
- * }&#92;{@code "datacontenttype}&#92;{@code ": }&#92;{@code "application/json}&#92;{@code ",
- * }&#92;{@code "data}&#92;{@code ": }&#92;{@code "}{{@code  }&#92;&#92;&#92;{@code "scrubbed}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "true}&#92;&#92;&#92;{@code " }}&#92;{@code "
- * }}{@code
- *                     """)
+ *                     .transformationTemplate("}{&#92;{@code n}&#92;&#92;&#92;{@code "id}&#92;&#92;&#92;{@code ": message.id,}&#92;{@code n}&#92;&#92;&#92;{@code "datacontenttype}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "application/json}&#92;&#92;&#92;{@code ",}&#92;{@code n}&#92;&#92;&#92;{@code "data}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "}{{@code  }&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "scrubbed}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "true}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code " }}&#92;&#92;&#92;{@code "}&#92;{@code n}}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .loggingConfig(PipelineLoggingConfigArgs.builder()

@@ -76,20 +76,20 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Grant Permissions
- *         var apphubPermissions = new IAMMember("apphubPermissions", IAMMemberArgs.builder()
+ *         var apphubPermissions = new IAMMember("apphub_permissions", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/apphub.admin")
  *             .member("serviceAccount:hashicorp-test-runner}{@literal @}{@code ci-test-project-188019.iam.gserviceaccount.com")
  *             .build());
  * 
- *         var insightsAgent = new IAMMember("insightsAgent", IAMMemberArgs.builder()
+ *         var insightsAgent = new IAMMember("insights_agent", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/developerconnect.insightsAgent")
  *             .member("serviceAccount:66214305248-compute}{@literal @}{@code developer.gserviceaccount.com")
  *             .build());
  * 
  *         // Enable APIs
- *         var apphubApiService = new Service("apphubApiService", ServiceArgs.builder()
+ *         var apphubApiService = new Service("apphub_api_service", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("apphub.googleapis.com")
  *             .disableDependentServices(true)
@@ -97,7 +97,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var containeranalysisApi = new Service("containeranalysisApi", ServiceArgs.builder()
+ *         var containeranalysisApi = new Service("containeranalysis_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("containeranalysis.googleapis.com")
  *             .disableDependentServices(true)
@@ -105,7 +105,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var containerscanningApi = new Service("containerscanningApi", ServiceArgs.builder()
+ *         var containerscanningApi = new Service("containerscanning_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("containerscanning.googleapis.com")
  *             .disableDependentServices(true)
@@ -113,7 +113,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var containerApi = new Service("containerApi", ServiceArgs.builder()
+ *         var containerApi = new Service("container_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("container.googleapis.com")
  *             .disableDependentServices(true)
@@ -121,7 +121,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var artifactregistryApi = new Service("artifactregistryApi", ServiceArgs.builder()
+ *         var artifactregistryApi = new Service("artifactregistry_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("artifactregistry.googleapis.com")
  *             .disableDependentServices(true)
@@ -129,7 +129,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var cloudbuildApi = new Service("cloudbuildApi", ServiceArgs.builder()
+ *         var cloudbuildApi = new Service("cloudbuild_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("cloudbuild.googleapis.com")
  *             .disableDependentServices(true)
@@ -137,7 +137,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var cloudassetApi = new Service("cloudassetApi", ServiceArgs.builder()
+ *         var cloudassetApi = new Service("cloudasset_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("cloudasset.googleapis.com")
  *             .disableDependentServices(true)
@@ -145,7 +145,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var computeApi = new Service("computeApi", ServiceArgs.builder()
+ *         var computeApi = new Service("compute_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("compute.googleapis.com")
  *             .disableDependentServices(true)
@@ -153,7 +153,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var devconnectApi = new Service("devconnectApi", ServiceArgs.builder()
+ *         var devconnectApi = new Service("devconnect_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("developerconnect.googleapis.com")
  *             .build(), CustomResourceOptions.builder()
@@ -161,7 +161,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Wait delay after enabling APIs and granting permissions
- *         var devconnectApphubViewer = new IAMMember("devconnectApphubViewer", IAMMemberArgs.builder()
+ *         var devconnectApphubViewer = new IAMMember("devconnect_apphub_viewer", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/apphub.viewer")
  *             .member(project.number().applyValue(_number -> String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-devconnect.iam.gserviceaccount.com", _number)))
@@ -169,7 +169,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(devconnectApi)
  *                 .build());
  * 
- *         var waitForPropagation = new Sleep("waitForPropagation", SleepArgs.builder()
+ *         var waitForPropagation = new Sleep("wait_for_propagation", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -188,7 +188,7 @@ import javax.annotation.Nullable;
  *                     devconnectApi)
  *                 .build());
  * 
- *         var myApphubApplication = new Application("myApphubApplication", ApplicationArgs.builder()
+ *         var myApphubApplication = new Application("my_apphub_application", ApplicationArgs.builder()
  *             .location("us-central1")
  *             .applicationId("tf-test-example-application_82591")
  *             .scope(ApplicationScopeArgs.builder()
@@ -199,7 +199,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(waitForPropagation)
  *                 .build());
  * 
- *         var insightsConfig = new InsightsConfig("insightsConfig", InsightsConfigArgs.builder()
+ *         var insightsConfig = new InsightsConfig("insights_config", InsightsConfigArgs.builder()
  *             .location("us-central1")
  *             .insightsConfigId("tf-test-ic-apphub-_24243")
  *             .project(project.projectId())
@@ -279,20 +279,20 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Grant Permissions
- *         var apphubPermissions = new IAMMember("apphubPermissions", IAMMemberArgs.builder()
+ *         var apphubPermissions = new IAMMember("apphub_permissions", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/apphub.admin")
  *             .member("serviceAccount:hashicorp-test-runner}{@literal @}{@code ci-test-project-188019.iam.gserviceaccount.com")
  *             .build());
  * 
- *         var insightsAgent = new IAMMember("insightsAgent", IAMMemberArgs.builder()
+ *         var insightsAgent = new IAMMember("insights_agent", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/developerconnect.insightsAgent")
  *             .member("serviceAccount:66214305248-compute}{@literal @}{@code developer.gserviceaccount.com")
  *             .build());
  * 
  *         // Enable APIs
- *         var apphubApiService = new Service("apphubApiService", ServiceArgs.builder()
+ *         var apphubApiService = new Service("apphub_api_service", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("apphub.googleapis.com")
  *             .disableDependentServices(true)
@@ -300,7 +300,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var containeranalysisApi = new Service("containeranalysisApi", ServiceArgs.builder()
+ *         var containeranalysisApi = new Service("containeranalysis_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("containeranalysis.googleapis.com")
  *             .disableDependentServices(true)
@@ -308,7 +308,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var containerscanningApi = new Service("containerscanningApi", ServiceArgs.builder()
+ *         var containerscanningApi = new Service("containerscanning_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("containerscanning.googleapis.com")
  *             .disableDependentServices(true)
@@ -316,7 +316,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var containerApi = new Service("containerApi", ServiceArgs.builder()
+ *         var containerApi = new Service("container_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("container.googleapis.com")
  *             .disableDependentServices(true)
@@ -324,7 +324,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var artifactregistryApi = new Service("artifactregistryApi", ServiceArgs.builder()
+ *         var artifactregistryApi = new Service("artifactregistry_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("artifactregistry.googleapis.com")
  *             .disableDependentServices(true)
@@ -332,7 +332,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var cloudbuildApi = new Service("cloudbuildApi", ServiceArgs.builder()
+ *         var cloudbuildApi = new Service("cloudbuild_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("cloudbuild.googleapis.com")
  *             .disableDependentServices(true)
@@ -340,7 +340,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var cloudassetApi = new Service("cloudassetApi", ServiceArgs.builder()
+ *         var cloudassetApi = new Service("cloudasset_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("cloudasset.googleapis.com")
  *             .disableDependentServices(true)
@@ -348,7 +348,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var computeApi = new Service("computeApi", ServiceArgs.builder()
+ *         var computeApi = new Service("compute_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("compute.googleapis.com")
  *             .disableDependentServices(true)
@@ -356,7 +356,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var devconnectApi = new Service("devconnectApi", ServiceArgs.builder()
+ *         var devconnectApi = new Service("devconnect_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("developerconnect.googleapis.com")
  *             .build(), CustomResourceOptions.builder()
@@ -364,7 +364,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Wait delay after enabling APIs and granting permissions
- *         var waitForPropagation = new Sleep("waitForPropagation", SleepArgs.builder()
+ *         var waitForPropagation = new Sleep("wait_for_propagation", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -382,7 +382,7 @@ import javax.annotation.Nullable;
  *                     devconnectApi)
  *                 .build());
  * 
- *         var insightsConfigProjects = new InsightsConfig("insightsConfigProjects", InsightsConfigArgs.builder()
+ *         var insightsConfigProjects = new InsightsConfig("insights_config_projects", InsightsConfigArgs.builder()
  *             .location("us-central1")
  *             .insightsConfigId("tf-test-ic-projects-_21912")
  *             .project(project.projectId())

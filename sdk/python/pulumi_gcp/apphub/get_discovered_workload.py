@@ -154,7 +154,7 @@ def get_discovered_workload(location: Optional[_builtins.str] = None,
         workload_references=pulumi.get(__ret__, 'workload_references'),
         workload_uri=pulumi.get(__ret__, 'workload_uri'))
 def get_discovered_workload_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                                   project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   project: pulumi.Input[Optional[_builtins.str]] = None,
                                    workload_uri: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDiscoveredWorkloadResult]:
     """

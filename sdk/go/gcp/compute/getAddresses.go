@@ -29,42 +29,47 @@ import (
 //	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
 //
 // )
-//
-//	func main() {
-//		pulumi.Run(func(ctx *pulumi.Context) error {
-//			test, err := compute.GetAddresses(ctx, &compute.GetAddressesArgs{
-//				Filter: pulumi.StringRef("name:test-*"),
-//			}, nil)
-//			if err != nil {
-//				return err
-//			}
-//			prod, err := dns.NewManagedZone(ctx, "prod", &dns.ManagedZoneArgs{
-//				Name:    pulumi.String("prod-zone"),
-//				DnsName: pulumi.String("prod.mydomain.com."),
-//			})
-//			if err != nil {
-//				return err
-//			}
-//			var splat0 []*string
-//			for _, val0 := range test.Addresses {
-//				splat0 = append(splat0, val0.Address)
-//			}
-//			_, err = dns.NewRecordSet(ctx, "frontend", &dns.RecordSetArgs{
-//				Name: prod.DnsName.ApplyT(func(dnsName string) (string, error) {
-//					return fmt.Sprintf("frontend.%v", dnsName), nil
-//				}).(pulumi.StringOutput),
-//				Type:        pulumi.String("A"),
-//				Ttl:         pulumi.Int(300),
-//				ManagedZone: prod.Name,
-//				Rrdatas:     splat0,
-//			})
-//			if err != nil {
-//				return err
-//			}
-//			return nil
-//		})
-//	}
-//
+// func main() {
+// pulumi.Run(func(ctx *pulumi.Context) error {
+// test, err := compute.GetAddresses(ctx, &compute.GetAddressesArgs{
+// Filter: pulumi.StringRef("name:test-*"),
+// }, nil);
+// if err != nil {
+// return err
+// }
+// prod, err := dns.NewManagedZone(ctx, "prod", &dns.ManagedZoneArgs{
+// Name: pulumi.String("prod-zone"),
+// DnsName: pulumi.String("prod.mydomain.com."),
+// })
+// if err != nil {
+// return err
+// }
+// splat0 := []interface{}{}
+// for _, val0 := range test.Addresses {
+// splat0 = append(splat0, val0.Address)
+// }
+// _, err = dns.NewRecordSet(ctx, "frontend", &dns.RecordSetArgs{
+// Name: prod.DnsName.ApplyT(func(dnsName string) (string, error) {
+// return fmt.Sprintf("frontend.%v", dnsName), nil
+// }).(pulumi.StringOutput),
+// Type: pulumi.String("A"),
+// Ttl: pulumi.Int(300),
+// ManagedZone: prod.Name,
+// Rrdatas: toPulumiArray(splat0),
+// })
+// if err != nil {
+// return err
+// }
+// return nil
+// })
+// }
+// func toPulumiArray(arr []) pulumi.Array {
+// var pulumiArr pulumi.Array
+// for _, v := range arr {
+// pulumiArr = append(pulumiArr, pulumi.(v))
+// }
+// return pulumiArr
+// }
 // ```
 func GetAddresses(ctx *pulumi.Context, args *GetAddressesArgs, opts ...pulumi.InvokeOption) (*GetAddressesResult, error) {
 	opts = internal.PkgInvokeDefaultOpts(opts)

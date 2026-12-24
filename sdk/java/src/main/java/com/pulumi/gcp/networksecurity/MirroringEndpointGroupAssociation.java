@@ -66,23 +66,23 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerNetwork = new Network("producerNetwork", NetworkArgs.builder()
+ *         var producerNetwork = new Network("producer_network", NetworkArgs.builder()
  *             .name("example-prod-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerNetwork = new Network("consumerNetwork", NetworkArgs.builder()
+ *         var consumerNetwork = new Network("consumer_network", NetworkArgs.builder()
  *             .name("example-cons-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var deploymentGroup = new MirroringDeploymentGroup("deploymentGroup", MirroringDeploymentGroupArgs.builder()
+ *         var deploymentGroup = new MirroringDeploymentGroup("deployment_group", MirroringDeploymentGroupArgs.builder()
  *             .mirroringDeploymentGroupId("example-dg")
  *             .location("global")
  *             .network(producerNetwork.id())
  *             .build());
  * 
- *         var endpointGroup = new MirroringEndpointGroup("endpointGroup", MirroringEndpointGroupArgs.builder()
+ *         var endpointGroup = new MirroringEndpointGroup("endpoint_group", MirroringEndpointGroupArgs.builder()
  *             .mirroringEndpointGroupId("example-eg")
  *             .location("global")
  *             .mirroringDeploymentGroup(deploymentGroup.id())

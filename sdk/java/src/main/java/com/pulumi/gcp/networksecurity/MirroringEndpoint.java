@@ -60,13 +60,13 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var deploymentGroup = new MirroringDeploymentGroup("deploymentGroup", MirroringDeploymentGroupArgs.builder()
+ *         var deploymentGroup = new MirroringDeploymentGroup("deployment_group", MirroringDeploymentGroupArgs.builder()
  *             .mirroringDeploymentGroupId("example-dg")
  *             .location("global")
  *             .network(network.id())
  *             .build());
  * 
- *         var endpointGroup = new MirroringEndpointGroup("endpointGroup", MirroringEndpointGroupArgs.builder()
+ *         var endpointGroup = new MirroringEndpointGroup("endpoint_group", MirroringEndpointGroupArgs.builder()
  *             .mirroringEndpointGroupId("example-eg")
  *             .location("global")
  *             .type("BROKER")

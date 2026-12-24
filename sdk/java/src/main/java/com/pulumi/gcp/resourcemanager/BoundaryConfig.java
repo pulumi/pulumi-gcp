@@ -77,25 +77,25 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var folderEditor = new IAMMember("folderEditor", IAMMemberArgs.builder()
+ *         var folderEditor = new IAMMember("folder_editor", IAMMemberArgs.builder()
  *             .folder(folder.folderId())
  *             .role("roles/resourcemanager.editor")
  *             .member("serviceAccount:my}{@literal @}{@code service-account.com")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(folderEditor)
  *                 .build());
  * 
- *         var boundaryConfig = new TagKey("boundaryConfig", TagKeyArgs.builder()
+ *         var boundaryConfig = new TagKey("boundary_config", TagKeyArgs.builder()
  *             .parent("organizations/123456789")
  *             .shortName("boundary-config-tag-key")
  *             .description("Partitioning tag key used by boundaries under this folder.")
  *             .build());
  * 
- *         var boundaryConfigBoundaryConfig = new BoundaryConfig("boundaryConfigBoundaryConfig", BoundaryConfigArgs.builder()
+ *         var boundaryConfigBoundaryConfig = new BoundaryConfig("boundary_config", BoundaryConfigArgs.builder()
  *             .parent(folder.name())
  *             .tagKey(boundaryConfig.namespacedName())
  *             .build(), CustomResourceOptions.builder()

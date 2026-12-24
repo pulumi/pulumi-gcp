@@ -49,14 +49,14 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         // This is a basic example for Pulumi support in Chronicle feeds APIs.
- *         var exampleFeed = new Feed("exampleFeed", FeedArgs.builder()
+ *         var exampleFeed = new Feed("example_feed", FeedArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .displayName("test-feeds")
@@ -64,15 +64,13 @@ import javax.annotation.Nullable;
  *                 .feedSourceType("HTTPS_PUSH_GOOGLE_CLOUD_PUBSUB")
  *                 .logType("projects/my-project-name/locations/us/instances/00000000-0000-0000-0000-000000000000/logTypes/GCP_CLOUDAUDIT")
  *                 .httpsPushGoogleCloudPubsubSettings(FeedDetailsHttpsPushGoogleCloudPubsubSettingsArgs.builder()
- *                     .splitDelimiter("""
- * 
- *                     """)
+ *                     .splitDelimiter("}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -123,21 +121,21 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // 1. Create the Pub/Sub Topic
- *         var testTopic = new Topic("testTopic", TopicArgs.builder()
+ *         var testTopic = new Topic("test_topic", TopicArgs.builder()
  *             .name("chronicle-test-topic-my-project-name-_74000")
  *             .project("my-project-name")
  *             .build());
  * 
  *         // 2. Grant GCS permission to publish to the topic
  *         // This must remain so GCS can send file notifications to Pub/Sub
- *         var gcsPublisher = new TopicIAMMember("gcsPublisher", TopicIAMMemberArgs.builder()
+ *         var gcsPublisher = new TopicIAMMember("gcs_publisher", TopicIAMMemberArgs.builder()
  *             .topic(testTopic.name())
  *             .role("roles/pubsub.publisher")
  *             .member(String.format("serviceAccount:%s", gcsAccount.emailAddress()))
  *             .build());
  * 
  *         // 3. Create the Pub/Sub Subscription
- *         var testSubscription = new Subscription("testSubscription", SubscriptionArgs.builder()
+ *         var testSubscription = new Subscription("test_subscription", SubscriptionArgs.builder()
  *             .name("chronicle-test-sub-my-project-name-_75125")
  *             .project("my-project-name")
  *             .topic(testTopic.name())
@@ -145,7 +143,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // 4. Define the GCS Bucket
- *         var testBucket = new Bucket("testBucket", BucketArgs.builder()
+ *         var testBucket = new Bucket("test_bucket", BucketArgs.builder()
  *             .name("chronicle-test-bucket-my-project-name-_88722")
  *             .project("my-project-name")
  *             .location("US")
@@ -165,7 +163,7 @@ import javax.annotation.Nullable;
  *         // 6. The Chronicle Feed Resource
  *         // The required permissions (Storage Admin and Pub/Sub Subscriber) are assumed to be
  *         // granted manually at the project level prior to running this test.
- *         var exampleFeed = new Feed("exampleFeed", FeedArgs.builder()
+ *         var exampleFeed = new Feed("example_feed", FeedArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .displayName("test-feeds")
@@ -208,15 +206,15 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         // This is an example of a Chronicle feed using the post_create hook to fetch the secret.
  *         // Valid for source type: HTTPS_PUSH_AMAZON_KINESIS_FIREHOSE.
- *         var exampleFeed = new Feed("exampleFeed", FeedArgs.builder()
+ *         var exampleFeed = new Feed("example_feed", FeedArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .displayName("test-feeds")
@@ -224,16 +222,14 @@ import javax.annotation.Nullable;
  *                 .feedSourceType("HTTPS_PUSH_AMAZON_KINESIS_FIREHOSE")
  *                 .logType("projects/my-project-name/locations/us/instances/00000000-0000-0000-0000-000000000000/logTypes/GCP_CLOUDAUDIT")
  *                 .httpsPushAmazonKinesisFirehoseSettings(FeedDetailsHttpsPushAmazonKinesisFirehoseSettingsArgs.builder()
- *                     .splitDelimiter("""
- * 
- *                     """)
+ *                     .splitDelimiter("}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .build());
  * 
  *         ctx.export("feedSecret", exampleFeed.secret());
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

@@ -47,7 +47,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var basicView = new View("basicView", ViewArgs.builder()
+ *         var basicView = new View("basic_view", ViewArgs.builder()
  *             .location("us-central1")
  *             .displayName("view-display-name")
  *             .value("medium=}&#92;{@code "CHAT}&#92;{@code "")
@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var fullView = new View("fullView", ViewArgs.builder()
+ *         var fullView = new View("full_view", ViewArgs.builder()
  *             .location("us-central1")
  *             .displayName("view-display-name")
  *             .value("medium=}&#92;{@code "PHONE_CALL}&#92;{@code "")

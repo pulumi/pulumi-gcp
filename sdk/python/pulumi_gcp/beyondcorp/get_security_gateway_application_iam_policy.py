@@ -140,7 +140,7 @@ def get_security_gateway_application_iam_policy(application_id: Optional[_builti
         project=pulumi.get(__ret__, 'project'),
         security_gateway_id=pulumi.get(__ret__, 'security_gateway_id'))
 def get_security_gateway_application_iam_policy_output(application_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                       project: pulumi.Input[Optional[_builtins.str]] = None,
                                                        security_gateway_id: pulumi.Input[Optional[_builtins.str]] = None,
                                                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSecurityGatewayApplicationIamPolicyResult]:
     """

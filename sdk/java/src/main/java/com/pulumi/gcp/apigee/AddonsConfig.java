@@ -53,7 +53,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testOrganization = new AddonsConfig("testOrganization", AddonsConfigArgs.builder()
+ *         var testOrganization = new AddonsConfig("test_organization", AddonsConfigArgs.builder()
  *             .org("test_organization")
  *             .addonsConfig(AddonsConfigAddonsConfigArgs.builder()
  *                 .apiSecurityConfig(AddonsConfigAddonsConfigApiSecurityConfigArgs.builder()
@@ -129,14 +129,14 @@ import javax.annotation.Nullable;
  *             .service("servicenetworking.googleapis.com")
  *             .build());
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .project(current.project())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(compute)
  *                 .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -145,7 +145,7 @@ import javax.annotation.Nullable;
  *             .project(current.project())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
@@ -162,7 +162,7 @@ import javax.annotation.Nullable;
  *                     apigee)
  *                 .build());
  * 
- *         var testOrganization = new AddonsConfig("testOrganization", AddonsConfigArgs.builder()
+ *         var testOrganization = new AddonsConfig("test_organization", AddonsConfigArgs.builder()
  *             .org(org.name())
  *             .addonsConfig(AddonsConfigAddonsConfigArgs.builder()
  *                 .integrationConfig(AddonsConfigAddonsConfigIntegrationConfigArgs.builder()

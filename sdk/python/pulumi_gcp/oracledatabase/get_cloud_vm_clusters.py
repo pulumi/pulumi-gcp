@@ -114,7 +114,7 @@ def get_cloud_vm_clusters(location: Optional[_builtins.str] = None,
         location=pulumi.get(__ret__, 'location'),
         project=pulumi.get(__ret__, 'project'))
 def get_cloud_vm_clusters_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                                 project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 project: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCloudVmClustersResult]:
     """
     List all CloudVmClusters.

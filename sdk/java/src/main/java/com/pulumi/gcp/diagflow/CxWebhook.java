@@ -76,7 +76,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var standardWebhook = new CxWebhook("standardWebhook", CxWebhookArgs.builder()
+ *         var standardWebhook = new CxWebhook("standard_webhook", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyFlow")
  *             .genericWebService(CxWebhookGenericWebServiceArgs.builder()
@@ -156,7 +156,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var flexibleWebhook = new CxWebhook("flexibleWebhook", CxWebhookArgs.builder()
+ *         var flexibleWebhook = new CxWebhook("flexible_webhook", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyFlow")
  *             .genericWebService(CxWebhookGenericWebServiceArgs.builder()
@@ -229,7 +229,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var standardWebhook = new CxWebhook("standardWebhook", CxWebhookArgs.builder()
+ *         var standardWebhook = new CxWebhook("standard_webhook", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyFlow")
  *             .serviceDirectory(CxWebhookServiceDirectoryArgs.builder()
@@ -313,7 +313,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var flexibleWebhook = new CxWebhook("flexibleWebhook", CxWebhookArgs.builder()
+ *         var flexibleWebhook = new CxWebhook("flexible_webhook", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyFlow")
  *             .serviceDirectory(CxWebhookServiceDirectoryArgs.builder()
@@ -387,7 +387,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var webhookUseServiceAccount = new CxWebhook("webhookUseServiceAccount", CxWebhookArgs.builder()
+ *         var webhookUseServiceAccount = new CxWebhook("webhook_use_service_account", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyWebhook")
  *             .genericWebService(CxWebhookGenericWebServiceArgs.builder()
@@ -452,7 +452,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var webhookUseServiceAccount = new CxWebhook("webhookUseServiceAccount", CxWebhookArgs.builder()
+ *         var webhookUseServiceAccount = new CxWebhook("webhook_use_service_account", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyWebhook")
  *             .serviceDirectory(CxWebhookServiceDirectoryArgs.builder()

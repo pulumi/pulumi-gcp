@@ -217,12 +217,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var filestoreKeyring = new KeyRing("filestoreKeyring", KeyRingArgs.builder()
+ *         var filestoreKeyring = new KeyRing("filestore_keyring", KeyRingArgs.builder()
  *             .name("filestore-keyring")
  *             .location("us-central1")
  *             .build());
  * 
- *         var filestoreKey = new CryptoKey("filestoreKey", CryptoKeyArgs.builder()
+ *         var filestoreKey = new CryptoKey("filestore_key", CryptoKeyArgs.builder()
  *             .name("filestore-key")
  *             .keyRing(filestoreKeyring.id())
  *             .build());

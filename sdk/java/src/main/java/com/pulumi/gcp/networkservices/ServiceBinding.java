@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var defaultService = new Service("defaultService", ServiceArgs.builder()
+ *         var defaultService = new Service("default", ServiceArgs.builder()
  *             .serviceId("my-service")
  *             .namespace(default_.id())
  *             .metadata(Map.ofEntries(
@@ -70,7 +70,7 @@ import javax.annotation.Nullable;
  *             ))
  *             .build());
  * 
- *         var defaultServiceBinding = new ServiceBinding("defaultServiceBinding", ServiceBindingArgs.builder()
+ *         var defaultServiceBinding = new ServiceBinding("default", ServiceBindingArgs.builder()
  *             .name("my-service-binding")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")

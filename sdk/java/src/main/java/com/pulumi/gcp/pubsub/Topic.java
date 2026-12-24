@@ -97,12 +97,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("example-keyring")
  *             .location("global")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("example-key")
  *             .keyRing(keyRing.id())
  *             .build());
@@ -177,34 +177,19 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Schema("example", SchemaArgs.builder()
  *             .name("example")
  *             .type("AVRO")
- *             .definition("""
- * {
- *   "type" : "record",
- *   "name" : "Avro",
- *   "fields" : [
- *     {
- *       "name" : "StringField",
- *       "type" : "string"
- *     },
- *     {
- *       "name" : "IntField",
- *       "type" : "int"
- *     }
- *   ]
- * }
- *             """)
+ *             .definition("}{&#92;{@code n  }&#92;{@code "type}&#92;{@code " : }&#92;{@code "record}&#92;{@code ",}&#92;{@code n  }&#92;{@code "name}&#92;{@code " : }&#92;{@code "Avro}&#92;{@code ",}&#92;{@code n  }&#92;{@code "fields}&#92;{@code " : [}&#92;{@code n    }{&#92;{@code n      }&#92;{@code "name}&#92;{@code " : }&#92;{@code "StringField}&#92;{@code ",}&#92;{@code n      }&#92;{@code "type}&#92;{@code " : }&#92;{@code "string}&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;{@code "name}&#92;{@code " : }&#92;{@code "IntField}&#92;{@code ",}&#92;{@code n      }&#92;{@code "type}&#92;{@code " : }&#92;{@code "int}&#92;{@code "}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
- *         var exampleTopic = new Topic("exampleTopic", TopicArgs.builder()
+ *         var exampleTopic = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .schemaSettings(TopicSchemaSettingsArgs.builder()
  *                 .schema("projects/my-project-name/schemas/example")
@@ -216,8 +201,8 @@ import javax.annotation.Nullable;
  *                 .dependsOn(example)
  *                 .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -467,29 +452,24 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .messageTransforms(TopicMessageTransformArgs.builder()
  *                 .javascriptUdf(TopicMessageTransformJavascriptUdfArgs.builder()
  *                     .functionName("isYearEven")
- *                     .code("""
- * function isYearEven(message, metadata) {
- *   const data = JSON.parse(message.data);
- *   return message.year %2 === 0;
- * }
- *                     """)
+ *                     .code("function isYearEven(message, metadata) }{&#92;{@code n  const data = JSON.parse(message.data);}&#92;{@code n  return message.year %2 === 0;}&#92;{@code n}}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -514,36 +494,25 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .messageTransforms(            
  *                 TopicMessageTransformArgs.builder()
  *                     .javascriptUdf(TopicMessageTransformJavascriptUdfArgs.builder()
  *                         .functionName("redactSSN")
- *                         .code("""
- * function redactSSN(message, metadata) {
- *   const data = JSON.parse(message.data);
- *   delete data['ssn'];
- *   message.data = JSON.stringify(data);
- *   return message;
- * }
- *                         """)
+ *                         .code("function redactSSN(message, metadata) }{&#92;{@code n  const data = JSON.parse(message.data);}&#92;{@code n  delete data['ssn'];}&#92;{@code n  message.data = JSON.stringify(data);}&#92;{@code n  return message;}&#92;{@code n}}&#92;{@code n")
  *                         .build())
  *                     .build(),
  *                 TopicMessageTransformArgs.builder()
  *                     .javascriptUdf(TopicMessageTransformJavascriptUdfArgs.builder()
  *                         .functionName("otherFunc")
- *                         .code("""
- * function otherFunc(message, metadata) {
- *   return null;
- * }
- *                         """)
+ *                         .code("function otherFunc(message, metadata) }{&#92;{@code n  return null;}&#92;{@code n}}&#92;{@code n")
  *                         .build())
  *                     .build(),
  *                 TopicMessageTransformArgs.builder()
@@ -561,8 +530,8 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -606,18 +575,18 @@ import javax.annotation.Nullable;
  *             .project(project.projectId())
  *             .build());
  * 
- *         var tagKey = new TagKey("tagKey", TagKeyArgs.builder()
+ *         var tagKey = new TagKey("tag_key", TagKeyArgs.builder()
  *             .parent(project.id())
  *             .shortName("tag_key")
  *             .build());
  * 
- *         var tagValue = new TagValue("tagValue", TagValueArgs.builder()
+ *         var tagValue = new TagValue("tag_value", TagValueArgs.builder()
  *             .parent(tagKey.id())
  *             .shortName("tag_value")
  *             .build());
  * 
  *         var binding = new TagBinding("binding", TagBindingArgs.builder()
- *             .parent(example.name().applyValue(_name -> String.format("//pubsub.googleapis.com/projects/%s/topics/%s", project.number(),_name)))
+ *             .parent(example.name().applyValue(_name -> String.format("//pubsub.googleapis.com/projects/%s/topics/%s", project.number(), _name)))
  *             .tagValue(tagValue.id())
  *             .build());
  * 
@@ -660,18 +629,18 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var geminiQueryServiceAccount = new Account("geminiQueryServiceAccount", AccountArgs.builder()
+ *         var geminiQueryServiceAccount = new Account("gemini_query_service_account", AccountArgs.builder()
  *             .accountId("example-sa")
  *             .displayName("Gemini Query Service Account")
  *             .build());
  * 
- *         var geminiInferenceGet = new IAMMember("geminiInferenceGet", IAMMemberArgs.builder()
+ *         var geminiInferenceGet = new IAMMember("gemini_inference_get", IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/aiplatform.user")
  *             .member(geminiQueryServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(geminiInferenceGet)

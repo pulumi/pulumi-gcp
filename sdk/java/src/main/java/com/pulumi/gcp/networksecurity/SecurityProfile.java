@@ -164,19 +164,19 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("defaultMirroringDeploymentGroup", MirroringDeploymentGroupArgs.builder()
+ *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("default", MirroringDeploymentGroupArgs.builder()
  *             .mirroringDeploymentGroupId("my-dg")
  *             .location("global")
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("defaultMirroringEndpointGroup", MirroringEndpointGroupArgs.builder()
+ *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("default", MirroringEndpointGroupArgs.builder()
  *             .mirroringEndpointGroupId("my-eg")
  *             .location("global")
  *             .mirroringDeploymentGroup(defaultMirroringDeploymentGroup.id())
  *             .build());
  * 
- *         var defaultSecurityProfile = new SecurityProfile("defaultSecurityProfile", SecurityProfileArgs.builder()
+ *         var defaultSecurityProfile = new SecurityProfile("default", SecurityProfileArgs.builder()
  *             .name("my-security-profile")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -227,19 +227,19 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultInterceptDeploymentGroup = new InterceptDeploymentGroup("defaultInterceptDeploymentGroup", InterceptDeploymentGroupArgs.builder()
+ *         var defaultInterceptDeploymentGroup = new InterceptDeploymentGroup("default", InterceptDeploymentGroupArgs.builder()
  *             .interceptDeploymentGroupId("my-dg")
  *             .location("global")
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultInterceptEndpointGroup = new InterceptEndpointGroup("defaultInterceptEndpointGroup", InterceptEndpointGroupArgs.builder()
+ *         var defaultInterceptEndpointGroup = new InterceptEndpointGroup("default", InterceptEndpointGroupArgs.builder()
  *             .interceptEndpointGroupId("my-eg")
  *             .location("global")
  *             .interceptDeploymentGroup(defaultInterceptDeploymentGroup.id())
  *             .build());
  * 
- *         var defaultSecurityProfile = new SecurityProfile("defaultSecurityProfile", SecurityProfileArgs.builder()
+ *         var defaultSecurityProfile = new SecurityProfile("default", SecurityProfileArgs.builder()
  *             .name("my-security-profile")
  *             .parent("organizations/123456789")
  *             .description("my description")
@@ -345,20 +345,20 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("defaultMirroringDeploymentGroup", MirroringDeploymentGroupArgs.builder()
+ *         var defaultMirroringDeploymentGroup = new MirroringDeploymentGroup("default", MirroringDeploymentGroupArgs.builder()
  *             .mirroringDeploymentGroupId("my-dg")
  *             .location("global")
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("defaultMirroringEndpointGroup", MirroringEndpointGroupArgs.builder()
+ *         var defaultMirroringEndpointGroup = new MirroringEndpointGroup("default", MirroringEndpointGroupArgs.builder()
  *             .mirroringEndpointGroupId("my-eg")
  *             .location("global")
  *             .type("BROKER")
  *             .mirroringDeploymentGroups(defaultMirroringDeploymentGroup.id())
  *             .build());
  * 
- *         var defaultSecurityProfile = new SecurityProfile("defaultSecurityProfile", SecurityProfileArgs.builder()
+ *         var defaultSecurityProfile = new SecurityProfile("default", SecurityProfileArgs.builder()
  *             .name("my-security-profile")
  *             .parent("organizations/123456789")
  *             .description("my description")

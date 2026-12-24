@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *             .description("gateway security policy created to be used as reference by the rule.")
  *             .build());
  * 
- *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("defaultGatewaySecurityPolicyRule", GatewaySecurityPolicyRuleArgs.builder()
+ *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("default", GatewaySecurityPolicyRuleArgs.builder()
  *             .name("my-gateway-security-policy-rule")
  *             .location("us-central1")
  *             .gatewaySecurityPolicy(default_.name())
@@ -106,7 +106,7 @@ import javax.annotation.Nullable;
  *             .description("gateway security policy created to be used as reference by the rule.")
  *             .build());
  * 
- *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("defaultGatewaySecurityPolicyRule", GatewaySecurityPolicyRuleArgs.builder()
+ *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("default", GatewaySecurityPolicyRuleArgs.builder()
  *             .name("my-gateway-security-policy-rule")
  *             .location("us-central1")
  *             .gatewaySecurityPolicy(default_.name())

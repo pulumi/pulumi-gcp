@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var frontendInstance = new Instance("frontendInstance", InstanceArgs.builder()
+ *         var frontendInstance = new Instance("frontend", InstanceArgs.builder()
  *             .networkInterfaces(InstanceNetworkInterfaceArgs.builder()
  *                 .accessConfigs(InstanceNetworkInterfaceAccessConfigArgs.builder()
  *                     .build())
@@ -369,16 +369,16 @@ import javax.annotation.Nullable;
  *             .visibility("private")
  *             .build());
  * 
- *         var prodRegionBackendService = new RegionBackendService("prodRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var prodRegionBackendService = new RegionBackendService("prod", RegionBackendServiceArgs.builder()
  *             .name("prod-backend")
  *             .region("us-central1")
  *             .build());
  * 
- *         var prodNetwork = new Network("prodNetwork", NetworkArgs.builder()
+ *         var prodNetwork = new Network("prod", NetworkArgs.builder()
  *             .name("prod-network")
  *             .build());
  * 
- *         var prodForwardingRule = new ForwardingRule("prodForwardingRule", ForwardingRuleArgs.builder()
+ *         var prodForwardingRule = new ForwardingRule("prod", ForwardingRuleArgs.builder()
  *             .name("prod-ilb")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL")

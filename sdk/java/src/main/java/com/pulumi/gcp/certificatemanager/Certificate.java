@@ -141,7 +141,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var caAuthority = new Authority("caAuthority", AuthorityArgs.builder()
+ *         var caAuthority = new Authority("ca_authority", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(pool.name())
  *             .certificateAuthorityId("ca-authority")
@@ -409,7 +409,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var caAuthority = new Authority("caAuthority", AuthorityArgs.builder()
+ *         var caAuthority = new Authority("ca_authority", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(pool.name())
  *             .certificateAuthorityId("ca-authority")

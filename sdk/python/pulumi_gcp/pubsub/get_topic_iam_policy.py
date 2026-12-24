@@ -125,7 +125,7 @@ def get_topic_iam_policy(project: Optional[_builtins.str] = None,
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'),
         topic=pulumi.get(__ret__, 'topic'))
-def get_topic_iam_policy_output(project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_topic_iam_policy_output(project: pulumi.Input[Optional[_builtins.str]] = None,
                                 topic: pulumi.Input[Optional[_builtins.str]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTopicIamPolicyResult]:
     """

@@ -127,7 +127,7 @@ def get_config(name: Optional[_builtins.str] = None,
         name=pulumi.get(__ret__, 'name'),
         project=pulumi.get(__ret__, 'project'))
 def get_config_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                      project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                      project: pulumi.Input[Optional[_builtins.str]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetConfigResult]:
     """
     To get more information about RuntimeConfigs, see:

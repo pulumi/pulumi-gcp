@@ -85,14 +85,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sqlClientCert = new SslCert("sqlClientCert", SslCertArgs.builder()
+ *         var sqlClientCert = new SslCert("sql_client_cert", SslCertArgs.builder()
  *             .commonName("my-cert")
  *             .instance(cloudsqldb.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(cloudsqldb)
  *                 .build());
  * 
- *         var sqldbUser = new User("sqldbUser", UserArgs.builder()
+ *         var sqldbUser = new User("sqldb_user", UserArgs.builder()
  *             .name("my-username")
  *             .instance(cloudsqldb.name())
  *             .password("my-password")
@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(sqldbUser)
  *                 .build());
  * 
- *         var cloudsqlprofileDestination = new ConnectionProfile("cloudsqlprofileDestination", ConnectionProfileArgs.builder()
+ *         var cloudsqlprofileDestination = new ConnectionProfile("cloudsqlprofile_destination", ConnectionProfileArgs.builder()
  *             .location("us-central1")
  *             .connectionProfileId("my-toprofileid")
  *             .displayName("my-toprofileid-displayname")
@@ -199,14 +199,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sqlClientCert = new SslCert("sqlClientCert", SslCertArgs.builder()
+ *         var sqlClientCert = new SslCert("sql_client_cert", SslCertArgs.builder()
  *             .commonName("my-cert")
  *             .instance(postgresqldb.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(postgresqldb)
  *                 .build());
  * 
- *         var sqldbUser = new User("sqldbUser", UserArgs.builder()
+ *         var sqldbUser = new User("sqldb_user", UserArgs.builder()
  *             .name("my-username")
  *             .instance(postgresqldb.name())
  *             .password("my-password")
@@ -285,14 +285,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sqlClientCert = new SslCert("sqlClientCert", SslCertArgs.builder()
+ *         var sqlClientCert = new SslCert("sql_client_cert", SslCertArgs.builder()
  *             .commonName("my-cert")
  *             .instance(postgresqldb.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(postgresqldb)
  *                 .build());
  * 
- *         var sqldbUser = new User("sqldbUser", UserArgs.builder()
+ *         var sqldbUser = new User("sqldb_user", UserArgs.builder()
  *             .name("my-username")
  *             .instance(postgresqldb.name())
  *             .password("my-password")
@@ -368,14 +368,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var sqlClientCert = new SslCert("sqlClientCert", SslCertArgs.builder()
+ *         var sqlClientCert = new SslCert("sql_client_cert", SslCertArgs.builder()
  *             .commonName("my-cert")
  *             .instance(postgresqldb.name())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(postgresqldb)
  *                 .build());
  * 
- *         var sqldbUser = new User("sqldbUser", UserArgs.builder()
+ *         var sqldbUser = new User("sqldb_user", UserArgs.builder()
  *             .name("my-username")
  *             .instance(postgresqldb.name())
  *             .password("my-password")
@@ -500,7 +500,7 @@ import javax.annotation.Nullable;
  *             .name("vpc-network")
  *             .build());
  * 
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("private-ip-alloc")
  *             .addressType("INTERNAL")
  *             .purpose("VPC_PEERING")
@@ -508,7 +508,7 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var vpcConnection = new Connection("vpcConnection", ConnectionArgs.builder()
+ *         var vpcConnection = new Connection("vpc_connection", ConnectionArgs.builder()
  *             .network(default_.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(privateIpAlloc.name())
@@ -582,7 +582,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var destinationCsql = new DatabaseInstance("destinationCsql", DatabaseInstanceArgs.builder()
+ *         var destinationCsql = new DatabaseInstance("destination_csql", DatabaseInstanceArgs.builder()
  *             .name("destination-csql")
  *             .databaseVersion("MYSQL_5_7")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -643,7 +643,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var destinationCsql = new DatabaseInstance("destinationCsql", DatabaseInstanceArgs.builder()
+ *         var destinationCsql = new DatabaseInstance("destination_csql", DatabaseInstanceArgs.builder()
  *             .name("destination-csql")
  *             .databaseVersion("POSTGRES_15")
  *             .settings(DatabaseInstanceSettingsArgs.builder()
@@ -709,11 +709,11 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("destination-alloydb")
  *             .build());
  * 
- *         var destinationAlloydb = new Cluster("destinationAlloydb", ClusterArgs.builder()
+ *         var destinationAlloydb = new Cluster("destination_alloydb", ClusterArgs.builder()
  *             .clusterId("destination-alloydb")
  *             .location("us-central1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -727,7 +727,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var destinationAlloydbPrimary = new Instance("destinationAlloydbPrimary", InstanceArgs.builder()
+ *         var destinationAlloydbPrimary = new Instance("destination_alloydb_primary", InstanceArgs.builder()
  *             .cluster(destinationAlloydb.name())
  *             .instanceId("destination-alloydb-primary")
  *             .instanceType("PRIMARY")

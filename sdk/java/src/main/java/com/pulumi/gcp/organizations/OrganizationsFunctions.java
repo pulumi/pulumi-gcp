@@ -282,7 +282,7 @@ public final class OrganizationsFunctions {
      *             .open(true)
      *             .build());
      * 
-     *         var myProject = new Project("myProject", ProjectArgs.builder()
+     *         var myProject = new Project("my_project", ProjectArgs.builder()
      *             .name("My Project")
      *             .projectId("your-project-id")
      *             .orgId("1234567")
@@ -330,7 +330,7 @@ public final class OrganizationsFunctions {
      *             .open(true)
      *             .build());
      * 
-     *         var myProject = new Project("myProject", ProjectArgs.builder()
+     *         var myProject = new Project("my_project", ProjectArgs.builder()
      *             .name("My Project")
      *             .projectId("your-project-id")
      *             .orgId("1234567")
@@ -378,7 +378,7 @@ public final class OrganizationsFunctions {
      *             .open(true)
      *             .build());
      * 
-     *         var myProject = new Project("myProject", ProjectArgs.builder()
+     *         var myProject = new Project("my_project", ProjectArgs.builder()
      *             .name("My Project")
      *             .projectId("your-project-id")
      *             .orgId("1234567")
@@ -426,7 +426,7 @@ public final class OrganizationsFunctions {
      *             .open(true)
      *             .build());
      * 
-     *         var myProject = new Project("myProject", ProjectArgs.builder()
+     *         var myProject = new Project("my_project", ProjectArgs.builder()
      *             .name("My Project")
      *             .projectId("your-project-id")
      *             .orgId("1234567")
@@ -474,7 +474,7 @@ public final class OrganizationsFunctions {
      *             .open(true)
      *             .build());
      * 
-     *         var myProject = new Project("myProject", ProjectArgs.builder()
+     *         var myProject = new Project("my_project", ProjectArgs.builder()
      *             .name("My Project")
      *             .projectId("your-project-id")
      *             .orgId("1234567")
@@ -522,7 +522,7 @@ public final class OrganizationsFunctions {
      *             .open(true)
      *             .build());
      * 
-     *         var myProject = new Project("myProject", ProjectArgs.builder()
+     *         var myProject = new Project("my_project", ProjectArgs.builder()
      *             .name("My Project")
      *             .projectId("your-project-id")
      *             .orgId("1234567")
@@ -570,7 +570,7 @@ public final class OrganizationsFunctions {
      *             .open(true)
      *             .build());
      * 
-     *         var myProject = new Project("myProject", ProjectArgs.builder()
+     *         var myProject = new Project("my_project", ProjectArgs.builder()
      *             .name("My Project")
      *             .projectId("your-project-id")
      *             .orgId("1234567")
@@ -648,7 +648,7 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var myCluster = ContainerFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-cluster")
@@ -726,7 +726,7 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var myCluster = ContainerFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-cluster")
@@ -804,7 +804,7 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var myCluster = ContainerFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-cluster")
@@ -882,7 +882,7 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var myCluster = ContainerFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-cluster")
@@ -960,7 +960,7 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var myCluster = ContainerFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-cluster")
@@ -1038,7 +1038,7 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var myCluster = ContainerFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-cluster")
@@ -1116,7 +1116,7 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     *         final var default_ = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
      * 
      *         final var myCluster = ContainerFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-cluster")
@@ -2117,11 +2117,11 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-org-folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
+     *         final var my_org_folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
      *             .parentId(String.format("organizations/%s", organizationId))
      *             .build());
      * 
-     *         final var first-folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
+     *         final var first_folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
      *             .folder(my_org_folders.folders()[0].name())
      *             .build());
      * 
@@ -2166,11 +2166,11 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-org-folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
+     *         final var my_org_folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
      *             .parentId(String.format("organizations/%s", organizationId))
      *             .build());
      * 
-     *         final var first-folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
+     *         final var first_folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
      *             .folder(my_org_folders.folders()[0].name())
      *             .build());
      * 
@@ -2215,11 +2215,11 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-org-folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
+     *         final var my_org_folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
      *             .parentId(String.format("organizations/%s", organizationId))
      *             .build());
      * 
-     *         final var first-folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
+     *         final var first_folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
      *             .folder(my_org_folders.folders()[0].name())
      *             .build());
      * 
@@ -2264,11 +2264,11 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-org-folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
+     *         final var my_org_folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
      *             .parentId(String.format("organizations/%s", organizationId))
      *             .build());
      * 
-     *         final var first-folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
+     *         final var first_folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
      *             .folder(my_org_folders.folders()[0].name())
      *             .build());
      * 
@@ -2313,11 +2313,11 @@ public final class OrganizationsFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-org-folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
+     *         final var my_org_folders = OrganizationsFunctions.getFolders(GetFoldersArgs.builder()
      *             .parentId(String.format("organizations/%s", organizationId))
      *             .build());
      * 
-     *         final var first-folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
+     *         final var first_folder = OrganizationsFunctions.getFolder(GetFolderArgs.builder()
      *             .folder(my_org_folders.folders()[0].name())
      *             .build());
      * 

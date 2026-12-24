@@ -48,7 +48,7 @@ public final class PrivilegedaccessmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
+     *         final var my_entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .entitlementId("my-entitlement")
@@ -96,7 +96,7 @@ public final class PrivilegedaccessmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
+     *         final var my_entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .entitlementId("my-entitlement")
@@ -144,7 +144,7 @@ public final class PrivilegedaccessmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
+     *         final var my_entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .entitlementId("my-entitlement")
@@ -192,7 +192,7 @@ public final class PrivilegedaccessmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
+     *         final var my_entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .entitlementId("my-entitlement")
@@ -240,7 +240,7 @@ public final class PrivilegedaccessmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
+     *         final var my_entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .entitlementId("my-entitlement")
@@ -288,7 +288,7 @@ public final class PrivilegedaccessmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
+     *         final var my_entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .entitlementId("my-entitlement")
@@ -336,7 +336,7 @@ public final class PrivilegedaccessmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
+     *         final var my_entitlement = PrivilegedaccessmanagerFunctions.getEntitlement(GetEntitlementArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .entitlementId("my-entitlement")

@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicDataStore = new DataStore("basicDataStore", DataStoreArgs.builder()
+ *         var basicDataStore = new DataStore("basic", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("data-store-id")
  *             .displayName("tf-test-basic-site-search-datastore")
@@ -104,7 +104,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var advancedDataStore = new DataStore("advancedDataStore", DataStoreArgs.builder()
+ *         var advancedDataStore = new DataStore("advanced", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("data-store-id")
  *             .displayName("tf-test-advanced-site-search-datastore")

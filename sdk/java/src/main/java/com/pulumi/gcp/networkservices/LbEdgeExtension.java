@@ -70,7 +70,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("elb-backend-subnet")
  *             .portName("http")
  *             .protocol("HTTP")
@@ -78,7 +78,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultURLMap = new URLMap("defaultURLMap", URLMapArgs.builder()
+ *         var defaultURLMap = new URLMap("default", URLMapArgs.builder()
  *             .name("elb-url-map")
  *             .description("a description")
  *             .defaultService(defaultBackendService.id())
@@ -96,7 +96,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTargetHttpProxy = new TargetHttpProxy("defaultTargetHttpProxy", TargetHttpProxyArgs.builder()
+ *         var defaultTargetHttpProxy = new TargetHttpProxy("default", TargetHttpProxyArgs.builder()
  *             .name("elb-target-http-proxy")
  *             .description("a description")
  *             .urlMap(defaultURLMap.id())
@@ -129,7 +129,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultLbEdgeExtension = new LbEdgeExtension("defaultLbEdgeExtension", LbEdgeExtensionArgs.builder()
+ *         var defaultLbEdgeExtension = new LbEdgeExtension("default", LbEdgeExtensionArgs.builder()
  *             .name("elb-edge-ext")
  *             .description("my edge extension")
  *             .location("global")

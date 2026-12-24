@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  *                     .url(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
  *                         var bucketName = values.t1;
  *                         var objectName = values.t2;
- *                         return String.format("gs://%s/%s", bucketName,objectName);
+ *                         return String.format("gs://%s/%s", bucketName, objectName);
  *                     }))
  *                     .build())
  *                 .outputPath(PreventionStoredInfoTypeLargeCustomDictionaryOutputPathArgs.builder()
@@ -204,7 +204,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var withStoredInfoTypeId = new PreventionStoredInfoType("withStoredInfoTypeId", PreventionStoredInfoTypeArgs.builder()
+ *         var withStoredInfoTypeId = new PreventionStoredInfoType("with_stored_info_type_id", PreventionStoredInfoTypeArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("Description")
  *             .displayName("Displayname")

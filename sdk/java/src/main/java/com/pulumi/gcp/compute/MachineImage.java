@@ -133,12 +133,12 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("keyring")
  *             .location("us")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("key")
  *             .keyRing(keyRing.id())
  *             .build());

@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *         // If this network hasn't been created and you are using this example in your
  *         // config, add an additional network resource or change
  *         // this from "data"to "resource"
- *         final var lustre-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var lustre_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("my-network")
  *             .build());
  * 

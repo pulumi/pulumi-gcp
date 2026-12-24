@@ -79,18 +79,18 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var customServiceAccount = new Account("customServiceAccount", AccountArgs.builder()
+ *         var customServiceAccount = new Account("custom_service_account", AccountArgs.builder()
  *             .accountId("my-account")
  *             .displayName("Custom Service Account")
  *             .build());
  * 
- *         var gaeApi = new IAMMember("gaeApi", IAMMemberArgs.builder()
+ *         var gaeApi = new IAMMember("gae_api", IAMMemberArgs.builder()
  *             .project(customServiceAccount.project())
  *             .role("roles/compute.networkUser")
  *             .member(customServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var storageViewer = new IAMMember("storageViewer", IAMMemberArgs.builder()
+ *         var storageViewer = new IAMMember("storage_viewer", IAMMemberArgs.builder()
  *             .project(customServiceAccount.project())
  *             .role("roles/storage.objectViewer")
  *             .member(customServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
@@ -107,7 +107,7 @@ import javax.annotation.Nullable;
  *             .source(new FileAsset("./test-fixtures/hello-world.zip"))
  *             .build());
  * 
- *         var myappV1 = new StandardAppVersion("myappV1", StandardAppVersionArgs.builder()
+ *         var myappV1 = new StandardAppVersion("myapp_v1", StandardAppVersionArgs.builder()
  *             .versionId("v1")
  *             .service("ae-service")
  *             .runtime("nodejs22")
@@ -119,7 +119,7 @@ import javax.annotation.Nullable;
  *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
  *                         var bucketName = values.t1;
  *                         var objectName = values.t2;
- *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+ *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
  *                     }))
  *                     .build())
  *                 .build())
@@ -141,7 +141,7 @@ import javax.annotation.Nullable;
  *             .serviceAccount(customServiceAccount.email())
  *             .build());
  * 
- *         var myappV2 = new StandardAppVersion("myappV2", StandardAppVersionArgs.builder()
+ *         var myappV2 = new StandardAppVersion("myapp_v2", StandardAppVersionArgs.builder()
  *             .versionId("v2")
  *             .service("ae-service")
  *             .runtime("nodejs22")
@@ -154,7 +154,7 @@ import javax.annotation.Nullable;
  *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
  *                         var bucketName = values.t1;
  *                         var objectName = values.t2;
- *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+ *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
  *                     }))
  *                     .build())
  *                 .build())
@@ -208,18 +208,18 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .accountId("gae-sa")
  *             .displayName("Test Service Account for GAE")
  *             .build());
  * 
- *         var gaeApi = new IAMMember("gaeApi", IAMMemberArgs.builder()
+ *         var gaeApi = new IAMMember("gae_api", IAMMemberArgs.builder()
  *             .project(serviceAccount.project())
  *             .role("roles/compute.networkUser")
  *             .member(serviceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var storageViewer = new IAMMember("storageViewer", IAMMemberArgs.builder()
+ *         var storageViewer = new IAMMember("storage_viewer", IAMMemberArgs.builder()
  *             .project(serviceAccount.project())
  *             .role("roles/storage.objectViewer")
  *             .member(serviceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
@@ -253,7 +253,7 @@ import javax.annotation.Nullable;
  *                         .sourceUrl(Output.tuple(bucket.name(), main.name()).applyValue(values -> {
  *                             var bucketName = values.t1;
  *                             var mainName = values.t2;
- *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName,mainName);
+ *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName, mainName);
  *                         }))
  *                         .build(),
  *                     StandardAppVersionDeploymentFileArgs.builder()
@@ -261,7 +261,7 @@ import javax.annotation.Nullable;
  *                         .sourceUrl(Output.tuple(bucket.name(), requirements.name()).applyValue(values -> {
  *                             var bucketName = values.t1;
  *                             var requirementsName = values.t2;
- *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName,requirementsName);
+ *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName, requirementsName);
  *                         }))
  *                         .build())
  *                 .build())
@@ -327,18 +327,18 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .accountId("gae-sa")
  *             .displayName("Test Service Account for GAE")
  *             .build());
  * 
- *         var gaeApi = new IAMMember("gaeApi", IAMMemberArgs.builder()
+ *         var gaeApi = new IAMMember("gae_api", IAMMemberArgs.builder()
  *             .project(serviceAccount.project())
  *             .role("roles/compute.networkUser")
  *             .member(serviceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var storageViewer = new IAMMember("storageViewer", IAMMemberArgs.builder()
+ *         var storageViewer = new IAMMember("storage_viewer", IAMMemberArgs.builder()
  *             .project(serviceAccount.project())
  *             .role("roles/storage.objectViewer")
  *             .member(serviceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
@@ -349,7 +349,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var customSubnetwork = new Subnetwork("customSubnetwork", SubnetworkArgs.builder()
+ *         var customSubnetwork = new Subnetwork("custom", SubnetworkArgs.builder()
  *             .name("vpc-service-sub")
  *             .ipCidrRange("10.0.0.0/24")
  *             .region("us-central1")
@@ -395,7 +395,7 @@ import javax.annotation.Nullable;
  *                         .sourceUrl(Output.tuple(bucket.name(), main.name()).applyValue(values -> {
  *                             var bucketName = values.t1;
  *                             var mainName = values.t2;
- *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName,mainName);
+ *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName, mainName);
  *                         }))
  *                         .build(),
  *                     StandardAppVersionDeploymentFileArgs.builder()
@@ -403,7 +403,7 @@ import javax.annotation.Nullable;
  *                         .sourceUrl(Output.tuple(bucket.name(), requirements.name()).applyValue(values -> {
  *                             var bucketName = values.t1;
  *                             var requirementsName = values.t2;
- *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName,requirementsName);
+ *                             return String.format("https://storage.googleapis.com/%s/%s", bucketName, requirementsName);
  *                         }))
  *                         .build())
  *                 .build())

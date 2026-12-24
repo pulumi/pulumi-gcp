@@ -115,8 +115,8 @@ import (
 //										"condition": "$sys.func.RAND() < 0.2",
 //										"caseContent": []map[string]map[string]map[string][]string{
 //											{
-//												"message": {
-//													"text": {
+//												"message": map[string]map[string][]string{
+//													"text": map[string][]string{
 //														"text": []string{
 //															"Nested case",
 //														},
@@ -133,8 +133,8 @@ import (
 //				map[string][]map[string]map[string]map[string][]string{
 //					"caseContent": []map[string]map[string]map[string][]string{
 //						{
-//							"message": {
-//								"text": {
+//							"message": map[string]map[string][]string{
+//								"text": map[string][]string{
 //									"text": []string{
 //										"Final case",
 //									},
@@ -180,8 +180,8 @@ import (
 //										"condition": "$sys.func.RAND() < 0.2",
 //										"caseContent": []map[string]map[string]map[string][]string{
 //											{
-//												"message": {
-//													"text": {
+//												"message": map[string]map[string][]string{
+//													"text": map[string][]string{
 //														"text": []string{
 //															"Nested case",
 //														},
@@ -198,8 +198,8 @@ import (
 //				map[string][]map[string]map[string]map[string][]string{
 //					"caseContent": []map[string]map[string]map[string][]string{
 //						{
-//							"message": {
-//								"text": {
+//							"message": map[string]map[string][]string{
+//								"text": map[string][]string{
 //									"text": []string{
 //										"Final case",
 //									},
@@ -250,8 +250,8 @@ import (
 //										"condition": "$sys.func.RAND() < 0.2",
 //										"caseContent": []map[string]map[string]map[string][]string{
 //											{
-//												"message": {
-//													"text": {
+//												"message": map[string]map[string][]string{
+//													"text": map[string][]string{
 //														"text": []string{
 //															"Nested case",
 //														},
@@ -268,8 +268,8 @@ import (
 //				map[string][]map[string]map[string]map[string][]string{
 //					"caseContent": []map[string]map[string]map[string][]string{
 //						{
-//							"message": {
-//								"text": {
+//							"message": map[string]map[string][]string{
+//								"text": map[string][]string{
 //									"text": []string{
 //										"Final case",
 //									},
@@ -315,8 +315,8 @@ import (
 //										"condition": "$sys.func.RAND() < 0.2",
 //										"caseContent": []map[string]map[string]map[string][]string{
 //											{
-//												"message": {
-//													"text": {
+//												"message": map[string]map[string][]string{
+//													"text": map[string][]string{
 //														"text": []string{
 //															"Nested case",
 //														},
@@ -333,8 +333,8 @@ import (
 //				map[string][]map[string]map[string]map[string][]string{
 //					"caseContent": []map[string]map[string]map[string][]string{
 //						{
-//							"message": {
-//								"text": {
+//							"message": map[string]map[string][]string{
+//								"text": map[string][]string{
 //									"text": []string{
 //										"Final case",
 //									},
@@ -380,8 +380,8 @@ import (
 //										"condition": "$sys.func.RAND() < 0.2",
 //										"caseContent": []map[string]map[string]map[string][]string{
 //											{
-//												"message": {
-//													"text": {
+//												"message": map[string]map[string][]string{
+//													"text": map[string][]string{
 //														"text": []string{
 //															"Nested case",
 //														},
@@ -398,8 +398,8 @@ import (
 //				map[string][]map[string]map[string]map[string][]string{
 //					"caseContent": []map[string]map[string]map[string][]string{
 //						{
-//							"message": {
-//								"text": {
+//							"message": map[string]map[string][]string{
+//								"text": map[string][]string{
 //									"text": []string{
 //										"Final case",
 //									},
@@ -418,8 +418,8 @@ import (
 //					"condition": "$sys.func.RAND() < 0.5",
 //					"caseContent": []map[string]map[string]map[string][]string{
 //						{
-//							"message": {
-//								"text": {
+//							"message": map[string]map[string][]string{
+//								"text": map[string][]string{
 //									"text": []string{
 //										"First case",
 //									},
@@ -431,8 +431,8 @@ import (
 //				map[string][]map[string]map[string]map[string][]string{
 //					"caseContent": []map[string]map[string]map[string][]string{
 //						{
-//							"message": {
-//								"text": {
+//							"message": map[string]map[string][]string{
+//								"text": map[string][]string{
 //									"text": []string{
 //										"Final case",
 //									},

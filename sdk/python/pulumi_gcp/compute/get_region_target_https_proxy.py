@@ -231,8 +231,8 @@ def get_region_target_https_proxy(name: Optional[_builtins.str] = None,
         ssl_policy=pulumi.get(__ret__, 'ssl_policy'),
         url_map=pulumi.get(__ret__, 'url_map'))
 def get_region_target_https_proxy_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                         project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                         region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                         project: pulumi.Input[Optional[_builtins.str]] = None,
+                                         region: pulumi.Input[Optional[_builtins.str]] = None,
                                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegionTargetHttpsProxyResult]:
     """
     Get information about a Compute Engine RegionTargetHttpsProxy.

@@ -226,10 +226,10 @@ def get_network_endpoint_group(name: Optional[_builtins.str] = None,
         size=pulumi.get(__ret__, 'size'),
         subnetwork=pulumi.get(__ret__, 'subnetwork'),
         zone=pulumi.get(__ret__, 'zone'))
-def get_network_endpoint_group_output(name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                      project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                      self_link: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                      zone: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_network_endpoint_group_output(name: pulumi.Input[Optional[_builtins.str]] = None,
+                                      project: pulumi.Input[Optional[_builtins.str]] = None,
+                                      self_link: pulumi.Input[Optional[_builtins.str]] = None,
+                                      zone: pulumi.Input[Optional[_builtins.str]] = None,
                                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetNetworkEndpointGroupResult]:
     """
     Use this data source to access a Network Endpoint Group's attributes.

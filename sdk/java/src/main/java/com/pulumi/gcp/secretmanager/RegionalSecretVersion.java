@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var regionalSecretVersionBasic = new RegionalSecretVersion("regionalSecretVersionBasic", RegionalSecretVersionArgs.builder()
+ *         var regionalSecretVersionBasic = new RegionalSecretVersion("regional_secret_version_basic", RegionalSecretVersionArgs.builder()
  *             .secret(secret_basic.id())
  *             .secretData("secret-data")
  *             .build());
@@ -201,7 +201,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var regionalSecretVersionBase64 = new RegionalSecretVersion("regionalSecretVersionBase64", RegionalSecretVersionArgs.builder()
+ *         var regionalSecretVersionBase64 = new RegionalSecretVersion("regional_secret_version_base64", RegionalSecretVersionArgs.builder()
  *             .secret(secret_basic.id())
  *             .secretData(StdFunctions.filebase64(Filebase64Args.builder()
  *                 .input("secret-data.pfx")
@@ -245,7 +245,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var regionalSecretVersionDisabled = new RegionalSecretVersion("regionalSecretVersionDisabled", RegionalSecretVersionArgs.builder()
+ *         var regionalSecretVersionDisabled = new RegionalSecretVersion("regional_secret_version_disabled", RegionalSecretVersionArgs.builder()
  *             .secret(secret_basic.id())
  *             .secretData("secret-data")
  *             .enabled(false)
@@ -287,7 +287,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var regionalSecretVersionDeletionPolicy = new RegionalSecretVersion("regionalSecretVersionDeletionPolicy", RegionalSecretVersionArgs.builder()
+ *         var regionalSecretVersionDeletionPolicy = new RegionalSecretVersion("regional_secret_version_deletion_policy", RegionalSecretVersionArgs.builder()
  *             .secret(secret_basic.id())
  *             .secretData("secret-data")
  *             .deletionPolicy("ABANDON")
@@ -329,7 +329,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var regionalSecretVersionDeletionPolicy = new RegionalSecretVersion("regionalSecretVersionDeletionPolicy", RegionalSecretVersionArgs.builder()
+ *         var regionalSecretVersionDeletionPolicy = new RegionalSecretVersion("regional_secret_version_deletion_policy", RegionalSecretVersionArgs.builder()
  *             .secret(secret_basic.id())
  *             .secretData("secret-data")
  *             .deletionPolicy("DISABLE")

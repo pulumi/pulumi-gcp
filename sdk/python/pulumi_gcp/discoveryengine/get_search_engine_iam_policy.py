@@ -159,8 +159,8 @@ def get_search_engine_iam_policy(collection_id: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'))
 def get_search_engine_iam_policy_output(collection_id: pulumi.Input[Optional[_builtins.str]] = None,
                                         engine_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                        location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                        location: pulumi.Input[Optional[_builtins.str]] = None,
+                                        project: pulumi.Input[Optional[_builtins.str]] = None,
                                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSearchEngineIamPolicyResult]:
     """
     Retrieves the current IAM policy data for searchengine

@@ -124,7 +124,7 @@ def get_dataset_iam_policy(dataset_id: Optional[_builtins.str] = None,
         policy_data=pulumi.get(__ret__, 'policy_data'),
         project=pulumi.get(__ret__, 'project'))
 def get_dataset_iam_policy_output(dataset_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDatasetIamPolicyResult]:
     """
     Retrieves the current IAM policy data for a BigQuery dataset.

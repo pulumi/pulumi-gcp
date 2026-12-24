@@ -49,19 +49,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) }{{@code
  *         var dashboard = new Dashboard("dashboard", DashboardArgs.builder()
- *             .dashboardJson("""
- * }{{@code
- *   }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Demo Dashboard}&#92;{@code ",
- *   }&#92;{@code "gridLayout}&#92;{@code ": }{{@code
- *     }&#92;{@code "widgets}&#92;{@code ": [
- *       }{{@code
- *         }&#92;{@code "blank}&#92;{@code ": }{}{@code
- *       }}{@code
- *     ]
- *   }}{@code
- * }}{@code
- * 
- *             """)
+ *             .dashboardJson("}{&#92;{@code n  }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Demo Dashboard}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "gridLayout}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "widgets}&#92;&#92;&#92;{@code ": [}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "blank}&#92;&#92;&#92;{@code ": }{}&#92;{@code n      }}&#92;{@code n    ]}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code
@@ -94,67 +82,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) }{{@code
  *         var dashboard = new Dashboard("dashboard", DashboardArgs.builder()
- *             .dashboardJson("""
- * }{{@code
- *   }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Grid Layout Example}&#92;{@code ",
- *   }&#92;{@code "gridLayout}&#92;{@code ": }{{@code
- *     }&#92;{@code "columns}&#92;{@code ": }&#92;{@code "2}&#92;{@code ",
- *     }&#92;{@code "widgets}&#92;{@code ": [
- *       }{{@code
- *         }&#92;{@code "title}&#92;{@code ": }&#92;{@code "Widget 1}&#92;{@code ",
- *         }&#92;{@code "xyChart}&#92;{@code ": }{{@code
- *           }&#92;{@code "dataSets}&#92;{@code ": [}{{@code
- *             }&#92;{@code "timeSeriesQuery}&#92;{@code ": }{{@code
- *               }&#92;{@code "timeSeriesFilter}&#92;{@code ": }{{@code
- *                 }&#92;{@code "filter}&#92;{@code ": }&#92;{@code "metric.type=}&#92;&#92;&#92;{@code "agent.googleapis.com/nginx/connections/accepted_count}&#92;&#92;&#92;{@code "}&#92;{@code ",
- *                 }&#92;{@code "aggregation}&#92;{@code ": }{{@code
- *                   }&#92;{@code "perSeriesAligner}&#92;{@code ": }&#92;{@code "ALIGN_RATE}&#92;{@code "
- *                 }}{@code
- *               }}{@code ,
- *               }&#92;{@code "unitOverride}&#92;{@code ": }&#92;{@code "1}&#92;{@code "
- *             }}{@code ,
- *             }&#92;{@code "plotType}&#92;{@code ": }&#92;{@code "LINE}&#92;{@code "
- *           }}{@code ],
- *           }&#92;{@code "timeshiftDuration}&#92;{@code ": }&#92;{@code "0s}&#92;{@code ",
- *           }&#92;{@code "yAxis}&#92;{@code ": }{{@code
- *             }&#92;{@code "label}&#92;{@code ": }&#92;{@code "y1Axis}&#92;{@code ",
- *             }&#92;{@code "scale}&#92;{@code ": }&#92;{@code "LINEAR}&#92;{@code "
- *           }}{@code
- *         }}{@code
- *       }}{@code ,
- *       }{{@code
- *         }&#92;{@code "text}&#92;{@code ": }{{@code
- *           }&#92;{@code "content}&#92;{@code ": }&#92;{@code "Widget 2}&#92;{@code ",
- *           }&#92;{@code "format}&#92;{@code ": }&#92;{@code "MARKDOWN}&#92;{@code "
- *         }}{@code
- *       }}{@code ,
- *       }{{@code
- *         }&#92;{@code "title}&#92;{@code ": }&#92;{@code "Widget 3}&#92;{@code ",
- *         }&#92;{@code "xyChart}&#92;{@code ": }{{@code
- *           }&#92;{@code "dataSets}&#92;{@code ": [}{{@code
- *             }&#92;{@code "timeSeriesQuery}&#92;{@code ": }{{@code
- *               }&#92;{@code "timeSeriesFilter}&#92;{@code ": }{{@code
- *                 }&#92;{@code "filter}&#92;{@code ": }&#92;{@code "metric.type=}&#92;&#92;&#92;{@code "agent.googleapis.com/nginx/connections/accepted_count}&#92;&#92;&#92;{@code "}&#92;{@code ",
- *                 }&#92;{@code "aggregation}&#92;{@code ": }{{@code
- *                   }&#92;{@code "perSeriesAligner}&#92;{@code ": }&#92;{@code "ALIGN_RATE}&#92;{@code "
- *                 }}{@code
- *               }}{@code ,
- *               }&#92;{@code "unitOverride}&#92;{@code ": }&#92;{@code "1}&#92;{@code "
- *             }}{@code ,
- *             }&#92;{@code "plotType}&#92;{@code ": }&#92;{@code "STACKED_BAR}&#92;{@code "
- *           }}{@code ],
- *           }&#92;{@code "timeshiftDuration}&#92;{@code ": }&#92;{@code "0s}&#92;{@code ",
- *           }&#92;{@code "yAxis}&#92;{@code ": }{{@code
- *             }&#92;{@code "label}&#92;{@code ": }&#92;{@code "y1Axis}&#92;{@code ",
- *             }&#92;{@code "scale}&#92;{@code ": }&#92;{@code "LINEAR}&#92;{@code "
- *           }}{@code
- *         }}{@code
- *       }}{@code
- *     ]
- *   }}{@code
- * }}{@code
- * 
- *             """)
+ *             .dashboardJson("}{&#92;{@code n  }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Grid Layout Example}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "gridLayout}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "columns}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "2}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "widgets}&#92;&#92;&#92;{@code ": [}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Widget 1}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "xyChart}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "dataSets}&#92;&#92;&#92;{@code ": [}{&#92;{@code n            }&#92;&#92;&#92;{@code "timeSeriesQuery}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "timeSeriesFilter}&#92;&#92;&#92;{@code ": }{&#92;{@code n                }&#92;&#92;&#92;{@code "filter}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "metric.type=}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "agent.googleapis.com/nginx/connections/accepted_count}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "aggregation}&#92;&#92;&#92;{@code ": }{&#92;{@code n                  }&#92;&#92;&#92;{@code "perSeriesAligner}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ALIGN_RATE}&#92;&#92;&#92;{@code "}&#92;{@code n                }}&#92;{@code n              }}{@code ,}&#92;{@code n              }&#92;&#92;&#92;{@code "unitOverride}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "1}&#92;&#92;&#92;{@code "}&#92;{@code n            }}{@code ,}&#92;{@code n            }&#92;&#92;&#92;{@code "plotType}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "LINE}&#92;&#92;&#92;{@code "}&#92;{@code n          }}{@code ],}&#92;{@code n          }&#92;&#92;&#92;{@code "timeshiftDuration}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "0s}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "yAxis}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "label}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "y1Axis}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "scale}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "LINEAR}&#92;&#92;&#92;{@code "}&#92;{@code n          }}&#92;{@code n        }}&#92;{@code n      }}{@code ,}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "text}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "content}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Widget 2}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "format}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "MARKDOWN}&#92;&#92;&#92;{@code "}&#92;{@code n        }}&#92;{@code n      }}{@code ,}&#92;{@code n      }{&#92;{@code n        }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Widget 3}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "xyChart}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "dataSets}&#92;&#92;&#92;{@code ": [}{&#92;{@code n            }&#92;&#92;&#92;{@code "timeSeriesQuery}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "timeSeriesFilter}&#92;&#92;&#92;{@code ": }{&#92;{@code n                }&#92;&#92;&#92;{@code "filter}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "metric.type=}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "agent.googleapis.com/nginx/connections/accepted_count}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "aggregation}&#92;&#92;&#92;{@code ": }{&#92;{@code n                  }&#92;&#92;&#92;{@code "perSeriesAligner}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ALIGN_RATE}&#92;&#92;&#92;{@code "}&#92;{@code n                }}&#92;{@code n              }}{@code ,}&#92;{@code n              }&#92;&#92;&#92;{@code "unitOverride}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "1}&#92;&#92;&#92;{@code "}&#92;{@code n            }}{@code ,}&#92;{@code n            }&#92;&#92;&#92;{@code "plotType}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STACKED_BAR}&#92;&#92;&#92;{@code "}&#92;{@code n          }}{@code ],}&#92;{@code n          }&#92;&#92;&#92;{@code "timeshiftDuration}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "0s}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "yAxis}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "label}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "y1Axis}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "scale}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "LINEAR}&#92;&#92;&#92;{@code "}&#92;{@code n          }}&#92;{@code n        }}&#92;{@code n      }}&#92;{@code n    ]}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code

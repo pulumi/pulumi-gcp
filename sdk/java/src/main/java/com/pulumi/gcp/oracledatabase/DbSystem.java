@@ -51,7 +51,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myDbSystem = new DbSystem("myDbSystem", DbSystemArgs.builder()
+ *         var myDbSystem = new DbSystem("my_db_system", DbSystemArgs.builder()
  *             .dbSystemId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("europe-west2")
@@ -115,7 +115,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myDbSystem = new DbSystem("myDbSystem", DbSystemArgs.builder()
+ *         var myDbSystem = new DbSystem("my_db_system", DbSystemArgs.builder()
  *             .dbSystemId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("europe-west2")

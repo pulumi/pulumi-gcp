@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -78,25 +78,25 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service")
  *             .region("us-west2")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var pscIlbNetwork = new Network("pscIlbNetwork", NetworkArgs.builder()
+ *         var pscIlbNetwork = new Network("psc_ilb_network", NetworkArgs.builder()
  *             .name("psc-ilb-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscIlbProducerSubnetwork = new Subnetwork("pscIlbProducerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbProducerSubnetwork = new Subnetwork("psc_ilb_producer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-producer-subnetwork")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var pscIlbTargetService = new ForwardingRule("pscIlbTargetService", ForwardingRuleArgs.builder()
+ *         var pscIlbTargetService = new ForwardingRule("psc_ilb_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-west2")
  *             .loadBalancingScheme("INTERNAL")
@@ -106,7 +106,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(pscIlbProducerSubnetwork.name())
  *             .build());
  * 
- *         var pscIlbNat = new Subnetwork("pscIlbNat", SubnetworkArgs.builder()
+ *         var pscIlbNat = new Subnetwork("psc_ilb_nat", SubnetworkArgs.builder()
  *             .name("psc-ilb-nat")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
@@ -114,7 +114,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.1.0.0/16")
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("my-psc-ilb")
  *             .region("us-west2")
  *             .description("A service attachment configured with Terraform")
@@ -125,14 +125,14 @@ import javax.annotation.Nullable;
  *             .targetService(pscIlbTargetService.id())
  *             .build());
  * 
- *         var pscIlbConsumerAddress = new Address("pscIlbConsumerAddress", AddressArgs.builder()
+ *         var pscIlbConsumerAddress = new Address("psc_ilb_consumer_address", AddressArgs.builder()
  *             .name("psc-ilb-consumer-address")
  *             .region("us-west2")
  *             .subnetwork("default")
  *             .addressType("INTERNAL")
  *             .build());
  * 
- *         var pscIlbConsumer = new ForwardingRule("pscIlbConsumer", ForwardingRuleArgs.builder()
+ *         var pscIlbConsumer = new ForwardingRule("psc_ilb_consumer", ForwardingRuleArgs.builder()
  *             .name("psc-ilb-consumer-forwarding-rule")
  *             .region("us-west2")
  *             .target(pscIlbServiceAttachment.id())
@@ -181,7 +181,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -190,25 +190,25 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service")
  *             .region("us-central1")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var pscIlbNetwork = new Network("pscIlbNetwork", NetworkArgs.builder()
+ *         var pscIlbNetwork = new Network("psc_ilb_network", NetworkArgs.builder()
  *             .name("psc-ilb-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscIlbProducerSubnetwork = new Subnetwork("pscIlbProducerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbProducerSubnetwork = new Subnetwork("psc_ilb_producer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-producer-subnetwork")
  *             .region("us-central1")
  *             .network(pscIlbNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var pscIlbTargetService = new ForwardingRule("pscIlbTargetService", ForwardingRuleArgs.builder()
+ *         var pscIlbTargetService = new ForwardingRule("psc_ilb_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL")
@@ -218,7 +218,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(pscIlbProducerSubnetwork.name())
  *             .build());
  * 
- *         var pscIlbNat = new Subnetwork("pscIlbNat", SubnetworkArgs.builder()
+ *         var pscIlbNat = new Subnetwork("psc_ilb_nat", SubnetworkArgs.builder()
  *             .name("psc-ilb-nat")
  *             .region("us-central1")
  *             .network(pscIlbNetwork.id())
@@ -226,7 +226,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.1.0.0/16")
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("my-psc-ilb")
  *             .region("us-central1")
  *             .description("A service attachment configured with Terraform")
@@ -280,7 +280,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -289,25 +289,25 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service")
  *             .region("us-west2")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var pscIlbNetwork = new Network("pscIlbNetwork", NetworkArgs.builder()
+ *         var pscIlbNetwork = new Network("psc_ilb_network", NetworkArgs.builder()
  *             .name("psc-ilb-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscIlbProducerSubnetwork = new Subnetwork("pscIlbProducerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbProducerSubnetwork = new Subnetwork("psc_ilb_producer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-producer-subnetwork")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var pscIlbTargetService = new ForwardingRule("pscIlbTargetService", ForwardingRuleArgs.builder()
+ *         var pscIlbTargetService = new ForwardingRule("psc_ilb_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-west2")
  *             .loadBalancingScheme("INTERNAL")
@@ -317,7 +317,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(pscIlbProducerSubnetwork.name())
  *             .build());
  * 
- *         var pscIlbNat = new Subnetwork("pscIlbNat", SubnetworkArgs.builder()
+ *         var pscIlbNat = new Subnetwork("psc_ilb_nat", SubnetworkArgs.builder()
  *             .name("psc-ilb-nat")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
@@ -325,7 +325,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.1.0.0/16")
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("my-psc-ilb")
  *             .region("us-west2")
  *             .description("A service attachment configured with Terraform")
@@ -343,14 +343,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var pscIlbConsumerAddress = new Address("pscIlbConsumerAddress", AddressArgs.builder()
+ *         var pscIlbConsumerAddress = new Address("psc_ilb_consumer_address", AddressArgs.builder()
  *             .name("psc-ilb-consumer-address")
  *             .region("us-west2")
  *             .subnetwork("default")
  *             .addressType("INTERNAL")
  *             .build());
  * 
- *         var pscIlbConsumer = new ForwardingRule("pscIlbConsumer", ForwardingRuleArgs.builder()
+ *         var pscIlbConsumer = new ForwardingRule("psc_ilb_consumer", ForwardingRuleArgs.builder()
  *             .name("psc-ilb-consumer-forwarding-rule")
  *             .region("us-west2")
  *             .target(pscIlbServiceAttachment.id())
@@ -402,12 +402,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var pscIlbConsumerNetwork = new Network("pscIlbConsumerNetwork", NetworkArgs.builder()
+ *         var pscIlbConsumerNetwork = new Network("psc_ilb_consumer_network", NetworkArgs.builder()
  *             .name("psc-ilb-consumer-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -416,25 +416,25 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service")
  *             .region("us-west2")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var pscIlbNetwork = new Network("pscIlbNetwork", NetworkArgs.builder()
+ *         var pscIlbNetwork = new Network("psc_ilb_network", NetworkArgs.builder()
  *             .name("psc-ilb-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscIlbProducerSubnetwork = new Subnetwork("pscIlbProducerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbProducerSubnetwork = new Subnetwork("psc_ilb_producer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-producer-subnetwork")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var pscIlbTargetService = new ForwardingRule("pscIlbTargetService", ForwardingRuleArgs.builder()
+ *         var pscIlbTargetService = new ForwardingRule("psc_ilb_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-west2")
  *             .loadBalancingScheme("INTERNAL")
@@ -444,7 +444,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(pscIlbProducerSubnetwork.name())
  *             .build());
  * 
- *         var pscIlbNat = new Subnetwork("pscIlbNat", SubnetworkArgs.builder()
+ *         var pscIlbNat = new Subnetwork("psc_ilb_nat", SubnetworkArgs.builder()
  *             .name("psc-ilb-nat")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
@@ -452,7 +452,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.1.0.0/16")
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("my-psc-ilb")
  *             .region("us-west2")
  *             .description("A service attachment configured with Terraform")
@@ -466,21 +466,21 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var pscIlbConsumerSubnetwork = new Subnetwork("pscIlbConsumerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbConsumerSubnetwork = new Subnetwork("psc_ilb_consumer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-consumer-network")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-west2")
  *             .network(pscIlbConsumerNetwork.id())
  *             .build());
  * 
- *         var pscIlbConsumerAddress = new Address("pscIlbConsumerAddress", AddressArgs.builder()
+ *         var pscIlbConsumerAddress = new Address("psc_ilb_consumer_address", AddressArgs.builder()
  *             .name("psc-ilb-consumer-address")
  *             .region("us-west2")
  *             .subnetwork(pscIlbConsumerSubnetwork.id())
  *             .addressType("INTERNAL")
  *             .build());
  * 
- *         var pscIlbConsumer = new ForwardingRule("pscIlbConsumer", ForwardingRuleArgs.builder()
+ *         var pscIlbConsumer = new ForwardingRule("psc_ilb_consumer", ForwardingRuleArgs.builder()
  *             .name("psc-ilb-consumer-forwarding-rule")
  *             .region("us-west2")
  *             .target(pscIlbServiceAttachment.id())
@@ -531,7 +531,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -540,25 +540,25 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service")
  *             .region("us-west2")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var pscIlbNetwork = new Network("pscIlbNetwork", NetworkArgs.builder()
+ *         var pscIlbNetwork = new Network("psc_ilb_network", NetworkArgs.builder()
  *             .name("psc-ilb-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscIlbProducerSubnetwork = new Subnetwork("pscIlbProducerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbProducerSubnetwork = new Subnetwork("psc_ilb_producer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-producer-subnetwork")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var pscIlbTargetService = new ForwardingRule("pscIlbTargetService", ForwardingRuleArgs.builder()
+ *         var pscIlbTargetService = new ForwardingRule("psc_ilb_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-west2")
  *             .loadBalancingScheme("INTERNAL")
@@ -568,7 +568,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(pscIlbProducerSubnetwork.name())
  *             .build());
  * 
- *         var pscIlbNat = new Subnetwork("pscIlbNat", SubnetworkArgs.builder()
+ *         var pscIlbNat = new Subnetwork("psc_ilb_nat", SubnetworkArgs.builder()
  *             .name("psc-ilb-nat")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
@@ -576,7 +576,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.1.0.0/16")
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("my-psc-ilb")
  *             .region("us-west2")
  *             .description("A service attachment configured with Terraform")
@@ -636,7 +636,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -645,25 +645,25 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service")
  *             .region("us-west2")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .build());
  * 
- *         var pscIlbNetwork = new Network("pscIlbNetwork", NetworkArgs.builder()
+ *         var pscIlbNetwork = new Network("psc_ilb_network", NetworkArgs.builder()
  *             .name("psc-ilb-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var pscIlbProducerSubnetwork = new Subnetwork("pscIlbProducerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbProducerSubnetwork = new Subnetwork("psc_ilb_producer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-producer-subnetwork")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var pscIlbTargetService = new ForwardingRule("pscIlbTargetService", ForwardingRuleArgs.builder()
+ *         var pscIlbTargetService = new ForwardingRule("psc_ilb_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-west2")
  *             .loadBalancingScheme("INTERNAL")
@@ -673,7 +673,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(pscIlbProducerSubnetwork.name())
  *             .build());
  * 
- *         var pscIlbNat = new Subnetwork("pscIlbNat", SubnetworkArgs.builder()
+ *         var pscIlbNat = new Subnetwork("psc_ilb_nat", SubnetworkArgs.builder()
  *             .name("psc-ilb-nat")
  *             .region("us-west2")
  *             .network(pscIlbNetwork.id())
@@ -681,7 +681,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.1.0.0/16")
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("my-psc-ilb")
  *             .region("us-west2")
  *             .description("A service attachment configured with tunneling")
@@ -740,7 +740,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var healthCheck = new HealthCheck("healthCheck", HealthCheckArgs.builder()
+ *         var healthCheck = new HealthCheck("health_check", HealthCheckArgs.builder()
  *             .name("sa")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -749,19 +749,19 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var backendService = new BackendService("backendService", BackendServiceArgs.builder()
+ *         var backendService = new BackendService("backend_service", BackendServiceArgs.builder()
  *             .name("sa")
  *             .loadBalancingScheme("INTERNAL_MANAGED")
  *             .healthChecks(healthCheck.id())
  *             .build());
  * 
- *         var urlMap = new URLMap("urlMap", URLMapArgs.builder()
+ *         var urlMap = new URLMap("url_map", URLMapArgs.builder()
  *             .name("sa")
  *             .description("Url map.")
  *             .defaultService(backendService.id())
  *             .build());
  * 
- *         var httpProxy = new TargetHttpProxy("httpProxy", TargetHttpProxyArgs.builder()
+ *         var httpProxy = new TargetHttpProxy("http_proxy", TargetHttpProxyArgs.builder()
  *             .name("sa")
  *             .description("a description")
  *             .urlMap(urlMap.id())
@@ -772,7 +772,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var subnetworkProxy = new Subnetwork("subnetworkProxy", SubnetworkArgs.builder()
+ *         var subnetworkProxy = new Subnetwork("subnetwork_proxy", SubnetworkArgs.builder()
  *             .name("sa-proxy")
  *             .region("us-central1")
  *             .network(network.id())
@@ -788,7 +788,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var forwardingRule = new GlobalForwardingRule("forwardingRule", GlobalForwardingRuleArgs.builder()
+ *         var forwardingRule = new GlobalForwardingRule("forwarding_rule", GlobalForwardingRuleArgs.builder()
  *             .name("sa")
  *             .target(httpProxy.id())
  *             .network(network.id())
@@ -799,7 +799,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(subnetworkProxy)
  *                 .build());
  * 
- *         var subnetworkPsc = new Subnetwork("subnetworkPsc", SubnetworkArgs.builder()
+ *         var subnetworkPsc = new Subnetwork("subnetwork_psc", SubnetworkArgs.builder()
  *             .name("sa-psc")
  *             .region("us-central1")
  *             .network(network.id())
@@ -807,7 +807,7 @@ import javax.annotation.Nullable;
  *             .ipCidrRange("10.1.0.0/16")
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("sa")
  *             .region("us-central1")
  *             .description("A service attachment configured with Terraform")

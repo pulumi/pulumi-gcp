@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var querytemplateQueryTemplate = new QueryTemplate("querytemplateQueryTemplate", QueryTemplateArgs.builder()
+ *         var querytemplateQueryTemplate = new QueryTemplate("querytemplate", QueryTemplateArgs.builder()
  *             .location("us")
  *             .dataExchangeId(querytemplate.dataExchangeId())
  *             .queryTemplateId("my_query_template")
@@ -134,17 +134,17 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var me = OrganizationsFunctions.getClientOpenIdUserInfo(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var analyticshubSa = new ServiceIdentity("analyticshubSa", ServiceIdentityArgs.builder()
+ *         var analyticshubSa = new ServiceIdentity("analyticshub_sa", ServiceIdentityArgs.builder()
  *             .service("analyticshub.googleapis.com")
  *             .build());
  * 
- *         var waitForSa = new Sleep("waitForSa", SleepArgs.builder()
+ *         var waitForSa = new Sleep("wait_for_sa", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(analyticshubSa)
  *                 .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("projects/keys-project/locations/us/keyRings/key-ring/cryptoKeys/crypto-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(analyticshubSa.member())
@@ -152,7 +152,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(waitForSa)
  *                 .build());
  * 
- *         var waitForIam = new Sleep("waitForIam", SleepArgs.builder()
+ *         var waitForIam = new Sleep("wait_for_iam", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(cryptoKey)
@@ -169,7 +169,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var querytemplateQueryTemplate = new QueryTemplate("querytemplateQueryTemplate", QueryTemplateArgs.builder()
+ *         var querytemplateQueryTemplate = new QueryTemplate("querytemplate", QueryTemplateArgs.builder()
  *             .location("us")
  *             .dataExchangeId(querytemplate.dataExchangeId())
  *             .queryTemplateId("my_query_template")

@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultSSLCertificate = new SSLCertificate("defaultSSLCertificate", SSLCertificateArgs.builder()
+ *         var defaultSSLCertificate = new SSLCertificate("default", SSLCertificateArgs.builder()
  *             .name("default-cert")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
  *                 .input("path/to/private.key")
@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -83,14 +83,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .protocol("SSL")
  *             .loadBalancingScheme("EXTERNAL")
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultCertificateMap = new CertificateMap("defaultCertificateMap", CertificateMapArgs.builder()
+ *         var defaultCertificateMap = new CertificateMap("default", CertificateMapArgs.builder()
  *             .name("certificate-map")
  *             .description("My acceptance test certificate map")
  *             .build());

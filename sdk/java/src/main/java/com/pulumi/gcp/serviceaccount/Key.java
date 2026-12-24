@@ -104,7 +104,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // note this requires the pulumi to be run regularly
- *         var mykeyRotation = new Rotating("mykeyRotation", RotatingArgs.builder()
+ *         var mykeyRotation = new Rotating("mykey_rotation", RotatingArgs.builder()
  *             .rotationDays(30)
  *             .build());
  * 

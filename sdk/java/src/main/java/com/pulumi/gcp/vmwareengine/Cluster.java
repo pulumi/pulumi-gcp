@@ -257,7 +257,7 @@ import javax.annotation.Nullable;
  * 
  *         // Create a filestore instance with delete protection enabled
  *         //### Use ip range of private cloud service subnet in the 'nfs_export_options'
- *         var testInstance = new Instance("testInstance", InstanceArgs.builder()
+ *         var testInstance = new Instance("test_instance", InstanceArgs.builder()
  *             .name("test-fs-filestore")
  *             .location("")
  *             .tier("ZONAL")
@@ -319,7 +319,7 @@ import javax.annotation.Nullable;
  * 
  *         // Create vmware engine network peering
  *         //## vmware network peering is required for filestore mount on cluster
- *         var psaNetworkPeering = new NetworkPeering("psaNetworkPeering", NetworkPeeringArgs.builder()
+ *         var psaNetworkPeering = new NetworkPeering("psa_network_peering", NetworkPeeringArgs.builder()
  *             .name("tf-test-psa-network-peering")
  *             .description("test description")
  *             .vmwareEngineNetwork(cluster_nw.id())
@@ -330,7 +330,7 @@ import javax.annotation.Nullable;
  *             .peerNetworkType("PRIVATE_SERVICES_ACCESS")
  *             .build());
  * 
- *         var testFsDatastore = new Datastore("testFsDatastore", DatastoreArgs.builder()
+ *         var testFsDatastore = new Datastore("test_fs_datastore", DatastoreArgs.builder()
  *             .name("ext-fs-datastore")
  *             .location("")
  *             .description("test description")
@@ -445,7 +445,7 @@ import javax.annotation.Nullable;
  * 
  *         // Create vmware engine network peering
  *         //### vmware network peering is required for netapp mount on cluster
- *         var gcnvNetworkPeering = new NetworkPeering("gcnvNetworkPeering", NetworkPeeringArgs.builder()
+ *         var gcnvNetworkPeering = new NetworkPeering("gcnv_network_peering", NetworkPeeringArgs.builder()
  *             .name("tf-test-gcnv-network-peering")
  *             .description("test description")
  *             .vmwareEngineNetwork(cluster_nw.id())
@@ -493,7 +493,7 @@ import javax.annotation.Nullable;
  * 
  *         // Create a netapp volume with delete protection enabled
  *         //## Use ip range of private cloud service subnet in the 'export_policy'
- *         var testVolume = new Volume("testVolume", VolumeArgs.builder()
+ *         var testVolume = new Volume("test_volume", VolumeArgs.builder()
  *             .location("us-west1")
  *             .name("tf-test-test-volume")
  *             .capacityGib("100")
@@ -518,7 +518,7 @@ import javax.annotation.Nullable;
  *             .restrictedActions("DELETE")
  *             .build());
  * 
- *         var testFsDatastore = new Datastore("testFsDatastore", DatastoreArgs.builder()
+ *         var testFsDatastore = new Datastore("test_fs_datastore", DatastoreArgs.builder()
  *             .name("ext-fs-datastore")
  *             .location("us-west1")
  *             .description("example google_file_service.netapp datastore.")

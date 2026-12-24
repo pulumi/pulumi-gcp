@@ -111,7 +111,7 @@ import javax.annotation.Nullable;
  *                         .expression(Output.tuple(project.orgId(), test_access.name()).applyValue(values -> {
  *                             var orgId = values.t1;
  *                             var name = values.t2;
- *                             return String.format("request.matchAccessLevels('%s', ['%s'])", orgId,name);
+ *                             return String.format("request.matchAccessLevels('%s', ['%s'])", orgId, name);
  *                         }))
  *                         .build())
  *                     .build())

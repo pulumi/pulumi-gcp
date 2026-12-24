@@ -60,7 +60,7 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var tensorboardExperiment = new AiTensorboardExperiment("tensorboardExperiment", AiTensorboardExperimentArgs.builder()
+ *         var tensorboardExperiment = new AiTensorboardExperiment("tensorboard_experiment", AiTensorboardExperimentArgs.builder()
  *             .location("us-central1")
  *             .displayName("sample experiment")
  *             .tensorboard(StdFunctions.basename(BasenameArgs.builder()

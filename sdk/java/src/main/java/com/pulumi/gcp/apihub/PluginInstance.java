@@ -48,7 +48,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var apihubPluginInstanceBasic = new PluginInstance("apihubPluginInstanceBasic", PluginInstanceArgs.builder()
+ *         var apihubPluginInstanceBasic = new PluginInstance("apihub_plugin_instance_basic", PluginInstanceArgs.builder()
  *             .location("us-central1")
  *             .plugin("existing-plugin-id")
  *             .pluginInstanceId("test")

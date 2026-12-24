@@ -207,7 +207,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var statusCode = new UptimeCheckConfig("statusCode", UptimeCheckConfigArgs.builder()
+ *         var statusCode = new UptimeCheckConfig("status_code", UptimeCheckConfigArgs.builder()
  *             .displayName("http-uptime-check")
  *             .timeout("60s")
  *             .httpCheck(UptimeCheckConfigHttpCheckArgs.builder()
@@ -343,7 +343,7 @@ import javax.annotation.Nullable;
  *             .filter("resource.metadata.name=has_substring(}&#92;{@code "foo}&#92;{@code ")")
  *             .build());
  * 
- *         var tcpGroup = new UptimeCheckConfig("tcpGroup", UptimeCheckConfigArgs.builder()
+ *         var tcpGroup = new UptimeCheckConfig("tcp_group", UptimeCheckConfigArgs.builder()
  *             .displayName("tcp-uptime-check")
  *             .timeout("60s")
  *             .tcpCheck(UptimeCheckConfigTcpCheckArgs.builder()
@@ -432,7 +432,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var syntheticMonitor = new UptimeCheckConfig("syntheticMonitor", UptimeCheckConfigArgs.builder()
+ *         var syntheticMonitor = new UptimeCheckConfig("synthetic_monitor", UptimeCheckConfigArgs.builder()
  *             .displayName("synthetic_monitor")
  *             .timeout("60s")
  *             .syntheticMonitor(UptimeCheckConfigSyntheticMonitorArgs.builder()

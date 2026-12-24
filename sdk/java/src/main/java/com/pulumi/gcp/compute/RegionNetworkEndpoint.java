@@ -177,14 +177,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("subnetwork")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultRegionNetworkEndpointGroup = new RegionNetworkEndpointGroup("defaultRegionNetworkEndpointGroup", RegionNetworkEndpointGroupArgs.builder()
+ *         var defaultRegionNetworkEndpointGroup = new RegionNetworkEndpointGroup("default", RegionNetworkEndpointGroupArgs.builder()
  *             .name("portmap-neg")
  *             .region("us-central1")
  *             .network(default_.id())
@@ -197,7 +197,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .networkInterfaces(InstanceNetworkInterfaceArgs.builder()
  *                 .accessConfigs(InstanceNetworkInterfaceAccessConfigArgs.builder()
  *                     .build())
@@ -213,7 +213,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var regionNetworkEndpointPortmap = new RegionNetworkEndpoint("regionNetworkEndpointPortmap", RegionNetworkEndpointArgs.builder()
+ *         var regionNetworkEndpointPortmap = new RegionNetworkEndpoint("region_network_endpoint_portmap", RegionNetworkEndpointArgs.builder()
  *             .regionNetworkEndpointGroup(defaultRegionNetworkEndpointGroup.name())
  *             .region("us-central1")
  *             .instance(defaultInstance.selfLink())

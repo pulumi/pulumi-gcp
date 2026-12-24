@@ -56,17 +56,17 @@ import javax.annotation.Nullable;
  *             .type("SOURCE_TYPE_DISCOVERY_CLIENT")
  *             .build());
  * 
- *         var defaultAccount = new Account("defaultAccount", AccountArgs.builder()
+ *         var defaultAccount = new Account("default", AccountArgs.builder()
  *             .accountId("sa-test")
  *             .displayName("Service Account for Discovery Client")
  *             .build());
  * 
- *         var default2 = new Account("default2", AccountArgs.builder()
+ *         var default2 = new Account("default_2", AccountArgs.builder()
  *             .accountId("sa-test-two")
  *             .displayName("Second Service Account for Discovery Client")
  *             .build());
  * 
- *         var defaultDiscoveryClient = new DiscoveryClient("defaultDiscoveryClient", DiscoveryClientArgs.builder()
+ *         var defaultDiscoveryClient = new DiscoveryClient("default", DiscoveryClientArgs.builder()
  *             .location("us-central1")
  *             .discoveryClientId("discovery-client-test")
  *             .source(default_.id())

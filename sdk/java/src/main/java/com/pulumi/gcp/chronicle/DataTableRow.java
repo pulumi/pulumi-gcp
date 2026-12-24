@@ -53,7 +53,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleDt = new DataTable("exampleDt", DataTableArgs.builder()
+ *         var exampleDt = new DataTable("example_dt", DataTableArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataTableId("terraform_test")
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var exampleRow = new DataTableRow("exampleRow", DataTableRowArgs.builder()
+ *         var exampleRow = new DataTableRow("example_row", DataTableRowArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataTableId(exampleDt.dataTableId())

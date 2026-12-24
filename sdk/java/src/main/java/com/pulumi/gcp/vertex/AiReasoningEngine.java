@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("reasoning-engine")
  *             .description("A basic reasoning engine")
  *             .region("us-central1")
@@ -120,7 +120,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("reasoning-engine")
  *             .description("A basic reasoning engine")
  *             .region("us-central1")
@@ -177,7 +177,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("reasoning-engine")
  *             .description("Deployed with BYOC Dockerfile through Terraform")
  *             .region("us-central1")
@@ -243,14 +243,14 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var vertexArReader = new IAMMember("vertexArReader", IAMMemberArgs.builder()
+ *         var vertexArReader = new IAMMember("vertex_ar_reader", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/artifactregistry.reader")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-aiplatform-re.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
  *         // Provision and retrieve the tenant service agent through another agent
- *         var tenantMdsAiReasoningEngine = new AiReasoningEngine("tenantMdsAiReasoningEngine", AiReasoningEngineArgs.builder()
+ *         var tenantMdsAiReasoningEngine = new AiReasoningEngine("tenant_mds", AiReasoningEngineArgs.builder()
  *             .displayName("reasoning-engine-mds")
  *             .region("us-central1")
  *             .spec(AiReasoningEngineSpecArgs.builder()
@@ -273,7 +273,7 @@ import javax.annotation.Nullable;
  *             .reasoningEngineId(tenantMdsAiReasoningEngine.name())
  *             .build());
  * 
- *         var tenantArReader = new IAMMember("tenantArReader", IAMMemberArgs.builder()
+ *         var tenantArReader = new IAMMember("tenant_ar_reader", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/artifactregistry.reader")
  *             .member(StdFunctions.jsondecode(JsondecodeArgs.builder()
@@ -281,7 +281,7 @@ import javax.annotation.Nullable;
  *                 .build()).applyValue(_invoke -> String.format("serviceAccount:%s", _invoke.result().get("output"))))
  *             .build());
  * 
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("reasoning-engine")
  *             .description("Deployed with BYOC through Terraform")
  *             .region("us-central1")
@@ -354,19 +354,19 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var bucketObjRequirementsTxt = new BucketObject("bucketObjRequirementsTxt", BucketObjectArgs.builder()
+ *         var bucketObjRequirementsTxt = new BucketObject("bucket_obj_requirements_txt", BucketObjectArgs.builder()
  *             .name("requirements.txt")
  *             .bucket(bucket.id())
  *             .source(new FileAsset("./test-fixtures/requirements_adk.txt"))
  *             .build());
  * 
- *         var bucketObjPickle = new BucketObject("bucketObjPickle", BucketObjectArgs.builder()
+ *         var bucketObjPickle = new BucketObject("bucket_obj_pickle", BucketObjectArgs.builder()
  *             .name("code.pkl")
  *             .bucket(bucket.id())
  *             .source(new FileAsset("./test-fixtures/pickle_adk.pkl"))
  *             .build());
  * 
- *         var bucketObjDependenciesTarGz = new BucketObject("bucketObjDependenciesTarGz", BucketObjectArgs.builder()
+ *         var bucketObjDependenciesTarGz = new BucketObject("bucket_obj_dependencies_tar_gz", BucketObjectArgs.builder()
  *             .name("dependencies.tar.gz")
  *             .bucket(bucket.id())
  *             .source(new FileAsset("./test-fixtures/dependencies_adk.tar.gz"))
@@ -384,7 +384,7 @@ import javax.annotation.Nullable;
  *             .network(network.id())
  *             .build());
  * 
- *         var networkAttachment = new NetworkAttachment("networkAttachment", NetworkAttachmentArgs.builder()
+ *         var networkAttachment = new NetworkAttachment("network_attachment", NetworkAttachmentArgs.builder()
  *             .name("network-attachment")
  *             .region("us-central1")
  *             .connectionPreference("ACCEPT_MANUAL")
@@ -393,7 +393,7 @@ import javax.annotation.Nullable;
  * 
  *         // Destroy network attachment 35 minutes after reasoning engine is deleted.
  *         // It guarantees that the network attachment has no more active PSC interfaces.
- *         var wait35Minutes = new Sleep("wait35Minutes", SleepArgs.builder()
+ *         var wait35Minutes = new Sleep("wait_35_minutes", SleepArgs.builder()
  *             .destroyDuration("35m")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(networkAttachment)
@@ -405,7 +405,7 @@ import javax.annotation.Nullable;
  *         // When PSC-I is configured, Agent deletion will fail,
  *         // although the agent will be deleted.
  *         // Bug at https://github.com/pulumi/pulumi-provider-google/issues/25637
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("reasoning-engine")
  *             .description("A basic reasoning engine")
  *             .region("us-central1")
@@ -416,17 +416,17 @@ import javax.annotation.Nullable;
  *                     .dependencyFilesGcsUri(Output.tuple(bucket.url(), bucketObjDependenciesTarGz.name()).applyValue(values -> {
  *                         var url = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/%s", url,name);
+ *                         return String.format("%s/%s", url, name);
  *                     }))
  *                     .pickleObjectGcsUri(Output.tuple(bucket.url(), bucketObjPickle.name()).applyValue(values -> {
  *                         var url = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/%s", url,name);
+ *                         return String.format("%s/%s", url, name);
  *                     }))
  *                     .requirementsGcsUri(Output.tuple(bucket.url(), bucketObjRequirementsTxt.name()).applyValue(values -> {
  *                         var url = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/%s", url,name);
+ *                         return String.format("%s/%s", url, name);
  *                     }))
  *                     .build())
  *                 .deploymentSpec(AiReasoningEngineSpecDeploymentSpecArgs.builder()
@@ -524,16 +524,16 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretVersion = new SecretVersion("secretVersion", SecretVersionArgs.builder()
+ *         var secretVersion = new SecretVersion("secret_version", SecretVersionArgs.builder()
  *             .secret(secret.id())
  *             .secretData("test")
  *             .build());
  * 
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .accountId("sa")
  *             .build());
  * 
- *         var secretAccess = new SecretIamMember("secretAccess", SecretIamMemberArgs.builder()
+ *         var secretAccess = new SecretIamMember("secret_access", SecretIamMemberArgs.builder()
  *             .secretId(secret.id())
  *             .role("roles/secretmanager.secretAccessor")
  *             .member(serviceAccount.member())
@@ -542,26 +542,26 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var saIamObjectViewer = new IAMMember("saIamObjectViewer", IAMMemberArgs.builder()
+ *         var saIamObjectViewer = new IAMMember("sa_iam_object_viewer", IAMMemberArgs.builder()
  *             .role("roles/storage.objectViewer")
  *             .project(project.id())
  *             .member(serviceAccount.member())
  *             .build());
  * 
- *         var saIamAiPlatformUser = new IAMMember("saIamAiPlatformUser", IAMMemberArgs.builder()
+ *         var saIamAiPlatformUser = new IAMMember("sa_iam_ai_platform_user", IAMMemberArgs.builder()
  *             .role("roles/aiplatform.user")
  *             .project(project.id())
  *             .member(serviceAccount.member())
  *             .build());
  * 
- *         var saIamViewer = new IAMMember("saIamViewer", IAMMemberArgs.builder()
+ *         var saIamViewer = new IAMMember("sa_iam_viewer", IAMMemberArgs.builder()
  *             .role("roles/viewer")
  *             .project(project.id())
  *             .member(serviceAccount.member())
  *             .build());
  * 
  *         // Ensure we wait enough time for IAM permissions to be propagated
- *         var wait5Minutes = new Sleep("wait5Minutes", SleepArgs.builder()
+ *         var wait5Minutes = new Sleep("wait_5_minutes", SleepArgs.builder()
  *             .createDuration("5m")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -579,25 +579,25 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var bucketObjRequirementsTxt = new BucketObject("bucketObjRequirementsTxt", BucketObjectArgs.builder()
+ *         var bucketObjRequirementsTxt = new BucketObject("bucket_obj_requirements_txt", BucketObjectArgs.builder()
  *             .name("requirements.txt")
  *             .bucket(bucket.id())
  *             .source(new FileAsset("./test-fixtures/requirements_adk.txt"))
  *             .build());
  * 
- *         var bucketObjPickle = new BucketObject("bucketObjPickle", BucketObjectArgs.builder()
+ *         var bucketObjPickle = new BucketObject("bucket_obj_pickle", BucketObjectArgs.builder()
  *             .name("code.pkl")
  *             .bucket(bucket.id())
  *             .source(new FileAsset("./test-fixtures/pickle_adk.pkl"))
  *             .build());
  * 
- *         var bucketObjDependenciesTarGz = new BucketObject("bucketObjDependenciesTarGz", BucketObjectArgs.builder()
+ *         var bucketObjDependenciesTarGz = new BucketObject("bucket_obj_dependencies_tar_gz", BucketObjectArgs.builder()
  *             .name("dependencies.tar.gz")
  *             .bucket(bucket.id())
  *             .source(new FileAsset("./test-fixtures/dependencies_adk.tar.gz"))
  *             .build());
  * 
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("reasoning-engine")
  *             .description("A basic reasoning engine")
  *             .region("us-central1")
@@ -649,18 +649,18 @@ import javax.annotation.Nullable;
  *                     .dependencyFilesGcsUri(Output.tuple(bucket.url(), bucketObjDependenciesTarGz.name()).applyValue(values -> {
  *                         var url = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/%s", url,name);
+ *                         return String.format("%s/%s", url, name);
  *                     }))
  *                     .pickleObjectGcsUri(Output.tuple(bucket.url(), bucketObjPickle.name()).applyValue(values -> {
  *                         var url = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/%s", url,name);
+ *                         return String.format("%s/%s", url, name);
  *                     }))
  *                     .pythonVersion("3.11")
  *                     .requirementsGcsUri(Output.tuple(bucket.url(), bucketObjRequirementsTxt.name()).applyValue(values -> {
  *                         var url = values.t1;
  *                         var name = values.t2;
- *                         return String.format("%s/%s", url,name);
+ *                         return String.format("%s/%s", url, name);
  *                     }))
  *                     .build())
  *                 .build())
@@ -733,7 +733,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("re-ctx-spec")
  *             .description("Reasoning engine with context spec")
  *             .region("us-central1")
@@ -962,7 +962,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("re-gran-ttl")
  *             .description("Reasoning engine with granular ttl")
  *             .region("us-central1")
@@ -1019,7 +1019,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var reasoningEngine = new AiReasoningEngine("reasoningEngine", AiReasoningEngineArgs.builder()
+ *         var reasoningEngine = new AiReasoningEngine("reasoning_engine", AiReasoningEngineArgs.builder()
  *             .displayName("re-traffic-cfg")
  *             .description("Reasoning engine with traffic config")
  *             .region("us-central1")

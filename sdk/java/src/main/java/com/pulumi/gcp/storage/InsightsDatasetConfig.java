@@ -65,7 +65,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var configIncludes = new InsightsDatasetConfig("configIncludes", InsightsDatasetConfigArgs.builder()
+ *         var configIncludes = new InsightsDatasetConfig("config_includes", InsightsDatasetConfigArgs.builder()
  *             .location("us-central1")
  *             .datasetConfigId("my_config_includes")
  *             .retentionPeriodDays(1)
@@ -128,7 +128,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var configExcludes = new InsightsDatasetConfig("configExcludes", InsightsDatasetConfigArgs.builder()
+ *         var configExcludes = new InsightsDatasetConfig("config_excludes", InsightsDatasetConfigArgs.builder()
  *             .location("us-central1")
  *             .datasetConfigId("my_config_excludes")
  *             .retentionPeriodDays(1)

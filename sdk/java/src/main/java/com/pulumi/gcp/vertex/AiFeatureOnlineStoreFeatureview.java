@@ -91,28 +91,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .datasetId(tf_test_dataset.datasetId())
  *             .tableId("example_feature_view")
- *             .schema("""
- *   [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "entity_id}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Test default entity_id}&#92;{@code "
- *   }}{@code ,
- *     }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "test_entity_column}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "description}&#92;{@code ": }&#92;{@code "test secondary entity column}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_timestamp}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "TIMESTAMP}&#92;{@code ",
- *     }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Default timestamp value}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("  [}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "entity_id}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Test default entity_id}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n    }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "test_entity_column}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "test secondary entity column}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_timestamp}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "TIMESTAMP}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Default timestamp value}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
  *         var featureview = new AiFeatureOnlineStoreFeatureview("featureview", AiFeatureOnlineStoreFeatureviewArgs.builder()
@@ -127,7 +106,7 @@ import javax.annotation.Nullable;
  *                     var project = values.t1;
  *                     var datasetId = values.t2;
  *                     var tableId = values.t3;
- *                     return String.format("bq://%s.%s.%s", project,datasetId,tableId);
+ *                     return String.format("bq://%s.%s.%s", project, datasetId, tableId);
  *                 }}{@code ))
  *                 .entityIdColumns("test_entity_column")
  *                 .build())
@@ -195,39 +174,21 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var sampleDataset = new Dataset("sampleDataset", DatasetArgs.builder()
+ *         var sampleDataset = new Dataset("sample_dataset", DatasetArgs.builder()
  *             .datasetId("example_feature_view_feature_registry")
  *             .friendlyName("test")
  *             .description("This is a test description")
  *             .location("US")
  *             .build());
  * 
- *         var sampleTable = new Table("sampleTable", TableArgs.builder()
+ *         var sampleTable = new Table("sample_table", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(sampleDataset.datasetId())
  *             .tableId("example_feature_view_feature_registry")
- *             .schema("""
- * [
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_id}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "example_feature_view_feature_registry}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_timestamp}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "TIMESTAMP}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_id}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "example_feature_view_feature_registry}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_timestamp}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "TIMESTAMP}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
- *         var sampleFeatureGroup = new AiFeatureGroup("sampleFeatureGroup", AiFeatureGroupArgs.builder()
+ *         var sampleFeatureGroup = new AiFeatureGroup("sample_feature_group", AiFeatureGroupArgs.builder()
  *             .name("example_feature_view_feature_registry")
  *             .description("A sample feature group")
  *             .region("us-central1")
@@ -238,14 +199,14 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var datasetId = values.t2;
  *                         var tableId = values.t3;
- *                         return String.format("bq://%s.%s.%s", project,datasetId,tableId);
+ *                         return String.format("bq://%s.%s.%s", project, datasetId, tableId);
  *                     }}{@code ))
  *                     .build())
  *                 .entityIdColumns("feature_id")
  *                 .build())
  *             .build());
  * 
- *         var sampleFeature = new AiFeatureGroupFeature("sampleFeature", AiFeatureGroupFeatureArgs.builder()
+ *         var sampleFeature = new AiFeatureGroupFeature("sample_feature", AiFeatureGroupFeatureArgs.builder()
  *             .name("example_feature_view_feature_registry")
  *             .region("us-central1")
  *             .featureGroup(sampleFeatureGroup.name())
@@ -253,7 +214,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var featureviewFeatureregistry = new AiFeatureOnlineStoreFeatureview("featureviewFeatureregistry", AiFeatureOnlineStoreFeatureviewArgs.builder()
+ *         var featureviewFeatureregistry = new AiFeatureOnlineStoreFeatureview("featureview_featureregistry", AiFeatureOnlineStoreFeatureviewArgs.builder()
  *             .name("example_feature_view_feature_registry")
  *             .region("us-central1")
  *             .featureOnlineStore(featureonlinestore.name())
@@ -336,7 +297,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
@@ -365,7 +326,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(vertexai)
  *                 .build());
  * 
- *         var sampleDataset = new Dataset("sampleDataset", DatasetArgs.builder()
+ *         var sampleDataset = new Dataset("sample_dataset", DatasetArgs.builder()
  *             .datasetId("example_cross_project_featureview")
  *             .friendlyName("test")
  *             .description("This is a test description")
@@ -381,38 +342,20 @@ import javax.annotation.Nullable;
  *                 .dependsOn(featureonlinestore)
  *                 .build());
  * 
- *         var wait30Seconds = new Sleep("wait30Seconds", SleepArgs.builder()
+ *         var wait30Seconds = new Sleep("wait_30_seconds", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(viewer)
  *                 .build());
  * 
- *         var sampleTable = new Table("sampleTable", TableArgs.builder()
+ *         var sampleTable = new Table("sample_table", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(sampleDataset.datasetId())
  *             .tableId("example_cross_project_featureview")
- *             .schema("""
- * [
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_id}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "example_cross_project_featureview}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *         }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_timestamp}&#92;{@code ",
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "TIMESTAMP}&#92;{@code ",
- *         }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *     }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_id}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "example_cross_project_featureview}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n        }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_timestamp}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "TIMESTAMP}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
- *         var sampleFeatureGroup = new AiFeatureGroup("sampleFeatureGroup", AiFeatureGroupArgs.builder()
+ *         var sampleFeatureGroup = new AiFeatureGroup("sample_feature_group", AiFeatureGroupArgs.builder()
  *             .name("example_cross_project_featureview")
  *             .description("A sample feature group")
  *             .region("us-central1")
@@ -423,14 +366,14 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var datasetId = values.t2;
  *                         var tableId = values.t3;
- *                         return String.format("bq://%s.%s.%s", project,datasetId,tableId);
+ *                         return String.format("bq://%s.%s.%s", project, datasetId, tableId);
  *                     }}{@code ))
  *                     .build())
  *                 .entityIdColumns("feature_id")
  *                 .build())
  *             .build());
  * 
- *         var sampleFeature = new AiFeatureGroupFeature("sampleFeature", AiFeatureGroupFeatureArgs.builder()
+ *         var sampleFeature = new AiFeatureGroupFeature("sample_feature", AiFeatureGroupFeatureArgs.builder()
  *             .name("example_cross_project_featureview")
  *             .region("us-central1")
  *             .featureGroup(sampleFeatureGroup.name())
@@ -438,7 +381,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("label-one", "value-one"))
  *             .build());
  * 
- *         var crossProjectFeatureview = new AiFeatureOnlineStoreFeatureview("crossProjectFeatureview", AiFeatureOnlineStoreFeatureviewArgs.builder()
+ *         var crossProjectFeatureview = new AiFeatureOnlineStoreFeatureview("cross_project_featureview", AiFeatureOnlineStoreFeatureviewArgs.builder()
  *             .name("example_cross_project_featureview")
  *             .project(project.projectId())
  *             .region("us-central1")
@@ -524,55 +467,10 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .datasetId(tf_test_dataset.datasetId())
  *             .tableId("example_feature_view_vector_search")
- *             .schema("""
- * [
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "test_primary_id}&#92;{@code ",
- *   }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *   }&#92;{@code "description}&#92;{@code ": }&#92;{@code "primary test id}&#92;{@code "
- * }}{@code ,
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "embedding}&#92;{@code ",
- *   }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REPEATED}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "FLOAT}&#92;{@code ",
- *   }&#92;{@code "description}&#92;{@code ": }&#92;{@code "embedding column for primary_id column}&#92;{@code "
- * }}{@code ,
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "country}&#92;{@code ",
- *   }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *   }&#92;{@code "description}&#92;{@code ": }&#92;{@code "country}&#92;{@code "
- * }}{@code ,
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "test_crowding_column}&#92;{@code ",
- *   }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "INTEGER}&#92;{@code ",
- *   }&#92;{@code "description}&#92;{@code ": }&#92;{@code "test crowding column}&#92;{@code "
- * }}{@code ,
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "entity_id}&#92;{@code ",
- *   }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *   }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Test default entity_id}&#92;{@code "
- * }}{@code ,
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "test_entity_column}&#92;{@code ",
- *   }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *   }&#92;{@code "description}&#92;{@code ": }&#92;{@code "test secondary entity column}&#92;{@code "
- * }}{@code ,
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "feature_timestamp}&#92;{@code ",
- *   }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "TIMESTAMP}&#92;{@code ",
- *   }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Default timestamp value}&#92;{@code "
- * }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "test_primary_id}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "primary test id}&#92;&#92;&#92;{@code "}&#92;{@code n}}{@code ,}&#92;{@code n}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "embedding}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REPEATED}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "FLOAT}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "embedding column for primary_id column}&#92;&#92;&#92;{@code "}&#92;{@code n}}{@code ,}&#92;{@code n}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "country}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "country}&#92;&#92;&#92;{@code "}&#92;{@code n}}{@code ,}&#92;{@code n}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "test_crowding_column}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "INTEGER}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "test crowding column}&#92;&#92;&#92;{@code "}&#92;{@code n}}{@code ,}&#92;{@code n}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "entity_id}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Test default entity_id}&#92;&#92;&#92;{@code "}&#92;{@code n}}{@code ,}&#92;{@code n}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "test_entity_column}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "test secondary entity column}&#92;&#92;&#92;{@code "}&#92;{@code n}}{@code ,}&#92;{@code n}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "feature_timestamp}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "TIMESTAMP}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Default timestamp value}&#92;&#92;&#92;{@code "}&#92;{@code n}}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
- *         var featureviewVectorSearch = new AiFeatureOnlineStoreFeatureview("featureviewVectorSearch", AiFeatureOnlineStoreFeatureviewArgs.builder()
+ *         var featureviewVectorSearch = new AiFeatureOnlineStoreFeatureview("featureview_vector_search", AiFeatureOnlineStoreFeatureviewArgs.builder()
  *             .name("example_feature_view_vector_search")
  *             .region("us-central1")
  *             .featureOnlineStore(featureonlinestore.name())
@@ -584,7 +482,7 @@ import javax.annotation.Nullable;
  *                     var project = values.t1;
  *                     var datasetId = values.t2;
  *                     var tableId = values.t3;
- *                     return String.format("bq://%s.%s.%s", project,datasetId,tableId);
+ *                     return String.format("bq://%s.%s.%s", project, datasetId, tableId);
  *                 }}{@code ))
  *                 .entityIdColumns("test_entity_column")
  *                 .build())

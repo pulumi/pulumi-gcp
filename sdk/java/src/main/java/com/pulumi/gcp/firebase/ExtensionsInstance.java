@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var resizeImage = new ExtensionsInstance("resizeImage", ExtensionsInstanceArgs.builder()
+ *         var resizeImage = new ExtensionsInstance("resize_image", ExtensionsInstanceArgs.builder()
  *             .project("my-project-name")
  *             .instanceId("storage-resize-images")
  *             .config(ExtensionsInstanceConfigArgs.builder()

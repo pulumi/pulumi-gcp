@@ -56,23 +56,23 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var connection = new Connection("connection", ConnectionArgs.builder()
  *             .connectionId("my-connection")
  *             .location("US")
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .cloudResource(ConnectionCloudResourceArgs.builder()
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -105,12 +105,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var instance = new DatabaseInstance("instance", DatabaseInstanceArgs.builder()
  *             .name("my-database-instance")
  *             .databaseVersion("POSTGRES_11")
@@ -138,7 +138,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         var connection = new Connection("connection", ConnectionArgs.builder()
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .location("US")
  *             .cloudSql(ConnectionCloudSqlArgs.builder()
@@ -152,8 +152,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -186,12 +186,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var instance = new DatabaseInstance("instance", DatabaseInstanceArgs.builder()
  *             .name("my-database-instance")
  *             .databaseVersion("POSTGRES_11")
@@ -221,7 +221,7 @@ import javax.annotation.Nullable;
  *         var connection = new Connection("connection", ConnectionArgs.builder()
  *             .connectionId("my-connection")
  *             .location("US")
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .cloudSql(ConnectionCloudSqlArgs.builder()
  *                 .instanceId(instance.connectionName())
@@ -234,8 +234,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -259,16 +259,16 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var connection = new Connection("connection", ConnectionArgs.builder()
  *             .connectionId("my-connection")
  *             .location("aws-us-east-1")
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .aws(ConnectionAwsArgs.builder()
  *                 .accessRole(ConnectionAwsAccessRoleArgs.builder()
@@ -277,8 +277,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -301,16 +301,16 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var connection = new Connection("connection", ConnectionArgs.builder()
  *             .connectionId("my-connection")
  *             .location("azure-eastus2")
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .azure(ConnectionAzureArgs.builder()
  *                 .customerTenantId("customer-tenant-id")
@@ -318,8 +318,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -342,16 +342,16 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var connection = new Connection("connection", ConnectionArgs.builder()
  *             .connectionId("my-connection")
  *             .location("US")
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .cloudSpanner(ConnectionCloudSpannerArgs.builder()
  *                 .database("projects/project/instances/instance/databases/database")
@@ -359,8 +359,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -383,16 +383,16 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var connection = new Connection("connection", ConnectionArgs.builder()
  *             .connectionId("my-connection")
  *             .location("US")
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .cloudSpanner(ConnectionCloudSpannerArgs.builder()
  *                 .database("projects/project/instances/instance/databases/database")
@@ -402,8 +402,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -433,12 +433,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var basic = new Cluster("basic", ClusterArgs.builder()
  *             .name("my-connection")
  *             .region("us-central1")
@@ -459,7 +459,7 @@ import javax.annotation.Nullable;
  *         var connection = new Connection("connection", ConnectionArgs.builder()
  *             .connectionId("my-connection")
  *             .location("US")
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .spark(ConnectionSparkArgs.builder()
  *                 .sparkHistoryServerConfig(ConnectionSparkSparkHistoryServerConfigArgs.builder()
@@ -468,8 +468,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -539,12 +539,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var instance = new DatabaseInstance("instance", DatabaseInstanceArgs.builder()
  *             .name("my-database-instance")
  *             .region("us-central1")
@@ -567,7 +567,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         var bq_connection_cmek = new Connection("bq-connection-cmek", ConnectionArgs.builder()
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .location("US")
  *             .kmsKeyName("projects/project/locations/us-central1/keyRings/us-central1/cryptoKeys/bq-key")
@@ -582,8 +582,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -614,12 +614,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var instance = new DatabaseInstance("instance", DatabaseInstanceArgs.builder()
  *             .name("my-database-instance")
  *             .region("us-central1")
@@ -642,7 +642,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         var bq_connection_cmek = new Connection("bq-connection-cmek", ConnectionArgs.builder()
- *             .friendlyName("👋")
+ *             .friendlyName("}&#92;{@code ud83d}&#92;{@code udc4b")
  *             .description("a riveting description")
  *             .location("US")
  *             .kmsKeyName("projects/project/locations/us-central1/keyRings/us-central1/cryptoKeys/bq-key")
@@ -658,8 +658,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -701,13 +701,13 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("alloydb-network")
  *             .build());
  * 
  *         final var namePrefix = "my-connection";
  * 
- *         var defaultCluster = new Cluster("defaultCluster", ClusterArgs.builder()
+ *         var defaultCluster = new Cluster("default", ClusterArgs.builder()
  *             .clusterId(String.format("%s-alloydb-cluster", namePrefix))
  *             .location("us-central1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -719,7 +719,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .cluster(defaultCluster.name())
  *             .instanceId(String.format("%s-alloydb-instance", namePrefix))
  *             .instanceType("PRIMARY")

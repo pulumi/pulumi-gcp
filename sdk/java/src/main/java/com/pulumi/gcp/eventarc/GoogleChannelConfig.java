@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .keyRing(testKeyRing.id())
  *             .build());
  * 
- *         var keyMember = new CryptoKeyIAMMember("keyMember", CryptoKeyIAMMemberArgs.builder()
+ *         var keyMember = new CryptoKeyIAMMember("key_member", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(key.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-eventarc.iam.gserviceaccount.com", testProject.number()))

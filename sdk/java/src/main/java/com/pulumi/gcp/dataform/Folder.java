@@ -49,7 +49,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataformFolderBasic = new Folder("dataformFolderBasic", FolderArgs.builder()
+ *         var dataformFolderBasic = new Folder("dataform_folder_basic", FolderArgs.builder()
  *             .region("us-central1")
  *             .displayName("Basic Folder-_40289")
  *             .build());
@@ -83,12 +83,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataformFolderRoot = new Folder("dataformFolderRoot", FolderArgs.builder()
+ *         var dataformFolderRoot = new Folder("dataform_folder_root", FolderArgs.builder()
  *             .region("us-central1")
  *             .displayName("Root Folder-_33395")
  *             .build());
  * 
- *         var dataformFolderFull = new Folder("dataformFolderFull", FolderArgs.builder()
+ *         var dataformFolderFull = new Folder("dataform_folder_full", FolderArgs.builder()
  *             .region("us-central1")
  *             .displayName("Nested Folder-_76044")
  *             .containingFolder(dataformFolderRoot.id())

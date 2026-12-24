@@ -86,7 +86,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-authority")
@@ -123,11 +123,11 @@ import javax.annotation.Nullable;
  *             .ignoreActiveCertificatesOnDeletion(true)
  *             .build());
  * 
- *         var certKey = new PrivateKey("certKey", PrivateKeyArgs.builder()
+ *         var certKey = new PrivateKey("cert_key", PrivateKeyArgs.builder()
  *             .algorithm("RSA")
  *             .build());
  * 
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthority(defaultAuthority.certificateAuthorityId())
@@ -250,7 +250,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var defaultCertificateTemplate = new CertificateTemplate("defaultCertificateTemplate", CertificateTemplateArgs.builder()
+ *         var defaultCertificateTemplate = new CertificateTemplate("default", CertificateTemplateArgs.builder()
  *             .location("us-central1")
  *             .name("my-certificate-template")
  *             .description("An updated sample certificate template")
@@ -321,7 +321,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-authority")
@@ -358,7 +358,7 @@ import javax.annotation.Nullable;
  *             .ignoreActiveCertificatesOnDeletion(true)
  *             .build());
  * 
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthority(defaultAuthority.certificateAuthorityId())
@@ -421,7 +421,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-authority")
@@ -458,7 +458,7 @@ import javax.annotation.Nullable;
  *             .ignoreActiveCertificatesOnDeletion(true)
  *             .build());
  * 
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthority(defaultAuthority.certificateAuthorityId())
@@ -530,7 +530,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-authority")
@@ -569,7 +569,7 @@ import javax.annotation.Nullable;
  *             .ignoreActiveCertificatesOnDeletion(true)
  *             .build());
  * 
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .name("my-certificate")
@@ -673,7 +673,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-authority")
@@ -712,7 +712,7 @@ import javax.annotation.Nullable;
  *             .ignoreActiveCertificatesOnDeletion(true)
  *             .build());
  * 
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .name("my-certificate")
@@ -818,7 +818,7 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-authority")
@@ -856,7 +856,7 @@ import javax.annotation.Nullable;
  *             .ignoreActiveCertificatesOnDeletion(true)
  *             .build());
  * 
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .name("my-certificate")
@@ -957,7 +957,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-authority")
@@ -994,7 +994,7 @@ import javax.annotation.Nullable;
  *             .ignoreActiveCertificatesOnDeletion(true)
  *             .build());
  * 
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .location("us-central1")
  *             .pool(default_.name())
  *             .certificateAuthority(defaultAuthority.certificateAuthorityId())

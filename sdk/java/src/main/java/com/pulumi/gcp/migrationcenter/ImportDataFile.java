@@ -55,13 +55,13 @@ import javax.annotation.Nullable;
  *             .type("SOURCE_TYPE_CUSTOM")
  *             .build());
  * 
- *         var defaultImportJob = new ImportJob("defaultImportJob", ImportJobArgs.builder()
+ *         var defaultImportJob = new ImportJob("default", ImportJobArgs.builder()
  *             .location("us-central1")
  *             .importJobId("import-job-test")
  *             .assetSource(default_.id())
  *             .build());
  * 
- *         var defaultImportDataFile = new ImportDataFile("defaultImportDataFile", ImportDataFileArgs.builder()
+ *         var defaultImportDataFile = new ImportDataFile("default", ImportDataFileArgs.builder()
  *             .location("us-central1")
  *             .importJob(defaultImportJob.importJobId())
  *             .importDataFileId("import-data-file-test")

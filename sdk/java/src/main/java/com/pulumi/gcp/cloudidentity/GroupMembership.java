@@ -83,7 +83,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("cloudidentity.googleapis.com/groups.discussion_forum", ""))
  *             .build());
  * 
- *         var cloudIdentityGroupMembershipBasic = new GroupMembership("cloudIdentityGroupMembershipBasic", GroupMembershipArgs.builder()
+ *         var cloudIdentityGroupMembershipBasic = new GroupMembership("cloud_identity_group_membership_basic", GroupMembershipArgs.builder()
  *             .group(group.id())
  *             .preferredMemberKey(GroupMembershipPreferredMemberKeyArgs.builder()
  *                 .id(child_group.groupKey().applyValue(_groupKey -> _groupKey.id()))
@@ -136,7 +136,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("cloudidentity.googleapis.com/groups.discussion_forum", ""))
  *             .build());
  * 
- *         var cloudIdentityGroupMembershipBasic = new GroupMembership("cloudIdentityGroupMembershipBasic", GroupMembershipArgs.builder()
+ *         var cloudIdentityGroupMembershipBasic = new GroupMembership("cloud_identity_group_membership_basic", GroupMembershipArgs.builder()
  *             .group(group.id())
  *             .preferredMemberKey(GroupMembershipPreferredMemberKeyArgs.builder()
  *                 .id("cloud_identity_user}{@literal @}{@code example.com")

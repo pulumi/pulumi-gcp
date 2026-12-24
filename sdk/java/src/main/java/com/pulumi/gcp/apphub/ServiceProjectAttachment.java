@@ -48,14 +48,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serviceProject = new Project("serviceProject", ProjectArgs.builder()
+ *         var serviceProject = new Project("service_project", ProjectArgs.builder()
  *             .projectId("project-1")
  *             .name("Service Project")
  *             .orgId("123456789")
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait120s = new Sleep("wait120s", SleepArgs.builder()
+ *         var wait120s = new Sleep("wait_120s", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(serviceProject)
@@ -101,14 +101,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var serviceProjectFull = new Project("serviceProjectFull", ProjectArgs.builder()
+ *         var serviceProjectFull = new Project("service_project_full", ProjectArgs.builder()
  *             .projectId("project-1")
  *             .name("Service Project Full")
  *             .orgId("123456789")
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait120s = new Sleep("wait120s", SleepArgs.builder()
+ *         var wait120s = new Sleep("wait_120s", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(serviceProjectFull)

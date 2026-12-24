@@ -48,7 +48,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultPreferenceSet = new PreferenceSet("defaultPreferenceSet", PreferenceSetArgs.builder()
+ *         var defaultPreferenceSet = new PreferenceSet("default", PreferenceSetArgs.builder()
  *             .location("us-central1")
  *             .preferenceSetId("pref-set-test")
  *             .description("Terraform integration test description")

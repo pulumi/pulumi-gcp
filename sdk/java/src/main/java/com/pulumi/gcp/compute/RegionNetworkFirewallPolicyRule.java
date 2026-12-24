@@ -65,7 +65,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var basicRegionalNetworksecurityAddressGroup = new AddressGroup("basicRegionalNetworksecurityAddressGroup", AddressGroupArgs.builder()
+ *         var basicRegionalNetworksecurityAddressGroup = new AddressGroup("basic_regional_networksecurity_address_group", AddressGroupArgs.builder()
  *             .name("address-group")
  *             .parent("projects/my-project-name")
  *             .description("Sample regional networksecurity_address_group")
@@ -75,18 +75,18 @@ import javax.annotation.Nullable;
  *             .capacity(100)
  *             .build());
  * 
- *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basicRegionalNetworkFirewallPolicy", RegionNetworkFirewallPolicyArgs.builder()
+ *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basic_regional_network_firewall_policy", RegionNetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample regional network firewall policy")
  *             .project("my-project-name")
  *             .region("us-west1")
  *             .build());
  * 
- *         var basicNetwork = new Network("basicNetwork", NetworkArgs.builder()
+ *         var basicNetwork = new Network("basic_network", NetworkArgs.builder()
  *             .name("network")
  *             .build());
  * 
- *         var basicKey = new TagKey("basicKey", TagKeyArgs.builder()
+ *         var basicKey = new TagKey("basic_key", TagKeyArgs.builder()
  *             .description("For keyname resources.")
  *             .parent("organizations/123456789")
  *             .purpose("GCE_FIREWALL")
@@ -94,7 +94,7 @@ import javax.annotation.Nullable;
  *             .purposeData(Map.of("network", basicNetwork.name().applyValue(_name -> String.format("my-project-name/%s", _name))))
  *             .build());
  * 
- *         var basicValue = new TagValue("basicValue", TagValueArgs.builder()
+ *         var basicValue = new TagValue("basic_value", TagValueArgs.builder()
  *             .description("For valuename resources.")
  *             .parent(basicKey.id())
  *             .shortName("tag-value")
@@ -159,7 +159,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basicRegionalNetworkFirewallPolicy", RegionNetworkFirewallPolicyArgs.builder()
+ *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basic_regional_network_firewall_policy", RegionNetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample regional network firewall policy")
  *             .project("my-project-name")
@@ -220,7 +220,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basicRegionalNetworkFirewallPolicy", RegionNetworkFirewallPolicyArgs.builder()
+ *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basic_regional_network_firewall_policy", RegionNetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample regional network firewall policy")
  *             .project("my-project-name")
@@ -284,7 +284,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basicRegionalNetworkFirewallPolicy", RegionNetworkFirewallPolicyArgs.builder()
+ *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basic_regional_network_firewall_policy", RegionNetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample regional network firewall policy")
  *             .project("my-project-name")
@@ -343,7 +343,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basicRegionalNetworkFirewallPolicy", RegionNetworkFirewallPolicyArgs.builder()
+ *         var basicRegionalNetworkFirewallPolicy = new RegionNetworkFirewallPolicy("basic_regional_network_firewall_policy", RegionNetworkFirewallPolicyArgs.builder()
  *             .name("fw-policy")
  *             .description("Sample regional network firewall policy")
  *             .project("my-project-name")
@@ -411,7 +411,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var fwPolicy = new RegionNetworkFirewallPolicy("fwPolicy", RegionNetworkFirewallPolicyArgs.builder()
+ *         var fwPolicy = new RegionNetworkFirewallPolicy("fw_policy", RegionNetworkFirewallPolicyArgs.builder()
  *             .name("simple-fw-policy")
  *             .region("us-central1")
  *             .build());
@@ -423,7 +423,7 @@ import javax.annotation.Nullable;
  *             .attachmentTarget(net.selfLink())
  *             .build());
  * 
- *         var internalManagedLbRule = new RegionNetworkFirewallPolicyRule("internalManagedLbRule", RegionNetworkFirewallPolicyRuleArgs.builder()
+ *         var internalManagedLbRule = new RegionNetworkFirewallPolicyRule("internal_managed_lb_rule", RegionNetworkFirewallPolicyRuleArgs.builder()
  *             .region("us-central1")
  *             .firewallPolicy(fwPolicy.name())
  *             .priority(1000)

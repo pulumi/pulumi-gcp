@@ -344,12 +344,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var customTestNetwork = new Network("customTestNetwork", NetworkArgs.builder()
+ *         var customTestNetwork = new Network("custom_test", NetworkArgs.builder()
  *             .name("run-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var customTest = new Subnetwork("customTest", SubnetworkArgs.builder()
+ *         var customTest = new Subnetwork("custom_test", SubnetworkArgs.builder()
  *             .name("run-subnetwork")
  *             .ipCidrRange("10.2.0.0/28")
  *             .region("us-central1")

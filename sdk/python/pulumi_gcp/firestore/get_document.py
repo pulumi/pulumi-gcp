@@ -194,7 +194,7 @@ def get_document(collection: Optional[_builtins.str] = None,
 def get_document_output(collection: pulumi.Input[Optional[_builtins.str]] = None,
                         database: pulumi.Input[Optional[_builtins.str]] = None,
                         document_id: pulumi.Input[Optional[_builtins.str]] = None,
-                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                        project: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDocumentResult]:
     """
     Reads a document from a Firestore database.

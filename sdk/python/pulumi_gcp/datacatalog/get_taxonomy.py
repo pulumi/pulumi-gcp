@@ -157,7 +157,7 @@ def get_taxonomy(display_name: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         region=pulumi.get(__ret__, 'region'))
 def get_taxonomy_output(display_name: pulumi.Input[Optional[_builtins.str]] = None,
-                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                        project: pulumi.Input[Optional[_builtins.str]] = None,
                         region: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTaxonomyResult]:
     """

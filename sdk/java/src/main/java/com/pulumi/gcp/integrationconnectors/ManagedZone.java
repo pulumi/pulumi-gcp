@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var targetProject = new Project("targetProject", ProjectArgs.builder()
+ *         var targetProject = new Project("target_project", ProjectArgs.builder()
  *             .projectId("tf-test_31660")
  *             .name("tf-test_97962")
  *             .orgId("123456789")
@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *         final var testProject = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var dnsPeerBinding = new IAMMember("dnsPeerBinding", IAMMemberArgs.builder()
+ *         var dnsPeerBinding = new IAMMember("dns_peer_binding", IAMMemberArgs.builder()
  *             .project(targetProject.projectId())
  *             .role("roles/dns.peer")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-connectors.iam.gserviceaccount.com", testProject.number()))

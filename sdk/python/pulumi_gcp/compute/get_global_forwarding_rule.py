@@ -391,7 +391,7 @@ def get_global_forwarding_rule(name: Optional[_builtins.str] = None,
         subnetwork=pulumi.get(__ret__, 'subnetwork'),
         target=pulumi.get(__ret__, 'target'))
 def get_global_forwarding_rule_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                      project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                      project: pulumi.Input[Optional[_builtins.str]] = None,
                                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetGlobalForwardingRuleResult]:
     """
     Get a global forwarding rule within GCE from its name.

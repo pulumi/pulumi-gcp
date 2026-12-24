@@ -170,12 +170,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("backup-key")
  *             .location("us-east1")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("backup-key")
  *             .keyRing(keyRing.id())
  *             .build());
@@ -407,7 +407,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var rpoDailyWindow = new BackupPlan("rpoDailyWindow", BackupPlanArgs.builder()
+ *         var rpoDailyWindow = new BackupPlan("rpo_daily_window", BackupPlanArgs.builder()
  *             .name("rpo-daily-window")
  *             .cluster("projects/my-project-name/locations/us-east1/clusters/rpo-daily-cluster")
  *             .location("us-east1")
@@ -487,7 +487,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var rpoWeeklyWindow = new BackupPlan("rpoWeeklyWindow", BackupPlanArgs.builder()
+ *         var rpoWeeklyWindow = new BackupPlan("rpo_weekly_window", BackupPlanArgs.builder()
  *             .name("rpo-weekly-window")
  *             .cluster("projects/my-project-name/locations/us-east1/clusters/rpo-weekly-cluster")
  *             .location("us-east1")

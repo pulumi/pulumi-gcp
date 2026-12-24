@@ -232,10 +232,10 @@ def get_version(location: Optional[_builtins.str] = None,
         view=pulumi.get(__ret__, 'view'))
 def get_version_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                        package_name: pulumi.Input[Optional[_builtins.str]] = None,
-                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       project: pulumi.Input[Optional[_builtins.str]] = None,
                        repository_id: pulumi.Input[Optional[_builtins.str]] = None,
                        version_name: pulumi.Input[Optional[_builtins.str]] = None,
-                       view: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       view: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetVersionResult]:
     """
     This data source fetches information of a version from a provided Artifact Registry repository.

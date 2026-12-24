@@ -52,7 +52,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = OrganizationsFunctions.getOrganization(GetOrganizationArgs.builder()
+ *         final var default_ = OrganizationsFunctions.getOrganization(GetOrganizationArgs.builder()
  *             .organization("123456789")
  *             .build());
  * 

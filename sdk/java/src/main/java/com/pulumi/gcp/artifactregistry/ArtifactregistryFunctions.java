@@ -105,7 +105,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myRepo = new Repository("myRepo", RepositoryArgs.builder()
+     *         var myRepo = new Repository("my_repo", RepositoryArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .format("DOCKER")
@@ -170,7 +170,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myRepo = new Repository("myRepo", RepositoryArgs.builder()
+     *         var myRepo = new Repository("my_repo", RepositoryArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .format("DOCKER")
@@ -235,7 +235,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myRepo = new Repository("myRepo", RepositoryArgs.builder()
+     *         var myRepo = new Repository("my_repo", RepositoryArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .format("DOCKER")
@@ -300,7 +300,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myRepo = new Repository("myRepo", RepositoryArgs.builder()
+     *         var myRepo = new Repository("my_repo", RepositoryArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .format("DOCKER")
@@ -365,7 +365,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myRepo = new Repository("myRepo", RepositoryArgs.builder()
+     *         var myRepo = new Repository("my_repo", RepositoryArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .format("DOCKER")
@@ -789,13 +789,13 @@ public final class ArtifactregistryFunctions {
      *         final var available = ArtifactregistryFunctions.getLocations(GetLocationsArgs.builder()
      *             .build());
      * 
-     *         var repoOne = new Repository("repoOne", RepositoryArgs.builder()
+     *         var repoOne = new Repository("repo_one", RepositoryArgs.builder()
      *             .location(available.locations()[0])
      *             .repositoryId("repo-one")
      *             .format("apt")
      *             .build());
      * 
-     *         var repoTwo = new Repository("repoTwo", RepositoryArgs.builder()
+     *         var repoTwo = new Repository("repo_two", RepositoryArgs.builder()
      *             .location(available.locations()[1])
      *             .repositoryId("repo-two")
      *             .format("apt")
@@ -880,13 +880,13 @@ public final class ArtifactregistryFunctions {
      *         final var available = ArtifactregistryFunctions.getLocations(GetLocationsArgs.builder()
      *             .build());
      * 
-     *         var repoOne = new Repository("repoOne", RepositoryArgs.builder()
+     *         var repoOne = new Repository("repo_one", RepositoryArgs.builder()
      *             .location(available.locations()[0])
      *             .repositoryId("repo-one")
      *             .format("apt")
      *             .build());
      * 
-     *         var repoTwo = new Repository("repoTwo", RepositoryArgs.builder()
+     *         var repoTwo = new Repository("repo_two", RepositoryArgs.builder()
      *             .location(available.locations()[1])
      *             .repositoryId("repo-two")
      *             .format("apt")
@@ -971,13 +971,13 @@ public final class ArtifactregistryFunctions {
      *         final var available = ArtifactregistryFunctions.getLocations(GetLocationsArgs.builder()
      *             .build());
      * 
-     *         var repoOne = new Repository("repoOne", RepositoryArgs.builder()
+     *         var repoOne = new Repository("repo_one", RepositoryArgs.builder()
      *             .location(available.locations()[0])
      *             .repositoryId("repo-one")
      *             .format("apt")
      *             .build());
      * 
-     *         var repoTwo = new Repository("repoTwo", RepositoryArgs.builder()
+     *         var repoTwo = new Repository("repo_two", RepositoryArgs.builder()
      *             .location(available.locations()[1])
      *             .repositoryId("repo-two")
      *             .format("apt")
@@ -1062,13 +1062,13 @@ public final class ArtifactregistryFunctions {
      *         final var available = ArtifactregistryFunctions.getLocations(GetLocationsArgs.builder()
      *             .build());
      * 
-     *         var repoOne = new Repository("repoOne", RepositoryArgs.builder()
+     *         var repoOne = new Repository("repo_one", RepositoryArgs.builder()
      *             .location(available.locations()[0])
      *             .repositoryId("repo-one")
      *             .format("apt")
      *             .build());
      * 
-     *         var repoTwo = new Repository("repoTwo", RepositoryArgs.builder()
+     *         var repoTwo = new Repository("repo_two", RepositoryArgs.builder()
      *             .location(available.locations()[1])
      *             .repositoryId("repo-two")
      *             .format("apt")
@@ -1153,13 +1153,13 @@ public final class ArtifactregistryFunctions {
      *         final var available = ArtifactregistryFunctions.getLocations(GetLocationsArgs.builder()
      *             .build());
      * 
-     *         var repoOne = new Repository("repoOne", RepositoryArgs.builder()
+     *         var repoOne = new Repository("repo_one", RepositoryArgs.builder()
      *             .location(available.locations()[0])
      *             .repositoryId("repo-one")
      *             .format("apt")
      *             .build());
      * 
-     *         var repoTwo = new Repository("repoTwo", RepositoryArgs.builder()
+     *         var repoTwo = new Repository("repo_two", RepositoryArgs.builder()
      *             .location(available.locations()[1])
      *             .repositoryId("repo-two")
      *             .format("apt")
@@ -1244,13 +1244,13 @@ public final class ArtifactregistryFunctions {
      *         final var available = ArtifactregistryFunctions.getLocations(GetLocationsArgs.builder()
      *             .build());
      * 
-     *         var repoOne = new Repository("repoOne", RepositoryArgs.builder()
+     *         var repoOne = new Repository("repo_one", RepositoryArgs.builder()
      *             .location(available.locations()[0])
      *             .repositoryId("repo-one")
      *             .format("apt")
      *             .build());
      * 
-     *         var repoTwo = new Repository("repoTwo", RepositoryArgs.builder()
+     *         var repoTwo = new Repository("repo_two", RepositoryArgs.builder()
      *             .location(available.locations()[1])
      *             .repositoryId("repo-two")
      *             .format("apt")
@@ -1335,13 +1335,13 @@ public final class ArtifactregistryFunctions {
      *         final var available = ArtifactregistryFunctions.getLocations(GetLocationsArgs.builder()
      *             .build());
      * 
-     *         var repoOne = new Repository("repoOne", RepositoryArgs.builder()
+     *         var repoOne = new Repository("repo_one", RepositoryArgs.builder()
      *             .location(available.locations()[0])
      *             .repositoryId("repo-one")
      *             .format("apt")
      *             .build());
      * 
-     *         var repoTwo = new Repository("repoTwo", RepositoryArgs.builder()
+     *         var repoTwo = new Repository("repo_two", RepositoryArgs.builder()
      *             .location(available.locations()[1])
      *             .repositoryId("repo-two")
      *             .format("apt")
@@ -1385,7 +1385,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var mavenRepo = new Repository("mavenRepo", RepositoryArgs.builder()
+     *         var mavenRepo = new Repository("maven_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-maven-repo")
      *             .format("MAVEN")
@@ -1442,7 +1442,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var mavenRepo = new Repository("mavenRepo", RepositoryArgs.builder()
+     *         var mavenRepo = new Repository("maven_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-maven-repo")
      *             .format("MAVEN")
@@ -1499,7 +1499,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var mavenRepo = new Repository("mavenRepo", RepositoryArgs.builder()
+     *         var mavenRepo = new Repository("maven_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-maven-repo")
      *             .format("MAVEN")
@@ -1556,7 +1556,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var mavenRepo = new Repository("mavenRepo", RepositoryArgs.builder()
+     *         var mavenRepo = new Repository("maven_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-maven-repo")
      *             .format("MAVEN")
@@ -1613,7 +1613,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var mavenRepo = new Repository("mavenRepo", RepositoryArgs.builder()
+     *         var mavenRepo = new Repository("maven_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-maven-repo")
      *             .format("MAVEN")
@@ -1885,7 +1885,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var npmRepo = new Repository("npmRepo", RepositoryArgs.builder()
+     *         var npmRepo = new Repository("npm_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-npm-repo")
      *             .format("NPM")
@@ -1941,7 +1941,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var npmRepo = new Repository("npmRepo", RepositoryArgs.builder()
+     *         var npmRepo = new Repository("npm_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-npm-repo")
      *             .format("NPM")
@@ -1997,7 +1997,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var npmRepo = new Repository("npmRepo", RepositoryArgs.builder()
+     *         var npmRepo = new Repository("npm_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-npm-repo")
      *             .format("NPM")
@@ -2053,7 +2053,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var npmRepo = new Repository("npmRepo", RepositoryArgs.builder()
+     *         var npmRepo = new Repository("npm_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-npm-repo")
      *             .format("NPM")
@@ -2109,7 +2109,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var npmRepo = new Repository("npmRepo", RepositoryArgs.builder()
+     *         var npmRepo = new Repository("npm_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-npm-repo")
      *             .format("NPM")
@@ -2378,7 +2378,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myPackage = new ArtifactRegistryPackage("myPackage", ArtifactRegistryPackageArgs.builder()
+     *         var myPackage = new ArtifactRegistryPackage("my_package", ArtifactRegistryPackageArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -2419,7 +2419,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myPackage = new ArtifactRegistryPackage("myPackage", ArtifactRegistryPackageArgs.builder()
+     *         var myPackage = new ArtifactRegistryPackage("my_package", ArtifactRegistryPackageArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -2460,7 +2460,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myPackage = new ArtifactRegistryPackage("myPackage", ArtifactRegistryPackageArgs.builder()
+     *         var myPackage = new ArtifactRegistryPackage("my_package", ArtifactRegistryPackageArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -2501,7 +2501,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myPackage = new ArtifactRegistryPackage("myPackage", ArtifactRegistryPackageArgs.builder()
+     *         var myPackage = new ArtifactRegistryPackage("my_package", ArtifactRegistryPackageArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -2542,7 +2542,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var myPackage = new ArtifactRegistryPackage("myPackage", ArtifactRegistryPackageArgs.builder()
+     *         var myPackage = new ArtifactRegistryPackage("my_package", ArtifactRegistryPackageArgs.builder()
      *             .location("us-west1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -2800,7 +2800,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var pythonRepo = new Repository("pythonRepo", RepositoryArgs.builder()
+     *         var pythonRepo = new Repository("python_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-python-repo")
      *             .format("PYTHON")
@@ -2856,7 +2856,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var pythonRepo = new Repository("pythonRepo", RepositoryArgs.builder()
+     *         var pythonRepo = new Repository("python_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-python-repo")
      *             .format("PYTHON")
@@ -2912,7 +2912,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var pythonRepo = new Repository("pythonRepo", RepositoryArgs.builder()
+     *         var pythonRepo = new Repository("python_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-python-repo")
      *             .format("PYTHON")
@@ -2968,7 +2968,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var pythonRepo = new Repository("pythonRepo", RepositoryArgs.builder()
+     *         var pythonRepo = new Repository("python_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-python-repo")
      *             .format("PYTHON")
@@ -3024,7 +3024,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var pythonRepo = new Repository("pythonRepo", RepositoryArgs.builder()
+     *         var pythonRepo = new Repository("python_repo", RepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-python-repo")
      *             .format("PYTHON")
@@ -3500,7 +3500,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -3543,7 +3543,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -3586,7 +3586,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -3629,7 +3629,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-repository")
      *             .build());
@@ -3672,7 +3672,7 @@ public final class ArtifactregistryFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
+     *         final var my_repo = ArtifactregistryFunctions.getRepository(GetRepositoryArgs.builder()
      *             .location("us-central1")
      *             .repositoryId("my-repository")
      *             .build());

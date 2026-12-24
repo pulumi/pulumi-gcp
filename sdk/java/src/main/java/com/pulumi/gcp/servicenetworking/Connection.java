@@ -53,12 +53,12 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Create a VPC network
- *         var peeringNetwork = new Network("peeringNetwork", NetworkArgs.builder()
+ *         var peeringNetwork = new Network("peering_network", NetworkArgs.builder()
  *             .name("peering-network")
  *             .build());
  * 
  *         // Create an IP address
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("private-ip-alloc")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // (Optional) Import or export custom routes
- *         var peeringRoutes = new NetworkPeeringRoutesConfig("peeringRoutes", NetworkPeeringRoutesConfigArgs.builder()
+ *         var peeringRoutes = new NetworkPeeringRoutesConfig("peering_routes", NetworkPeeringRoutesConfigArgs.builder()
  *             .peering(default_.peering())
  *             .network(peeringNetwork.name())
  *             .importCustomRoutes(true)

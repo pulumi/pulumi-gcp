@@ -240,7 +240,7 @@ def get_worker_pool(location: Optional[_builtins.str] = None,
         worker_configs=pulumi.get(__ret__, 'worker_configs'))
 def get_worker_pool_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                            name: pulumi.Input[Optional[_builtins.str]] = None,
-                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           project: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWorkerPoolResult]:
     """
     To get more information about Cloudbuild worker pool, see:

@@ -57,19 +57,19 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("basic-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("basic-subnetwork")
  *             .region("us-central1")
  *             .network(defaultNetwork.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var rejectedProducerProject = new Project("rejectedProducerProject", ProjectArgs.builder()
+ *         var rejectedProducerProject = new Project("rejected_producer_project", ProjectArgs.builder()
  *             .projectId("prj-rejected")
  *             .name("prj-rejected")
  *             .orgId("123456789")
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var acceptedProducerProject = new Project("acceptedProducerProject", ProjectArgs.builder()
+ *         var acceptedProducerProject = new Project("accepted_producer_project", ProjectArgs.builder()
  *             .projectId("prj-accepted")
  *             .name("prj-accepted")
  *             .orgId("123456789")
@@ -138,14 +138,14 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("basic-subnetwork")
  *             .region("us-central1")
  *             .network(default_.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var defaultNetworkAttachment = new NetworkAttachment("defaultNetworkAttachment", NetworkAttachmentArgs.builder()
+ *         var defaultNetworkAttachment = new NetworkAttachment("default", NetworkAttachmentArgs.builder()
  *             .name("basic-network-attachment")
  *             .region("us-central1")
  *             .description("my basic network attachment")
@@ -153,7 +153,7 @@ import javax.annotation.Nullable;
  *             .connectionPreference("ACCEPT_AUTOMATIC")
  *             .build());
  * 
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .name("basic-instance")
  *             .zone("us-central1-a")
  *             .machineType("e2-micro")

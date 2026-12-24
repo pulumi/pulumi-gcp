@@ -73,14 +73,14 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("test-composite-health-check-hc")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("test-composite-health-check-bs")
  *             .region("us-central1")
  *             .healthChecks(defaultHealthCheck.id())
@@ -95,19 +95,19 @@ import javax.annotation.Nullable;
  *             .healthAggregationPolicy(hap.id())
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("test-composite-health-check-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("test-composite-health-check-sub")
  *             .ipCidrRange("10.2.0.0/16")
  *             .region("us-central1")
  *             .network(defaultNetwork.id())
  *             .build());
  * 
- *         var defaultForwardingRule = new ForwardingRule("defaultForwardingRule", ForwardingRuleArgs.builder()
+ *         var defaultForwardingRule = new ForwardingRule("default", ForwardingRuleArgs.builder()
  *             .name("test-composite-health-check-fr")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL")
@@ -118,7 +118,7 @@ import javax.annotation.Nullable;
  *             .allPorts(true)
  *             .build());
  * 
- *         var exampleTestCompositeHealthCheck = new RegionCompositeHealthCheck("exampleTestCompositeHealthCheck", RegionCompositeHealthCheckArgs.builder()
+ *         var exampleTestCompositeHealthCheck = new RegionCompositeHealthCheck("example_test_composite_health_check", RegionCompositeHealthCheckArgs.builder()
  *             .name("test-composite-health-check")
  *             .description("test regional composite health check resource")
  *             .region("us-central1")

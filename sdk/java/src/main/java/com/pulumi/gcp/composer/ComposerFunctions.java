@@ -60,7 +60,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var composerEnvEnvironment = new Environment("composerEnvEnvironment", EnvironmentArgs.builder()
+     *         var composerEnvEnvironment = new Environment("composer_env", EnvironmentArgs.builder()
      *             .name("composer-environment")
      *             .build());
      * 
@@ -114,7 +114,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var composerEnvEnvironment = new Environment("composerEnvEnvironment", EnvironmentArgs.builder()
+     *         var composerEnvEnvironment = new Environment("composer_env", EnvironmentArgs.builder()
      *             .name("composer-environment")
      *             .build());
      * 
@@ -168,7 +168,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var composerEnvEnvironment = new Environment("composerEnvEnvironment", EnvironmentArgs.builder()
+     *         var composerEnvEnvironment = new Environment("composer_env", EnvironmentArgs.builder()
      *             .name("composer-environment")
      *             .build());
      * 
@@ -222,7 +222,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var composerEnvEnvironment = new Environment("composerEnvEnvironment", EnvironmentArgs.builder()
+     *         var composerEnvEnvironment = new Environment("composer_env", EnvironmentArgs.builder()
      *             .name("composer-environment")
      *             .build());
      * 
@@ -276,7 +276,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var composerEnvEnvironment = new Environment("composerEnvEnvironment", EnvironmentArgs.builder()
+     *         var composerEnvEnvironment = new Environment("composer_env", EnvironmentArgs.builder()
      *             .name("composer-environment")
      *             .build());
      * 
@@ -746,7 +746,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -755,7 +755,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("exampleUserWorkloadsConfigMap", UserWorkloadsConfigMapArgs.builder()
+     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("example", UserWorkloadsConfigMapArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-config-map")
      *             .data(Map.ofEntries(
@@ -818,7 +818,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -827,7 +827,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("exampleUserWorkloadsConfigMap", UserWorkloadsConfigMapArgs.builder()
+     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("example", UserWorkloadsConfigMapArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-config-map")
      *             .data(Map.ofEntries(
@@ -890,7 +890,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -899,7 +899,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("exampleUserWorkloadsConfigMap", UserWorkloadsConfigMapArgs.builder()
+     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("example", UserWorkloadsConfigMapArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-config-map")
      *             .data(Map.ofEntries(
@@ -962,7 +962,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -971,7 +971,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("exampleUserWorkloadsConfigMap", UserWorkloadsConfigMapArgs.builder()
+     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("example", UserWorkloadsConfigMapArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-config-map")
      *             .data(Map.ofEntries(
@@ -1034,7 +1034,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -1043,7 +1043,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("exampleUserWorkloadsConfigMap", UserWorkloadsConfigMapArgs.builder()
+     *         var exampleUserWorkloadsConfigMap = new UserWorkloadsConfigMap("example", UserWorkloadsConfigMapArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-config-map")
      *             .data(Map.ofEntries(
@@ -1109,7 +1109,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -1118,7 +1118,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("exampleUserWorkloadsSecret", UserWorkloadsSecretArgs.builder()
+     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("example", UserWorkloadsSecretArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-secret")
      *             .data(Map.ofEntries(
@@ -1188,7 +1188,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -1197,7 +1197,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("exampleUserWorkloadsSecret", UserWorkloadsSecretArgs.builder()
+     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("example", UserWorkloadsSecretArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-secret")
      *             .data(Map.ofEntries(
@@ -1267,7 +1267,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -1276,7 +1276,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("exampleUserWorkloadsSecret", UserWorkloadsSecretArgs.builder()
+     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("example", UserWorkloadsSecretArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-secret")
      *             .data(Map.ofEntries(
@@ -1346,7 +1346,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -1355,7 +1355,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("exampleUserWorkloadsSecret", UserWorkloadsSecretArgs.builder()
+     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("example", UserWorkloadsSecretArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-secret")
      *             .data(Map.ofEntries(
@@ -1425,7 +1425,7 @@ public final class ComposerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var exampleEnvironment = new Environment("exampleEnvironment", EnvironmentArgs.builder()
+     *         var exampleEnvironment = new Environment("example", EnvironmentArgs.builder()
      *             .name("example-environment")
      *             .config(EnvironmentConfigArgs.builder()
      *                 .softwareConfig(EnvironmentConfigSoftwareConfigArgs.builder()
@@ -1434,7 +1434,7 @@ public final class ComposerFunctions {
      *                 .build())
      *             .build());
      * 
-     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("exampleUserWorkloadsSecret", UserWorkloadsSecretArgs.builder()
+     *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("example", UserWorkloadsSecretArgs.builder()
      *             .environment(exampleEnvironment.name())
      *             .name("example-secret")
      *             .data(Map.ofEntries(

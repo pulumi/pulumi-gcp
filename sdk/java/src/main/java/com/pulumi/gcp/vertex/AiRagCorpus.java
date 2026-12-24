@@ -313,14 +313,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var indexEndpoint = new AiIndexEndpoint("indexEndpoint", AiIndexEndpointArgs.builder()
+ *         var indexEndpoint = new AiIndexEndpoint("index_endpoint", AiIndexEndpointArgs.builder()
  *             .displayName("endpoint-test")
  *             .description("test endpoint")
  *             .region("europe-west4")
  *             .publicEndpointEnabled(true)
  *             .build());
  * 
- *         var deployedIndex = new AiIndexEndpointDeployedIndex("deployedIndex", AiIndexEndpointDeployedIndexArgs.builder()
+ *         var deployedIndex = new AiIndexEndpointDeployedIndex("deployed_index", AiIndexEndpointDeployedIndexArgs.builder()
  *             .deployedIndexId("deployed_index")
  *             .displayName("deployed_index")
  *             .region("europe-west4")
@@ -341,8 +341,8 @@ import javax.annotation.Nullable;
  *             .region("europe-west4")
  *             .vectorDbConfig(AiRagCorpusVectorDbConfigArgs.builder()
  *                 .vertexVectorSearch(AiRagCorpusVectorDbConfigVertexVectorSearchArgs.builder()
- *                     .indexEndpoint(indexEndpoint.name().applyValue(_name -> String.format("projects/%s/locations/europe-west4/indexEndpoints/%s", project.number(),_name)))
- *                     .index(index.name().applyValue(_name -> String.format("projects/%s/locations/europe-west4/indexes/%s", project.number(),_name)))
+ *                     .indexEndpoint(indexEndpoint.name().applyValue(_name -> String.format("projects/%s/locations/europe-west4/indexEndpoints/%s", project.number(), _name)))
+ *                     .index(index.name().applyValue(_name -> String.format("projects/%s/locations/europe-west4/indexes/%s", project.number(), _name)))
  *                     .build())
  *                 .ragEmbeddingModelConfig(AiRagCorpusVectorDbConfigRagEmbeddingModelConfigArgs.builder()
  *                     .vertexPredictionEndpoint(AiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpointArgs.builder()
@@ -409,7 +409,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretVersion = new SecretVersion("secretVersion", SecretVersionArgs.builder()
+ *         var secretVersion = new SecretVersion("secret_version", SecretVersionArgs.builder()
  *             .secret(secret.id())
  *             .secretData("secret-api-key")
  *             .build());
@@ -417,7 +417,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var secretAccessor = new SecretIamMember("secretAccessor", SecretIamMemberArgs.builder()
+ *         var secretAccessor = new SecretIamMember("secret_accessor", SecretIamMemberArgs.builder()
  *             .secretId(secret.id())
  *             .role("roles/secretmanager.secretAccessor")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-vertex-rag.iam.gserviceaccount.com", project.number()))

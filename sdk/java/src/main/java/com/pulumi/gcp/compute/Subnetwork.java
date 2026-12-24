@@ -560,7 +560,7 @@ import javax.annotation.Nullable;
  *             .targetCidrRanges("10.0.0.0/8")
  *             .build());
  * 
- *         var reservedSecondary = new InternalRange("reservedSecondary", InternalRangeArgs.builder()
+ *         var reservedSecondary = new InternalRange("reserved_secondary", InternalRangeArgs.builder()
  *             .name("reserved-secondary")
  *             .network(default_.id())
  *             .usage("FOR_VPC")
@@ -618,7 +618,7 @@ import javax.annotation.Nullable;
  *             .enableUlaInternalIpv6(true)
  *             .build());
  * 
- *         var subnetworkWithSecondaryIpv6Range = new Subnetwork("subnetworkWithSecondaryIpv6Range", SubnetworkArgs.builder()
+ *         var subnetworkWithSecondaryIpv6Range = new Subnetwork("subnetwork_with_secondary_ipv6_range", SubnetworkArgs.builder()
  *             .name("subnet-with-secondary-ranges")
  *             .region("us-central1")
  *             .network(custom_test.id())

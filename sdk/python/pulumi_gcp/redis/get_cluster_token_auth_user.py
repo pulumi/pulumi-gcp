@@ -154,8 +154,8 @@ def get_cluster_token_auth_user(cluster: Optional[_builtins.str] = None,
         state=pulumi.get(__ret__, 'state'),
         user_id=pulumi.get(__ret__, 'user_id'))
 def get_cluster_token_auth_user_output(cluster: pulumi.Input[Optional[_builtins.str]] = None,
-                                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                       region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                       project: pulumi.Input[Optional[_builtins.str]] = None,
+                                       region: pulumi.Input[Optional[_builtins.str]] = None,
                                        user_id: pulumi.Input[Optional[_builtins.str]] = None,
                                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetClusterTokenAuthUserResult]:
     """

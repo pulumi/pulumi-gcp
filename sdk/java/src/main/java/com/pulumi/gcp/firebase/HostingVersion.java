@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-id")
  *             .build());
  * 
- *         var defaultHostingVersion = new HostingVersion("defaultHostingVersion", HostingVersionArgs.builder()
+ *         var defaultHostingVersion = new HostingVersion("default", HostingVersionArgs.builder()
  *             .siteId(default_.siteId())
  *             .config(HostingVersionConfigArgs.builder()
  *                 .redirects(HostingVersionConfigRedirectArgs.builder()
@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingRelease = new HostingRelease("defaultHostingRelease", HostingReleaseArgs.builder()
+ *         var defaultHostingRelease = new HostingRelease("default", HostingReleaseArgs.builder()
  *             .siteId(default_.siteId())
  *             .versionName(defaultHostingVersion.name())
  *             .message("Redirect to Google")
@@ -121,7 +121,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-id")
  *             .build());
  * 
- *         var defaultHostingVersion = new HostingVersion("defaultHostingVersion", HostingVersionArgs.builder()
+ *         var defaultHostingVersion = new HostingVersion("default", HostingVersionArgs.builder()
  *             .siteId(default_.siteId())
  *             .config(HostingVersionConfigArgs.builder()
  *                 .headers(HostingVersionConfigHeaderArgs.builder()
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingRelease = new HostingRelease("defaultHostingRelease", HostingReleaseArgs.builder()
+ *         var defaultHostingRelease = new HostingRelease("default", HostingReleaseArgs.builder()
  *             .siteId(default_.siteId())
  *             .versionName(defaultHostingVersion.name())
  *             .message("With custom headers")
@@ -177,7 +177,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-id")
  *             .build());
  * 
- *         var defaultHostingVersion = new HostingVersion("defaultHostingVersion", HostingVersionArgs.builder()
+ *         var defaultHostingVersion = new HostingVersion("default", HostingVersionArgs.builder()
  *             .siteId(default_.siteId())
  *             .config(HostingVersionConfigArgs.builder()
  *                 .headers(HostingVersionConfigHeaderArgs.builder()
@@ -187,7 +187,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingRelease = new HostingRelease("defaultHostingRelease", HostingReleaseArgs.builder()
+ *         var defaultHostingRelease = new HostingRelease("default", HostingReleaseArgs.builder()
  *             .siteId(default_.siteId())
  *             .versionName(defaultHostingVersion.name())
  *             .message("With custom headers")
@@ -233,7 +233,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-id")
  *             .build());
  * 
- *         var defaultHostingVersion = new HostingVersion("defaultHostingVersion", HostingVersionArgs.builder()
+ *         var defaultHostingVersion = new HostingVersion("default", HostingVersionArgs.builder()
  *             .siteId(default_.siteId())
  *             .config(HostingVersionConfigArgs.builder()
  *                 .rewrites(HostingVersionConfigRewriteArgs.builder()
@@ -243,7 +243,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingRelease = new HostingRelease("defaultHostingRelease", HostingReleaseArgs.builder()
+ *         var defaultHostingRelease = new HostingRelease("default", HostingReleaseArgs.builder()
  *             .siteId(default_.siteId())
  *             .versionName(defaultHostingVersion.name())
  *             .message("Path Rewrite")
@@ -294,7 +294,7 @@ import javax.annotation.Nullable;
  *             .siteId("site-id")
  *             .build());
  * 
- *         var defaultService = new Service("defaultService", ServiceArgs.builder()
+ *         var defaultService = new Service("default", ServiceArgs.builder()
  *             .project("my-project-name")
  *             .name("cloud-run-service-via-hosting")
  *             .location("us-central1")
@@ -307,7 +307,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var defaultHostingVersion = new HostingVersion("defaultHostingVersion", HostingVersionArgs.builder()
+ *         var defaultHostingVersion = new HostingVersion("default", HostingVersionArgs.builder()
  *             .siteId(default_.siteId())
  *             .config(HostingVersionConfigArgs.builder()
  *                 .rewrites(HostingVersionConfigRewriteArgs.builder()
@@ -320,7 +320,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingRelease = new HostingRelease("defaultHostingRelease", HostingReleaseArgs.builder()
+ *         var defaultHostingRelease = new HostingRelease("default", HostingReleaseArgs.builder()
  *             .siteId(default_.siteId())
  *             .versionName(defaultHostingVersion.name())
  *             .message("Cloud Run Integration")
@@ -412,7 +412,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingVersion = new HostingVersion("defaultHostingVersion", HostingVersionArgs.builder()
+ *         var defaultHostingVersion = new HostingVersion("default", HostingVersionArgs.builder()
  *             .siteId(default_.siteId())
  *             .config(HostingVersionConfigArgs.builder()
  *                 .rewrites(HostingVersionConfigRewriteArgs.builder()
@@ -422,7 +422,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultHostingRelease = new HostingRelease("defaultHostingRelease", HostingReleaseArgs.builder()
+ *         var defaultHostingRelease = new HostingRelease("default", HostingReleaseArgs.builder()
  *             .siteId(default_.siteId())
  *             .versionName(defaultHostingVersion.name())
  *             .message("Cloud Functions Integration")

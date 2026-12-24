@@ -59,19 +59,7 @@ import javax.annotation.Nullable;
  *                 Map.entry("env", "dev"),
  *                 Map.entry("team", "my-team")
  *             ))
- *             .dataSchema("""
- * }{{@code
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *   }&#92;{@code "properties}&#92;{@code ": }{{@code
- *     }&#92;{@code "title}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code ,
- *     }&#92;{@code "plot}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code
- *   }}{@code
- * }}{@code
- *             """)
+ *             .dataSchema("}{&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }&#92;&#92;&#92;{@code "plot}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n")
  *             .vectorSchemas(CollectionVectorSchemaArgs.builder()
  *                 .fieldName("text_embedding")
  *                 .denseVector(CollectionVectorSchemaDenseVectorArgs.builder()
@@ -127,12 +115,12 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("example-cmek-collection")
  *             .location("us-central1")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("example-cmek-collection")
  *             .keyRing(keyRing.id())
  *             .build());
@@ -140,7 +128,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var cryptoKeyMemberVsSa = new CryptoKeyIAMMember("cryptoKeyMemberVsSa", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKeyMemberVsSa = new CryptoKeyIAMMember("crypto_key_member_vs_sa", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(cryptoKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-vectorsearch.iam.gserviceaccount.com", project.number()))
@@ -158,19 +146,7 @@ import javax.annotation.Nullable;
  *                 Map.entry("env", "dev"),
  *                 Map.entry("team", "my-team")
  *             ))
- *             .dataSchema("""
- * }{{@code
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *   }&#92;{@code "properties}&#92;{@code ": }{{@code
- *     }&#92;{@code "title}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code ,
- *     }&#92;{@code "plot}&#92;{@code ": }{{@code
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code "
- *     }}{@code
- *   }}{@code
- * }}{@code
- *             """)
+ *             .dataSchema("}{&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n    }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }&#92;&#92;&#92;{@code "plot}&#92;&#92;&#92;{@code ": }{&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n  }}&#92;{@code n}}&#92;{@code n")
  *             .vectorSchemas(CollectionVectorSchemaArgs.builder()
  *                 .fieldName("text_embedding")
  *                 .denseVector(CollectionVectorSchemaDenseVectorArgs.builder()

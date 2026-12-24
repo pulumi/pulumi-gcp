@@ -63,30 +63,30 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var agentProject = new Project("agentProject", ProjectArgs.builder()
+ *         var agentProject = new Project("agent_project", ProjectArgs.builder()
  *             .projectId("my-project")
  *             .name("my-project")
  *             .orgId("123456789")
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var agentProjectService = new Service("agentProjectService", ServiceArgs.builder()
+ *         var agentProjectService = new Service("agent_project", ServiceArgs.builder()
  *             .project(agentProject.projectId())
  *             .service("dialogflow.googleapis.com")
  *             .disableDependentServices(false)
  *             .build());
  * 
- *         var dialogflowServiceAccount = new Account("dialogflowServiceAccount", AccountArgs.builder()
+ *         var dialogflowServiceAccount = new Account("dialogflow_service_account", AccountArgs.builder()
  *             .accountId("my-account")
  *             .build());
  * 
- *         var agentCreate = new IAMMember("agentCreate", IAMMemberArgs.builder()
+ *         var agentCreate = new IAMMember("agent_create", IAMMemberArgs.builder()
  *             .project(agentProjectService.project())
  *             .role("roles/dialogflow.admin")
  *             .member(dialogflowServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var fullAgent = new Agent("fullAgent", AgentArgs.builder()
+ *         var fullAgent = new Agent("full_agent", AgentArgs.builder()
  *             .project(agentProject.projectId())
  *             .displayName("dialogflow-agent")
  *             .defaultLanguageCode("en")

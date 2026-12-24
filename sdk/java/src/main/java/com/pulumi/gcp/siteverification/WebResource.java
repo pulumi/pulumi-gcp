@@ -78,7 +78,7 @@ import javax.annotation.Nullable;
  *             .ttl(86400)
  *             .build());
  * 
- *         var exampleWebResource = new WebResource("exampleWebResource", WebResourceArgs.builder()
+ *         var exampleWebResource = new WebResource("example", WebResourceArgs.builder()
  *             .site(WebResourceSiteArgs.builder()
  *                 .type(token.type())
  *                 .identifier(token.identifier())

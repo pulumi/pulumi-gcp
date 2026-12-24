@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *             .displayName("tenant")
  *             .build());
  * 
- *         var tenantSamlConfig = new TenantInboundSamlConfig("tenantSamlConfig", TenantInboundSamlConfigArgs.builder()
+ *         var tenantSamlConfig = new TenantInboundSamlConfig("tenant_saml_config", TenantInboundSamlConfigArgs.builder()
  *             .name("saml.tf-config")
  *             .displayName("Display Name")
  *             .tenant(tenant.name())

@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var hl7V2Store = new Hl7StoreIamPolicy("hl7V2Store", Hl7StoreIamPolicyArgs.builder()
+ *         var hl7V2Store = new Hl7StoreIamPolicy("hl7_v2_store", Hl7StoreIamPolicyArgs.builder()
  *             .hl7V2StoreId("your-hl7-v2-store-id")
  *             .policyData(admin.policyData())
  *             .build());
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var hl7V2Store = new Hl7StoreIamBinding("hl7V2Store", Hl7StoreIamBindingArgs.builder()
+ *         var hl7V2Store = new Hl7StoreIamBinding("hl7_v2_store", Hl7StoreIamBindingArgs.builder()
  *             .hl7V2StoreId("your-hl7-v2-store-id")
  *             .role("roles/editor")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -130,7 +130,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var hl7V2Store = new Hl7StoreIamMember("hl7V2Store", Hl7StoreIamMemberArgs.builder()
+ *         var hl7V2Store = new Hl7StoreIamMember("hl7_v2_store", Hl7StoreIamMemberArgs.builder()
  *             .hl7V2StoreId("your-hl7-v2-store-id")
  *             .role("roles/editor")
  *             .member("user:jane}{@literal @}{@code example.com")
@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var hl7V2Store = new Hl7StoreIamBinding("hl7V2Store", Hl7StoreIamBindingArgs.builder()
+ *         var hl7V2Store = new Hl7StoreIamBinding("hl7_v2_store", Hl7StoreIamBindingArgs.builder()
  *             .hl7V2StoreId("your-hl7-v2-store-id")
  *             .role("roles/editor")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -200,7 +200,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var hl7V2Store = new Hl7StoreIamMember("hl7V2Store", Hl7StoreIamMemberArgs.builder()
+ *         var hl7V2Store = new Hl7StoreIamMember("hl7_v2_store", Hl7StoreIamMemberArgs.builder()
  *             .hl7V2StoreId("your-hl7-v2-store-id")
  *             .role("roles/editor")
  *             .member("user:jane}{@literal @}{@code example.com")

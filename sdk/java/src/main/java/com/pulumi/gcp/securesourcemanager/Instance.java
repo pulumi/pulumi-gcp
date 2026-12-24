@@ -98,7 +98,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var cryptoKeyBinding = new CryptoKeyIAMMember("cryptoKeyBinding", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKeyBinding = new CryptoKeyIAMMember("crypto_key_binding", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("my-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-sourcemanager.iam.gserviceaccount.com", project.number()))
@@ -171,14 +171,14 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var pscOtherProject = new Project("pscOtherProject", ProjectArgs.builder()
+ *         var pscOtherProject = new Project("psc_other_project", ProjectArgs.builder()
  *             .projectId("psc-project")
  *             .name("psc-project")
  *             .orgId("123456789")
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var caPool = new CaPool("caPool", CaPoolArgs.builder()
+ *         var caPool = new CaPool("ca_pool", CaPoolArgs.builder()
  *             .name("ca-pool")
  *             .location("europe-west4")
  *             .tier("ENTERPRISE")
@@ -188,7 +188,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var rootCa = new Authority("rootCa", AuthorityArgs.builder()
+ *         var rootCa = new Authority("root_ca", AuthorityArgs.builder()
  *             .pool(caPool.name())
  *             .certificateAuthorityId("root-ca")
  *             .location("europe-west4")
@@ -222,14 +222,14 @@ import javax.annotation.Nullable;
  *             .skipGracePeriod(true)
  *             .build());
  * 
- *         var caPoolBinding = new CaPoolIamBinding("caPoolBinding", CaPoolIamBindingArgs.builder()
+ *         var caPoolBinding = new CaPoolIamBinding("ca_pool_binding", CaPoolIamBindingArgs.builder()
  *             .caPool(caPool.id())
  *             .role("roles/privateca.certificateRequester")
  *             .members(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-sourcemanager.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
  *         // ca pool IAM permissions can take time to propagate
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(caPoolBinding)
@@ -332,7 +332,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var caPool = new CaPool("caPool", CaPoolArgs.builder()
+ *         var caPool = new CaPool("ca_pool", CaPoolArgs.builder()
  *             .name("ca-pool")
  *             .location("us-central1")
  *             .tier("ENTERPRISE")
@@ -342,7 +342,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var rootCa = new Authority("rootCa", AuthorityArgs.builder()
+ *         var rootCa = new Authority("root_ca", AuthorityArgs.builder()
  *             .pool(caPool.name())
  *             .certificateAuthorityId("root-ca")
  *             .location("us-central1")
@@ -376,14 +376,14 @@ import javax.annotation.Nullable;
  *             .skipGracePeriod(true)
  *             .build());
  * 
- *         var caPoolBinding = new CaPoolIamBinding("caPoolBinding", CaPoolIamBindingArgs.builder()
+ *         var caPoolBinding = new CaPoolIamBinding("ca_pool_binding", CaPoolIamBindingArgs.builder()
  *             .caPool(caPool.id())
  *             .role("roles/privateca.certificateRequester")
  *             .members(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-sourcemanager.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
  *         // ca pool IAM permissions can take time to propagate
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(caPoolBinding)
@@ -418,7 +418,7 @@ import javax.annotation.Nullable;
  *             .privateIpGoogleAccess(true)
  *             .build());
  * 
- *         var pscNeg = new RegionNetworkEndpointGroup("pscNeg", RegionNetworkEndpointGroupArgs.builder()
+ *         var pscNeg = new RegionNetworkEndpointGroup("psc_neg", RegionNetworkEndpointGroupArgs.builder()
  *             .name("my-neg")
  *             .region("us-central1")
  *             .networkEndpointType("PRIVATE_SERVICE_CONNECT")
@@ -427,7 +427,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(subnet.id())
  *             .build());
  * 
- *         var backendService = new RegionBackendService("backendService", RegionBackendServiceArgs.builder()
+ *         var backendService = new RegionBackendService("backend_service", RegionBackendServiceArgs.builder()
  *             .name("my-backend-service")
  *             .region("us-central1")
  *             .protocol("TCP")
@@ -439,7 +439,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var proxySubnet = new Subnetwork("proxySubnet", SubnetworkArgs.builder()
+ *         var proxySubnet = new Subnetwork("proxy_subnet", SubnetworkArgs.builder()
  *             .name("my-proxy-subnet")
  *             .region("us-central1")
  *             .network(network.id())
@@ -448,13 +448,13 @@ import javax.annotation.Nullable;
  *             .role("ACTIVE")
  *             .build());
  * 
- *         var targetProxy = new RegionTargetTcpProxy("targetProxy", RegionTargetTcpProxyArgs.builder()
+ *         var targetProxy = new RegionTargetTcpProxy("target_proxy", RegionTargetTcpProxyArgs.builder()
  *             .name("my-target-proxy")
  *             .region("us-central1")
  *             .backendService(backendService.id())
  *             .build());
  * 
- *         var fwRuleTargetProxy = new ForwardingRule("fwRuleTargetProxy", ForwardingRuleArgs.builder()
+ *         var fwRuleTargetProxy = new ForwardingRule("fw_rule_target_proxy", ForwardingRuleArgs.builder()
  *             .name("fw-rule-target-proxy")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL_MANAGED")
@@ -468,7 +468,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(proxySubnet)
  *                 .build());
  * 
- *         var privateZone = new ManagedZone("privateZone", ManagedZoneArgs.builder()
+ *         var privateZone = new ManagedZone("private_zone", ManagedZoneArgs.builder()
  *             .name("my-dns-zone")
  *             .dnsName("p.sourcemanager.dev.")
  *             .visibility("private")
@@ -479,7 +479,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var ssmInstanceHtmlRecord = new RecordSet("ssmInstanceHtmlRecord", RecordSetArgs.builder()
+ *         var ssmInstanceHtmlRecord = new RecordSet("ssm_instance_html_record", RecordSetArgs.builder()
  *             .name(default_.hostConfigs().applyValue(_hostConfigs -> String.format("%s.", _hostConfigs.get(0).html())))
  *             .type("A")
  *             .ttl(300)
@@ -487,7 +487,7 @@ import javax.annotation.Nullable;
  *             .rrdatas(fwRuleTargetProxy.ipAddress())
  *             .build());
  * 
- *         var ssmInstanceApiRecord = new RecordSet("ssmInstanceApiRecord", RecordSetArgs.builder()
+ *         var ssmInstanceApiRecord = new RecordSet("ssm_instance_api_record", RecordSetArgs.builder()
  *             .name(default_.hostConfigs().applyValue(_hostConfigs -> String.format("%s.", _hostConfigs.get(0).api())))
  *             .type("A")
  *             .ttl(300)
@@ -495,7 +495,7 @@ import javax.annotation.Nullable;
  *             .rrdatas(fwRuleTargetProxy.ipAddress())
  *             .build());
  * 
- *         var ssmInstanceGitRecord = new RecordSet("ssmInstanceGitRecord", RecordSetArgs.builder()
+ *         var ssmInstanceGitRecord = new RecordSet("ssm_instance_git_record", RecordSetArgs.builder()
  *             .name(default_.hostConfigs().applyValue(_hostConfigs -> String.format("%s.", _hostConfigs.get(0).gitHttp())))
  *             .type("A")
  *             .ttl(300)
@@ -571,7 +571,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var caPool = new CaPool("caPool", CaPoolArgs.builder()
+ *         var caPool = new CaPool("ca_pool", CaPoolArgs.builder()
  *             .name("ca-pool")
  *             .location("us-central1")
  *             .tier("ENTERPRISE")
@@ -581,7 +581,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var rootCa = new Authority("rootCa", AuthorityArgs.builder()
+ *         var rootCa = new Authority("root_ca", AuthorityArgs.builder()
  *             .pool(caPool.name())
  *             .certificateAuthorityId("root-ca")
  *             .location("us-central1")
@@ -615,14 +615,14 @@ import javax.annotation.Nullable;
  *             .skipGracePeriod(true)
  *             .build());
  * 
- *         var caPoolBinding = new CaPoolIamBinding("caPoolBinding", CaPoolIamBindingArgs.builder()
+ *         var caPoolBinding = new CaPoolIamBinding("ca_pool_binding", CaPoolIamBindingArgs.builder()
  *             .caPool(caPool.id())
  *             .role("roles/privateca.certificateRequester")
  *             .members(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-sourcemanager.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
  *         // ca pool IAM permissions can take time to propagate
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(caPoolBinding)
@@ -665,7 +665,7 @@ import javax.annotation.Nullable;
  *             .subnetwork(subnet.id())
  *             .build());
  * 
- *         var fwRuleServiceAttachment = new ForwardingRule("fwRuleServiceAttachment", ForwardingRuleArgs.builder()
+ *         var fwRuleServiceAttachment = new ForwardingRule("fw_rule_service_attachment", ForwardingRuleArgs.builder()
  *             .name("fw-rule-service-attachment")
  *             .region("us-central1")
  *             .loadBalancingScheme("")
@@ -674,7 +674,7 @@ import javax.annotation.Nullable;
  *             .target(default_.privateConfig().applyValue(_privateConfig -> _privateConfig.httpServiceAttachment()))
  *             .build());
  * 
- *         var privateZone = new ManagedZone("privateZone", ManagedZoneArgs.builder()
+ *         var privateZone = new ManagedZone("private_zone", ManagedZoneArgs.builder()
  *             .name("my-dns-zone")
  *             .dnsName("p.sourcemanager.dev.")
  *             .visibility("private")
@@ -685,7 +685,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var ssmInstanceHtmlRecord = new RecordSet("ssmInstanceHtmlRecord", RecordSetArgs.builder()
+ *         var ssmInstanceHtmlRecord = new RecordSet("ssm_instance_html_record", RecordSetArgs.builder()
  *             .name(default_.hostConfigs().applyValue(_hostConfigs -> String.format("%s.", _hostConfigs.get(0).html())))
  *             .type("A")
  *             .ttl(300)
@@ -693,7 +693,7 @@ import javax.annotation.Nullable;
  *             .rrdatas(fwRuleServiceAttachment.ipAddress())
  *             .build());
  * 
- *         var ssmInstanceApiRecord = new RecordSet("ssmInstanceApiRecord", RecordSetArgs.builder()
+ *         var ssmInstanceApiRecord = new RecordSet("ssm_instance_api_record", RecordSetArgs.builder()
  *             .name(default_.hostConfigs().applyValue(_hostConfigs -> String.format("%s.", _hostConfigs.get(0).api())))
  *             .type("A")
  *             .ttl(300)
@@ -701,7 +701,7 @@ import javax.annotation.Nullable;
  *             .rrdatas(fwRuleServiceAttachment.ipAddress())
  *             .build());
  * 
- *         var ssmInstanceGitRecord = new RecordSet("ssmInstanceGitRecord", RecordSetArgs.builder()
+ *         var ssmInstanceGitRecord = new RecordSet("ssm_instance_git_record", RecordSetArgs.builder()
  *             .name(default_.hostConfigs().applyValue(_hostConfigs -> String.format("%s.", _hostConfigs.get(0).gitHttp())))
  *             .type("A")
  *             .ttl(300)

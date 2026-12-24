@@ -63,14 +63,14 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var pabPolicy = new PrincipalAccessBoundaryPolicy("pabPolicy", PrincipalAccessBoundaryPolicyArgs.builder()
+ *         var pabPolicy = new PrincipalAccessBoundaryPolicy("pab_policy", PrincipalAccessBoundaryPolicyArgs.builder()
  *             .organization("123456789")
  *             .location("global")
  *             .displayName("binding for all principals in the project")
  *             .principalAccessBoundaryPolicyId("my-pab-policy")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(pabPolicy)
@@ -146,7 +146,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var iamApi = new Service("iamApi", ServiceArgs.builder()
+ *         var iamApi = new Service("iam_api", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("iam.googleapis.com")
  *             .disableOnDestroy(false)
@@ -154,7 +154,7 @@ import javax.annotation.Nullable;
  * 
  *         // Binding access policies can be blocked by the managed org policy constraint
  *         // iam.managed.disableAccessPolicyBinding. Make sure it is not enforced on this project.
- *         var allowAccessPolicyBinding = new Policy("allowAccessPolicyBinding", PolicyArgs.builder()
+ *         var allowAccessPolicyBinding = new Policy("allow_access_policy_binding", PolicyArgs.builder()
  *             .name(project.projectId().applyValue(_projectId -> String.format("projects/%s/policies/iam.managed.disableAccessPolicyBinding", _projectId)))
  *             .parent(project.projectId().applyValue(_projectId -> String.format("projects/%s", _projectId)))
  *             .spec(PolicySpecArgs.builder()
@@ -164,7 +164,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var waitForProjectSetup = new Sleep("waitForProjectSetup", SleepArgs.builder()
+ *         var waitForProjectSetup = new Sleep("wait_for_project_setup", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -172,7 +172,7 @@ import javax.annotation.Nullable;
  *                     allowAccessPolicyBinding)
  *                 .build());
  * 
- *         var testSa = new Account("testSa", AccountArgs.builder()
+ *         var testSa = new Account("test_sa", AccountArgs.builder()
  *             .project(project.projectId())
  *             .accountId("ap-sa-")
  *             .displayName("Test Service Account for Access Policy")
@@ -180,7 +180,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(waitForProjectSetup)
  *                 .build());
  * 
- *         var accessPolicy = new ProjectAccessPolicy("accessPolicy", ProjectAccessPolicyArgs.builder()
+ *         var accessPolicy = new ProjectAccessPolicy("access_policy", ProjectAccessPolicyArgs.builder()
  *             .project(project.projectId())
  *             .location("global")
  *             .accessPolicyId("my-project-policy-")
@@ -195,7 +195,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(accessPolicy)
@@ -210,7 +210,7 @@ import javax.annotation.Nullable;
  *             .policy(Output.tuple(project.projectId(), accessPolicy.accessPolicyId()).applyValue(values -> {
  *                 var projectId = values.t1;
  *                 var accessPolicyId = values.t2;
- *                 return String.format("projects/%s/locations/global/accessPolicies/%s", projectId,accessPolicyId);
+ *                 return String.format("projects/%s/locations/global/accessPolicies/%s", projectId, accessPolicyId);
  *             }))
  *             .target(ProjectsPolicyBindingTargetArgs.builder()
  *                 .resource(project.projectId().applyValue(_projectId -> String.format("//cloudresourcemanager.googleapis.com/projects/%s", _projectId)))

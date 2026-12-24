@@ -73,23 +73,23 @@ import javax.annotation.Nullable;
  *             .name("network-1")
  *             .build());
  * 
- *         var targetGateway = new VPNGateway("targetGateway", VPNGatewayArgs.builder()
+ *         var targetGateway = new VPNGateway("target_gateway", VPNGatewayArgs.builder()
  *             .name("vpn-1")
  *             .network(network1.id())
  *             .build());
  * 
- *         var vpnStaticIp = new Address("vpnStaticIp", AddressArgs.builder()
+ *         var vpnStaticIp = new Address("vpn_static_ip", AddressArgs.builder()
  *             .name("vpn-static-ip")
  *             .build());
  * 
- *         var frEsp = new ForwardingRule("frEsp", ForwardingRuleArgs.builder()
+ *         var frEsp = new ForwardingRule("fr_esp", ForwardingRuleArgs.builder()
  *             .name("fr-esp")
  *             .ipProtocol("ESP")
  *             .ipAddress(vpnStaticIp.address())
  *             .target(targetGateway.id())
  *             .build());
  * 
- *         var frUdp500 = new ForwardingRule("frUdp500", ForwardingRuleArgs.builder()
+ *         var frUdp500 = new ForwardingRule("fr_udp500", ForwardingRuleArgs.builder()
  *             .name("fr-udp500")
  *             .ipProtocol("UDP")
  *             .portRange("500")
@@ -97,7 +97,7 @@ import javax.annotation.Nullable;
  *             .target(targetGateway.id())
  *             .build());
  * 
- *         var frUdp4500 = new ForwardingRule("frUdp4500", ForwardingRuleArgs.builder()
+ *         var frUdp4500 = new ForwardingRule("fr_udp4500", ForwardingRuleArgs.builder()
  *             .name("fr-udp4500")
  *             .ipProtocol("UDP")
  *             .portRange("4500")
@@ -173,23 +173,23 @@ import javax.annotation.Nullable;
  *             .name("network-1")
  *             .build());
  * 
- *         var targetGateway = new VPNGateway("targetGateway", VPNGatewayArgs.builder()
+ *         var targetGateway = new VPNGateway("target_gateway", VPNGatewayArgs.builder()
  *             .name("vpn-1")
  *             .network(network1.id())
  *             .build());
  * 
- *         var vpnStaticIp = new Address("vpnStaticIp", AddressArgs.builder()
+ *         var vpnStaticIp = new Address("vpn_static_ip", AddressArgs.builder()
  *             .name("vpn-static-ip")
  *             .build());
  * 
- *         var frEsp = new ForwardingRule("frEsp", ForwardingRuleArgs.builder()
+ *         var frEsp = new ForwardingRule("fr_esp", ForwardingRuleArgs.builder()
  *             .name("fr-esp")
  *             .ipProtocol("ESP")
  *             .ipAddress(vpnStaticIp.address())
  *             .target(targetGateway.id())
  *             .build());
  * 
- *         var frUdp500 = new ForwardingRule("frUdp500", ForwardingRuleArgs.builder()
+ *         var frUdp500 = new ForwardingRule("fr_udp500", ForwardingRuleArgs.builder()
  *             .name("fr-udp500")
  *             .ipProtocol("UDP")
  *             .portRange("500")
@@ -197,7 +197,7 @@ import javax.annotation.Nullable;
  *             .target(targetGateway.id())
  *             .build());
  * 
- *         var frUdp4500 = new ForwardingRule("frUdp4500", ForwardingRuleArgs.builder()
+ *         var frUdp4500 = new ForwardingRule("fr_udp4500", ForwardingRuleArgs.builder()
  *             .name("fr-udp4500")
  *             .ipProtocol("UDP")
  *             .portRange("4500")

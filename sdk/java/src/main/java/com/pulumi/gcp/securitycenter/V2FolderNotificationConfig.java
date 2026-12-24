@@ -61,11 +61,11 @@ import javax.annotation.Nullable;
  *             .displayName("folder-name")
  *             .build());
  * 
- *         var sccV2FolderNotificationConfig = new Topic("sccV2FolderNotificationConfig", TopicArgs.builder()
+ *         var sccV2FolderNotificationConfig = new Topic("scc_v2_folder_notification_config", TopicArgs.builder()
  *             .name("my-topic")
  *             .build());
  * 
- *         var customNotificationConfig = new V2FolderNotificationConfig("customNotificationConfig", V2FolderNotificationConfigArgs.builder()
+ *         var customNotificationConfig = new V2FolderNotificationConfig("custom_notification_config", V2FolderNotificationConfigArgs.builder()
  *             .configId("my-config")
  *             .folder(folder.folderId())
  *             .location("global")

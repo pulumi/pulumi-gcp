@@ -227,10 +227,7 @@ import javax.annotation.Nullable;
  *         var object = new BucketObject("object", BucketObjectArgs.builder()
  *             .name("tf-test-wordlist")
  *             .bucket(bucket.name())
- *             .content("""
- * word1
- * word2
- *             """)
+ *             .content("word1}&#92;{@code nword2}&#92;{@code n")
  *             .build());
  * 
  *         var default_ = new Dataset("default", DatasetArgs.builder()
@@ -242,20 +239,11 @@ import javax.annotation.Nullable;
  *             .deleteContentsOnDestroy(true)
  *             .build());
  * 
- *         var defaultTable = new Table("defaultTable", TableArgs.builder()
+ *         var defaultTable = new Table("default", TableArgs.builder()
  *             .datasetId(default_.datasetId())
  *             .tableId("dlp_tbl")
  *             .deletionProtection(false)
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "quantity}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "NUMERIC}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *     }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The quantity}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "quantity}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NUMERIC}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The quantity}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
  *         var full = new PreventionContentPolicy("full", PreventionContentPolicyArgs.builder()
@@ -397,7 +385,7 @@ import javax.annotation.Nullable;
  *                                 .path(Output.tuple(bucket.name(), object.name()).applyValue(values -> }{{@code
  *                                     var bucketName = values.t1;
  *                                     var objectName = values.t2;
- *                                     return String.format("gs://%s/%s", bucketName,objectName);
+ *                                     return String.format("gs://%s/%s", bucketName, objectName);
  *                                 }}{@code ))
  *                                 .build())
  *                             .build())
@@ -550,7 +538,7 @@ import javax.annotation.Nullable;
  *                                             .path(Output.tuple(bucket.name(), object.name()).applyValue(values -> }{{@code
  *                                                 var bucketName = values.t1;
  *                                                 var objectName = values.t2;
- *                                                 return String.format("gs://%s/%s", bucketName,objectName);
+ *                                                 return String.format("gs://%s/%s", bucketName, objectName);
  *                                             }}{@code ))
  *                                             .build())
  *                                         .build())

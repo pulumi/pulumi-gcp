@@ -208,7 +208,7 @@ def get_parameter(parameter_id: Optional[_builtins.str] = None,
         tags=pulumi.get(__ret__, 'tags'),
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_parameter_output(parameter_id: pulumi.Input[Optional[_builtins.str]] = None,
-                         project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                         project: pulumi.Input[Optional[_builtins.str]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetParameterResult]:
     """
     Use this data source to get information about a Parameter Manager Parameter.

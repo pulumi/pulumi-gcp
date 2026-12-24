@@ -97,18 +97,18 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("example-keyring")
  *             .location("us-central1")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("example-key")
  *             .keyRing(keyRing.id())
  *             .purpose("ENCRYPT_DECRYPT")
  *             .build());
  * 
- *         var healthcareCmekKeyuser = new CryptoKeyIAMBinding("healthcareCmekKeyuser", CryptoKeyIAMBindingArgs.builder()
+ *         var healthcareCmekKeyuser = new CryptoKeyIAMBinding("healthcare_cmek_keyuser", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId(cryptoKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .members(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-healthcare.iam.gserviceaccount.com", project.number()))

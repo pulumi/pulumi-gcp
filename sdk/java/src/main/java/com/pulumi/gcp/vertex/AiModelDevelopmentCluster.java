@@ -199,12 +199,8 @@ import javax.annotation.Nullable;
  *                     .homeDirectoryStorage(home.id())
  *                     .loginNodePoolId("login")
  *                     .defaultPartitionId("main")
- *                     .prologBashScripts("""
- * #!/bin/bash
- * echo prolog                    """)
- *                     .epilogBashScripts("""
- * #!/bin/bash
- * echo epilog                    """)
+ *                     .prologBashScripts("#!/bin/bash}&#92;{@code necho prolog")
+ *                     .epilogBashScripts("#!/bin/bash}&#92;{@code necho epilog")
  *                     .config(Map.ofEntries(
  *                         Map.entry("PriorityType", "priority/multifactor"),
  *                         Map.entry("PriorityWeightAge", "1000")
@@ -229,9 +225,7 @@ import javax.annotation.Nullable;
  *                     .zone("us-east4-b")
  *                     .provisioningModel("ON_DEMAND")
  *                     .nodeImage("projects/clusterdirector-public-images/global/images/family/common-ubuntu-2204-amd64-nvidia-580-slurm-2505-v20251113")
- *                     .startupScript("""
- * #!/bin/bash
- * echo hello                    """)
+ *                     .startupScript("#!/bin/bash}&#92;{@code necho hello")
  *                     .enablePublicIps(true)
  *                     .filestores(data.id())
  *                     .labels(Map.of("pool", "compute"))
@@ -253,9 +247,7 @@ import javax.annotation.Nullable;
  *                     .provisioningModel("FLEX_START")
  *                     .flexStartMaxDuration("3600s")
  *                     .nodeImage("projects/clusterdirector-public-images/global/images/family/common-ubuntu-2204-amd64-nvidia-580-slurm-2505-v20251113")
- *                     .startupScript("""
- * #!/bin/bash
- * echo hello                    """)
+ *                     .startupScript("#!/bin/bash}&#92;{@code necho hello")
  *                     .enablePublicIps(true)
  *                     .filestores(data.id())
  *                     .labels(Map.of("pool", "flexpool"))
@@ -276,9 +268,7 @@ import javax.annotation.Nullable;
  *                     .zone("us-east4-b")
  *                     .provisioningModel("ON_DEMAND")
  *                     .nodeImage("projects/clusterdirector-public-images/global/images/family/common-ubuntu-2204-amd64-nvidia-580-slurm-2505-v20251113")
- *                     .startupScript("""
- * #!/bin/bash
- * echo hello                    """)
+ *                     .startupScript("#!/bin/bash}&#92;{@code necho hello")
  *                     .enablePublicIps(true)
  *                     .filestores(data.id())
  *                     .labels(Map.of("pool", "login"))
@@ -299,9 +289,7 @@ import javax.annotation.Nullable;
  *                     .zone("us-east4-b")
  *                     .provisioningModel("RESERVATION")
  *                     .nodeImage("projects/clusterdirector-public-images/global/images/family/common-ubuntu-2204-amd64-nvidia-580-slurm-2505-v20251113")
- *                     .startupScript("""
- * #!/bin/bash
- * echo hello                    """)
+ *                     .startupScript("#!/bin/bash}&#92;{@code necho hello")
  *                     .enablePublicIps(true)
  *                     .filestores(data.id())
  *                     .labels(Map.of("pool", "respool"))

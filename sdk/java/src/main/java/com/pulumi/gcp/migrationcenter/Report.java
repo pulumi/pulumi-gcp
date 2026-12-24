@@ -57,12 +57,12 @@ import javax.annotation.Nullable;
  *             .groupId("group-test")
  *             .build());
  * 
- *         var defaultPreferenceSet = new PreferenceSet("defaultPreferenceSet", PreferenceSetArgs.builder()
+ *         var defaultPreferenceSet = new PreferenceSet("default", PreferenceSetArgs.builder()
  *             .location("us-central1")
  *             .preferenceSetId("pref-set-test")
  *             .build());
  * 
- *         var defaultReportConfig = new ReportConfig("defaultReportConfig", ReportConfigArgs.builder()
+ *         var defaultReportConfig = new ReportConfig("default", ReportConfigArgs.builder()
  *             .location("us-central1")
  *             .reportConfigId("report-config-test")
  *             .groupPreferencesetAssignments(ReportConfigGroupPreferencesetAssignmentArgs.builder()
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultReport = new Report("defaultReport", ReportArgs.builder()
+ *         var defaultReport = new Report("default", ReportArgs.builder()
  *             .location("us-central1")
  *             .reportId("report-test")
  *             .reportConfig(defaultReportConfig.reportConfigId())

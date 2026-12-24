@@ -107,7 +107,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(servicenetworking)
  *                 .build());
  * 
- *         var workerRange = new GlobalAddress("workerRange", GlobalAddressArgs.builder()
+ *         var workerRange = new GlobalAddress("worker_range", GlobalAddressArgs.builder()
  *             .name("worker-pool-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -115,7 +115,7 @@ import javax.annotation.Nullable;
  *             .network(network.id())
  *             .build());
  * 
- *         var workerPoolConn = new Connection("workerPoolConn", ConnectionArgs.builder()
+ *         var workerPoolConn = new Connection("worker_pool_conn", ConnectionArgs.builder()
  *             .network(network.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(workerRange.name())

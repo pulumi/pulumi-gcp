@@ -51,7 +51,7 @@ public final class RedisFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = RedisFunctions.getCluster(GetClusterArgs.builder()
+     *         final var default_ = RedisFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-redis-cluster")
      *             .region("us-central1")
      *             .build());
@@ -92,7 +92,7 @@ public final class RedisFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = RedisFunctions.getCluster(GetClusterArgs.builder()
+     *         final var default_ = RedisFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-redis-cluster")
      *             .region("us-central1")
      *             .build());
@@ -133,7 +133,7 @@ public final class RedisFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = RedisFunctions.getCluster(GetClusterArgs.builder()
+     *         final var default_ = RedisFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-redis-cluster")
      *             .region("us-central1")
      *             .build());
@@ -174,7 +174,7 @@ public final class RedisFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = RedisFunctions.getCluster(GetClusterArgs.builder()
+     *         final var default_ = RedisFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-redis-cluster")
      *             .region("us-central1")
      *             .build());
@@ -215,7 +215,7 @@ public final class RedisFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = RedisFunctions.getCluster(GetClusterArgs.builder()
+     *         final var default_ = RedisFunctions.getCluster(GetClusterArgs.builder()
      *             .name("my-redis-cluster")
      *             .region("us-central1")
      *             .build());

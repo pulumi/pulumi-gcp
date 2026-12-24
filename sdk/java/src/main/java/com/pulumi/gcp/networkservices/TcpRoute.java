@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .tcpHealthCheck(HealthCheckTcpHealthCheckArgs.builder()
  *                 .port(80)
@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultTcpRoute = new TcpRoute("defaultTcpRoute", TcpRouteArgs.builder()
+ *         var defaultTcpRoute = new TcpRoute("default", TcpRouteArgs.builder()
  *             .name("my-tcp-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")
@@ -130,7 +130,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .tcpHealthCheck(HealthCheckTcpHealthCheckArgs.builder()
  *                 .port(80)
@@ -143,7 +143,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultTcpRoute = new TcpRoute("defaultTcpRoute", TcpRouteArgs.builder()
+ *         var defaultTcpRoute = new TcpRoute("default", TcpRouteArgs.builder()
  *             .name("my-tcp-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")
@@ -199,7 +199,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .tcpHealthCheck(HealthCheckTcpHealthCheckArgs.builder()
  *                 .port(80)
@@ -212,13 +212,13 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultMesh = new Mesh("defaultMesh", MeshArgs.builder()
+ *         var defaultMesh = new Mesh("default", MeshArgs.builder()
  *             .name("my-tcp-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")
  *             .build());
  * 
- *         var defaultTcpRoute = new TcpRoute("defaultTcpRoute", TcpRouteArgs.builder()
+ *         var defaultTcpRoute = new TcpRoute("default", TcpRouteArgs.builder()
  *             .name("my-tcp-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")
@@ -278,7 +278,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("backend-service-health-check")
  *             .tcpHealthCheck(HealthCheckTcpHealthCheckArgs.builder()
  *                 .port(80)
@@ -291,7 +291,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultGateway = new Gateway("defaultGateway", GatewayArgs.builder()
+ *         var defaultGateway = new Gateway("default", GatewayArgs.builder()
  *             .name("my-tcp-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")
@@ -300,7 +300,7 @@ import javax.annotation.Nullable;
  *             .ports(443)
  *             .build());
  * 
- *         var defaultTcpRoute = new TcpRoute("defaultTcpRoute", TcpRouteArgs.builder()
+ *         var defaultTcpRoute = new TcpRoute("default", TcpRouteArgs.builder()
  *             .name("my-tcp-route")
  *             .labels(Map.of("foo", "bar"))
  *             .description("my description")

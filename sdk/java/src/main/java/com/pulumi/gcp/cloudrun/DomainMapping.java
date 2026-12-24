@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultDomainMapping = new DomainMapping("defaultDomainMapping", DomainMappingArgs.builder()
+ *         var defaultDomainMapping = new DomainMapping("default", DomainMappingArgs.builder()
  *             .location("us-central1")
  *             .name("verified-domain.com")
  *             .metadata(DomainMappingMetadataArgs.builder()

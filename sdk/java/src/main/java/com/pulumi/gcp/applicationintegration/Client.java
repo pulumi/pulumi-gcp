@@ -94,7 +94,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = OrganizationsFunctions.getProject(GetProjectArgs.builder()
+ *         final var default_ = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
  *         final var keyring = KmsFunctions.getKMSKeyRing(GetKMSKeyRingArgs.builder()

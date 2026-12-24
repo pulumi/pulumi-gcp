@@ -230,7 +230,7 @@ def get_odb_network(location: Optional[_builtins.str] = None,
         state=pulumi.get(__ret__, 'state'))
 def get_odb_network_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                            odb_network_id: pulumi.Input[Optional[_builtins.str]] = None,
-                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           project: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetOdbNetworkResult]:
     """
     Get information about an ODB Network.

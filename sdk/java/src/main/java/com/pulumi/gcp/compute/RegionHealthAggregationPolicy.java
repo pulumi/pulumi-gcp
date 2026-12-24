@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var exampleTestHealthAggregationPolicy = new RegionHealthAggregationPolicy("exampleTestHealthAggregationPolicy", RegionHealthAggregationPolicyArgs.builder()
+ *         var exampleTestHealthAggregationPolicy = new RegionHealthAggregationPolicy("example_test_health_aggregation_policy", RegionHealthAggregationPolicyArgs.builder()
  *             .name("test-health-aggregation-policy")
  *             .description("Example health aggregation policy basic")
  *             .region("us-central1")

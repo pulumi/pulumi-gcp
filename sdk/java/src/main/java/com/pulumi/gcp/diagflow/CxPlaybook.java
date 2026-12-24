@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var myWebhook = new CxWebhook("myWebhook", CxWebhookArgs.builder()
+ *         var myWebhook = new CxWebhook("my_webhook", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyWebhook")
  *             .genericWebService(CxWebhookGenericWebServiceArgs.builder()
@@ -173,13 +173,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var myTool = new CxTool("myTool", CxToolArgs.builder()
+ *         var myTool = new CxTool("my_tool", CxToolArgs.builder()
  *             .parent(agent.id())
  *             .displayName("Example Tool")
  *             .description("Example Description")
  *             .build());
  * 
- *         var myGenerator = new CxGenerator("myGenerator", CxGeneratorArgs.builder()
+ *         var myGenerator = new CxGenerator("my_generator", CxGeneratorArgs.builder()
  *             .parent(agent.id())
  *             .displayName("TF Prompt generator")
  *             .llmModelSettings(CxGeneratorLlmModelSettingsArgs.builder()

@@ -50,7 +50,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cacheConfig = new AiCacheConfig("cacheConfig", AiCacheConfigArgs.builder()
+ *         var cacheConfig = new AiCacheConfig("cache_config", AiCacheConfigArgs.builder()
  *             .project("my-project-name")
  *             .disableCache(true)
  *             .build());

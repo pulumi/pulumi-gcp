@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *         // and "CLOUD_IAM_SERVICE_ACCOUNT". If a service account is used and the
  *         // instance is Postgres, please trim the ".gserviceaccount.com" suffix to
  *         // avoid exceeding the username length limit.
- *         var iamUser = new User("iamUser", UserArgs.builder()
+ *         var iamUser = new User("iam_user", UserArgs.builder()
  *             .name("account-used-to-apply-this-config}{@literal @}{@code example.com")
  *             .instance(instance.name())
  *             .type("CLOUD_IAM_USER")

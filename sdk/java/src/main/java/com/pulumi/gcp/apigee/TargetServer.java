@@ -94,14 +94,14 @@ import javax.annotation.Nullable;
  *                 .dependsOn(servicenetworking)
  *                 .build());
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .project(project.projectId())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(compute)
  *                 .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -110,7 +110,7 @@ import javax.annotation.Nullable;
  *             .project(project.projectId())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
@@ -118,7 +118,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(servicenetworking)
  *                 .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(project.projectId())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -128,14 +128,14 @@ import javax.annotation.Nullable;
  *                     apigee)
  *                 .build());
  * 
- *         var apigeeEnvironment = new Environment("apigeeEnvironment", EnvironmentArgs.builder()
+ *         var apigeeEnvironment = new Environment("apigee_environment", EnvironmentArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .name("my-environment-name")
  *             .description("Apigee Environment")
  *             .displayName("environment-1")
  *             .build());
  * 
- *         var apigeeTargetServer = new TargetServer("apigeeTargetServer", TargetServerArgs.builder()
+ *         var apigeeTargetServer = new TargetServer("apigee_target_server", TargetServerArgs.builder()
  *             .name("my-target-server")
  *             .description("Apigee Target Server")
  *             .protocol("HTTP")

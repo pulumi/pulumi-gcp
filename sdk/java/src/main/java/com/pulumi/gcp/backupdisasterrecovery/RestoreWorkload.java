@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var restoreComputeBasic = new RestoreWorkload("restoreComputeBasic", RestoreWorkloadArgs.builder()
+ *         var restoreComputeBasic = new RestoreWorkload("restore_compute_basic", RestoreWorkloadArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault")
  *             .dataSourceId("data-source")
@@ -105,13 +105,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var restoreComputeFull = new RestoreWorkload("restoreComputeFull", RestoreWorkloadArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var restoreComputeFull = new RestoreWorkload("restore_compute_full", RestoreWorkloadArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault")
  *             .dataSourceId("data-source")
@@ -178,9 +178,7 @@ import javax.annotation.Nullable;
  *                     .items(                    
  *                         RestoreWorkloadComputeInstanceRestorePropertiesMetadataItemArgs.builder()
  *                             .key("startup-script")
- *                             .value("""
- * #!/bin/bash
- * echo 'Instance restored' > /tmp/restored.txt                            """)
+ *                             .value("#!/bin/bash}&#92;{@code necho 'Instance restored' > /tmp/restored.txt")
  *                             .build(),
  *                         RestoreWorkloadComputeInstanceRestorePropertiesMetadataItemArgs.builder()
  *                             .key("enable-oslogin")
@@ -190,8 +188,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -221,7 +219,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var restoreDiskBasic = new RestoreWorkload("restoreDiskBasic", RestoreWorkloadArgs.builder()
+ *         var restoreDiskBasic = new RestoreWorkload("restore_disk_basic", RestoreWorkloadArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault")
  *             .dataSourceId("data-source")
@@ -273,7 +271,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var restoreRegionalDisk = new RestoreWorkload("restoreRegionalDisk", RestoreWorkloadArgs.builder()
+ *         var restoreRegionalDisk = new RestoreWorkload("restore_regional_disk", RestoreWorkloadArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault")
  *             .dataSourceId("data-source")
@@ -330,7 +328,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var restoreWithoutDelete = new RestoreWorkload("restoreWithoutDelete", RestoreWorkloadArgs.builder()
+ *         var restoreWithoutDelete = new RestoreWorkload("restore_without_delete", RestoreWorkloadArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("backup-vault")
  *             .dataSourceId("data-source")

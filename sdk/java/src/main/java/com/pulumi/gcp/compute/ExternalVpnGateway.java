@@ -73,13 +73,13 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var haGateway = new HaVpnGateway("haGateway", HaVpnGatewayArgs.builder()
+ *         var haGateway = new HaVpnGateway("ha_gateway", HaVpnGatewayArgs.builder()
  *             .region("us-central1")
  *             .name("ha-vpn")
  *             .network(network.id())
  *             .build());
  * 
- *         var externalGateway = new ExternalVpnGateway("externalGateway", ExternalVpnGatewayArgs.builder()
+ *         var externalGateway = new ExternalVpnGateway("external_gateway", ExternalVpnGatewayArgs.builder()
  *             .name("external-gateway")
  *             .redundancyType("SINGLE_IP_INTERNALLY_REDUNDANT")
  *             .description("An externally managed VPN gateway")
@@ -89,14 +89,14 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var networkSubnet1 = new Subnetwork("networkSubnet1", SubnetworkArgs.builder()
+ *         var networkSubnet1 = new Subnetwork("network_subnet1", SubnetworkArgs.builder()
  *             .name("ha-vpn-subnet-1")
  *             .ipCidrRange("10.0.1.0/24")
  *             .region("us-central1")
  *             .network(network.id())
  *             .build());
  * 
- *         var networkSubnet2 = new Subnetwork("networkSubnet2", SubnetworkArgs.builder()
+ *         var networkSubnet2 = new Subnetwork("network_subnet2", SubnetworkArgs.builder()
  *             .name("ha-vpn-subnet-2")
  *             .ipCidrRange("10.0.2.0/24")
  *             .region("us-west1")
@@ -133,7 +133,7 @@ import javax.annotation.Nullable;
  *             .vpnGatewayInterface(1)
  *             .build());
  * 
- *         var router1Interface1 = new RouterInterface("router1Interface1", RouterInterfaceArgs.builder()
+ *         var router1Interface1 = new RouterInterface("router1_interface1", RouterInterfaceArgs.builder()
  *             .name("router1-interface1")
  *             .router(router1.name())
  *             .region("us-central1")
@@ -141,7 +141,7 @@ import javax.annotation.Nullable;
  *             .vpnTunnel(tunnel1.name())
  *             .build());
  * 
- *         var router1Peer1 = new RouterPeer("router1Peer1", RouterPeerArgs.builder()
+ *         var router1Peer1 = new RouterPeer("router1_peer1", RouterPeerArgs.builder()
  *             .name("router1-peer1")
  *             .router(router1.name())
  *             .region("us-central1")
@@ -151,7 +151,7 @@ import javax.annotation.Nullable;
  *             .interface_(router1Interface1.name())
  *             .build());
  * 
- *         var router1Interface2 = new RouterInterface("router1Interface2", RouterInterfaceArgs.builder()
+ *         var router1Interface2 = new RouterInterface("router1_interface2", RouterInterfaceArgs.builder()
  *             .name("router1-interface2")
  *             .router(router1.name())
  *             .region("us-central1")
@@ -159,7 +159,7 @@ import javax.annotation.Nullable;
  *             .vpnTunnel(tunnel2.name())
  *             .build());
  * 
- *         var router1Peer2 = new RouterPeer("router1Peer2", RouterPeerArgs.builder()
+ *         var router1Peer2 = new RouterPeer("router1_peer2", RouterPeerArgs.builder()
  *             .name("router1-peer2")
  *             .router(router1.name())
  *             .region("us-central1")

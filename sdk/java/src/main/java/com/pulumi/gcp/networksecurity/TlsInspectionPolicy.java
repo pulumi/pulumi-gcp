@@ -101,7 +101,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-basic-certificate-authority")
  *             .location("us-central1")
@@ -140,13 +140,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var tlsInspectionPermission = new CaPoolIamMember("tlsInspectionPermission", CaPoolIamMemberArgs.builder()
+ *         var tlsInspectionPermission = new CaPoolIamMember("tls_inspection_permission", CaPoolIamMemberArgs.builder()
  *             .caPool(default_.id())
  *             .role("roles/privateca.certificateManager")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-networksecurity.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var defaultTlsInspectionPolicy = new TlsInspectionPolicy("defaultTlsInspectionPolicy", TlsInspectionPolicyArgs.builder()
+ *         var defaultTlsInspectionPolicy = new TlsInspectionPolicy("default", TlsInspectionPolicyArgs.builder()
  *             .name("my-tls-inspection-policy")
  *             .location("us-central1")
  *             .caPool(default_.id())
@@ -244,7 +244,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-basic-certificate-authority")
  *             .location("us-central1")
@@ -280,17 +280,17 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var nsSa = new ServiceIdentity("nsSa", ServiceIdentityArgs.builder()
+ *         var nsSa = new ServiceIdentity("ns_sa", ServiceIdentityArgs.builder()
  *             .service("networksecurity.googleapis.com")
  *             .build());
  * 
- *         var defaultCaPoolIamMember = new CaPoolIamMember("defaultCaPoolIamMember", CaPoolIamMemberArgs.builder()
+ *         var defaultCaPoolIamMember = new CaPoolIamMember("default", CaPoolIamMemberArgs.builder()
  *             .caPool(default_.id())
  *             .role("roles/privateca.certificateManager")
  *             .member(nsSa.member())
  *             .build());
  * 
- *         var defaultTrustConfig = new TrustConfig("defaultTrustConfig", TrustConfigArgs.builder()
+ *         var defaultTrustConfig = new TrustConfig("default", TrustConfigArgs.builder()
  *             .name("my-trust-config")
  *             .description("sample trust config description")
  *             .location("us-central1")
@@ -308,7 +308,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTlsInspectionPolicy = new TlsInspectionPolicy("defaultTlsInspectionPolicy", TlsInspectionPolicyArgs.builder()
+ *         var defaultTlsInspectionPolicy = new TlsInspectionPolicy("default", TlsInspectionPolicyArgs.builder()
  *             .name("my-tls-inspection-policy")
  *             .location("us-central1")
  *             .caPool(default_.id())

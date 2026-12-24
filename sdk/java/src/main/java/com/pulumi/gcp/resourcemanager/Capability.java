@@ -60,7 +60,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var wait60s = new Sleep("wait60s", SleepArgs.builder()
+ *         var wait60s = new Sleep("wait_60s", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(folder)

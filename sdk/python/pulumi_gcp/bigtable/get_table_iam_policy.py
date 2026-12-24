@@ -137,7 +137,7 @@ def get_table_iam_policy(instance_name: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         table=pulumi.get(__ret__, 'table'))
 def get_table_iam_policy_output(instance_name: pulumi.Input[Optional[_builtins.str]] = None,
-                                project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                project: pulumi.Input[Optional[_builtins.str]] = None,
                                 table: pulumi.Input[Optional[_builtins.str]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTableIamPolicyResult]:
     """

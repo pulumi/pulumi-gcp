@@ -272,7 +272,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var keyServiceAccount = new Account("keyServiceAccount", AccountArgs.builder()
+ *         var keyServiceAccount = new Account("key_service_account", AccountArgs.builder()
  *             .accountId("app")
  *             .project(project.projectId())
  *             .displayName("Test Service Account")

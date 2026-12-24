@@ -53,7 +53,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var opsAgentPolicy = new GlobalVmExtensionPolicy("opsAgentPolicy", GlobalVmExtensionPolicyArgs.builder()
+ *         var opsAgentPolicy = new GlobalVmExtensionPolicy("ops_agent_policy", GlobalVmExtensionPolicyArgs.builder()
  *             .name("global-ops-agent-policy")
  *             .description("A basic global VM extension policy")
  *             .priority(10)
@@ -107,7 +107,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var opsAgentPolicy = new GlobalVmExtensionPolicy("opsAgentPolicy", GlobalVmExtensionPolicyArgs.builder()
+ *         var opsAgentPolicy = new GlobalVmExtensionPolicy("ops_agent_policy", GlobalVmExtensionPolicyArgs.builder()
  *             .name("global-ops-agent-policy")
  *             .description("A basic global VM extension policy")
  *             .priority(10)
@@ -174,7 +174,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var customRollout = new RolloutPlan("customRollout", RolloutPlanArgs.builder()
+ *         var customRollout = new RolloutPlan("custom_rollout", RolloutPlanArgs.builder()
  *             .name("custom-rollout-plan")
  *             .locationScope("ZONAL")
  *             .waves(RolloutPlanWaveArgs.builder()
@@ -199,7 +199,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var opsAgentPolicy = new GlobalVmExtensionPolicy("opsAgentPolicy", GlobalVmExtensionPolicyArgs.builder()
+ *         var opsAgentPolicy = new GlobalVmExtensionPolicy("ops_agent_policy", GlobalVmExtensionPolicyArgs.builder()
  *             .name("global-ops-agent-policy")
  *             .description("A global VM extension policy with a custom rollout plan")
  *             .priority(10)
@@ -214,7 +214,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .rolloutOperation(GlobalVmExtensionPolicyRolloutOperationArgs.builder()
  *                 .rolloutInput(GlobalVmExtensionPolicyRolloutOperationRolloutInputArgs.builder()
- *                     .name(customRollout.name().applyValue(_name -> String.format("projects/%s/locations/global/rolloutPlans/%s", project.number(),_name)))
+ *                     .name(customRollout.name().applyValue(_name -> String.format("projects/%s/locations/global/rolloutPlans/%s", project.number(), _name)))
  *                     .build())
  *                 .build())
  *             .build());

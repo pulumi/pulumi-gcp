@@ -96,7 +96,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var emptyFolder = new BucketObject("emptyFolder", BucketObjectArgs.builder()
+ *         var emptyFolder = new BucketObject("empty_folder", BucketObjectArgs.builder()
  *             .name("empty_folder/")
  *             .content(" ")
  *             .bucket("image-store")
@@ -133,7 +133,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bucketObject = new BucketObject("bucketObject", BucketObjectArgs.builder()
+ *         var bucketObject = new BucketObject("bucket_object", BucketObjectArgs.builder()
  *             .bucket("test-bucket")
  *             .name("test-object")
  *             .content("test-content")

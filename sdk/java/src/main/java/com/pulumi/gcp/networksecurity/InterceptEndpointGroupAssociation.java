@@ -60,23 +60,23 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerNetwork = new Network("producerNetwork", NetworkArgs.builder()
+ *         var producerNetwork = new Network("producer_network", NetworkArgs.builder()
  *             .name("example-prod-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var consumerNetwork = new Network("consumerNetwork", NetworkArgs.builder()
+ *         var consumerNetwork = new Network("consumer_network", NetworkArgs.builder()
  *             .name("example-cons-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var deploymentGroup = new InterceptDeploymentGroup("deploymentGroup", InterceptDeploymentGroupArgs.builder()
+ *         var deploymentGroup = new InterceptDeploymentGroup("deployment_group", InterceptDeploymentGroupArgs.builder()
  *             .interceptDeploymentGroupId("example-dg")
  *             .location("global")
  *             .network(producerNetwork.id())
  *             .build());
  * 
- *         var endpointGroup = new InterceptEndpointGroup("endpointGroup", InterceptEndpointGroupArgs.builder()
+ *         var endpointGroup = new InterceptEndpointGroup("endpoint_group", InterceptEndpointGroupArgs.builder()
  *             .interceptEndpointGroupId("example-eg")
  *             .location("global")
  *             .interceptDeploymentGroup(deploymentGroup.id())

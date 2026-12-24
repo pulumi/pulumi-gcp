@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var metadataFolder = new BucketObject("metadataFolder", BucketObjectArgs.builder()
+ *         var metadataFolder = new BucketObject("metadata_folder", BucketObjectArgs.builder()
  *             .name("metadata/")
  *             .content(" ")
  *             .bucket(bucket.name())
@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *                 .locationUri(Output.tuple(bucket.name(), metadataFolder.name()).applyValue(values -> {
  *                     var bucketName = values.t1;
  *                     var metadataFolderName = values.t2;
- *                     return String.format("gs://%s/%s", bucketName,metadataFolderName);
+ *                     return String.format("gs://%s/%s", bucketName, metadataFolderName);
  *                 }))
  *                 .parameters(Map.of("owner", "John Doe"))
  *                 .build())

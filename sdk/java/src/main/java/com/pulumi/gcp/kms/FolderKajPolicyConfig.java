@@ -71,18 +71,18 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Create Folder in GCP Organization.
- *         var kajFolder = new Folder("kajFolder", FolderArgs.builder()
+ *         var kajFolder = new Folder("kaj_folder", FolderArgs.builder()
  *             .displayName("folder-kajc")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var projectSuffix = new Id("projectSuffix", IdArgs.builder()
+ *         var projectSuffix = new Id("project_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .build());
  * 
  *         // Create a project for enabling KMS API.
- *         var kmsProject = new Project("kmsProject", ProjectArgs.builder()
+ *         var kmsProject = new Project("kms_project", ProjectArgs.builder()
  *             .projectId(String.format("kms-api-project%s", projectSuffix.get("hex")))
  *             .name(String.format("kms-api-project%s", projectSuffix.get("hex")))
  *             .folderId(kajFolder.folderId())
@@ -93,7 +93,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Enable the Cloud KMS API.
- *         var kmsApiService = new Service("kmsApiService", ServiceArgs.builder()
+ *         var kmsApiService = new Service("kms_api_service", ServiceArgs.builder()
  *             .service("cloudkms.googleapis.com")
  *             .project(kmsProject.projectId())
  *             .disableDependentServices(true)
@@ -101,7 +101,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(kmsProject)
  *                 .build());
  * 
- *         var waitEnableServiceApi = new Sleep("waitEnableServiceApi", SleepArgs.builder()
+ *         var waitEnableServiceApi = new Sleep("wait_enable_service_api", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(kmsApiService)

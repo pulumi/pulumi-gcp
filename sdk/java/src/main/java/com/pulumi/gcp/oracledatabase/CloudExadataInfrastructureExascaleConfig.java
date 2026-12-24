@@ -63,7 +63,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var myExascaleConfig = new CloudExadataInfrastructureExascaleConfig("myExascaleConfig", CloudExadataInfrastructureExascaleConfigArgs.builder()
+ *         var myExascaleConfig = new CloudExadataInfrastructureExascaleConfig("my_exascale_config", CloudExadataInfrastructureExascaleConfigArgs.builder()
  *             .cloudExadataInfrastructure(infra.cloudExadataInfrastructureId())
  *             .location("us-east4")
  *             .project("my-project")

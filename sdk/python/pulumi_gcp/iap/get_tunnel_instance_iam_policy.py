@@ -142,8 +142,8 @@ def get_tunnel_instance_iam_policy(instance: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         zone=pulumi.get(__ret__, 'zone'))
 def get_tunnel_instance_iam_policy_output(instance: pulumi.Input[Optional[_builtins.str]] = None,
-                                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                          zone: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                          project: pulumi.Input[Optional[_builtins.str]] = None,
+                                          zone: pulumi.Input[Optional[_builtins.str]] = None,
                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTunnelInstanceIamPolicyResult]:
     """
     Retrieves the current IAM policy data for tunnelinstance

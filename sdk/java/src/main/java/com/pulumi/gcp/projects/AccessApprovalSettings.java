@@ -51,7 +51,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var projectAccessApproval = new AccessApprovalSettings("projectAccessApproval", AccessApprovalSettingsArgs.builder()
+ *         var projectAccessApproval = new AccessApprovalSettings("project_access_approval", AccessApprovalSettingsArgs.builder()
  *             .projectId("my-project-name")
  *             .notificationEmails(            
  *                 "testuser}{@literal @}{@code example.com",
@@ -104,13 +104,13 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("key-ring")
  *             .location("global")
  *             .project("my-project-name")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("crypto-key")
  *             .keyRing(keyRing.id())
  *             .purpose("ASYMMETRIC_SIGN")
@@ -133,7 +133,7 @@ import javax.annotation.Nullable;
  *             .cryptoKey(cryptoKey.id())
  *             .build());
  * 
- *         var projectAccessApproval = new AccessApprovalSettings("projectAccessApproval", AccessApprovalSettingsArgs.builder()
+ *         var projectAccessApproval = new AccessApprovalSettings("project_access_approval", AccessApprovalSettingsArgs.builder()
  *             .projectId("my-project-name")
  *             .activeKeyVersion(cryptoKeyVersion.applyValue(_cryptoKeyVersion -> _cryptoKeyVersion.name()))
  *             .enrolledServices(AccessApprovalSettingsEnrolledServiceArgs.builder()

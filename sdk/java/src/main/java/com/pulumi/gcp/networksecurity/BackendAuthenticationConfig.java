@@ -110,7 +110,7 @@ import javax.annotation.Nullable;
  *             .scope("CLIENT_AUTH")
  *             .build());
  * 
- *         var trustConfig = new TrustConfig("trustConfig", TrustConfigArgs.builder()
+ *         var trustConfig = new TrustConfig("trust_config", TrustConfigArgs.builder()
  *             .name("my-trust-config")
  *             .description("sample description for the trust config")
  *             .location("global")
@@ -175,14 +175,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("defaultBackendAuthenticationConfig", BackendAuthenticationConfigArgs.builder()
+ *         var defaultBackendAuthenticationConfig = new BackendAuthenticationConfig("default", BackendAuthenticationConfigArgs.builder()
  *             .name("authentication")
  *             .wellKnownRoots("PUBLIC_ROOTS")
  *             .build());

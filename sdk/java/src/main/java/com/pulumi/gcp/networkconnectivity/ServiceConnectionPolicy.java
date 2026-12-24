@@ -59,12 +59,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("producer-net")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("producer-subnet")
  *             .ipCidrRange("10.0.0.0/16")
  *             .region("us-central1")

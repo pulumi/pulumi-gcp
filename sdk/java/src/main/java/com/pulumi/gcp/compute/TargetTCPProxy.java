@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .timeoutSec(1)
  *             .checkIntervalSec(1)
@@ -67,7 +67,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .protocol("TCP")
@@ -160,21 +160,21 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("INTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("health-check")
  *             .httpsHealthCheck(HealthCheckHttpsHealthCheckArgs.builder()
  *                 .port(443)
  *                 .build())
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backend-service")
  *             .loadBalancingScheme("INTERNAL_MANAGED")
  *             .protocol("TCP")
  *             .healthChecks(defaultHealthCheck.id())
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("tls-route-check")
  *             .targetProxies(default_.id())
  *             .rules(TlsRouteRuleArgs.builder()

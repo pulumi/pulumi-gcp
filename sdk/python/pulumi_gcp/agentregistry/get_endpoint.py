@@ -218,10 +218,10 @@ def get_endpoint(endpoint_id: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         update_time=pulumi.get(__ret__, 'update_time'),
         urn=pulumi.get(__ret__, 'urn'))
-def get_endpoint_output(endpoint_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                        filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_endpoint_output(endpoint_id: pulumi.Input[Optional[_builtins.str]] = None,
+                        filter: pulumi.Input[Optional[_builtins.str]] = None,
                         location: pulumi.Input[Optional[_builtins.str]] = None,
-                        project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                        project: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetEndpointResult]:
     """
     Get information about an Agent Registry Endpoint.

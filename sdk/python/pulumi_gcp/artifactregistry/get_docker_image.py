@@ -248,7 +248,7 @@ def get_docker_image(image_name: Optional[_builtins.str] = None,
         upload_time=pulumi.get(__ret__, 'upload_time'))
 def get_docker_image_output(image_name: pulumi.Input[Optional[_builtins.str]] = None,
                             location: pulumi.Input[Optional[_builtins.str]] = None,
-                            project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            project: pulumi.Input[Optional[_builtins.str]] = None,
                             repository_id: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDockerImageResult]:
     """

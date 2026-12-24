@@ -201,7 +201,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+ *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
  *             .build());
  * 
  *         var sa = new Account("sa", AccountArgs.builder()

@@ -61,12 +61,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var imageBucket = new Bucket("imageBucket", BucketArgs.builder()
+ *         var imageBucket = new Bucket("image_bucket", BucketArgs.builder()
  *             .name("image-store-bucket")
  *             .location("EU")
  *             .build());
  * 
- *         var imageBackend = new BackendBucket("imageBackend", BackendBucketArgs.builder()
+ *         var imageBackend = new BackendBucket("image_backend", BackendBucketArgs.builder()
  *             .name("image-backend-bucket")
  *             .description("Contains beautiful images")
  *             .bucketName(imageBucket.name())
@@ -106,7 +106,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var imageBackendBucket = new Bucket("imageBackendBucket", BucketArgs.builder()
+ *         var imageBackendBucket = new Bucket("image_backend", BucketArgs.builder()
  *             .name("image-store-bucket")
  *             .location("EU")
  *             .build());
@@ -117,7 +117,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR_EDGE")
  *             .build());
  * 
- *         var imageBackend = new BackendBucket("imageBackend", BackendBucketArgs.builder()
+ *         var imageBackend = new BackendBucket("image_backend", BackendBucketArgs.builder()
  *             .name("image-backend-bucket")
  *             .description("Contains beautiful images")
  *             .bucketName(imageBackendBucket.name())
@@ -158,12 +158,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var imageBucket = new Bucket("imageBucket", BucketArgs.builder()
+ *         var imageBucket = new Bucket("image_bucket", BucketArgs.builder()
  *             .name("image-backend-bucket")
  *             .location("EU")
  *             .build());
  * 
- *         var imageBackend = new BackendBucket("imageBackend", BackendBucketArgs.builder()
+ *         var imageBackend = new BackendBucket("image_backend", BackendBucketArgs.builder()
  *             .name("image-backend-bucket")
  *             .description("Contains beautiful images")
  *             .bucketName(imageBucket.name())
@@ -208,12 +208,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var imageBucket = new Bucket("imageBucket", BucketArgs.builder()
+ *         var imageBucket = new Bucket("image_bucket", BucketArgs.builder()
  *             .name("image-backend-bucket")
  *             .location("EU")
  *             .build());
  * 
- *         var imageBackend = new BackendBucket("imageBackend", BackendBucketArgs.builder()
+ *         var imageBackend = new BackendBucket("image_backend", BackendBucketArgs.builder()
  *             .name("image-backend-bucket")
  *             .description("Contains beautiful images")
  *             .bucketName(imageBucket.name())

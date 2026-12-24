@@ -158,8 +158,8 @@ def get_ai_feature_online_store_featureview_iam_policy(feature_online_store: Opt
         region=pulumi.get(__ret__, 'region'))
 def get_ai_feature_online_store_featureview_iam_policy_output(feature_online_store: pulumi.Input[Optional[_builtins.str]] = None,
                                                               feature_view: pulumi.Input[Optional[_builtins.str]] = None,
-                                                              project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                              region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                              project: pulumi.Input[Optional[_builtins.str]] = None,
+                                                              region: pulumi.Input[Optional[_builtins.str]] = None,
                                                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAiFeatureOnlineStoreFeatureviewIamPolicyResult]:
     """
     Retrieves the current IAM policy data for featureonlinestorefeatureview

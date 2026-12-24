@@ -49,7 +49,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicTrunk = new SipTrunk("basicTrunk", SipTrunkArgs.builder()
+ *         var basicTrunk = new SipTrunk("basic_trunk", SipTrunkArgs.builder()
  *             .displayName("basic-trunk")
  *             .location("europe-west3")
  *             .expectedHostnames("basic-trunk.example.com")

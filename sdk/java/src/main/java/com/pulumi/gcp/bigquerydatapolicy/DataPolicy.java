@@ -61,13 +61,13 @@ import javax.annotation.Nullable;
  *             .activatedPolicyTypes("FINE_GRAINED_ACCESS_CONTROL")
  *             .build());
  * 
- *         var policyTag = new PolicyTag("policyTag", PolicyTagArgs.builder()
+ *         var policyTag = new PolicyTag("policy_tag", PolicyTagArgs.builder()
  *             .taxonomy(taxonomy.id())
  *             .displayName("Low security")
  *             .description("A policy tag normally associated with low security items")
  *             .build());
  * 
- *         var dataPolicy = new DataPolicy("dataPolicy", DataPolicyArgs.builder()
+ *         var dataPolicy = new DataPolicy("data_policy", DataPolicyArgs.builder()
  *             .location("us-central1")
  *             .dataPolicyId("data_policy")
  *             .policyTag(policyTag.name())
@@ -120,7 +120,7 @@ import javax.annotation.Nullable;
  *             .activatedPolicyTypes("FINE_GRAINED_ACCESS_CONTROL")
  *             .build());
  * 
- *         var policyTag = new PolicyTag("policyTag", PolicyTagArgs.builder()
+ *         var policyTag = new PolicyTag("policy_tag", PolicyTagArgs.builder()
  *             .taxonomy(taxonomy.id())
  *             .displayName("Low security")
  *             .description("A policy tag normally associated with low security items")
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var customMaskingRoutine = new Routine("customMaskingRoutine", RoutineArgs.builder()
+ *         var customMaskingRoutine = new Routine("custom_masking_routine", RoutineArgs.builder()
  *             .datasetId(test.datasetId())
  *             .routineId("custom_masking_routine")
  *             .routineType("SCALAR_FUNCTION")
@@ -145,7 +145,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var dataPolicy = new DataPolicy("dataPolicy", DataPolicyArgs.builder()
+ *         var dataPolicy = new DataPolicy("data_policy", DataPolicyArgs.builder()
  *             .location("us-central1")
  *             .dataPolicyId("data_policy")
  *             .policyTag(policyTag.name())

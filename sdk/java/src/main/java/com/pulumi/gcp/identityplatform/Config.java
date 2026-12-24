@@ -94,7 +94,7 @@ import javax.annotation.Nullable;
  *             .service("identitytoolkit.googleapis.com")
  *             .build());
  * 
- *         var defaultConfig = new Config("defaultConfig", ConfigArgs.builder()
+ *         var defaultConfig = new Config("default", ConfigArgs.builder()
  *             .project(default_.projectId())
  *             .autodeleteAnonymousUsers(true)
  *             .signIn(ConfigSignInArgs.builder()

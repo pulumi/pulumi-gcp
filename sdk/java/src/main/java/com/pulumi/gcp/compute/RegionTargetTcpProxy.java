@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("health-check")
  *             .region("us-central1")
  *             .timeoutSec(1)
@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("backend-service")
  *             .protocol("TCP")
  *             .timeoutSec(10)
@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .name("health-check")
  *             .region("europe-west4")
  *             .timeoutSec(1)
@@ -175,7 +175,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("backend-service")
  *             .protocol("TCP")
  *             .timeoutSec(10)
@@ -184,7 +184,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultTlsRoute = new TlsRoute("defaultTlsRoute", TlsRouteArgs.builder()
+ *         var defaultTlsRoute = new TlsRoute("default", TlsRouteArgs.builder()
  *             .name("tls-route-check")
  *             .location("europe-west4")
  *             .targetProxies(default_.selfLink())

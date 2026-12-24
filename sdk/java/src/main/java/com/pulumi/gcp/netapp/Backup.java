@@ -74,11 +74,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("network")
  *             .build());
  * 
- *         var defaultStoragePool = new StoragePool("defaultStoragePool", StoragePoolArgs.builder()
+ *         var defaultStoragePool = new StoragePool("default", StoragePoolArgs.builder()
  *             .name("backup-pool")
  *             .location("us-central1")
  *             .serviceLevel("PREMIUM")
@@ -86,12 +86,12 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultBackupVault = new BackupVault("defaultBackupVault", BackupVaultArgs.builder()
+ *         var defaultBackupVault = new BackupVault("default", BackupVaultArgs.builder()
  *             .name("backup-vault")
  *             .location(defaultStoragePool.location())
  *             .build());
  * 
- *         var defaultVolume = new Volume("defaultVolume", VolumeArgs.builder()
+ *         var defaultVolume = new Volume("default", VolumeArgs.builder()
  *             .name("backup-volume")
  *             .location(defaultStoragePool.location())
  *             .capacityGib("100")
@@ -104,7 +104,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var testBackup = new Backup("testBackup", BackupArgs.builder()
+ *         var testBackup = new Backup("test_backup", BackupArgs.builder()
  *             .name("test-backup")
  *             .location(defaultBackupVault.location())
  *             .vaultName(defaultBackupVault.name())

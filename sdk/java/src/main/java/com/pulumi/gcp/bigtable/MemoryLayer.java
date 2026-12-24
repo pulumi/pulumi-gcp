@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var memoryLayer = new MemoryLayer("memoryLayer", MemoryLayerArgs.builder()
+ *         var memoryLayer = new MemoryLayer("memory_layer", MemoryLayerArgs.builder()
  *             .instance(instance.name())
  *             .cluster(instance.clusters().applyValue(_clusters -> _clusters.get(0).clusterId()))
  *             .build());

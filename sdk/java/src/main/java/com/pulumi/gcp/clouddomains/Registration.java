@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myRegistration = new Registration("myRegistration", RegistrationArgs.builder()
+ *         var myRegistration = new Registration("my_registration", RegistrationArgs.builder()
  *             .domainName("example-domain.com")
  *             .location("global")
  *             .labels(Map.of("labelkey", "labelvalue"))

@@ -117,7 +117,7 @@ def get_exascale_db_storage_vaults(location: Optional[_builtins.str] = None,
         location=pulumi.get(__ret__, 'location'),
         project=pulumi.get(__ret__, 'project'))
 def get_exascale_db_storage_vaults_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                          project: pulumi.Input[Optional[_builtins.str]] = None,
                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetExascaleDbStorageVaultsResult]:
     """
     List all ExascaleDbStorageVaults.

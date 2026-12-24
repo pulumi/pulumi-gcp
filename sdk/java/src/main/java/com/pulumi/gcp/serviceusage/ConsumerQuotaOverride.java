@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myProject = new Project("myProject", ProjectArgs.builder()
+ *         var myProject = new Project("my_project", ProjectArgs.builder()
  *             .name("tf-test-project")
  *             .projectId("quota")
  *             .orgId("123456789")
@@ -112,7 +112,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myProject = new Project("myProject", ProjectArgs.builder()
+ *         var myProject = new Project("my_project", ProjectArgs.builder()
  *             .name("tf-test-project")
  *             .projectId("quota")
  *             .orgId("123456789")
@@ -166,7 +166,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myProject = new Project("myProject", ProjectArgs.builder()
+ *         var myProject = new Project("my_project", ProjectArgs.builder()
  *             .name("tf-test-project")
  *             .projectId("quota")
  *             .orgId("123456789")

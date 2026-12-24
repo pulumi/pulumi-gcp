@@ -52,7 +52,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicDataPolicy = new Datapolicyv2DataPolicy("basicDataPolicy", Datapolicyv2DataPolicyArgs.builder()
+ *         var basicDataPolicy = new Datapolicyv2DataPolicy("basic_data_policy", Datapolicyv2DataPolicyArgs.builder()
  *             .location("us-central1")
  *             .dataPolicyType("RAW_DATA_ACCESS_POLICY")
  *             .dataPolicyId("basic_data_policy")
@@ -88,7 +88,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var predefinedMaskingDataPolicy = new Datapolicyv2DataPolicy("predefinedMaskingDataPolicy", Datapolicyv2DataPolicyArgs.builder()
+ *         var predefinedMaskingDataPolicy = new Datapolicyv2DataPolicy("predefined_masking_data_policy", Datapolicyv2DataPolicyArgs.builder()
  *             .location("us-central1")
  *             .dataPolicyType("DATA_MASKING_POLICY")
  *             .dataMaskingPolicy(Datapolicyv2DataPolicyDataMaskingPolicyArgs.builder()
@@ -137,7 +137,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var customMaskingRoutine = new Routine("customMaskingRoutine", RoutineArgs.builder()
+ *         var customMaskingRoutine = new Routine("custom_masking_routine", RoutineArgs.builder()
  *             .datasetId(test.datasetId())
  *             .routineId("custom_masking_routine")
  *             .routineType("SCALAR_FUNCTION")
@@ -151,7 +151,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var routineDataPolicy = new Datapolicyv2DataPolicy("routineDataPolicy", Datapolicyv2DataPolicyArgs.builder()
+ *         var routineDataPolicy = new Datapolicyv2DataPolicy("routine_data_policy", Datapolicyv2DataPolicyArgs.builder()
  *             .location("us-central1")
  *             .dataPolicyId("routine_data_policy")
  *             .dataPolicyType("DATA_MASKING_POLICY")
@@ -189,7 +189,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var dataPolicyWithGrantees = new Datapolicyv2DataPolicy("dataPolicyWithGrantees", Datapolicyv2DataPolicyArgs.builder()
+ *         var dataPolicyWithGrantees = new Datapolicyv2DataPolicy("data_policy_with_grantees", Datapolicyv2DataPolicyArgs.builder()
  *             .location("us-central1")
  *             .dataPolicyType("RAW_DATA_ACCESS_POLICY")
  *             .grantees("principal://goog/subject/jane}{@literal @}{@code example.com")

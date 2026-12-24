@@ -120,8 +120,8 @@ def get_regions(project: Optional[_builtins.str] = None,
         names=pulumi.get(__ret__, 'names'),
         project=pulumi.get(__ret__, 'project'),
         status=pulumi.get(__ret__, 'status'))
-def get_regions_output(project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                       status: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_regions_output(project: pulumi.Input[Optional[_builtins.str]] = None,
+                       status: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegionsResult]:
     """
     Provides access to available Google Compute regions for a given project.

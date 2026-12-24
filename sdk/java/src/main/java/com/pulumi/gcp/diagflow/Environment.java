@@ -75,13 +75,13 @@ import javax.annotation.Nullable;
  *             .service("dialogflow.googleapis.com")
  *             .build());
  * 
- *         var waitEnableServiceApi = new Sleep("waitEnableServiceApi", SleepArgs.builder()
+ *         var waitEnableServiceApi = new Sleep("wait_enable_service_api", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(dialogflow)
  *                 .build());
  * 
- *         var basicAgent = new Agent("basicAgent", AgentArgs.builder()
+ *         var basicAgent = new Agent("basic_agent", AgentArgs.builder()
  *             .displayName("example_agent")
  *             .defaultLanguageCode("en-us")
  *             .timeZone("America/New_York")
@@ -97,14 +97,14 @@ import javax.annotation.Nullable;
  *                 .dependsOn(basicAgent)
  *                 .build());
  * 
- *         var basicEnvironment = new Environment("basicEnvironment", EnvironmentArgs.builder()
+ *         var basicEnvironment = new Environment("basic_environment", EnvironmentArgs.builder()
  *             .project(project.projectId())
  *             .environmentid("basic-environment")
  *             .description("basic environment")
  *             .agentVersion(Output.tuple(project.projectId(), version.name()).applyValue(values -> {
  *                 var projectId = values.t1;
  *                 var name = values.t2;
- *                 return String.format("projects/%s/locations/global/agent/versions/%s", projectId,name);
+ *                 return String.format("projects/%s/locations/global/agent/versions/%s", projectId, name);
  *             }))
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(basicAgent)

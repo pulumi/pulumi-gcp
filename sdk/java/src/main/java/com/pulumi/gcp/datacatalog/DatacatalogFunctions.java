@@ -684,7 +684,7 @@ public final class DatacatalogFunctions {
      *             .region("us-central1")
      *             .build());
      * 
-     *         var examplePolicyTag = new PolicyTag("examplePolicyTag", PolicyTagArgs.builder()
+     *         var examplePolicyTag = new PolicyTag("example", PolicyTagArgs.builder()
      *             .taxonomy(example.id())
      *             .displayName("example_policy_tag")
      *             .description("A policy tag")
@@ -736,7 +736,7 @@ public final class DatacatalogFunctions {
      *             .region("us-central1")
      *             .build());
      * 
-     *         var examplePolicyTag = new PolicyTag("examplePolicyTag", PolicyTagArgs.builder()
+     *         var examplePolicyTag = new PolicyTag("example", PolicyTagArgs.builder()
      *             .taxonomy(example.id())
      *             .displayName("example_policy_tag")
      *             .description("A policy tag")
@@ -788,7 +788,7 @@ public final class DatacatalogFunctions {
      *             .region("us-central1")
      *             .build());
      * 
-     *         var examplePolicyTag = new PolicyTag("examplePolicyTag", PolicyTagArgs.builder()
+     *         var examplePolicyTag = new PolicyTag("example", PolicyTagArgs.builder()
      *             .taxonomy(example.id())
      *             .displayName("example_policy_tag")
      *             .description("A policy tag")
@@ -840,7 +840,7 @@ public final class DatacatalogFunctions {
      *             .region("us-central1")
      *             .build());
      * 
-     *         var examplePolicyTag = new PolicyTag("examplePolicyTag", PolicyTagArgs.builder()
+     *         var examplePolicyTag = new PolicyTag("example", PolicyTagArgs.builder()
      *             .taxonomy(example.id())
      *             .displayName("example_policy_tag")
      *             .description("A policy tag")
@@ -892,7 +892,7 @@ public final class DatacatalogFunctions {
      *             .region("us-central1")
      *             .build());
      * 
-     *         var examplePolicyTag = new PolicyTag("examplePolicyTag", PolicyTagArgs.builder()
+     *         var examplePolicyTag = new PolicyTag("example", PolicyTagArgs.builder()
      *             .taxonomy(example.id())
      *             .displayName("example_policy_tag")
      *             .description("A policy tag")

@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var testAccount = new Account("testAccount", AccountArgs.builder()
+ *         var testAccount = new Account("test_account", AccountArgs.builder()
  *             .accountId("my-account")
  *             .displayName("Test Service Account")
  *             .build());
@@ -68,34 +68,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("env", "test"))
  *             .userEnvVars(Map.of("url", "https://timeapi.io/api/Time/current/zone?timeZone=Europe/Amsterdam"))
  *             .deletionProtection(false)
- *             .sourceContents("""
- * # This is a sample workflow. You can replace it with your source code.
- * #
- * # This workflow does the following:
- * # - reads current time and date information from an external API and stores
- * #   the response in currentTime variable
- * # - retrieves a list of Wikipedia articles related to the day of the week
- * #   from currentTime
- * # - returns the list of articles as an output of the workflow
- * #
- * # Note: In Terraform you need to escape the $$ or it will cause errors.
- * 
- * - getCurrentTime:
- *     call: http.get
- *     args:
- *         url: $}{{@code sys.get_env(}&#92;{@code "url}&#92;{@code ")}}{@code
- *     result: currentTime
- * - readWikipedia:
- *     call: http.get
- *     args:
- *         url: https://en.wikipedia.org/w/api.php
- *         query:
- *             action: opensearch
- *             search: $}{{@code currentTime.body.dayOfWeek}}{@code
- *     result: wikiResult
- * - returnOutput:
- *     return: $}{{@code wikiResult.body[1]}}{@code
- *             """)
+ *             .sourceContents("# This is a sample workflow. You can replace it with your source code.}&#92;{@code n#}&#92;{@code n# This workflow does the following:}&#92;{@code n# - reads current time and date information from an external API and stores}&#92;{@code n#   the response in currentTime variable}&#92;{@code n# - retrieves a list of Wikipedia articles related to the day of the week}&#92;{@code n#   from currentTime}&#92;{@code n# - returns the list of articles as an output of the workflow}&#92;{@code n#}&#92;{@code n# Note: In Terraform you need to escape the $$ or it will cause errors.}&#92;{@code n}&#92;{@code n- getCurrentTime:}&#92;{@code n    call: http.get}&#92;{@code n    args:}&#92;{@code n        url: $}{{@code sys.get_env(}&#92;&#92;&#92;{@code "url}&#92;&#92;&#92;{@code ")}}&#92;{@code n    result: currentTime}&#92;{@code n- readWikipedia:}&#92;{@code n    call: http.get}&#92;{@code n    args:}&#92;{@code n        url: https://en.wikipedia.org/w/api.php}&#92;{@code n        query:}&#92;{@code n            action: opensearch}&#92;{@code n            search: $}{{@code currentTime.body.dayOfWeek}}&#92;{@code n    result: wikiResult}&#92;{@code n- returnOutput:}&#92;{@code n    return: $}{{@code wikiResult.body[1]}}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code
@@ -138,17 +111,17 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var tagKey = new TagKey("tagKey", TagKeyArgs.builder()
+ *         var tagKey = new TagKey("tag_key", TagKeyArgs.builder()
  *             .parent(String.format("projects/%s", project.number()))
  *             .shortName("tag_key")
  *             .build());
  * 
- *         var tagValue = new TagValue("tagValue", TagValueArgs.builder()
+ *         var tagValue = new TagValue("tag_value", TagValueArgs.builder()
  *             .parent(tagKey.name().applyValue(_name -> String.format("tagKeys/%s", _name)))
  *             .shortName("tag_value")
  *             .build());
  * 
- *         var testAccount = new Account("testAccount", AccountArgs.builder()
+ *         var testAccount = new Account("test_account", AccountArgs.builder()
  *             .accountId("my-account")
  *             .displayName("Test Service Account")
  *             .build());
@@ -162,36 +135,9 @@ import javax.annotation.Nullable;
  *             .tags(Output.tuple(tagKey.shortName(), tagValue.shortName()).applyValue(values -> }{{@code
  *                 var tagKeyShortName = values.t1;
  *                 var tagValueShortName = values.t2;
- *                 return Map.of(String.format("%s/%s", project.projectId(),tagKeyShortName), tagValueShortName);
+ *                 return Map.of(String.format("%s/%s", project.projectId(), tagKeyShortName), tagValueShortName);
  *             }}{@code ))
- *             .sourceContents("""
- * # This is a sample workflow. You can replace it with your source code.
- * #
- * # This workflow does the following:
- * # - reads current time and date information from an external API and stores
- * #   the response in currentTime variable
- * # - retrieves a list of Wikipedia articles related to the day of the week
- * #   from currentTime
- * # - returns the list of articles as an output of the workflow
- * #
- * # Note: In Terraform you need to escape the $$ or it will cause errors.
- * 
- * - getCurrentTime:
- *     call: http.get
- *     args:
- *         url: $}{{@code sys.get_env(}&#92;{@code "url}&#92;{@code ")}}{@code
- *     result: currentTime
- * - readWikipedia:
- *     call: http.get
- *     args:
- *         url: https://en.wikipedia.org/w/api.php
- *         query:
- *             action: opensearch
- *             search: $}{{@code currentTime.body.dayOfWeek}}{@code
- *     result: wikiResult
- * - returnOutput:
- *     return: $}{{@code wikiResult.body[1]}}{@code
- *             """)
+ *             .sourceContents("# This is a sample workflow. You can replace it with your source code.}&#92;{@code n#}&#92;{@code n# This workflow does the following:}&#92;{@code n# - reads current time and date information from an external API and stores}&#92;{@code n#   the response in currentTime variable}&#92;{@code n# - retrieves a list of Wikipedia articles related to the day of the week}&#92;{@code n#   from currentTime}&#92;{@code n# - returns the list of articles as an output of the workflow}&#92;{@code n#}&#92;{@code n# Note: In Terraform you need to escape the $$ or it will cause errors.}&#92;{@code n}&#92;{@code n- getCurrentTime:}&#92;{@code n    call: http.get}&#92;{@code n    args:}&#92;{@code n        url: $}{{@code sys.get_env(}&#92;&#92;&#92;{@code "url}&#92;&#92;&#92;{@code ")}}&#92;{@code n    result: currentTime}&#92;{@code n- readWikipedia:}&#92;{@code n    call: http.get}&#92;{@code n    args:}&#92;{@code n        url: https://en.wikipedia.org/w/api.php}&#92;{@code n        query:}&#92;{@code n            action: opensearch}&#92;{@code n            search: $}{{@code currentTime.body.dayOfWeek}}&#92;{@code n    result: wikiResult}&#92;{@code n- returnOutput:}&#92;{@code n    return: $}{{@code wikiResult.body[1]}}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code

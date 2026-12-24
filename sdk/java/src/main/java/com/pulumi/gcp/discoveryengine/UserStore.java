@@ -75,12 +75,12 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var basicUserStore = new UserStore("basicUserStore", UserStoreArgs.builder()
+ *         var basicUserStore = new UserStore("basic", UserStoreArgs.builder()
  *             .location(basic.location())
  *             .defaultLicenseConfig(Output.tuple(basic.location(), basic.licenseConfigId()).applyValue(values -> {
  *                 var location = values.t1;
  *                 var licenseConfigId = values.t2;
- *                 return String.format("projects/%s/locations/%s/licenseConfigs/%s", project.number(),location,licenseConfigId);
+ *                 return String.format("projects/%s/locations/%s/licenseConfigs/%s", project.number(), location, licenseConfigId);
  *             }))
  *             .enableLicenseAutoRegister(true)
  *             .build());

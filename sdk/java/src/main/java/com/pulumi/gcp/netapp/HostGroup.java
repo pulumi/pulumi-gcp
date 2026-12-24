@@ -52,7 +52,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testHostGroup = new HostGroup("testHostGroup", HostGroupArgs.builder()
+ *         var testHostGroup = new HostGroup("test_host_group", HostGroupArgs.builder()
  *             .name("test-host-group")
  *             .location("us-central1")
  *             .osType("LINUX")

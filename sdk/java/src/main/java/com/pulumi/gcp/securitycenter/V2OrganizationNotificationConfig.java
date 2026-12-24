@@ -54,11 +54,11 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var sccV2OrganizationNotificationConfig = new Topic("sccV2OrganizationNotificationConfig", TopicArgs.builder()
+ *         var sccV2OrganizationNotificationConfig = new Topic("scc_v2_organization_notification_config", TopicArgs.builder()
  *             .name("my-topic")
  *             .build());
  * 
- *         var customOrganizationNotificationConfig = new V2OrganizationNotificationConfig("customOrganizationNotificationConfig", V2OrganizationNotificationConfigArgs.builder()
+ *         var customOrganizationNotificationConfig = new V2OrganizationNotificationConfig("custom_organization_notification_config", V2OrganizationNotificationConfigArgs.builder()
  *             .configId("my-config")
  *             .organization("123456789")
  *             .location("global")

@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var defaultInstanceTemplate = new InstanceTemplate("defaultInstanceTemplate", InstanceTemplateArgs.builder()
+ *         var defaultInstanceTemplate = new InstanceTemplate("default", InstanceTemplateArgs.builder()
  *             .name("my-instance-template")
  *             .machineType("e2-medium")
  *             .canIpForward(false)
@@ -97,11 +97,11 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTargetPool = new TargetPool("defaultTargetPool", TargetPoolArgs.builder()
+ *         var defaultTargetPool = new TargetPool("default", TargetPoolArgs.builder()
  *             .name("my-target-pool")
  *             .build());
  * 
- *         var defaultInstanceGroupManager = new InstanceGroupManager("defaultInstanceGroupManager", InstanceGroupManagerArgs.builder()
+ *         var defaultInstanceGroupManager = new InstanceGroupManager("default", InstanceGroupManagerArgs.builder()
  *             .name("my-igm")
  *             .zone("us-central1-f")
  *             .versions(InstanceGroupManagerVersionArgs.builder()
@@ -177,7 +177,7 @@ import javax.annotation.Nullable;
  *             .project("debian-cloud")
  *             .build());
  * 
- *         var foobarInstanceTemplate = new InstanceTemplate("foobarInstanceTemplate", InstanceTemplateArgs.builder()
+ *         var foobarInstanceTemplate = new InstanceTemplate("foobar", InstanceTemplateArgs.builder()
  *             .name("my-instance-template")
  *             .machineType("e2-medium")
  *             .canIpForward(false)
@@ -199,11 +199,11 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var foobarTargetPool = new TargetPool("foobarTargetPool", TargetPoolArgs.builder()
+ *         var foobarTargetPool = new TargetPool("foobar", TargetPoolArgs.builder()
  *             .name("my-target-pool")
  *             .build());
  * 
- *         var foobarInstanceGroupManager = new InstanceGroupManager("foobarInstanceGroupManager", InstanceGroupManagerArgs.builder()
+ *         var foobarInstanceGroupManager = new InstanceGroupManager("foobar", InstanceGroupManagerArgs.builder()
  *             .name("my-igm")
  *             .zone("us-central1-f")
  *             .versions(InstanceGroupManagerVersionArgs.builder()

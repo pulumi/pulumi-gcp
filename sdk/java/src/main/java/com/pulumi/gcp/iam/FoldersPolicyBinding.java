@@ -60,7 +60,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var pabPolicy = new PrincipalAccessBoundaryPolicy("pabPolicy", PrincipalAccessBoundaryPolicyArgs.builder()
+ *         var pabPolicy = new PrincipalAccessBoundaryPolicy("pab_policy", PrincipalAccessBoundaryPolicyArgs.builder()
  *             .organization("123456789")
  *             .location("global")
  *             .displayName("binding for all principals in the folder")
@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var wait120s = new Sleep("wait120s", SleepArgs.builder()
+ *         var wait120s = new Sleep("wait_120s", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(folder)
@@ -147,7 +147,7 @@ import javax.annotation.Nullable;
  * 
  *         // Binding access policies can be blocked by the managed org policy constraint
  *         // iam.managed.disableAccessPolicyBinding. Make sure it is not enforced on this folder.
- *         var allowAccessPolicyBinding = new Policy("allowAccessPolicyBinding", PolicyArgs.builder()
+ *         var allowAccessPolicyBinding = new Policy("allow_access_policy_binding", PolicyArgs.builder()
  *             .name(folder.folderId().applyValue(_folderId -> String.format("folders/%s/policies/iam.managed.disableAccessPolicyBinding", _folderId)))
  *             .parent(folder.folderId().applyValue(_folderId -> String.format("folders/%s", _folderId)))
  *             .spec(PolicySpecArgs.builder()
@@ -157,7 +157,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var wait120s = new Sleep("wait120s", SleepArgs.builder()
+ *         var wait120s = new Sleep("wait_120s", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -165,12 +165,12 @@ import javax.annotation.Nullable;
  *                     allowAccessPolicyBinding)
  *                 .build());
  * 
- *         var testSa = new Account("testSa", AccountArgs.builder()
+ *         var testSa = new Account("test_sa", AccountArgs.builder()
  *             .accountId("ap-sa-")
  *             .displayName("Test Service Account for Access Policy")
  *             .build());
  * 
- *         var accessPolicy = new FolderAccessPolicy("accessPolicy", FolderAccessPolicyArgs.builder()
+ *         var accessPolicy = new FolderAccessPolicy("access_policy", FolderAccessPolicyArgs.builder()
  *             .folder(folder.folderId())
  *             .location("global")
  *             .accessPolicyId("my-folder-policy-")
@@ -187,7 +187,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(wait120s)
  *                 .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(accessPolicy)
@@ -202,7 +202,7 @@ import javax.annotation.Nullable;
  *             .policy(Output.tuple(folder.folderId(), accessPolicy.accessPolicyId()).applyValue(values -> {
  *                 var folderId = values.t1;
  *                 var accessPolicyId = values.t2;
- *                 return String.format("folders/%s/locations/global/accessPolicies/%s", folderId,accessPolicyId);
+ *                 return String.format("folders/%s/locations/global/accessPolicies/%s", folderId, accessPolicyId);
  *             }))
  *             .target(FoldersPolicyBindingTargetArgs.builder()
  *                 .resource(folder.folderId().applyValue(_folderId -> String.format("//cloudresourcemanager.googleapis.com/folders/%s", _folderId)))

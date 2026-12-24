@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *             .description("Example description.")
  *             .build());
  * 
- *         var fullGenerativeSettings = new CxGenerativeSettings("fullGenerativeSettings", CxGenerativeSettingsArgs.builder()
+ *         var fullGenerativeSettings = new CxGenerativeSettings("full_generative_settings", CxGenerativeSettingsArgs.builder()
  *             .parent(agent.id())
  *             .fallbackSettings(CxGenerativeSettingsFallbackSettingsArgs.builder()
  *                 .selectedPrompt("example prompt")

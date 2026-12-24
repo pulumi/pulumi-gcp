@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicSecuritySettings = new CxSecuritySettings("basicSecuritySettings", CxSecuritySettingsArgs.builder()
+ *         var basicSecuritySettings = new CxSecuritySettings("basic_security_settings", CxSecuritySettingsArgs.builder()
  *             .displayName("dialogflowcx-security-settings")
  *             .location("global")
  *             .purgeDataTypes()
@@ -140,7 +140,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var basicSecuritySettings = new CxSecuritySettings("basicSecuritySettings", CxSecuritySettingsArgs.builder()
+ *         var basicSecuritySettings = new CxSecuritySettings("basic_security_settings", CxSecuritySettingsArgs.builder()
  *             .displayName("dialogflowcx-security-settings")
  *             .location("global")
  *             .redactionStrategy("REDACT_WITH_SERVICE")

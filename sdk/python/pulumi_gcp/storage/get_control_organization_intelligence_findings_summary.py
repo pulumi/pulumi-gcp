@@ -136,10 +136,10 @@ def get_control_organization_intelligence_findings_summary(filter: Optional[_bui
         location=pulumi.get(__ret__, 'location'),
         organization=pulumi.get(__ret__, 'organization'),
         resource_scope=pulumi.get(__ret__, 'resource_scope'))
-def get_control_organization_intelligence_findings_summary_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                                  location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_control_organization_intelligence_findings_summary_output(filter: pulumi.Input[Optional[_builtins.str]] = None,
+                                                                  location: pulumi.Input[Optional[_builtins.str]] = None,
                                                                   organization: pulumi.Input[Optional[_builtins.str]] = None,
-                                                                  resource_scope: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                                  resource_scope: pulumi.Input[Optional[_builtins.str]] = None,
                                                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetControlOrganizationIntelligenceFindingsSummaryResult]:
     """
     Summarizes Cloud Storage intelligence findings in a specified organization and location.

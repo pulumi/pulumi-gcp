@@ -184,7 +184,7 @@ def get_control_project_feature_config(feature_config_id: Optional[_builtins.str
         type=pulumi.get(__ret__, 'type'),
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_control_project_feature_config_output(feature_config_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                              project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                              project: pulumi.Input[Optional[_builtins.str]] = None,
                                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetControlProjectFeatureConfigResult]:
     """
     Get information about a Cloud Storage Control ProjectFeatureConfig.

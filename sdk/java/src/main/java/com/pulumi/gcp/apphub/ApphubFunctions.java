@@ -258,7 +258,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
+     *         final var my_service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
      *             .location("my-location")
      *             .serviceUri("my-service-uri")
      *             .build());
@@ -299,7 +299,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
+     *         final var my_service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
      *             .location("my-location")
      *             .serviceUri("my-service-uri")
      *             .build());
@@ -340,7 +340,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
+     *         final var my_service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
      *             .location("my-location")
      *             .serviceUri("my-service-uri")
      *             .build());
@@ -381,7 +381,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
+     *         final var my_service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
      *             .location("my-location")
      *             .serviceUri("my-service-uri")
      *             .build());
@@ -422,7 +422,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
+     *         final var my_service = ApphubFunctions.getDiscoveredService(GetDiscoveredServiceArgs.builder()
      *             .location("my-location")
      *             .serviceUri("my-service-uri")
      *             .build());
@@ -463,7 +463,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
+     *         final var my_workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
      *             .location("us-central1")
      *             .workloadUri("my-workload-uri")
      *             .build());
@@ -504,7 +504,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
+     *         final var my_workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
      *             .location("us-central1")
      *             .workloadUri("my-workload-uri")
      *             .build());
@@ -545,7 +545,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
+     *         final var my_workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
      *             .location("us-central1")
      *             .workloadUri("my-workload-uri")
      *             .build());
@@ -586,7 +586,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
+     *         final var my_workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
      *             .location("us-central1")
      *             .workloadUri("my-workload-uri")
      *             .build());
@@ -627,7 +627,7 @@ public final class ApphubFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
+     *         final var my_workload = ApphubFunctions.getDiscoveredWorkload(GetDiscoveredWorkloadArgs.builder()
      *             .location("us-central1")
      *             .workloadUri("my-workload-uri")
      *             .build());

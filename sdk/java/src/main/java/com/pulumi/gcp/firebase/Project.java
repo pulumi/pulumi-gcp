@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("firebase", "enabled"))
  *             .build());
  * 
- *         var defaultProject = new com.pulumi.gcp.firebase.Project("defaultProject", com.pulumi.gcp.firebase.ProjectArgs.builder()
+ *         var defaultProject = new com.pulumi.gcp.firebase.Project("default", com.pulumi.gcp.firebase.ProjectArgs.builder()
  *             .project(default_.projectId())
  *             .build());
  * 

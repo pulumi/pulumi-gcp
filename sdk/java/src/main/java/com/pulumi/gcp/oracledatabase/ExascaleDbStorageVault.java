@@ -49,7 +49,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myStorageVault = new ExascaleDbStorageVault("myStorageVault", ExascaleDbStorageVaultArgs.builder()
+ *         var myStorageVault = new ExascaleDbStorageVault("my_storage_vault", ExascaleDbStorageVaultArgs.builder()
  *             .exascaleDbStorageVaultId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("us-east4")
@@ -95,7 +95,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myStorageVault = new ExascaleDbStorageVault("myStorageVault", ExascaleDbStorageVaultArgs.builder()
+ *         var myStorageVault = new ExascaleDbStorageVault("my_storage_vault", ExascaleDbStorageVaultArgs.builder()
  *             .exascaleDbStorageVaultId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("us-east4")
@@ -164,14 +164,14 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var exascaleConfig = new CloudExadataInfrastructureExascaleConfig("exascaleConfig", CloudExadataInfrastructureExascaleConfigArgs.builder()
+ *         var exascaleConfig = new CloudExadataInfrastructureExascaleConfig("exascale_config", CloudExadataInfrastructureExascaleConfigArgs.builder()
  *             .cloudExadataInfrastructure(infra.cloudExadataInfrastructureId())
  *             .location("us-east4")
  *             .project("my-project")
  *             .totalStorageSizeGb(10240)
  *             .build());
  * 
- *         var myStorageVault = new ExascaleDbStorageVault("myStorageVault", ExascaleDbStorageVaultArgs.builder()
+ *         var myStorageVault = new ExascaleDbStorageVault("my_storage_vault", ExascaleDbStorageVaultArgs.builder()
  *             .exascaleDbStorageVaultId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("us-east4")

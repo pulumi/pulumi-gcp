@@ -579,6 +579,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.dns.ManagedZoneArgs;
      * import com.pulumi.gcp.dns.RecordSet;
      * import com.pulumi.gcp.dns.RecordSetArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -606,7 +607,7 @@ public final class ComputeFunctions {
      *             .type("A")
      *             .ttl(300)
      *             .managedZone(prod.name())
-     *             .rrdatas(test.addresses().stream().map(element -> element.address()).collect(toList()))
+     *             .rrdatas(test.addresses().orElse(Arrays.asList()).stream().map(element -> element.address()).collect(Collectors.toList()))
      *             .build());
      * 
      *     }
@@ -638,6 +639,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.dns.ManagedZoneArgs;
      * import com.pulumi.gcp.dns.RecordSet;
      * import com.pulumi.gcp.dns.RecordSetArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -665,7 +667,7 @@ public final class ComputeFunctions {
      *             .type("A")
      *             .ttl(300)
      *             .managedZone(prod.name())
-     *             .rrdatas(test.addresses().stream().map(element -> element.address()).collect(toList()))
+     *             .rrdatas(test.addresses().orElse(Arrays.asList()).stream().map(element -> element.address()).collect(Collectors.toList()))
      *             .build());
      * 
      *     }
@@ -697,6 +699,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.dns.ManagedZoneArgs;
      * import com.pulumi.gcp.dns.RecordSet;
      * import com.pulumi.gcp.dns.RecordSetArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -724,7 +727,7 @@ public final class ComputeFunctions {
      *             .type("A")
      *             .ttl(300)
      *             .managedZone(prod.name())
-     *             .rrdatas(test.addresses().stream().map(element -> element.address()).collect(toList()))
+     *             .rrdatas(test.addresses().orElse(Arrays.asList()).stream().map(element -> element.address()).collect(Collectors.toList()))
      *             .build());
      * 
      *     }
@@ -756,6 +759,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.dns.ManagedZoneArgs;
      * import com.pulumi.gcp.dns.RecordSet;
      * import com.pulumi.gcp.dns.RecordSetArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -783,7 +787,7 @@ public final class ComputeFunctions {
      *             .type("A")
      *             .ttl(300)
      *             .managedZone(prod.name())
-     *             .rrdatas(test.addresses().stream().map(element -> element.address()).collect(toList()))
+     *             .rrdatas(test.addresses().orElse(Arrays.asList()).stream().map(element -> element.address()).collect(Collectors.toList()))
      *             .build());
      * 
      *     }
@@ -815,6 +819,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.dns.ManagedZoneArgs;
      * import com.pulumi.gcp.dns.RecordSet;
      * import com.pulumi.gcp.dns.RecordSetArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -842,7 +847,7 @@ public final class ComputeFunctions {
      *             .type("A")
      *             .ttl(300)
      *             .managedZone(prod.name())
-     *             .rrdatas(test.addresses().stream().map(element -> element.address()).collect(toList()))
+     *             .rrdatas(test.addresses().orElse(Arrays.asList()).stream().map(element -> element.address()).collect(Collectors.toList()))
      *             .build());
      * 
      *     }
@@ -874,6 +879,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.dns.ManagedZoneArgs;
      * import com.pulumi.gcp.dns.RecordSet;
      * import com.pulumi.gcp.dns.RecordSetArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -901,7 +907,7 @@ public final class ComputeFunctions {
      *             .type("A")
      *             .ttl(300)
      *             .managedZone(prod.name())
-     *             .rrdatas(test.addresses().stream().map(element -> element.address()).collect(toList()))
+     *             .rrdatas(test.addresses().orElse(Arrays.asList()).stream().map(element -> element.address()).collect(Collectors.toList()))
      *             .build());
      * 
      *     }
@@ -933,6 +939,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.dns.ManagedZoneArgs;
      * import com.pulumi.gcp.dns.RecordSet;
      * import com.pulumi.gcp.dns.RecordSetArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -960,7 +967,7 @@ public final class ComputeFunctions {
      *             .type("A")
      *             .ttl(300)
      *             .managedZone(prod.name())
-     *             .rrdatas(test.addresses().stream().map(element -> element.address()).collect(toList()))
+     *             .rrdatas(test.addresses().orElse(Arrays.asList()).stream().map(element -> element.address()).collect(Collectors.toList()))
      *             .build());
      * 
      *     }
@@ -999,7 +1006,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backend-bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
+     *         final var my_backend_bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
      *             .name("my-backend")
      *             .build());
      * 
@@ -1039,7 +1046,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backend-bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
+     *         final var my_backend_bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
      *             .name("my-backend")
      *             .build());
      * 
@@ -1079,7 +1086,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backend-bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
+     *         final var my_backend_bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
      *             .name("my-backend")
      *             .build());
      * 
@@ -1119,7 +1126,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backend-bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
+     *         final var my_backend_bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
      *             .name("my-backend")
      *             .build());
      * 
@@ -1159,7 +1166,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-backend-bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
+     *         final var my_backend_bucket = ComputeFunctions.getBackendBucket(GetBackendBucketArgs.builder()
      *             .name("my-backend")
      *             .build());
      * 
@@ -2089,7 +2096,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+     *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -2129,7 +2136,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+     *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -2169,7 +2176,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+     *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -2209,7 +2216,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+     *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -2249,7 +2256,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+     *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -2289,7 +2296,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+     *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -2329,7 +2336,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
+     *         final var default_ = ComputeFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -2374,7 +2381,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var persistent-boot-disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
+     *         final var persistent_boot_disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
      *             .name("persistent-boot-disk")
      *             .project("example")
      *             .build());
@@ -2427,7 +2434,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var persistent-boot-disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
+     *         final var persistent_boot_disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
      *             .name("persistent-boot-disk")
      *             .project("example")
      *             .build());
@@ -2480,7 +2487,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var persistent-boot-disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
+     *         final var persistent_boot_disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
      *             .name("persistent-boot-disk")
      *             .project("example")
      *             .build());
@@ -2533,7 +2540,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var persistent-boot-disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
+     *         final var persistent_boot_disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
      *             .name("persistent-boot-disk")
      *             .project("example")
      *             .build());
@@ -2586,7 +2593,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var persistent-boot-disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
+     *         final var persistent_boot_disk = ComputeFunctions.getDisk(GetDiskArgs.builder()
      *             .name("persistent-boot-disk")
      *             .project("example")
      *             .build());
@@ -3044,7 +3051,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
      *             .name("forwarding-rule-us-east1")
      *             .build());
      * 
@@ -3084,7 +3091,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
      *             .name("forwarding-rule-us-east1")
      *             .build());
      * 
@@ -3124,7 +3131,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
      *             .name("forwarding-rule-us-east1")
      *             .build());
      * 
@@ -3164,7 +3171,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
      *             .name("forwarding-rule-us-east1")
      *             .build());
      * 
@@ -3204,7 +3211,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getForwardingRule(GetForwardingRuleArgs.builder()
      *             .name("forwarding-rule-us-east1")
      *             .build());
      * 
@@ -3244,7 +3251,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
+     *         final var my_forwarding_rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
      *             .project("my-cloud-project")
      *             .region("us-central1")
      *             .build());
@@ -3285,7 +3292,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
+     *         final var my_forwarding_rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
      *             .project("my-cloud-project")
      *             .region("us-central1")
      *             .build());
@@ -3326,7 +3333,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
+     *         final var my_forwarding_rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
      *             .project("my-cloud-project")
      *             .region("us-central1")
      *             .build());
@@ -3367,7 +3374,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
+     *         final var my_forwarding_rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
      *             .project("my-cloud-project")
      *             .region("us-central1")
      *             .build());
@@ -3408,7 +3415,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
+     *         final var my_forwarding_rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
      *             .project("my-cloud-project")
      *             .region("us-central1")
      *             .build());
@@ -3449,7 +3456,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
+     *         final var my_forwarding_rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
      *             .project("my-cloud-project")
      *             .region("us-central1")
      *             .build());
@@ -3490,7 +3497,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
+     *         final var my_forwarding_rules = ComputeFunctions.getForwardingRules(GetForwardingRulesArgs.builder()
      *             .project("my-cloud-project")
      *             .region("us-central1")
      *             .build());
@@ -3821,7 +3828,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
      *             .name("forwarding-rule-global")
      *             .build());
      * 
@@ -3861,7 +3868,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
      *             .name("forwarding-rule-global")
      *             .build());
      * 
@@ -3901,7 +3908,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
      *             .name("forwarding-rule-global")
      *             .build());
      * 
@@ -3941,7 +3948,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
      *             .name("forwarding-rule-global")
      *             .build());
      * 
@@ -3981,7 +3988,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-forwarding-rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
+     *         final var my_forwarding_rule = ComputeFunctions.getGlobalForwardingRule(GetGlobalForwardingRuleArgs.builder()
      *             .name("forwarding-rule-global")
      *             .build());
      * 
@@ -8382,11 +8389,11 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var this = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
+     *         final var this_ = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
      *             .name("iad-zone1-1")
      *             .build());
      * 
-     *         var thisInterconnect = new Interconnect("thisInterconnect", InterconnectArgs.builder()
+     *         var thisInterconnect = new Interconnect("this", InterconnectArgs.builder()
      *             .project(this_.project())
      *             .location(this_.selfLink())
      *             .name("my-dedicated-connection-1")
@@ -8431,11 +8438,11 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var this = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
+     *         final var this_ = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
      *             .name("iad-zone1-1")
      *             .build());
      * 
-     *         var thisInterconnect = new Interconnect("thisInterconnect", InterconnectArgs.builder()
+     *         var thisInterconnect = new Interconnect("this", InterconnectArgs.builder()
      *             .project(this_.project())
      *             .location(this_.selfLink())
      *             .name("my-dedicated-connection-1")
@@ -8480,11 +8487,11 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var this = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
+     *         final var this_ = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
      *             .name("iad-zone1-1")
      *             .build());
      * 
-     *         var thisInterconnect = new Interconnect("thisInterconnect", InterconnectArgs.builder()
+     *         var thisInterconnect = new Interconnect("this", InterconnectArgs.builder()
      *             .project(this_.project())
      *             .location(this_.selfLink())
      *             .name("my-dedicated-connection-1")
@@ -8529,11 +8536,11 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var this = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
+     *         final var this_ = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
      *             .name("iad-zone1-1")
      *             .build());
      * 
-     *         var thisInterconnect = new Interconnect("thisInterconnect", InterconnectArgs.builder()
+     *         var thisInterconnect = new Interconnect("this", InterconnectArgs.builder()
      *             .project(this_.project())
      *             .location(this_.selfLink())
      *             .name("my-dedicated-connection-1")
@@ -8578,11 +8585,11 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var this = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
+     *         final var this_ = ComputeFunctions.getInterconnectLocation(GetInterconnectLocationArgs.builder()
      *             .name("iad-zone1-1")
      *             .build());
      * 
-     *         var thisInterconnect = new Interconnect("thisInterconnect", InterconnectArgs.builder()
+     *         var thisInterconnect = new Interconnect("this", InterconnectArgs.builder()
      *             .project(this_.project())
      *             .location(this_.selfLink())
      *             .name("my-dedicated-connection-1")
@@ -9498,6 +9505,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.compute.InstanceTemplateArgs;
      * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
      * import com.pulumi.codegen.internal.KeyedValue;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -9517,9 +9525,9 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         for (var range : KeyedValue.of(com.pulumi.std.StdFunctions(com.pulumi.std.inputs.TosetArgs.builder()
-     *             .input(example.machineTypes().stream().map(element -> element.name()).collect(toList()))
+     *             .input(example.machineTypes().orElse(Arrays.asList()).stream().map(element -> element.name()).collect(Collectors.toList()))
      *             .build()).result())) {
-     *             new InstanceTemplate("exampleInstanceTemplate-" + range.key(), InstanceTemplateArgs.builder()
+     *             new InstanceTemplate("example-" + range.key(), InstanceTemplateArgs.builder()
      *                 .machineType(range.value())
      *                 .disks(InstanceTemplateDiskArgs.builder()
      *                     .sourceImage("debian-cloud/debian-11")
@@ -9537,6 +9545,69 @@ public final class ComputeFunctions {
      * ### Machine Family Preference
      * 
      * Create an instance template, preferring `c3` machine family if available in the provided zone, otherwise falling back to `c2` and finally `n2`.
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.compute.ComputeFunctions;
+     * import com.pulumi.gcp.compute.inputs.GetMachineTypesArgs;
+     * import com.pulumi.gcp.compute.InstanceTemplate;
+     * import com.pulumi.gcp.compute.InstanceTemplateArgs;
+     * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
+     * import com.pulumi.std.StdFunctions;
+     * import com.pulumi.std.inputs.StartswithArgs;
+     * import com.pulumi.std.inputs.CoalescelistArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var example = ComputeFunctions.getMachineTypes(GetMachineTypesArgs.builder()
+     *             .filter("memoryMb = 16384 AND guestCpus = 4")
+     *             .zone(zone)
+     *             .build());
+     * 
+     *         var exampleInstanceTemplate = new InstanceTemplate("example", InstanceTemplateArgs.builder()
+     *             .machineType(((String) StdFunctions.coalescelist(CoalescelistArgs.builder()
+     *                 .input(                
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c3-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("n2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()))
+     *                 .build()).result()[0]))
+     *             .disks(InstanceTemplateDiskArgs.builder()
+     *                 .sourceImage("debian-cloud/debian-11")
+     *                 .autoDelete(true)
+     *                 .boot(true)
+     *                 .build())
+     *             .build());
+     * 
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetMachineTypesResult> getMachineTypes() {
@@ -9570,6 +9641,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.compute.InstanceTemplateArgs;
      * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
      * import com.pulumi.codegen.internal.KeyedValue;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -9589,9 +9661,9 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         for (var range : KeyedValue.of(com.pulumi.std.StdFunctions(com.pulumi.std.inputs.TosetArgs.builder()
-     *             .input(example.machineTypes().stream().map(element -> element.name()).collect(toList()))
+     *             .input(example.machineTypes().orElse(Arrays.asList()).stream().map(element -> element.name()).collect(Collectors.toList()))
      *             .build()).result())) {
-     *             new InstanceTemplate("exampleInstanceTemplate-" + range.key(), InstanceTemplateArgs.builder()
+     *             new InstanceTemplate("example-" + range.key(), InstanceTemplateArgs.builder()
      *                 .machineType(range.value())
      *                 .disks(InstanceTemplateDiskArgs.builder()
      *                     .sourceImage("debian-cloud/debian-11")
@@ -9609,6 +9681,69 @@ public final class ComputeFunctions {
      * ### Machine Family Preference
      * 
      * Create an instance template, preferring `c3` machine family if available in the provided zone, otherwise falling back to `c2` and finally `n2`.
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.compute.ComputeFunctions;
+     * import com.pulumi.gcp.compute.inputs.GetMachineTypesArgs;
+     * import com.pulumi.gcp.compute.InstanceTemplate;
+     * import com.pulumi.gcp.compute.InstanceTemplateArgs;
+     * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
+     * import com.pulumi.std.StdFunctions;
+     * import com.pulumi.std.inputs.StartswithArgs;
+     * import com.pulumi.std.inputs.CoalescelistArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var example = ComputeFunctions.getMachineTypes(GetMachineTypesArgs.builder()
+     *             .filter("memoryMb = 16384 AND guestCpus = 4")
+     *             .zone(zone)
+     *             .build());
+     * 
+     *         var exampleInstanceTemplate = new InstanceTemplate("example", InstanceTemplateArgs.builder()
+     *             .machineType(((String) StdFunctions.coalescelist(CoalescelistArgs.builder()
+     *                 .input(                
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c3-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("n2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()))
+     *                 .build()).result()[0]))
+     *             .disks(InstanceTemplateDiskArgs.builder()
+     *                 .sourceImage("debian-cloud/debian-11")
+     *                 .autoDelete(true)
+     *                 .boot(true)
+     *                 .build())
+     *             .build());
+     * 
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetMachineTypesResult> getMachineTypesPlain() {
@@ -9642,6 +9777,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.compute.InstanceTemplateArgs;
      * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
      * import com.pulumi.codegen.internal.KeyedValue;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -9661,9 +9797,9 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         for (var range : KeyedValue.of(com.pulumi.std.StdFunctions(com.pulumi.std.inputs.TosetArgs.builder()
-     *             .input(example.machineTypes().stream().map(element -> element.name()).collect(toList()))
+     *             .input(example.machineTypes().orElse(Arrays.asList()).stream().map(element -> element.name()).collect(Collectors.toList()))
      *             .build()).result())) {
-     *             new InstanceTemplate("exampleInstanceTemplate-" + range.key(), InstanceTemplateArgs.builder()
+     *             new InstanceTemplate("example-" + range.key(), InstanceTemplateArgs.builder()
      *                 .machineType(range.value())
      *                 .disks(InstanceTemplateDiskArgs.builder()
      *                     .sourceImage("debian-cloud/debian-11")
@@ -9681,6 +9817,69 @@ public final class ComputeFunctions {
      * ### Machine Family Preference
      * 
      * Create an instance template, preferring `c3` machine family if available in the provided zone, otherwise falling back to `c2` and finally `n2`.
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.compute.ComputeFunctions;
+     * import com.pulumi.gcp.compute.inputs.GetMachineTypesArgs;
+     * import com.pulumi.gcp.compute.InstanceTemplate;
+     * import com.pulumi.gcp.compute.InstanceTemplateArgs;
+     * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
+     * import com.pulumi.std.StdFunctions;
+     * import com.pulumi.std.inputs.StartswithArgs;
+     * import com.pulumi.std.inputs.CoalescelistArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var example = ComputeFunctions.getMachineTypes(GetMachineTypesArgs.builder()
+     *             .filter("memoryMb = 16384 AND guestCpus = 4")
+     *             .zone(zone)
+     *             .build());
+     * 
+     *         var exampleInstanceTemplate = new InstanceTemplate("example", InstanceTemplateArgs.builder()
+     *             .machineType(((String) StdFunctions.coalescelist(CoalescelistArgs.builder()
+     *                 .input(                
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c3-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("n2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()))
+     *                 .build()).result()[0]))
+     *             .disks(InstanceTemplateDiskArgs.builder()
+     *                 .sourceImage("debian-cloud/debian-11")
+     *                 .autoDelete(true)
+     *                 .boot(true)
+     *                 .build())
+     *             .build());
+     * 
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetMachineTypesResult> getMachineTypes(GetMachineTypesArgs args) {
@@ -9714,6 +9913,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.compute.InstanceTemplateArgs;
      * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
      * import com.pulumi.codegen.internal.KeyedValue;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -9733,9 +9933,9 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         for (var range : KeyedValue.of(com.pulumi.std.StdFunctions(com.pulumi.std.inputs.TosetArgs.builder()
-     *             .input(example.machineTypes().stream().map(element -> element.name()).collect(toList()))
+     *             .input(example.machineTypes().orElse(Arrays.asList()).stream().map(element -> element.name()).collect(Collectors.toList()))
      *             .build()).result())) {
-     *             new InstanceTemplate("exampleInstanceTemplate-" + range.key(), InstanceTemplateArgs.builder()
+     *             new InstanceTemplate("example-" + range.key(), InstanceTemplateArgs.builder()
      *                 .machineType(range.value())
      *                 .disks(InstanceTemplateDiskArgs.builder()
      *                     .sourceImage("debian-cloud/debian-11")
@@ -9753,6 +9953,69 @@ public final class ComputeFunctions {
      * ### Machine Family Preference
      * 
      * Create an instance template, preferring `c3` machine family if available in the provided zone, otherwise falling back to `c2` and finally `n2`.
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.compute.ComputeFunctions;
+     * import com.pulumi.gcp.compute.inputs.GetMachineTypesArgs;
+     * import com.pulumi.gcp.compute.InstanceTemplate;
+     * import com.pulumi.gcp.compute.InstanceTemplateArgs;
+     * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
+     * import com.pulumi.std.StdFunctions;
+     * import com.pulumi.std.inputs.StartswithArgs;
+     * import com.pulumi.std.inputs.CoalescelistArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var example = ComputeFunctions.getMachineTypes(GetMachineTypesArgs.builder()
+     *             .filter("memoryMb = 16384 AND guestCpus = 4")
+     *             .zone(zone)
+     *             .build());
+     * 
+     *         var exampleInstanceTemplate = new InstanceTemplate("example", InstanceTemplateArgs.builder()
+     *             .machineType(((String) StdFunctions.coalescelist(CoalescelistArgs.builder()
+     *                 .input(                
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c3-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("n2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()))
+     *                 .build()).result()[0]))
+     *             .disks(InstanceTemplateDiskArgs.builder()
+     *                 .sourceImage("debian-cloud/debian-11")
+     *                 .autoDelete(true)
+     *                 .boot(true)
+     *                 .build())
+     *             .build());
+     * 
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetMachineTypesResult> getMachineTypesPlain(GetMachineTypesPlainArgs args) {
@@ -9786,6 +10049,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.compute.InstanceTemplateArgs;
      * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
      * import com.pulumi.codegen.internal.KeyedValue;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -9805,9 +10069,9 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         for (var range : KeyedValue.of(com.pulumi.std.StdFunctions(com.pulumi.std.inputs.TosetArgs.builder()
-     *             .input(example.machineTypes().stream().map(element -> element.name()).collect(toList()))
+     *             .input(example.machineTypes().orElse(Arrays.asList()).stream().map(element -> element.name()).collect(Collectors.toList()))
      *             .build()).result())) {
-     *             new InstanceTemplate("exampleInstanceTemplate-" + range.key(), InstanceTemplateArgs.builder()
+     *             new InstanceTemplate("example-" + range.key(), InstanceTemplateArgs.builder()
      *                 .machineType(range.value())
      *                 .disks(InstanceTemplateDiskArgs.builder()
      *                     .sourceImage("debian-cloud/debian-11")
@@ -9825,6 +10089,69 @@ public final class ComputeFunctions {
      * ### Machine Family Preference
      * 
      * Create an instance template, preferring `c3` machine family if available in the provided zone, otherwise falling back to `c2` and finally `n2`.
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.compute.ComputeFunctions;
+     * import com.pulumi.gcp.compute.inputs.GetMachineTypesArgs;
+     * import com.pulumi.gcp.compute.InstanceTemplate;
+     * import com.pulumi.gcp.compute.InstanceTemplateArgs;
+     * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
+     * import com.pulumi.std.StdFunctions;
+     * import com.pulumi.std.inputs.StartswithArgs;
+     * import com.pulumi.std.inputs.CoalescelistArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var example = ComputeFunctions.getMachineTypes(GetMachineTypesArgs.builder()
+     *             .filter("memoryMb = 16384 AND guestCpus = 4")
+     *             .zone(zone)
+     *             .build());
+     * 
+     *         var exampleInstanceTemplate = new InstanceTemplate("example", InstanceTemplateArgs.builder()
+     *             .machineType(((String) StdFunctions.coalescelist(CoalescelistArgs.builder()
+     *                 .input(                
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c3-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("n2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()))
+     *                 .build()).result()[0]))
+     *             .disks(InstanceTemplateDiskArgs.builder()
+     *                 .sourceImage("debian-cloud/debian-11")
+     *                 .autoDelete(true)
+     *                 .boot(true)
+     *                 .build())
+     *             .build());
+     * 
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetMachineTypesResult> getMachineTypes(GetMachineTypesArgs args, InvokeOptions options) {
@@ -9858,6 +10185,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.compute.InstanceTemplateArgs;
      * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
      * import com.pulumi.codegen.internal.KeyedValue;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -9877,9 +10205,9 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         for (var range : KeyedValue.of(com.pulumi.std.StdFunctions(com.pulumi.std.inputs.TosetArgs.builder()
-     *             .input(example.machineTypes().stream().map(element -> element.name()).collect(toList()))
+     *             .input(example.machineTypes().orElse(Arrays.asList()).stream().map(element -> element.name()).collect(Collectors.toList()))
      *             .build()).result())) {
-     *             new InstanceTemplate("exampleInstanceTemplate-" + range.key(), InstanceTemplateArgs.builder()
+     *             new InstanceTemplate("example-" + range.key(), InstanceTemplateArgs.builder()
      *                 .machineType(range.value())
      *                 .disks(InstanceTemplateDiskArgs.builder()
      *                     .sourceImage("debian-cloud/debian-11")
@@ -9897,6 +10225,69 @@ public final class ComputeFunctions {
      * ### Machine Family Preference
      * 
      * Create an instance template, preferring `c3` machine family if available in the provided zone, otherwise falling back to `c2` and finally `n2`.
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.compute.ComputeFunctions;
+     * import com.pulumi.gcp.compute.inputs.GetMachineTypesArgs;
+     * import com.pulumi.gcp.compute.InstanceTemplate;
+     * import com.pulumi.gcp.compute.InstanceTemplateArgs;
+     * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
+     * import com.pulumi.std.StdFunctions;
+     * import com.pulumi.std.inputs.StartswithArgs;
+     * import com.pulumi.std.inputs.CoalescelistArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var example = ComputeFunctions.getMachineTypes(GetMachineTypesArgs.builder()
+     *             .filter("memoryMb = 16384 AND guestCpus = 4")
+     *             .zone(zone)
+     *             .build());
+     * 
+     *         var exampleInstanceTemplate = new InstanceTemplate("example", InstanceTemplateArgs.builder()
+     *             .machineType(((String) StdFunctions.coalescelist(CoalescelistArgs.builder()
+     *                 .input(                
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c3-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("n2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()))
+     *                 .build()).result()[0]))
+     *             .disks(InstanceTemplateDiskArgs.builder()
+     *                 .sourceImage("debian-cloud/debian-11")
+     *                 .autoDelete(true)
+     *                 .boot(true)
+     *                 .build())
+     *             .build());
+     * 
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static Output<GetMachineTypesResult> getMachineTypes(GetMachineTypesArgs args, InvokeOutputOptions options) {
@@ -9930,6 +10321,7 @@ public final class ComputeFunctions {
      * import com.pulumi.gcp.compute.InstanceTemplateArgs;
      * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
      * import com.pulumi.codegen.internal.KeyedValue;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -9949,9 +10341,9 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         for (var range : KeyedValue.of(com.pulumi.std.StdFunctions(com.pulumi.std.inputs.TosetArgs.builder()
-     *             .input(example.machineTypes().stream().map(element -> element.name()).collect(toList()))
+     *             .input(example.machineTypes().orElse(Arrays.asList()).stream().map(element -> element.name()).collect(Collectors.toList()))
      *             .build()).result())) {
-     *             new InstanceTemplate("exampleInstanceTemplate-" + range.key(), InstanceTemplateArgs.builder()
+     *             new InstanceTemplate("example-" + range.key(), InstanceTemplateArgs.builder()
      *                 .machineType(range.value())
      *                 .disks(InstanceTemplateDiskArgs.builder()
      *                     .sourceImage("debian-cloud/debian-11")
@@ -9969,6 +10361,69 @@ public final class ComputeFunctions {
      * ### Machine Family Preference
      * 
      * Create an instance template, preferring `c3` machine family if available in the provided zone, otherwise falling back to `c2` and finally `n2`.
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.compute.ComputeFunctions;
+     * import com.pulumi.gcp.compute.inputs.GetMachineTypesArgs;
+     * import com.pulumi.gcp.compute.InstanceTemplate;
+     * import com.pulumi.gcp.compute.InstanceTemplateArgs;
+     * import com.pulumi.gcp.compute.inputs.InstanceTemplateDiskArgs;
+     * import com.pulumi.std.StdFunctions;
+     * import com.pulumi.std.inputs.StartswithArgs;
+     * import com.pulumi.std.inputs.CoalescelistArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var example = ComputeFunctions.getMachineTypes(GetMachineTypesArgs.builder()
+     *             .filter("memoryMb = 16384 AND guestCpus = 4")
+     *             .zone(zone)
+     *             .build());
+     * 
+     *         var exampleInstanceTemplate = new InstanceTemplate("example", InstanceTemplateArgs.builder()
+     *             .machineType(((String) StdFunctions.coalescelist(CoalescelistArgs.builder()
+     *                 .input(                
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c3-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("c2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()),
+     *                     example.machineTypes().stream().filter(mt -> StdFunctions.startswith(StartswithArgs.builder()
+     *                         .input(mt.name())
+     *                         .prefix("n2-")
+     *                         .build()).result()).map(mt -> mt.name()).collect(Collectors.toList()))
+     *                 .build()).result()[0]))
+     *             .disks(InstanceTemplateDiskArgs.builder()
+     *                 .sourceImage("debian-cloud/debian-11")
+     *                 .autoDelete(true)
+     *                 .boot(true)
+     *                 .build())
+     *             .build());
+     * 
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetMachineTypesResult> getMachineTypesPlain(GetMachineTypesPlainArgs args, InvokeOptions options) {
@@ -10043,7 +10498,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var legacy-hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
+     *         final var legacy_hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
      *             .rangeType("legacy-health-checkers")
      *             .build());
      * 
@@ -10139,7 +10594,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var legacy-hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
+     *         final var legacy_hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
      *             .rangeType("legacy-health-checkers")
      *             .build());
      * 
@@ -10235,7 +10690,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var legacy-hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
+     *         final var legacy_hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
      *             .rangeType("legacy-health-checkers")
      *             .build());
      * 
@@ -10331,7 +10786,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var legacy-hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
+     *         final var legacy_hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
      *             .rangeType("legacy-health-checkers")
      *             .build());
      * 
@@ -10427,7 +10882,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var legacy-hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
+     *         final var legacy_hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
      *             .rangeType("legacy-health-checkers")
      *             .build());
      * 
@@ -10523,7 +10978,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var legacy-hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
+     *         final var legacy_hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
      *             .rangeType("legacy-health-checkers")
      *             .build());
      * 
@@ -10619,7 +11074,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var legacy-hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
+     *         final var legacy_hcs = ComputeFunctions.getNetblockIPRanges(GetNetblockIPRangesArgs.builder()
      *             .rangeType("legacy-health-checkers")
      *             .build());
      * 
@@ -10673,7 +11128,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+     *         final var my_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
      *             .name("default-us-east1")
      *             .build());
      * 
@@ -10713,7 +11168,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+     *         final var my_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
      *             .name("default-us-east1")
      *             .build());
      * 
@@ -10753,7 +11208,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+     *         final var my_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
      *             .name("default-us-east1")
      *             .build());
      * 
@@ -10793,7 +11248,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+     *         final var my_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
      *             .name("default-us-east1")
      *             .build());
      * 
@@ -10833,7 +11288,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+     *         final var my_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
      *             .name("default-us-east1")
      *             .build());
      * 
@@ -10873,7 +11328,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+     *         final var my_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
      *             .name("default-us-east1")
      *             .build());
      * 
@@ -10913,7 +11368,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+     *         final var my_network = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
      *             .name("default-us-east1")
      *             .build());
      * 
@@ -10955,7 +11410,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-network-attachment")
      *             .region("europe-west1")
@@ -10999,7 +11454,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-network-attachment")
      *             .region("europe-west1")
@@ -11043,7 +11498,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-network-attachment")
      *             .region("europe-west1")
@@ -11087,7 +11542,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-network-attachment")
      *             .region("europe-west1")
@@ -11131,7 +11586,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getNetworkAttachment(GetNetworkAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-network-attachment")
      *             .region("europe-west1")
@@ -12351,7 +12806,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
+     *         final var my_networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
      *             .project("my-cloud-project")
      *             .build());
      * 
@@ -12391,7 +12846,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
+     *         final var my_networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
      *             .project("my-cloud-project")
      *             .build());
      * 
@@ -12431,7 +12886,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
+     *         final var my_networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
      *             .project("my-cloud-project")
      *             .build());
      * 
@@ -12471,7 +12926,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
+     *         final var my_networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
      *             .project("my-cloud-project")
      *             .build());
      * 
@@ -12511,7 +12966,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
+     *         final var my_networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
      *             .project("my-cloud-project")
      *             .build());
      * 
@@ -12551,7 +13006,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
+     *         final var my_networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
      *             .project("my-cloud-project")
      *             .build());
      * 
@@ -12591,7 +13046,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
+     *         final var my_networks = ComputeFunctions.getNetworks(GetNetworksArgs.builder()
      *             .project("my-cloud-project")
      *             .build());
      * 
@@ -14726,7 +15181,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var generic-regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
+     *         final var generic_regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
      *             .filter("name != generic-tpl-20200107")
      *             .mostRecent(true)
      *             .build());
@@ -14776,7 +15231,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var generic-regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
+     *         final var generic_regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
      *             .filter("name != generic-tpl-20200107")
      *             .mostRecent(true)
      *             .build());
@@ -14826,7 +15281,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var generic-regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
+     *         final var generic_regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
      *             .filter("name != generic-tpl-20200107")
      *             .mostRecent(true)
      *             .build());
@@ -14876,7 +15331,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var generic-regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
+     *         final var generic_regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
      *             .filter("name != generic-tpl-20200107")
      *             .mostRecent(true)
      *             .build());
@@ -14926,7 +15381,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var generic-regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
+     *         final var generic_regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
      *             .filter("name != generic-tpl-20200107")
      *             .mostRecent(true)
      *             .build());
@@ -14976,7 +15431,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var generic-regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
+     *         final var generic_regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
      *             .filter("name != generic-tpl-20200107")
      *             .mostRecent(true)
      *             .build());
@@ -15026,7 +15481,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var generic-regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
+     *         final var generic_regex = ComputeFunctions.getRegionInstanceTemplate(GetRegionInstanceTemplateArgs.builder()
      *             .filter("name != generic-tpl-20200107")
      *             .mostRecent(true)
      *             .build());
@@ -15817,7 +16272,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -15858,7 +16313,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -15899,7 +16354,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -15940,7 +16395,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -15981,7 +16436,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getRegionSSLPolicy(GetRegionSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -16021,7 +16476,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
      *             .name("my-region-security-policy")
      *             .region("us-west2")
      *             .build());
@@ -16062,7 +16517,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
      *             .name("my-region-security-policy")
      *             .region("us-west2")
      *             .build());
@@ -16103,7 +16558,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
      *             .name("my-region-security-policy")
      *             .region("us-west2")
      *             .build());
@@ -16144,7 +16599,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
      *             .name("my-region-security-policy")
      *             .region("us-west2")
      *             .build());
@@ -16185,7 +16640,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionSecurityPolicy(GetRegionSecurityPolicyArgs.builder()
      *             .name("my-region-security-policy")
      *             .region("us-west2")
      *             .build());
@@ -16444,7 +16899,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -16487,7 +16942,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -16530,7 +16985,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -16573,7 +17028,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -16616,7 +17071,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpProxy(GetRegionTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -16659,7 +17114,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -16702,7 +17157,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -16745,7 +17200,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -16788,7 +17243,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -16831,7 +17286,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getRegionTargetHttpsProxy(GetRegionTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeRegionTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -16879,9 +17334,9 @@ public final class ComputeFunctions {
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new Subnetwork("cluster-" + i, SubnetworkArgs.builder()
      *                 .name("my-network")
-     *                 .ipCidrRange(String.format("10.36.%s.0/24", range.value()))
+     *                 .ipCidrRange(String.format("10.36.%s.0/24", i))
      *                 .network("my-network")
-     *                 .region(available.names()[range.value()])
+     *                 .region(available.names()[i])
      *                 .build());
      * 
      *         
@@ -16930,9 +17385,9 @@ public final class ComputeFunctions {
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new Subnetwork("cluster-" + i, SubnetworkArgs.builder()
      *                 .name("my-network")
-     *                 .ipCidrRange(String.format("10.36.%s.0/24", range.value()))
+     *                 .ipCidrRange(String.format("10.36.%s.0/24", i))
      *                 .network("my-network")
-     *                 .region(available.names()[range.value()])
+     *                 .region(available.names()[i])
      *                 .build());
      * 
      *         
@@ -16981,9 +17436,9 @@ public final class ComputeFunctions {
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new Subnetwork("cluster-" + i, SubnetworkArgs.builder()
      *                 .name("my-network")
-     *                 .ipCidrRange(String.format("10.36.%s.0/24", range.value()))
+     *                 .ipCidrRange(String.format("10.36.%s.0/24", i))
      *                 .network("my-network")
-     *                 .region(available.names()[range.value()])
+     *                 .region(available.names()[i])
      *                 .build());
      * 
      *         
@@ -17032,9 +17487,9 @@ public final class ComputeFunctions {
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new Subnetwork("cluster-" + i, SubnetworkArgs.builder()
      *                 .name("my-network")
-     *                 .ipCidrRange(String.format("10.36.%s.0/24", range.value()))
+     *                 .ipCidrRange(String.format("10.36.%s.0/24", i))
      *                 .network("my-network")
-     *                 .region(available.names()[range.value()])
+     *                 .region(available.names()[i])
      *                 .build());
      * 
      *         
@@ -17083,9 +17538,9 @@ public final class ComputeFunctions {
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new Subnetwork("cluster-" + i, SubnetworkArgs.builder()
      *                 .name("my-network")
-     *                 .ipCidrRange(String.format("10.36.%s.0/24", range.value()))
+     *                 .ipCidrRange(String.format("10.36.%s.0/24", i))
      *                 .network("my-network")
-     *                 .region(available.names()[range.value()])
+     *                 .region(available.names()[i])
      *                 .build());
      * 
      *         
@@ -17134,9 +17589,9 @@ public final class ComputeFunctions {
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new Subnetwork("cluster-" + i, SubnetworkArgs.builder()
      *                 .name("my-network")
-     *                 .ipCidrRange(String.format("10.36.%s.0/24", range.value()))
+     *                 .ipCidrRange(String.format("10.36.%s.0/24", i))
      *                 .network("my-network")
-     *                 .region(available.names()[range.value()])
+     *                 .region(available.names()[i])
      *                 .build());
      * 
      *         
@@ -17185,9 +17640,9 @@ public final class ComputeFunctions {
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new Subnetwork("cluster-" + i, SubnetworkArgs.builder()
      *                 .name("my-network")
-     *                 .ipCidrRange(String.format("10.36.%s.0/24", range.value()))
+     *                 .ipCidrRange(String.format("10.36.%s.0/24", i))
      *                 .network("my-network")
-     *                 .region(available.names()[range.value()])
+     *                 .region(available.names()[i])
      *                 .build());
      * 
      *         
@@ -18113,7 +18568,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouter(GetRouterArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouter(GetRouterArgs.builder()
      *             .name("myrouter-us-east1")
      *             .network("my-network")
      *             .build());
@@ -18154,7 +18609,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouter(GetRouterArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouter(GetRouterArgs.builder()
      *             .name("myrouter-us-east1")
      *             .network("my-network")
      *             .build());
@@ -18195,7 +18650,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouter(GetRouterArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouter(GetRouterArgs.builder()
      *             .name("myrouter-us-east1")
      *             .network("my-network")
      *             .build());
@@ -18236,7 +18691,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouter(GetRouterArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouter(GetRouterArgs.builder()
      *             .name("myrouter-us-east1")
      *             .network("my-network")
      *             .build());
@@ -18277,7 +18732,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouter(GetRouterArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouter(GetRouterArgs.builder()
      *             .name("myrouter-us-east1")
      *             .network("my-network")
      *             .build());
@@ -18548,7 +19003,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -18593,7 +19048,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -18638,7 +19093,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -18683,7 +19138,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -18728,7 +19183,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -19063,7 +19518,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -19104,7 +19559,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -19145,7 +19600,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -19186,7 +19641,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -19227,7 +19682,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-ssl-policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
+     *         final var my_ssl_policy = ComputeFunctions.getSSLPolicy(GetSSLPolicyArgs.builder()
      *             .name("production-ssl-policy")
      *             .build());
      * 
@@ -19612,7 +20067,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-service-attachment")
      *             .region("us-west2")
@@ -19656,7 +20111,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-service-attachment")
      *             .region("us-west2")
@@ -19700,7 +20155,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-service-attachment")
      *             .region("us-west2")
@@ -19744,7 +20199,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-service-attachment")
      *             .region("us-west2")
@@ -19788,7 +20243,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
+     *         final var default_ = ComputeFunctions.getServiceAttachment(GetServiceAttachmentArgs.builder()
      *             .project("my-project")
      *             .name("my-service-attachment")
      *             .region("us-west2")
@@ -20393,7 +20848,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var latest-snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
+     *         final var latest_snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
      *             .filter("name != my-snapshot")
      *             .mostRecent(true)
      *             .build());
@@ -20444,7 +20899,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var latest-snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
+     *         final var latest_snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
      *             .filter("name != my-snapshot")
      *             .mostRecent(true)
      *             .build());
@@ -20495,7 +20950,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var latest-snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
+     *         final var latest_snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
      *             .filter("name != my-snapshot")
      *             .mostRecent(true)
      *             .build());
@@ -20546,7 +21001,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var latest-snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
+     *         final var latest_snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
      *             .filter("name != my-snapshot")
      *             .mostRecent(true)
      *             .build());
@@ -20597,7 +21052,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var latest-snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
+     *         final var latest_snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
      *             .filter("name != my-snapshot")
      *             .mostRecent(true)
      *             .build());
@@ -20648,7 +21103,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var latest-snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
+     *         final var latest_snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
      *             .filter("name != my-snapshot")
      *             .mostRecent(true)
      *             .build());
@@ -20699,7 +21154,7 @@ public final class ComputeFunctions {
      *             .build());
      * 
      *         // using a filter
-     *         final var latest-snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
+     *         final var latest_snapshot = ComputeFunctions.getSnapshot(GetSnapshotArgs.builder()
      *             .filter("name != my-snapshot")
      *             .mostRecent(true)
      *             .build());
@@ -21465,7 +21920,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
+     *         final var my_subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
      *             .name("default-us-east1")
      *             .region("us-east1")
      *             .build());
@@ -21506,7 +21961,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
+     *         final var my_subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
      *             .name("default-us-east1")
      *             .region("us-east1")
      *             .build());
@@ -21547,7 +22002,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
+     *         final var my_subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
      *             .name("default-us-east1")
      *             .region("us-east1")
      *             .build());
@@ -21588,7 +22043,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
+     *         final var my_subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
      *             .name("default-us-east1")
      *             .region("us-east1")
      *             .build());
@@ -21629,7 +22084,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
+     *         final var my_subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
      *             .name("default-us-east1")
      *             .region("us-east1")
      *             .build());
@@ -21670,7 +22125,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
+     *         final var my_subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
      *             .name("default-us-east1")
      *             .region("us-east1")
      *             .build());
@@ -21711,7 +22166,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
+     *         final var my_subnetwork = ComputeFunctions.getSubnetwork(GetSubnetworkArgs.builder()
      *             .name("default-us-east1")
      *             .region("us-east1")
      *             .build());
@@ -21964,7 +22419,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
+     *         final var my_subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
      *             .filter("ipCidrRange eq 192.168.178.0/24")
      *             .project("my-project")
      *             .region("us-east1")
@@ -22008,7 +22463,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
+     *         final var my_subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
      *             .filter("ipCidrRange eq 192.168.178.0/24")
      *             .project("my-project")
      *             .region("us-east1")
@@ -22052,7 +22507,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
+     *         final var my_subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
      *             .filter("ipCidrRange eq 192.168.178.0/24")
      *             .project("my-project")
      *             .region("us-east1")
@@ -22096,7 +22551,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
+     *         final var my_subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
      *             .filter("ipCidrRange eq 192.168.178.0/24")
      *             .project("my-project")
      *             .region("us-east1")
@@ -22140,7 +22595,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
+     *         final var my_subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
      *             .filter("ipCidrRange eq 192.168.178.0/24")
      *             .project("my-project")
      *             .region("us-east1")
@@ -22184,7 +22639,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
+     *         final var my_subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
      *             .filter("ipCidrRange eq 192.168.178.0/24")
      *             .project("my-project")
      *             .region("us-east1")
@@ -22228,7 +22683,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
+     *         final var my_subnetworks = ComputeFunctions.getSubnetworks(GetSubnetworksArgs.builder()
      *             .filter("ipCidrRange eq 192.168.178.0/24")
      *             .project("my-project")
      *             .region("us-east1")
@@ -22273,7 +22728,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -22316,7 +22771,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -22359,7 +22814,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -22402,7 +22857,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -22445,7 +22900,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpProxy(GetTargetHttpProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpProxy.get("name"))
      *             .build());
      * 
@@ -22488,7 +22943,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -22531,7 +22986,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -22574,7 +23029,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -22617,7 +23072,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -22660,7 +23115,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
+     *         final var default_ = ComputeFunctions.getTargetHttpsProxy(GetTargetHttpsProxyArgs.builder()
      *             .name(defaultGoogleComputeTargetHttpsProxy.get("name"))
      *             .build());
      * 
@@ -22700,7 +23155,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vpn-gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
+     *         final var my_vpn_gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
      *             .name("vpn-gateway-us-east1")
      *             .build());
      * 
@@ -22740,7 +23195,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vpn-gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
+     *         final var my_vpn_gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
      *             .name("vpn-gateway-us-east1")
      *             .build());
      * 
@@ -22780,7 +23235,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vpn-gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
+     *         final var my_vpn_gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
      *             .name("vpn-gateway-us-east1")
      *             .build());
      * 
@@ -22820,7 +23275,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vpn-gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
+     *         final var my_vpn_gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
      *             .name("vpn-gateway-us-east1")
      *             .build());
      * 
@@ -22860,7 +23315,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vpn-gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
+     *         final var my_vpn_gateway = ComputeFunctions.getVPNGateway(GetVPNGatewayArgs.builder()
      *             .name("vpn-gateway-us-east1")
      *             .build());
      * 
@@ -22907,10 +23362,10 @@ public final class ComputeFunctions {
      * 
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new InstanceGroupManager("foo-" + i, InstanceGroupManagerArgs.builder()
-     *                 .name(String.format("test-%s", range.value()))
+     *                 .name(String.format("test-%s", i))
      *                 .instanceTemplate(foobar.get("selfLink"))
-     *                 .baseInstanceName(String.format("foobar-%s", range.value()))
-     *                 .zone(available.names()[range.value()])
+     *                 .baseInstanceName(String.format("foobar-%s", i))
+     *                 .zone(available.names()[i])
      *                 .targetSize(1)
      *                 .build());
      * 
@@ -22959,10 +23414,10 @@ public final class ComputeFunctions {
      * 
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new InstanceGroupManager("foo-" + i, InstanceGroupManagerArgs.builder()
-     *                 .name(String.format("test-%s", range.value()))
+     *                 .name(String.format("test-%s", i))
      *                 .instanceTemplate(foobar.get("selfLink"))
-     *                 .baseInstanceName(String.format("foobar-%s", range.value()))
-     *                 .zone(available.names()[range.value()])
+     *                 .baseInstanceName(String.format("foobar-%s", i))
+     *                 .zone(available.names()[i])
      *                 .targetSize(1)
      *                 .build());
      * 
@@ -23011,10 +23466,10 @@ public final class ComputeFunctions {
      * 
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new InstanceGroupManager("foo-" + i, InstanceGroupManagerArgs.builder()
-     *                 .name(String.format("test-%s", range.value()))
+     *                 .name(String.format("test-%s", i))
      *                 .instanceTemplate(foobar.get("selfLink"))
-     *                 .baseInstanceName(String.format("foobar-%s", range.value()))
-     *                 .zone(available.names()[range.value()])
+     *                 .baseInstanceName(String.format("foobar-%s", i))
+     *                 .zone(available.names()[i])
      *                 .targetSize(1)
      *                 .build());
      * 
@@ -23063,10 +23518,10 @@ public final class ComputeFunctions {
      * 
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new InstanceGroupManager("foo-" + i, InstanceGroupManagerArgs.builder()
-     *                 .name(String.format("test-%s", range.value()))
+     *                 .name(String.format("test-%s", i))
      *                 .instanceTemplate(foobar.get("selfLink"))
-     *                 .baseInstanceName(String.format("foobar-%s", range.value()))
-     *                 .zone(available.names()[range.value()])
+     *                 .baseInstanceName(String.format("foobar-%s", i))
+     *                 .zone(available.names()[i])
      *                 .targetSize(1)
      *                 .build());
      * 
@@ -23115,10 +23570,10 @@ public final class ComputeFunctions {
      * 
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new InstanceGroupManager("foo-" + i, InstanceGroupManagerArgs.builder()
-     *                 .name(String.format("test-%s", range.value()))
+     *                 .name(String.format("test-%s", i))
      *                 .instanceTemplate(foobar.get("selfLink"))
-     *                 .baseInstanceName(String.format("foobar-%s", range.value()))
-     *                 .zone(available.names()[range.value()])
+     *                 .baseInstanceName(String.format("foobar-%s", i))
+     *                 .zone(available.names()[i])
      *                 .targetSize(1)
      *                 .build());
      * 
@@ -23167,10 +23622,10 @@ public final class ComputeFunctions {
      * 
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new InstanceGroupManager("foo-" + i, InstanceGroupManagerArgs.builder()
-     *                 .name(String.format("test-%s", range.value()))
+     *                 .name(String.format("test-%s", i))
      *                 .instanceTemplate(foobar.get("selfLink"))
-     *                 .baseInstanceName(String.format("foobar-%s", range.value()))
-     *                 .zone(available.names()[range.value()])
+     *                 .baseInstanceName(String.format("foobar-%s", i))
+     *                 .zone(available.names()[i])
      *                 .targetSize(1)
      *                 .build());
      * 
@@ -23219,10 +23674,10 @@ public final class ComputeFunctions {
      * 
      *         for (var i = 0; i < available.names().size(); i++) {
      *             new InstanceGroupManager("foo-" + i, InstanceGroupManagerArgs.builder()
-     *                 .name(String.format("test-%s", range.value()))
+     *                 .name(String.format("test-%s", i))
      *                 .instanceTemplate(foobar.get("selfLink"))
-     *                 .baseInstanceName(String.format("foobar-%s", range.value()))
-     *                 .zone(available.names()[range.value()])
+     *                 .baseInstanceName(String.format("foobar-%s", i))
+     *                 .zone(available.names()[i])
      *                 .targetSize(1)
      *                 .build());
      * 
@@ -23269,7 +23724,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -23317,7 +23772,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -23365,7 +23820,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -23413,7 +23868,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 
@@ -23461,7 +23916,7 @@ public final class ComputeFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
+     *         final var my_router = ComputeFunctions.getRouterStatus(GetRouterStatusArgs.builder()
      *             .name("myrouter")
      *             .build());
      * 

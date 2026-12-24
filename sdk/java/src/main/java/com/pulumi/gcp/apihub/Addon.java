@@ -72,13 +72,13 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var apihubService = new Service("apihubService", ServiceArgs.builder()
+ *         var apihubService = new Service("apihub_service", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("apihub.googleapis.com")
  *             .disableOnDestroy(false)
@@ -87,7 +87,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // An API hub instance requires a host project registration in the same location.
- *         var hostProjectRegistration = new HostProjectRegistration("hostProjectRegistration", HostProjectRegistrationArgs.builder()
+ *         var hostProjectRegistration = new HostProjectRegistration("host_project_registration", HostProjectRegistrationArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .hostProjectRegistrationId(project.projectId())
@@ -97,7 +97,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Provisioning an API hub instance creates the system-defined addons and plugins.
- *         var apihubInstance = new ApiHubInstance("apihubInstance", ApiHubInstanceArgs.builder()
+ *         var apihubInstance = new ApiHubInstance("apihub_instance", ApiHubInstanceArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .config(ApiHubInstanceConfigArgs.builder()
@@ -107,7 +107,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(hostProjectRegistration)
  *                 .build());
  * 
- *         var apihubAddonBasic = new Addon("apihubAddonBasic", AddonArgs.builder()
+ *         var apihubAddonBasic = new Addon("apihub_addon_basic", AddonArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .addonId("system-specboost")
@@ -177,13 +177,13 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(project)
  *                 .build());
  * 
- *         var apihubService = new Service("apihubService", ServiceArgs.builder()
+ *         var apihubService = new Service("apihub_service", ServiceArgs.builder()
  *             .project(project.projectId())
  *             .service("apihub.googleapis.com")
  *             .disableOnDestroy(false)
@@ -192,7 +192,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // An API hub instance requires a host project registration in the same location.
- *         var hostProjectRegistration = new HostProjectRegistration("hostProjectRegistration", HostProjectRegistrationArgs.builder()
+ *         var hostProjectRegistration = new HostProjectRegistration("host_project_registration", HostProjectRegistrationArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .hostProjectRegistrationId(project.projectId())
@@ -202,7 +202,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Provisioning an API hub instance creates the system-defined addons and plugins.
- *         var apihubInstance = new ApiHubInstance("apihubInstance", ApiHubInstanceArgs.builder()
+ *         var apihubInstance = new ApiHubInstance("apihub_instance", ApiHubInstanceArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .config(ApiHubInstanceConfigArgs.builder()
@@ -212,7 +212,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(hostProjectRegistration)
  *                 .build());
  * 
- *         var pluginInstance = new PluginInstance("pluginInstance", PluginInstanceArgs.builder()
+ *         var pluginInstance = new PluginInstance("plugin_instance", PluginInstanceArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .plugin("system-edge-public-cloud")
@@ -230,7 +230,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apihubInstance)
  *                 .build());
  * 
- *         var apihubAddonGatewayPlugin = new Addon("apihubAddonGatewayPlugin", AddonArgs.builder()
+ *         var apihubAddonGatewayPlugin = new Addon("apihub_addon_gateway_plugin", AddonArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .addonId("system-advanced-api-security")

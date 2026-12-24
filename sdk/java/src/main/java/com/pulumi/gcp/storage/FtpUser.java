@@ -79,7 +79,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var userFtp = new FtpUser("userFtp", FtpUserArgs.builder()
+ *         var userFtp = new FtpUser("user_ftp", FtpUserArgs.builder()
  *             .location("us-west1")
  *             .serverId(server.serverId())
  *             .userId("sftp-user")

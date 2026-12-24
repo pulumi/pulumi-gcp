@@ -79,7 +79,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleLiteSubscription = new LiteSubscription("exampleLiteSubscription", LiteSubscriptionArgs.builder()
+ *         var exampleLiteSubscription = new LiteSubscription("example", LiteSubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.name())
  *             .deliveryConfig(LiteSubscriptionDeliveryConfigArgs.builder()

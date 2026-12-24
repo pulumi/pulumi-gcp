@@ -52,7 +52,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataExchange = new DataExchange("dataExchange", DataExchangeArgs.builder()
+ *         var dataExchange = new DataExchange("data_exchange", DataExchangeArgs.builder()
  *             .location("US")
  *             .dataExchangeId("my_data_exchange")
  *             .displayName("my_data_exchange")
@@ -90,7 +90,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataExchange = new DataExchange("dataExchange", DataExchangeArgs.builder()
+ *         var dataExchange = new DataExchange("data_exchange", DataExchangeArgs.builder()
  *             .location("US")
  *             .dataExchangeId("dcr_data_exchange")
  *             .displayName("dcr_data_exchange")
@@ -130,7 +130,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataExchange = new DataExchange("dataExchange", DataExchangeArgs.builder()
+ *         var dataExchange = new DataExchange("data_exchange", DataExchangeArgs.builder()
  *             .location("US")
  *             .dataExchangeId("tf_test_log_email_data_exchange")
  *             .displayName("tf_test_log_email_data_exchange")
@@ -167,7 +167,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dataExchange = new DataExchange("dataExchange", DataExchangeArgs.builder()
+ *         var dataExchange = new DataExchange("data_exchange", DataExchangeArgs.builder()
  *             .location("US")
  *             .dataExchangeId("public_data_exchange")
  *             .displayName("public_data_exchange")

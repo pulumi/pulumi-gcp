@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultCluster = new Cluster("defaultCluster", ClusterArgs.builder()
+ *         var defaultCluster = new Cluster("default", ClusterArgs.builder()
  *             .clusterId("alloydb-cluster")
  *             .location("us-east1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -80,11 +80,11 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("alloydb-network")
  *             .build());
  * 
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("alloydb-cluster")
  *             .addressType("INTERNAL")
  *             .purpose("VPC_PEERING")
@@ -92,7 +92,7 @@ import javax.annotation.Nullable;
  *             .network(defaultNetwork.id())
  *             .build());
  * 
- *         var vpcConnection = new Connection("vpcConnection", ConnectionArgs.builder()
+ *         var vpcConnection = new Connection("vpc_connection", ConnectionArgs.builder()
  *             .network(defaultNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(privateIpAlloc.name())
@@ -163,11 +163,11 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("alloydb-network")
  *             .build());
  * 
- *         var defaultCluster = new Cluster("defaultCluster", ClusterArgs.builder()
+ *         var defaultCluster = new Cluster("default", ClusterArgs.builder()
  *             .clusterId("alloydb-cluster")
  *             .location("us-east1")
  *             .networkConfig(ClusterNetworkConfigArgs.builder()
@@ -179,7 +179,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var privateIpAlloc = new GlobalAddress("privateIpAlloc", GlobalAddressArgs.builder()
+ *         var privateIpAlloc = new GlobalAddress("private_ip_alloc", GlobalAddressArgs.builder()
  *             .name("alloydb-cluster")
  *             .addressType("INTERNAL")
  *             .purpose("VPC_PEERING")
@@ -187,7 +187,7 @@ import javax.annotation.Nullable;
  *             .network(defaultNetwork.id())
  *             .build());
  * 
- *         var vpcConnection = new Connection("vpcConnection", ConnectionArgs.builder()
+ *         var vpcConnection = new Connection("vpc_connection", ConnectionArgs.builder()
  *             .network(defaultNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(privateIpAlloc.name())

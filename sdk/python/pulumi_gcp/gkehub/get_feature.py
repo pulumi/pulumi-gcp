@@ -224,7 +224,7 @@ def get_feature(location: Optional[_builtins.str] = None,
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_feature_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                        name: pulumi.Input[Optional[_builtins.str]] = None,
-                       project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                       project: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetFeatureResult]:
     """
     Retrieves the details of a specific GKE Hub Feature. Use this data source to retrieve the feature's configuration and state.

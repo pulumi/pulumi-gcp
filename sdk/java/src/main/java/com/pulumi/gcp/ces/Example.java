@@ -69,12 +69,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var my_app = new App("my-app", AppArgs.builder()
  *             .location("us")
  *             .displayName("my-app")
@@ -84,7 +84,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesTool = new Tool("cesTool", ToolArgs.builder()
+ *         var cesTool = new Tool("ces_tool", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.appId())
  *             .toolId("tool-1")
@@ -95,22 +95,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolset = new Toolset("cesToolset", ToolsetArgs.builder()
+ *         var cesToolset = new Toolset("ces_toolset", ToolsetArgs.builder()
  *             .toolsetId("toolset-id")
  *             .location("us")
  *             .app(my_app.appId())
  *             .displayName("Basic toolset display name")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *     title: My Sample API
- *     version: 1.0.0
- *     description: A simple API example
- * servers:
- *     - url: https://api.example.com/v1
- * paths: {}
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n    title: My Sample API}&#92;{@code n    version: 1.0.0}&#92;{@code n    description: A simple API example}&#92;{@code nservers:}&#92;{@code n    - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .tlsConfig(ToolsetOpenApiToolsetTlsConfigArgs.builder()
  *                     .caCerts(ToolsetOpenApiToolsetTlsConfigCaCertArgs.builder()
@@ -128,7 +119,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesBaseAgent = new Agent("cesBaseAgent", AgentArgs.builder()
+ *         var cesBaseAgent = new Agent("ces_base_agent", AgentArgs.builder()
  *             .agentId("base-agent-id")
  *             .location("us")
  *             .app(my_app.appId())
@@ -142,7 +133,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesChildAgent = new Agent("cesChildAgent", AgentArgs.builder()
+ *         var cesChildAgent = new Agent("ces_child_agent", AgentArgs.builder()
  *             .agentId("child-agent-id")
  *             .location("us")
  *             .app(my_app.appId())
@@ -162,22 +153,22 @@ import javax.annotation.Nullable;
  *             .app(my_app.name())
  *             .exampleId("example-id")
  *             .description("example description")
- *             .entryAgent(Output.tuple(my_app.project(), my_app.appId(), cesBaseAgent.agentId()).applyValue(values -> {
+ *             .entryAgent(Output.tuple(my_app.project(), my_app.appId(), cesBaseAgent.agentId()).applyValue(values -> }{{@code
  *                 var project = values.t1;
  *                 var appId = values.t2;
  *                 var agentId = values.t3;
- *                 return String.format("projects/%s/locations/us/apps/%s/agents/%s", project,appId,agentId);
- *             }))
+ *                 return String.format("projects/%s/locations/us/apps/%s/agents/%s", project, appId, agentId);
+ *             }}{@code ))
  *             .messages(ExampleMessageArgs.builder()
  *                 .chunks(                
  *                     ExampleMessageChunkArgs.builder()
  *                         .agentTransfer(ExampleMessageChunkAgentTransferArgs.builder()
- *                             .targetAgent(Output.tuple(my_app.project(), my_app.appId(), cesChildAgent.agentId()).applyValue(values -> {
+ *                             .targetAgent(Output.tuple(my_app.project(), my_app.appId(), cesChildAgent.agentId()).applyValue(values -> }{{@code
  *                                 var project = values.t1;
  *                                 var appId = values.t2;
  *                                 var agentId = values.t3;
- *                                 return String.format("projects/%s/locations/us/apps/%s/agents/%s", project,appId,agentId);
- *                             }))
+ *                                 return String.format("projects/%s/locations/us/apps/%s/agents/%s", project, appId, agentId);
+ *                             }}{@code ))
  *                             .build())
  *                         .build(),
  *                     ExampleMessageChunkArgs.builder()
@@ -200,12 +191,12 @@ import javax.annotation.Nullable;
  *                                     jsonProperty("arg2", "val2")
  *                                 )))
  *                             .id("tool_call_id")
- *                             .tool(Output.tuple(my_app.project(), my_app.appId(), cesTool.toolId()).applyValue(values -> {
+ *                             .tool(Output.tuple(my_app.project(), my_app.appId(), cesTool.toolId()).applyValue(values -> }{{@code
  *                                 var project = values.t1;
  *                                 var appId = values.t2;
  *                                 var toolId = values.t3;
- *                                 return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
- *                             }))
+ *                                 return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
+ *                             }}{@code ))
  *                             .build())
  *                         .build(),
  *                     ExampleMessageChunkArgs.builder()
@@ -217,12 +208,12 @@ import javax.annotation.Nullable;
  *                                 )))
  *                             .id("tool_call_id2")
  *                             .toolsetTool(ExampleMessageChunkToolCallToolsetToolArgs.builder()
- *                                 .toolset(Output.tuple(my_app.project(), my_app.appId(), cesToolset.toolsetId()).applyValue(values -> {
+ *                                 .toolset(Output.tuple(my_app.project(), my_app.appId(), cesToolset.toolsetId()).applyValue(values -> }{{@code
  *                                     var project = values.t1;
  *                                     var appId = values.t2;
  *                                     var toolsetId = values.t3;
- *                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project,appId,toolsetId);
- *                                 }))
+ *                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project, appId, toolsetId);
+ *                                 }}{@code ))
  *                                 .toolId("example-id")
  *                                 .build())
  *                             .build())
@@ -234,12 +225,12 @@ import javax.annotation.Nullable;
  *                                 jsonObject(
  *                                     jsonProperty("output", "example-output")
  *                                 )))
- *                             .tool(Output.tuple(my_app.project(), my_app.appId(), cesTool.toolId()).applyValue(values -> {
+ *                             .tool(Output.tuple(my_app.project(), my_app.appId(), cesTool.toolId()).applyValue(values -> }{{@code
  *                                 var project = values.t1;
  *                                 var appId = values.t2;
  *                                 var toolId = values.t3;
- *                                 return String.format("projects/%s/locations/us/apps/%s/tools/%s", project,appId,toolId);
- *                             }))
+ *                                 return String.format("projects/%s/locations/us/apps/%s/tools/%s", project, appId, toolId);
+ *                             }}{@code ))
  *                             .build())
  *                         .build(),
  *                     ExampleMessageChunkArgs.builder()
@@ -250,12 +241,12 @@ import javax.annotation.Nullable;
  *                                     jsonProperty("output", "example-output")
  *                                 )))
  *                             .toolsetTool(ExampleMessageChunkToolResponseToolsetToolArgs.builder()
- *                                 .toolset(Output.tuple(my_app.project(), my_app.appId(), cesToolset.toolsetId()).applyValue(values -> {
+ *                                 .toolset(Output.tuple(my_app.project(), my_app.appId(), cesToolset.toolsetId()).applyValue(values -> }{{@code
  *                                     var project = values.t1;
  *                                     var appId = values.t2;
  *                                     var toolsetId = values.t3;
- *                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project,appId,toolsetId);
- *                                 }))
+ *                                     return String.format("projects/%s/locations/us/apps/%s/toolsets/%s", project, appId, toolsetId);
+ *                                 }}{@code ))
  *                                 .toolId("example-id")
  *                                 .build())
  *                             .build())
@@ -271,8 +262,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

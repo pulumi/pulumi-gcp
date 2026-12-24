@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var analysisRuleBasic = new AnalysisRule("analysisRuleBasic", AnalysisRuleArgs.builder()
+ *         var analysisRuleBasic = new AnalysisRule("analysis_rule_basic", AnalysisRuleArgs.builder()
  *             .location("us-central1")
  *             .displayName("analysis-rule-display-name")
  *             .build());
@@ -94,7 +94,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var analysisRuleFull = new AnalysisRule("analysisRuleFull", AnalysisRuleArgs.builder()
+ *         var analysisRuleFull = new AnalysisRule("analysis_rule_full", AnalysisRuleArgs.builder()
  *             .location("us-central1")
  *             .displayName("analysis-rule-display-name")
  *             .conversationFilter("agent_id = }&#92;{@code "1}&#92;{@code "")
@@ -156,7 +156,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var analysisRuleProfile = new AnalysisRule("analysisRuleProfile", AnalysisRuleArgs.builder()
+ *         var analysisRuleProfile = new AnalysisRule("analysis_rule_profile", AnalysisRuleArgs.builder()
  *             .location("us-central1")
  *             .displayName("analysis-rule-display-name")
  *             .conversationFilter("agent_id = }&#92;{@code "1}&#92;{@code "")

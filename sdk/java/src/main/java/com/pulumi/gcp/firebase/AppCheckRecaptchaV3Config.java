@@ -62,13 +62,13 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for App Check to recognize the new app
  *         // If your app already exists, you don't have to wait 30 seconds.
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var defaultAppCheckRecaptchaV3Config = new AppCheckRecaptchaV3Config("defaultAppCheckRecaptchaV3Config", AppCheckRecaptchaV3ConfigArgs.builder()
+ *         var defaultAppCheckRecaptchaV3Config = new AppCheckRecaptchaV3Config("default", AppCheckRecaptchaV3ConfigArgs.builder()
  *             .project("my-project-name")
  *             .appId(default_.appId())
  *             .siteSecret("6Lf9YnQpAAAAAC3-MHmdAllTbPwTZxpUw5d34YzX")

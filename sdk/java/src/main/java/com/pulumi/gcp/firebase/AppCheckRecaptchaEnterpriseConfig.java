@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         // Enables the reCAPTCHA Enterprise API
- *         var recaptchaEnterprise = new Service("recaptchaEnterprise", ServiceArgs.builder()
+ *         var recaptchaEnterprise = new Service("recaptcha_enterprise", ServiceArgs.builder()
  *             .project("my-project-name")
  *             .service("recaptchaenterprise.googleapis.com")
  *             .build());
@@ -68,13 +68,13 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for App Check to recognize the new app
  *         // If your app already exists, you don't have to wait 30 seconds.
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var defaultAppCheckRecaptchaEnterpriseConfig = new AppCheckRecaptchaEnterpriseConfig("defaultAppCheckRecaptchaEnterpriseConfig", AppCheckRecaptchaEnterpriseConfigArgs.builder()
+ *         var defaultAppCheckRecaptchaEnterpriseConfig = new AppCheckRecaptchaEnterpriseConfig("default", AppCheckRecaptchaEnterpriseConfigArgs.builder()
  *             .project("my-project-name")
  *             .appId(default_.appId())
  *             .siteKey("6LdpMXIpAAAAANkwWQPgEdjEhal7ugkH9RK9ytuw")

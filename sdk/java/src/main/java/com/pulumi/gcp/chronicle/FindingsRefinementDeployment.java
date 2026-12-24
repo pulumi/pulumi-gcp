@@ -75,10 +75,10 @@ import javax.annotation.Nullable;
  *             .findingsRefinement(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleFindingsRefinement.get("my-findings-refinement").get("name"))
- *                 .build()).result()[StdFunctions.split(SplitArgs.builder()
+ *                 .build()).result().get(StdFunctions.split(SplitArgs.builder()
  *                 .separator("/")
  *                 .text(googleChronicleFindingsRefinement.get("my-findings-refinement").get("name"))
- *                 .build()).result().size() - 1])
+ *                 .build()).result().size() - 1))
  *             .enabled(true)
  *             .archived(false)
  *             .build());

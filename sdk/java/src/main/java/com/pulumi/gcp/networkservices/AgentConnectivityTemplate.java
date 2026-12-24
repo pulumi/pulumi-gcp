@@ -127,21 +127,21 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("my-subnetwork")
  *             .region("us-west2")
  *             .network(default_.id())
  *             .ipCidrRange("10.0.0.0/16")
  *             .build());
  * 
- *         var defaultNetworkAttachment = new NetworkAttachment("defaultNetworkAttachment", NetworkAttachmentArgs.builder()
+ *         var defaultNetworkAttachment = new NetworkAttachment("default", NetworkAttachmentArgs.builder()
  *             .name("my-attachment")
  *             .region("us-west2")
  *             .connectionPreference("ACCEPT_AUTOMATIC")
  *             .subnetworks(defaultSubnetwork.id())
  *             .build());
  * 
- *         var defaultManagedZone = new ManagedZone("defaultManagedZone", ManagedZoneArgs.builder()
+ *         var defaultManagedZone = new ManagedZone("default", ManagedZoneArgs.builder()
  *             .name("my-zone")
  *             .dnsName("example.com.")
  *             .description("Private zone used by AgentGateway DNS peering")
@@ -153,7 +153,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultTrustConfig = new TrustConfig("defaultTrustConfig", TrustConfigArgs.builder()
+ *         var defaultTrustConfig = new TrustConfig("default", TrustConfigArgs.builder()
  *             .name("my-trust-config")
  *             .location("us-west2")
  *             .trustStores(TrustConfigTrustStoreArgs.builder()
@@ -170,7 +170,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultAgentConnectivityTemplate = new AgentConnectivityTemplate("defaultAgentConnectivityTemplate", AgentConnectivityTemplateArgs.builder()
+ *         var defaultAgentConnectivityTemplate = new AgentConnectivityTemplate("default", AgentConnectivityTemplateArgs.builder()
  *             .agentConnectivityTemplateId("my-connectivity-template")
  *             .location("us-west2")
  *             .description("An advanced configuration for Agent Connectivity Template")
@@ -186,7 +186,7 @@ import javax.annotation.Nullable;
  *                     .targetNetwork(default_.id())
  *                     .build())
  *                 .tlsConfig(AgentConnectivityTemplateEgressNetworkConfigTlsConfigArgs.builder()
- *                     .trustConfig(defaultTrustConfig.name().applyValue(_name -> String.format("projects/%s/locations/us-west2/trustConfigs/%s", project.number(),_name)))
+ *                     .trustConfig(defaultTrustConfig.name().applyValue(_name -> String.format("projects/%s/locations/us-west2/trustConfigs/%s", project.number(), _name)))
  *                     .additionalRoots("NO_ADDITIONAL_ROOTS")
  *                     .build())
  *                 .build())

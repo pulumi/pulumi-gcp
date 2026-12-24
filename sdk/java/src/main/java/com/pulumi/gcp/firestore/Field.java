@@ -343,7 +343,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var matchOverride = new Field("matchOverride", FieldArgs.builder()
+ *         var matchOverride = new Field("match_override", FieldArgs.builder()
  *             .project("my-project-name")
  *             .database(database.name())
  *             .collection("chatrooms__24469")
@@ -463,7 +463,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var skipWait = new Field("skipWait", FieldArgs.builder()
+ *         var skipWait = new Field("skip_wait", FieldArgs.builder()
  *             .project("my-project-name")
  *             .database(database.name())
  *             .collection("chatrooms__98863")

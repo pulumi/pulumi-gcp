@@ -45,7 +45,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testEntryGroupBasic = new EntryGroup("testEntryGroupBasic", EntryGroupArgs.builder()
+ *         var testEntryGroupBasic = new EntryGroup("test_entry_group_basic", EntryGroupArgs.builder()
  *             .entryGroupId("entry-group-basic")
  *             .project("my-project-name")
  *             .location("us-central1")
@@ -80,7 +80,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var testEntryGroupFull = new EntryGroup("testEntryGroupFull", EntryGroupArgs.builder()
+ *         var testEntryGroupFull = new EntryGroup("test_entry_group_full", EntryGroupArgs.builder()
  *             .entryGroupId("entry-group-full")
  *             .project("my-project-name")
  *             .location("us-central1")

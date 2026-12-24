@@ -73,7 +73,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var reportBucket = new Bucket("reportBucket", BucketArgs.builder()
+ *         var reportBucket = new Bucket("report_bucket", BucketArgs.builder()
  *             .name("my-bucket")
  *             .location("us-central1")
  *             .forceDestroy(true)
@@ -104,9 +104,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *                 .build())
  *             .csvOptions(InsightsReportConfigCsvOptionsArgs.builder()
- *                 .recordSeparator("""
- * 
- *                 """)
+ *                 .recordSeparator("}&#92;{@code n")
  *                 .delimiter(",")
  *                 .headerRequired(false)
  *                 .build())

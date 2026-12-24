@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var policyOrchestratorForOrganization = new V2PolicyOrchestratorForOrganization("policyOrchestratorForOrganization", V2PolicyOrchestratorForOrganizationArgs.builder()
+ *         var policyOrchestratorForOrganization = new V2PolicyOrchestratorForOrganization("policy_orchestrator_for_organization", V2PolicyOrchestratorForOrganizationArgs.builder()
  *             .policyOrchestratorId("po-org")
  *             .organizationId("123456789")
  *             .state("ACTIVE")

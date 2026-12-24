@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var mdTest = new MulticastDomain("mdTest", MulticastDomainArgs.builder()
+ *         var mdTest = new MulticastDomain("md_test", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-md-domain")
  *             .location("global")
  *             .description("A sample domain")

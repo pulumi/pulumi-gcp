@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var entryGroup = new EntryGroup("entryGroup", EntryGroupArgs.builder()
+ *         var entryGroup = new EntryGroup("entry_group", EntryGroupArgs.builder()
  *             .entryGroupId("my_entry_group")
  *             .build());
  * 
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *             .userSpecifiedSystem("SomethingExternal")
  *             .build());
  * 
- *         var tagTemplate = new TagTemplate("tagTemplate", TagTemplateArgs.builder()
+ *         var tagTemplate = new TagTemplate("tag_template", TagTemplateArgs.builder()
  *             .tagTemplateId("my_template")
  *             .region("us-central1")
  *             .displayName("Demo Tag Template")
@@ -118,7 +118,7 @@ import javax.annotation.Nullable;
  *             .forceDelete(false)
  *             .build());
  * 
- *         var basicTag = new Tag("basicTag", TagArgs.builder()
+ *         var basicTag = new Tag("basic_tag", TagArgs.builder()
  *             .parent(entry.id())
  *             .template(tagTemplate.id())
  *             .fields(TagFieldArgs.builder()
@@ -167,25 +167,25 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var entryGroup = new EntryGroup("entryGroup", EntryGroupArgs.builder()
+ *         var entryGroup = new EntryGroup("entry_group", EntryGroupArgs.builder()
  *             .entryGroupId("my_entry_group")
  *             .build());
  * 
- *         var firstEntry = new Entry("firstEntry", EntryArgs.builder()
+ *         var firstEntry = new Entry("first_entry", EntryArgs.builder()
  *             .entryGroup(entryGroup.id())
  *             .entryId("first_entry")
  *             .userSpecifiedType("my_custom_type")
  *             .userSpecifiedSystem("SomethingExternal")
  *             .build());
  * 
- *         var secondEntry = new Entry("secondEntry", EntryArgs.builder()
+ *         var secondEntry = new Entry("second_entry", EntryArgs.builder()
  *             .entryGroup(entryGroup.id())
  *             .entryId("second_entry")
  *             .userSpecifiedType("another_custom_type")
  *             .userSpecifiedSystem("SomethingElseExternal")
  *             .build());
  * 
- *         var tagTemplate = new TagTemplate("tagTemplate", TagTemplateArgs.builder()
+ *         var tagTemplate = new TagTemplate("tag_template", TagTemplateArgs.builder()
  *             .tagTemplateId("my_template")
  *             .region("us-central1")
  *             .displayName("Demo Tag Template")
@@ -226,7 +226,7 @@ import javax.annotation.Nullable;
  *             .forceDelete(false)
  *             .build());
  * 
- *         var entryGroupTag = new Tag("entryGroupTag", TagArgs.builder()
+ *         var entryGroupTag = new Tag("entry_group_tag", TagArgs.builder()
  *             .parent(entryGroup.id())
  *             .template(tagTemplate.id())
  *             .fields(TagFieldArgs.builder()
@@ -275,7 +275,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var entryGroup = new EntryGroup("entryGroup", EntryGroupArgs.builder()
+ *         var entryGroup = new EntryGroup("entry_group", EntryGroupArgs.builder()
  *             .entryGroupId("my_entry_group")
  *             .build());
  * 
@@ -284,47 +284,10 @@ import javax.annotation.Nullable;
  *             .entryId("my_entry")
  *             .userSpecifiedType("my_custom_type")
  *             .userSpecifiedSystem("SomethingExternal")
- *             .schema("""
- * }{{@code
- *   }&#92;{@code "columns}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "column}&#92;{@code ": }&#92;{@code "first_name}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "First name}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "column}&#92;{@code ": }&#92;{@code "last_name}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Last name}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "column}&#92;{@code ": }&#92;{@code "address}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Address}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REPEATED}&#92;{@code ",
- *       }&#92;{@code "subcolumns}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "column}&#92;{@code ": }&#92;{@code "city}&#92;{@code ",
- *           }&#92;{@code "description}&#92;{@code ": }&#92;{@code "City}&#92;{@code ",
- *           }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *           }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *         }}{@code ,
- *         }{{@code
- *           }&#92;{@code "column}&#92;{@code ": }&#92;{@code "state}&#92;{@code ",
- *           }&#92;{@code "description}&#92;{@code ": }&#92;{@code "State}&#92;{@code ",
- *           }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *           }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *         }}{@code
- *       ],
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "RECORD}&#92;{@code "
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .schema("}{&#92;{@code n  }&#92;&#92;&#92;{@code "columns}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "first_name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "First name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "last_name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Last name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "address}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Address}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REPEATED}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "subcolumns}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "city}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "City}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n        }}{@code ,}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "state}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "State}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n        }}&#92;{@code n      ],}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "RECORD}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
- *         var tagTemplate = new TagTemplate("tagTemplate", TagTemplateArgs.builder()
+ *         var tagTemplate = new TagTemplate("tag_template", TagTemplateArgs.builder()
  *             .tagTemplateId("my_template")
  *             .region("us-central1")
  *             .displayName("Demo Tag Template")
@@ -365,7 +328,7 @@ import javax.annotation.Nullable;
  *             .forceDelete(false)
  *             .build());
  * 
- *         var basicTag = new Tag("basicTag", TagArgs.builder()
+ *         var basicTag = new Tag("basic_tag", TagArgs.builder()
  *             .parent(entry.id())
  *             .template(tagTemplate.id())
  *             .fields(            

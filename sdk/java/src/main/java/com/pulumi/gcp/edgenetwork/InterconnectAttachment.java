@@ -54,7 +54,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleNetwork = new Network("exampleNetwork", NetworkArgs.builder()
+ *         var exampleNetwork = new Network("example_network", NetworkArgs.builder()
  *             .networkId("example-network")
  *             .location("us-west1")
  *             .zone("")
@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *             .mtu(9000)
  *             .build());
  * 
- *         var exampleInterconnectAttachment = new InterconnectAttachment("exampleInterconnectAttachment", InterconnectAttachmentArgs.builder()
+ *         var exampleInterconnectAttachment = new InterconnectAttachment("example_interconnect_attachment", InterconnectAttachmentArgs.builder()
  *             .interconnectAttachmentId("example-interconnect-attachment")
  *             .location("us-west1")
  *             .zone("")

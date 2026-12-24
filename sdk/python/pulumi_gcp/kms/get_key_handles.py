@@ -141,7 +141,7 @@ def get_key_handles(location: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         resource_type_selector=pulumi.get(__ret__, 'resource_type_selector'))
 def get_key_handles_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           project: pulumi.Input[Optional[_builtins.str]] = None,
                            resource_type_selector: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKeyHandlesResult]:
     """

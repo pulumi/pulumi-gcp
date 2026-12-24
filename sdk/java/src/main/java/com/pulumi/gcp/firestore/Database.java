@@ -186,18 +186,18 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("kms-key-ring")
  *             .location("us")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("kms-key")
  *             .keyRing(keyRing.id())
  *             .purpose("ENCRYPT_DECRYPT")
  *             .build());
  * 
- *         var firestoreCmekKeyuser = new CryptoKeyIAMBinding("firestoreCmekKeyuser", CryptoKeyIAMBindingArgs.builder()
+ *         var firestoreCmekKeyuser = new CryptoKeyIAMBinding("firestore_cmek_keyuser", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId(cryptoKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .members(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-firestore.iam.gserviceaccount.com", project.number()))
@@ -249,7 +249,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var datastoreModeDatabase = new Database("datastoreModeDatabase", DatabaseArgs.builder()
+ *         var datastoreModeDatabase = new Database("datastore_mode_database", DatabaseArgs.builder()
  *             .project("my-project-name")
  *             .name("(default)")
  *             .locationId("nam5")
@@ -285,7 +285,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var datastoreModeDatabase = new Database("datastoreModeDatabase", DatabaseArgs.builder()
+ *         var datastoreModeDatabase = new Database("datastore_mode_database", DatabaseArgs.builder()
  *             .project("my-project-name")
  *             .name("database-id")
  *             .locationId("nam5")
@@ -339,18 +339,18 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("kms-key-ring")
  *             .location("us")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("kms-key")
  *             .keyRing(keyRing.id())
  *             .purpose("ENCRYPT_DECRYPT")
  *             .build());
  * 
- *         var firestoreCmekKeyuser = new CryptoKeyIAMBinding("firestoreCmekKeyuser", CryptoKeyIAMBindingArgs.builder()
+ *         var firestoreCmekKeyuser = new CryptoKeyIAMBinding("firestore_cmek_keyuser", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId(cryptoKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .members(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-firestore.iam.gserviceaccount.com", project.number()))
@@ -440,7 +440,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var firestoreAccessDatabase = new Database("firestoreAccessDatabase", DatabaseArgs.builder()
+ *         var firestoreAccessDatabase = new Database("firestore_access_database", DatabaseArgs.builder()
  *             .project("my-project-name")
  *             .name("data-access-database-id")
  *             .locationId("nam5")

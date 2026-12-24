@@ -911,14 +911,14 @@ class PolicySettingArgs:
 
 
 class GetGroupLookupGroupKeyArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     (Required) The ID of the entity.
     For Google-managed entities, the id is the email address of an existing group or user.
     For external-identity-mapped entities, the id is a string conforming
     to the Identity Source's requirements.
     """
-    namespace: NotRequired[_builtins.str]
+    namespace: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     (Optional) The namespace in which the entity exists.
     If not populated, the EntityKey represents a Google-managed entity
@@ -931,14 +931,14 @@ class GetGroupLookupGroupKeyArgsDict(TypedDict):
 @pulumi.input_type
 class GetGroupLookupGroupKeyArgs:
     def __init__(__self__, *,
-                 id: _builtins.str,
-                 namespace: Optional[_builtins.str] = None):
+                 id: pulumi.Input[_builtins.str],
+                 namespace: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str id: (Required) The ID of the entity.
+        :param pulumi.Input[_builtins.str] id: (Required) The ID of the entity.
                For Google-managed entities, the id is the email address of an existing group or user.
                For external-identity-mapped entities, the id is a string conforming
                to the Identity Source's requirements.
-        :param _builtins.str namespace: (Optional) The namespace in which the entity exists.
+        :param pulumi.Input[_builtins.str] namespace: (Optional) The namespace in which the entity exists.
                If not populated, the EntityKey represents a Google-managed entity
                such as a Google user or a Google Group.
                If populated, the EntityKey represents an external-identity-mapped group.
@@ -951,7 +951,7 @@ class GetGroupLookupGroupKeyArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         (Required) The ID of the entity.
         For Google-managed entities, the id is the email address of an existing group or user.
@@ -961,12 +961,12 @@ class GetGroupLookupGroupKeyArgs:
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
     @_builtins.property
     @pulumi.getter
-    def namespace(self) -> Optional[_builtins.str]:
+    def namespace(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         (Optional) The namespace in which the entity exists.
         If not populated, the EntityKey represents a Google-managed entity
@@ -978,7 +978,7 @@ class GetGroupLookupGroupKeyArgs:
         return pulumi.get(self, "namespace")
 
     @namespace.setter
-    def namespace(self, value: Optional[_builtins.str]):
+    def namespace(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "namespace", value)
 
 

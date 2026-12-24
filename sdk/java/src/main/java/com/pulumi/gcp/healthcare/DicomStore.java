@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var bqDataset = new com.pulumi.gcp.bigquery.Dataset("bqDataset", com.pulumi.gcp.bigquery.DatasetArgs.builder()
+ *         var bqDataset = new com.pulumi.gcp.bigquery.Dataset("bq_dataset", com.pulumi.gcp.bigquery.DatasetArgs.builder()
  *             .datasetId("dicom_bq_ds")
  *             .friendlyName("test")
  *             .description("This is a test description")
@@ -130,7 +130,7 @@ import javax.annotation.Nullable;
  *             .deleteContentsOnDestroy(true)
  *             .build());
  * 
- *         var bqTable = new Table("bqTable", TableArgs.builder()
+ *         var bqTable = new Table("bq_table", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(bqDataset.datasetId())
  *             .tableId("dicom_bq_tb")
@@ -150,7 +150,7 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var datasetId = values.t2;
  *                         var tableId = values.t3;
- *                         return String.format("bq://%s.%s.%s", project,datasetId,tableId);
+ *                         return String.format("bq://%s.%s.%s", project, datasetId, tableId);
  *                     }))
  *                     .build())
  *                 .build())

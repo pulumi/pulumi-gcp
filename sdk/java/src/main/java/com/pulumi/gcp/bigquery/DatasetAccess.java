@@ -126,7 +126,7 @@ import javax.annotation.Nullable;
  *             .datasetId("example_dataset2")
  *             .build());
  * 
- *         var publicTable = new Table("publicTable", TableArgs.builder()
+ *         var publicTable = new Table("public", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(public_.datasetId())
  *             .tableId("example_table")
@@ -227,25 +227,23 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var public_ = new Dataset("public", DatasetArgs.builder()
  *             .datasetId("public_dataset")
  *             .description("This dataset is public")
  *             .build());
  * 
- *         var publicRoutine = new Routine("publicRoutine", RoutineArgs.builder()
+ *         var publicRoutine = new Routine("public", RoutineArgs.builder()
  *             .datasetId(public_.datasetId())
  *             .routineId("public_routine")
  *             .routineType("TABLE_VALUED_FUNCTION")
  *             .language("SQL")
- *             .definitionBody("""
- * SELECT 1 + value AS value
- *             """)
+ *             .definitionBody("SELECT 1 + value AS value}&#92;{@code n")
  *             .arguments(RoutineArgumentArgs.builder()
  *                 .name("value")
  *                 .argumentKind("FIXED_TYPE")
@@ -270,7 +268,7 @@ import javax.annotation.Nullable;
  *             .description("This dataset is private")
  *             .build());
  * 
- *         var authorizedRoutine = new DatasetAccess("authorizedRoutine", DatasetAccessArgs.builder()
+ *         var authorizedRoutine = new DatasetAccess("authorized_routine", DatasetAccessArgs.builder()
  *             .datasetId(private_.datasetId())
  *             .routine(DatasetAccessRoutineArgs.builder()
  *                 .projectId(publicRoutine.project())
@@ -279,8 +277,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

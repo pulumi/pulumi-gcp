@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+ *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .build());
  * 
@@ -111,7 +111,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+ *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .build());
  * 
@@ -168,7 +168,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+ *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .build());
  * 
@@ -184,13 +184,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var iamUser = new User("iamUser", UserArgs.builder()
+ *         var iamUser = new User("iam_user", UserArgs.builder()
  *             .name("me}{@literal @}{@code example.com")
  *             .instance(main.name())
  *             .type("CLOUD_IAM_USER")
  *             .build());
  * 
- *         var iamServiceAccountUser = new User("iamServiceAccountUser", UserArgs.builder()
+ *         var iamServiceAccountUser = new User("iam_service_account_user", UserArgs.builder()
  *             .name(StdFunctions.trimsuffix(TrimsuffixArgs.builder()
  *                 .input(serviceAccount.get("email"))
  *                 .suffix(".gserviceaccount.com")
@@ -234,7 +234,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var dbNameSuffix = new Id("dbNameSuffix", IdArgs.builder()
+ *         var dbNameSuffix = new Id("db_name_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .build());
  * 
@@ -250,7 +250,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var iamGroupUser = new User("iamGroupUser", UserArgs.builder()
+ *         var iamGroupUser = new User("iam_group_user", UserArgs.builder()
  *             .name("iam_group}{@literal @}{@code example.com")
  *             .instance(main.name())
  *             .type("CLOUD_IAM_GROUP")

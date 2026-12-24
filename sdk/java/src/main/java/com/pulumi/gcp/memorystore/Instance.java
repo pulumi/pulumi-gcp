@@ -84,12 +84,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -181,12 +181,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -293,12 +293,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
@@ -384,19 +384,19 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var primaryProducerNet = new Network("primaryProducerNet", NetworkArgs.builder()
+ *         var primaryProducerNet = new Network("primary_producer_net", NetworkArgs.builder()
  *             .name("my-network-primary-instance")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var primaryProducerSubnet = new Subnetwork("primaryProducerSubnet", SubnetworkArgs.builder()
+ *         var primaryProducerSubnet = new Subnetwork("primary_producer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet-primary-instance")
  *             .ipCidrRange("10.0.1.0/29")
  *             .region("northamerica-south1")
  *             .network(primaryProducerNet.id())
  *             .build());
  * 
- *         var primaryPolicy = new ServiceConnectionPolicy("primaryPolicy", ServiceConnectionPolicyArgs.builder()
+ *         var primaryPolicy = new ServiceConnectionPolicy("primary_policy", ServiceConnectionPolicyArgs.builder()
  *             .name("my-policy-primary-instance")
  *             .location("northamerica-south1")
  *             .serviceClass("gcp-memorystore")
@@ -411,7 +411,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Primary instance
- *         var primaryInstance = new Instance("primaryInstance", InstanceArgs.builder()
+ *         var primaryInstance = new Instance("primary_instance", InstanceArgs.builder()
  *             .instanceId("primary-instance")
  *             .shardCount(1)
  *             .desiredAutoCreatedEndpoints(InstanceDesiredAutoCreatedEndpointArgs.builder()
@@ -441,19 +441,19 @@ import javax.annotation.Nullable;
  *                 .dependsOn(primaryPolicy)
  *                 .build());
  * 
- *         var secondaryProducerNet = new Network("secondaryProducerNet", NetworkArgs.builder()
+ *         var secondaryProducerNet = new Network("secondary_producer_net", NetworkArgs.builder()
  *             .name("my-network-secondary-instance")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var secondaryProducerSubnet = new Subnetwork("secondaryProducerSubnet", SubnetworkArgs.builder()
+ *         var secondaryProducerSubnet = new Subnetwork("secondary_producer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet-secondary-instance")
  *             .ipCidrRange("10.0.2.0/29")
  *             .region("europe-north1")
  *             .network(secondaryProducerNet.id())
  *             .build());
  * 
- *         var secondaryPolicy = new ServiceConnectionPolicy("secondaryPolicy", ServiceConnectionPolicyArgs.builder()
+ *         var secondaryPolicy = new ServiceConnectionPolicy("secondary_policy", ServiceConnectionPolicyArgs.builder()
  *             .name("my-policy-secondary-instance")
  *             .location("europe-north1")
  *             .serviceClass("gcp-memorystore")
@@ -465,7 +465,7 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Secondary instance
- *         var secondaryInstance = new Instance("secondaryInstance", InstanceArgs.builder()
+ *         var secondaryInstance = new Instance("secondary_instance", InstanceArgs.builder()
  *             .instanceId("secondary-instance")
  *             .shardCount(1)
  *             .desiredAutoCreatedEndpoints(InstanceDesiredAutoCreatedEndpointArgs.builder()
@@ -565,13 +565,13 @@ import javax.annotation.Nullable;
  *             .tier("ENTERPRISE")
  *             .build());
  * 
- *         var memorystoreP4saRequester = new CaPoolIamMember("memorystoreP4saRequester", CaPoolIamMemberArgs.builder()
+ *         var memorystoreP4saRequester = new CaPoolIamMember("memorystore_p4sa_requester", CaPoolIamMemberArgs.builder()
  *             .caPool(default_.id())
  *             .role("roles/privateca.certificateRequester")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-memorystore.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .pool(default_.name())
  *             .certificateAuthorityId("ca-auth")
  *             .location("northamerica-south1")
@@ -605,19 +605,19 @@ import javax.annotation.Nullable;
  *             .skipGracePeriod(true)
  *             .build());
  * 
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("ca-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("ca-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("northamerica-south1")
  *             .network(producerNet.id())
  *             .build());
  * 
- *         var defaultServiceConnectionPolicy = new ServiceConnectionPolicy("defaultServiceConnectionPolicy", ServiceConnectionPolicyArgs.builder()
+ *         var defaultServiceConnectionPolicy = new ServiceConnectionPolicy("default", ServiceConnectionPolicyArgs.builder()
  *             .name("ca-policy")
  *             .location("northamerica-south1")
  *             .serviceClass("gcp-memorystore")
@@ -687,13 +687,13 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var producerNet = new Network("producerNet", NetworkArgs.builder()
+ *         var producerNet = new Network("producer_net", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .enableUlaInternalIpv6(true)
  *             .build());
  * 
- *         var producerSubnet = new Subnetwork("producerSubnet", SubnetworkArgs.builder()
+ *         var producerSubnet = new Subnetwork("producer_subnet", SubnetworkArgs.builder()
  *             .name("my-subnet")
  *             .ipCidrRange("10.0.0.248/29")
  *             .region("asia-east1")

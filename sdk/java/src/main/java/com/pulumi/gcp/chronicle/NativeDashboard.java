@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBasicDashboard = new NativeDashboard("myBasicDashboard", NativeDashboardArgs.builder()
+ *         var myBasicDashboard = new NativeDashboard("my_basic_dashboard", NativeDashboardArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .displayName("dashboard")

@@ -78,7 +78,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var featureMember = new FeatureMembership("featureMember", FeatureMembershipArgs.builder()
+ *         var featureMember = new FeatureMembership("feature_member", FeatureMembershipArgs.builder()
  *             .location("global")
  *             .feature(feature.name())
  *             .membership(membership.membershipId())
@@ -154,7 +154,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var featureMember = new FeatureMembership("featureMember", FeatureMembershipArgs.builder()
+ *         var featureMember = new FeatureMembership("feature_member", FeatureMembershipArgs.builder()
  *             .location("global")
  *             .feature(feature.name())
  *             .membership(membership.membershipId())
@@ -235,7 +235,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var featureMember = new FeatureMembership("featureMember", FeatureMembershipArgs.builder()
+ *         var featureMember = new FeatureMembership("feature_member", FeatureMembershipArgs.builder()
  *             .location("global")
  *             .feature(feature.name())
  *             .membership(membership.membershipId())
@@ -320,7 +320,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var featureMember = new FeatureMembership("featureMember", FeatureMembershipArgs.builder()
+ *         var featureMember = new FeatureMembership("feature_member", FeatureMembershipArgs.builder()
  *             .location("global")
  *             .feature(feature.name())
  *             .membership(membership.membershipId())
@@ -429,7 +429,7 @@ import javax.annotation.Nullable;
  *             .location("global")
  *             .build());
  * 
- *         var featureMember = new FeatureMembership("featureMember", FeatureMembershipArgs.builder()
+ *         var featureMember = new FeatureMembership("feature_member", FeatureMembershipArgs.builder()
  *             .location("global")
  *             .feature(feature.name())
  *             .membership(membership.membershipId())
@@ -497,7 +497,7 @@ import javax.annotation.Nullable;
  *             .location("global")
  *             .build());
  * 
- *         var featureMember = new FeatureMembership("featureMember", FeatureMembershipArgs.builder()
+ *         var featureMember = new FeatureMembership("feature_member", FeatureMembershipArgs.builder()
  *             .location("global")
  *             .feature(feature.name())
  *             .membership(membership.membershipId())
@@ -569,7 +569,7 @@ import javax.annotation.Nullable;
  *             .location("global")
  *             .build());
  * 
- *         var featureMember = new FeatureMembership("featureMember", FeatureMembershipArgs.builder()
+ *         var featureMember = new FeatureMembership("feature_member", FeatureMembershipArgs.builder()
  *             .location("global")
  *             .feature(feature.name())
  *             .membership(membership.membershipId())

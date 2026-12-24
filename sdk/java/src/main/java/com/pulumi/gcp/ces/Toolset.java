@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -75,22 +75,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetOpenapiServiceAccountAuthConfig = new Toolset("cesToolsetOpenapiServiceAccountAuthConfig", ToolsetArgs.builder()
+ *         var cesToolsetOpenapiServiceAccountAuthConfig = new Toolset("ces_toolset_openapi_service_account_auth_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
  *             .displayName("Basic toolset display name")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: My Sample API
- *   version: 1.0.0
- *   description: A simple API example
- * servers:
- *   - url: https://api.example.com/v1
- * paths: }{}{@code
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: My Sample API}&#92;{@code n  version: 1.0.0}&#92;{@code n  description: A simple API example}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .tlsConfig(ToolsetOpenApiToolsetTlsConfigArgs.builder()
  *                     .caCerts(ToolsetOpenApiToolsetTlsConfigCaCertArgs.builder()
@@ -143,13 +134,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -167,22 +158,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetOpenapiOauthConfig = new Toolset("cesToolsetOpenapiOauthConfig", ToolsetArgs.builder()
+ *         var cesToolsetOpenapiOauthConfig = new Toolset("ces_toolset_openapi_oauth_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
  *             .displayName("Basic toolset display name")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: My Sample API
- *   version: 1.0.0
- *   description: A simple API example
- * servers:
- *   - url: https://api.example.com/v1
- * paths: {}
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: My Sample API}&#92;{@code n  version: 1.0.0}&#92;{@code n  description: A simple API example}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .tlsConfig(ToolsetOpenApiToolsetTlsConfigArgs.builder()
  *                     .caCerts(ToolsetOpenApiToolsetTlsConfigCaCertArgs.builder()
@@ -205,8 +187,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -238,13 +220,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -262,22 +244,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetOpenapiServiceAgentIdTokenAuthConfig = new Toolset("cesToolsetOpenapiServiceAgentIdTokenAuthConfig", ToolsetArgs.builder()
+ *         var cesToolsetOpenapiServiceAgentIdTokenAuthConfig = new Toolset("ces_toolset_openapi_service_agent_id_token_auth_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
  *             .displayName("Basic toolset display name")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: My Sample API
- *   version: 1.0.0
- *   description: A simple API example
- * servers:
- *   - url: https://api.example.com/v1
- * paths: {}
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: My Sample API}&#92;{@code n  version: 1.0.0}&#92;{@code n  description: A simple API example}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .tlsConfig(ToolsetOpenApiToolsetTlsConfigArgs.builder()
  *                     .caCerts(ToolsetOpenApiToolsetTlsConfigCaCertArgs.builder()
@@ -295,8 +268,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -328,13 +301,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -352,7 +325,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetOpenapiApiKeyConfig = new Toolset("cesToolsetOpenapiApiKeyConfig", ToolsetArgs.builder()
+ *         var cesToolsetOpenapiApiKeyConfig = new Toolset("ces_toolset_openapi_api_key_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
@@ -360,16 +333,7 @@ import javax.annotation.Nullable;
  *             .description("Test description")
  *             .executionType("SYNCHRONOUS")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: My Sample API
- *   version: 1.0.0
- *   description: A simple API example
- * servers:
- *   - url: https://api.example.com/v1
- * paths: {}
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: My Sample API}&#92;{@code n  version: 1.0.0}&#92;{@code n  description: A simple API example}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .tlsConfig(ToolsetOpenApiToolsetTlsConfigArgs.builder()
  *                     .caCerts(ToolsetOpenApiToolsetTlsConfigCaCertArgs.builder()
@@ -390,8 +354,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -423,13 +387,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -447,22 +411,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetBearerTokenConfig = new Toolset("cesToolsetBearerTokenConfig", ToolsetArgs.builder()
+ *         var cesToolsetBearerTokenConfig = new Toolset("ces_toolset_bearer_token_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
  *             .displayName("Basic toolset display name")
  *             .openApiToolset(ToolsetOpenApiToolsetArgs.builder()
- *                 .openApiSchema("""
- * openapi: 3.0.0
- * info:
- *   title: My Sample API
- *   version: 1.0.0
- *   description: A simple API example
- * servers:
- *   - url: https://api.example.com/v1
- * paths: {}
- *                 """)
+ *                 .openApiSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: My Sample API}&#92;{@code n  version: 1.0.0}&#92;{@code n  description: A simple API example}&#92;{@code nservers:}&#92;{@code n  - url: https://api.example.com/v1}&#92;{@code npaths: }{}&#92;{@code n")
  *                 .ignoreUnknownFields(false)
  *                 .tlsConfig(ToolsetOpenApiToolsetTlsConfigArgs.builder()
  *                     .caCerts(ToolsetOpenApiToolsetTlsConfigCaCertArgs.builder()
@@ -481,8 +436,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -520,7 +475,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -538,7 +493,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetMcpServiceAccountAuthConfig = new Toolset("cesToolsetMcpServiceAccountAuthConfig", ToolsetArgs.builder()
+ *         var cesToolsetMcpServiceAccountAuthConfig = new Toolset("ces_toolset_mcp_service_account_auth_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
@@ -602,7 +557,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -620,7 +575,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetMcpOauthConfig = new Toolset("cesToolsetMcpOauthConfig", ToolsetArgs.builder()
+ *         var cesToolsetMcpOauthConfig = new Toolset("ces_toolset_mcp_oauth_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
@@ -688,7 +643,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -706,7 +661,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetMcpServiceAgentIdTokenAuthConfig = new Toolset("cesToolsetMcpServiceAgentIdTokenAuthConfig", ToolsetArgs.builder()
+ *         var cesToolsetMcpServiceAgentIdTokenAuthConfig = new Toolset("ces_toolset_mcp_service_agent_id_token_auth_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
@@ -774,7 +729,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -792,7 +747,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetMcpApiKeyConfig = new Toolset("cesToolsetMcpApiKeyConfig", ToolsetArgs.builder()
+ *         var cesToolsetMcpApiKeyConfig = new Toolset("ces_toolset_mcp_api_key_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())
@@ -859,7 +814,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForToolset = new App("cesAppForToolset", AppArgs.builder()
+ *         var cesAppForToolset = new App("ces_app_for_toolset", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -877,7 +832,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolsetMcpBearerTokenConfig = new Toolset("cesToolsetMcpBearerTokenConfig", ToolsetArgs.builder()
+ *         var cesToolsetMcpBearerTokenConfig = new Toolset("ces_toolset_mcp_bearer_token_config", ToolsetArgs.builder()
  *             .toolsetId("toolset1")
  *             .location("us")
  *             .app(cesAppForToolset.appId())

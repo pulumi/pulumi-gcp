@@ -726,7 +726,7 @@ public final class SqlFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
+     *         final var default_ = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
      *             .instance("sample-instance")
      *             .build());
      * 
@@ -770,7 +770,7 @@ public final class SqlFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
+     *         final var default_ = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
      *             .instance("sample-instance")
      *             .build());
      * 
@@ -814,7 +814,7 @@ public final class SqlFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
+     *         final var default_ = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
      *             .instance("sample-instance")
      *             .build());
      * 
@@ -858,7 +858,7 @@ public final class SqlFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
+     *         final var default_ = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
      *             .instance("sample-instance")
      *             .build());
      * 
@@ -902,7 +902,7 @@ public final class SqlFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
+     *         final var default_ = SqlFunctions.getDatabaseInstanceLatestRecoveryTime(GetDatabaseInstanceLatestRecoveryTimeArgs.builder()
      *             .instance("sample-instance")
      *             .build());
      * 
@@ -1399,6 +1399,42 @@ public final class SqlFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.sql.SqlFunctions;
+     * import com.pulumi.gcp.sql.inputs.GetTiersArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var tiers = SqlFunctions.getTiers(GetTiersArgs.builder()
+     *             .project("sample-project")
+     *             .build());
+     * 
+     *         final var allAvailableTiers = tiers.tiers().stream().map(v -> v.tier()).collect(Collectors.toList());
+     * 
+     *         ctx.export("avaialbleTiers", allAvailableTiers);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetTiersResult> getTiers() {
         return getTiers(GetTiersArgs.Empty, InvokeOptions.Empty);
@@ -1410,6 +1446,42 @@ public final class SqlFunctions {
      * [API](https://cloud.google.com/sql/docs/mysql/admin-api/rest/v1beta4/tiers/list).
      * 
      * ## Example Usage
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.sql.SqlFunctions;
+     * import com.pulumi.gcp.sql.inputs.GetTiersArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var tiers = SqlFunctions.getTiers(GetTiersArgs.builder()
+     *             .project("sample-project")
+     *             .build());
+     * 
+     *         final var allAvailableTiers = tiers.tiers().stream().map(v -> v.tier()).collect(Collectors.toList());
+     * 
+     *         ctx.export("avaialbleTiers", allAvailableTiers);
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetTiersResult> getTiersPlain() {
@@ -1423,6 +1495,42 @@ public final class SqlFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.sql.SqlFunctions;
+     * import com.pulumi.gcp.sql.inputs.GetTiersArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var tiers = SqlFunctions.getTiers(GetTiersArgs.builder()
+     *             .project("sample-project")
+     *             .build());
+     * 
+     *         final var allAvailableTiers = tiers.tiers().stream().map(v -> v.tier()).collect(Collectors.toList());
+     * 
+     *         ctx.export("avaialbleTiers", allAvailableTiers);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetTiersResult> getTiers(GetTiersArgs args) {
         return getTiers(args, InvokeOptions.Empty);
@@ -1434,6 +1542,42 @@ public final class SqlFunctions {
      * [API](https://cloud.google.com/sql/docs/mysql/admin-api/rest/v1beta4/tiers/list).
      * 
      * ## Example Usage
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.sql.SqlFunctions;
+     * import com.pulumi.gcp.sql.inputs.GetTiersArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var tiers = SqlFunctions.getTiers(GetTiersArgs.builder()
+     *             .project("sample-project")
+     *             .build());
+     * 
+     *         final var allAvailableTiers = tiers.tiers().stream().map(v -> v.tier()).collect(Collectors.toList());
+     * 
+     *         ctx.export("avaialbleTiers", allAvailableTiers);
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetTiersResult> getTiersPlain(GetTiersPlainArgs args) {
@@ -1447,6 +1591,42 @@ public final class SqlFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.sql.SqlFunctions;
+     * import com.pulumi.gcp.sql.inputs.GetTiersArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var tiers = SqlFunctions.getTiers(GetTiersArgs.builder()
+     *             .project("sample-project")
+     *             .build());
+     * 
+     *         final var allAvailableTiers = tiers.tiers().stream().map(v -> v.tier()).collect(Collectors.toList());
+     * 
+     *         ctx.export("avaialbleTiers", allAvailableTiers);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetTiersResult> getTiers(GetTiersArgs args, InvokeOptions options) {
         return Deployment.getInstance().invoke("gcp:sql/getTiers:getTiers", TypeShape.of(GetTiersResult.class), args, Utilities.withVersion(options));
@@ -1459,6 +1639,42 @@ public final class SqlFunctions {
      * 
      * ## Example Usage
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.sql.SqlFunctions;
+     * import com.pulumi.gcp.sql.inputs.GetTiersArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var tiers = SqlFunctions.getTiers(GetTiersArgs.builder()
+     *             .project("sample-project")
+     *             .build());
+     * 
+     *         final var allAvailableTiers = tiers.tiers().stream().map(v -> v.tier()).collect(Collectors.toList());
+     * 
+     *         ctx.export("avaialbleTiers", allAvailableTiers);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetTiersResult> getTiers(GetTiersArgs args, InvokeOutputOptions options) {
         return Deployment.getInstance().invoke("gcp:sql/getTiers:getTiers", TypeShape.of(GetTiersResult.class), args, Utilities.withVersion(options));
@@ -1470,6 +1686,42 @@ public final class SqlFunctions {
      * [API](https://cloud.google.com/sql/docs/mysql/admin-api/rest/v1beta4/tiers/list).
      * 
      * ## Example Usage
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.sql.SqlFunctions;
+     * import com.pulumi.gcp.sql.inputs.GetTiersArgs;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var tiers = SqlFunctions.getTiers(GetTiersArgs.builder()
+     *             .project("sample-project")
+     *             .build());
+     * 
+     *         final var allAvailableTiers = tiers.tiers().stream().map(v -> v.tier()).collect(Collectors.toList());
+     * 
+     *         ctx.export("avaialbleTiers", allAvailableTiers);
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetTiersResult> getTiersPlain(GetTiersPlainArgs args, InvokeOptions options) {

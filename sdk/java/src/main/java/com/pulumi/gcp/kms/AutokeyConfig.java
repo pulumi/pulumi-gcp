@@ -68,14 +68,14 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) }{{@code
  *         // Create Folder in GCP Organization
- *         var autokmsFolder = new Folder("autokmsFolder", FolderArgs.builder()
+ *         var autokmsFolder = new Folder("autokms_folder", FolderArgs.builder()
  *             .displayName("folder-cfg")
  *             .parent("organizations/123456789")
  *             .deletionProtection(false)
  *             .build());
  * 
  *         // Create the key project
- *         var keyProject = new Project("keyProject", ProjectArgs.builder()
+ *         var keyProject = new Project("key_project", ProjectArgs.builder()
  *             .projectId("key-proj")
  *             .name("key-proj")
  *             .folderId(autokmsFolder.folderId())
@@ -86,7 +86,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Enable the Cloud KMS API
- *         var kmsApiService = new Service("kmsApiService", ServiceArgs.builder()
+ *         var kmsApiService = new Service("kms_api_service", ServiceArgs.builder()
  *             .service("cloudkms.googleapis.com")
  *             .project(keyProject.projectId())
  *             .disableDependentServices(true)
@@ -95,14 +95,14 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Wait delay after enabling APIs
- *         var waitEnableServiceApi = new Sleep("waitEnableServiceApi", SleepArgs.builder()
+ *         var waitEnableServiceApi = new Sleep("wait_enable_service_api", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(kmsApiService)
  *                 .build());
  * 
  *         //Create KMS Service Agent
- *         var kmsServiceAgent = new ServiceIdentity("kmsServiceAgent", ServiceIdentityArgs.builder()
+ *         var kmsServiceAgent = new ServiceIdentity("kms_service_agent", ServiceIdentityArgs.builder()
  *             .service("cloudkms.googleapis.com")
  *             .project(keyProject.number())
  *             .build(), CustomResourceOptions.builder()
@@ -110,14 +110,14 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Wait delay after creating service agent.
- *         var waitServiceAgent = new Sleep("waitServiceAgent", SleepArgs.builder()
+ *         var waitServiceAgent = new Sleep("wait_service_agent", SleepArgs.builder()
  *             .createDuration("10s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(kmsServiceAgent)
  *                 .build());
  * 
  *         //Grant the KMS Service Agent the Cloud KMS Admin role
- *         var autokeyProjectAdmin = new IAMMember("autokeyProjectAdmin", IAMMemberArgs.builder()
+ *         var autokeyProjectAdmin = new IAMMember("autokey_project_admin", IAMMemberArgs.builder()
  *             .project(keyProject.projectId())
  *             .role("roles/cloudkms.admin")
  *             .member(keyProject.number().applyValue(_number -> String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-cloudkms.iam.gserviceaccount.com", _number)))
@@ -126,7 +126,7 @@ import javax.annotation.Nullable;
  *                 .build());
  * 
  *         // Wait delay after granting IAM permissions
- *         var waitSrvAccPermissions = new Sleep("waitSrvAccPermissions", SleepArgs.builder()
+ *         var waitSrvAccPermissions = new Sleep("wait_srv_acc_permissions", SleepArgs.builder()
  *             .createDuration("10s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(autokeyProjectAdmin)
@@ -142,7 +142,7 @@ import javax.annotation.Nullable;
  * 
  *         // Wait delay after setting AutokeyConfig, to prevent diffs on reapply,
  *         // because setting the config takes a little to fully propagate.
- *         var waitAutokeyPropagation = new Sleep("waitAutokeyPropagation", SleepArgs.builder()
+ *         var waitAutokeyPropagation = new Sleep("wait_autokey_propagation", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(example_autokeyconfig)

@@ -60,7 +60,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var exampleText = new DocumentAiWarehouseDocumentSchema("exampleText", DocumentAiWarehouseDocumentSchemaArgs.builder()
+ *         var exampleText = new DocumentAiWarehouseDocumentSchema("example_text", DocumentAiWarehouseDocumentSchemaArgs.builder()
  *             .projectNumber(project.number())
  *             .displayName("test-property-text")
  *             .location("us")

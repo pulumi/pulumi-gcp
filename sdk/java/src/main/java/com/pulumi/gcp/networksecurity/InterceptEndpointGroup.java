@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var deploymentGroup = new InterceptDeploymentGroup("deploymentGroup", InterceptDeploymentGroupArgs.builder()
+ *         var deploymentGroup = new InterceptDeploymentGroup("deployment_group", InterceptDeploymentGroupArgs.builder()
  *             .interceptDeploymentGroupId("example-dg")
  *             .location("global")
  *             .network(network.id())

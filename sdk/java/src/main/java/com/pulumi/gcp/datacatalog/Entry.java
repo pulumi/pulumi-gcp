@@ -62,11 +62,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var entryGroup = new EntryGroup("entryGroup", EntryGroupArgs.builder()
+ *         var entryGroup = new EntryGroup("entry_group", EntryGroupArgs.builder()
  *             .entryGroupId("my_group")
  *             .build());
  * 
- *         var basicEntry = new Entry("basicEntry", EntryArgs.builder()
+ *         var basicEntry = new Entry("basic_entry", EntryArgs.builder()
  *             .entryGroup(entryGroup.id())
  *             .entryId("my_entry")
  *             .userSpecifiedType("my_custom_type")
@@ -105,11 +105,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var entryGroup = new EntryGroup("entryGroup", EntryGroupArgs.builder()
+ *         var entryGroup = new EntryGroup("entry_group", EntryGroupArgs.builder()
  *             .entryGroupId("my_group")
  *             .build());
  * 
- *         var basicEntry = new Entry("basicEntry", EntryArgs.builder()
+ *         var basicEntry = new Entry("basic_entry", EntryArgs.builder()
  *             .entryGroup(entryGroup.id())
  *             .entryId("my_entry")
  *             .type("FILESET")
@@ -149,11 +149,11 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var entryGroup = new EntryGroup("entryGroup", EntryGroupArgs.builder()
+ *         var entryGroup = new EntryGroup("entry_group", EntryGroupArgs.builder()
  *             .entryGroupId("my_group")
  *             .build());
  * 
- *         var basicEntry = new Entry("basicEntry", EntryArgs.builder()
+ *         var basicEntry = new Entry("basic_entry", EntryArgs.builder()
  *             .entryGroup(entryGroup.id())
  *             .entryId("my_entry")
  *             .userSpecifiedType("my_user_specified_type")
@@ -161,44 +161,7 @@ import javax.annotation.Nullable;
  *             .linkedResource("my/linked/resource")
  *             .displayName("my custom type entry")
  *             .description("a custom type entry for a user specified system")
- *             .schema("""
- * }{{@code
- *   }&#92;{@code "columns}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "column}&#92;{@code ": }&#92;{@code "first_name}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "First name}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "column}&#92;{@code ": }&#92;{@code "last_name}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Last name}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REQUIRED}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "column}&#92;{@code ": }&#92;{@code "address}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Address}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "REPEATED}&#92;{@code ",
- *       }&#92;{@code "subcolumns}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "column}&#92;{@code ": }&#92;{@code "city}&#92;{@code ",
- *           }&#92;{@code "description}&#92;{@code ": }&#92;{@code "City}&#92;{@code ",
- *           }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *           }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *         }}{@code ,
- *         }{{@code
- *           }&#92;{@code "column}&#92;{@code ": }&#92;{@code "state}&#92;{@code ",
- *           }&#92;{@code "description}&#92;{@code ": }&#92;{@code "State}&#92;{@code ",
- *           }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *           }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code "
- *         }}{@code
- *       ],
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "RECORD}&#92;{@code "
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .schema("}{&#92;{@code n  }&#92;&#92;&#92;{@code "columns}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "first_name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "First name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "last_name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Last name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REQUIRED}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "address}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Address}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "REPEATED}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "subcolumns}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "city}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "City}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n        }}{@code ,}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "column}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "state}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "State}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code "}&#92;{@code n        }}&#92;{@code n      ],}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "RECORD}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
  *     }}{@code

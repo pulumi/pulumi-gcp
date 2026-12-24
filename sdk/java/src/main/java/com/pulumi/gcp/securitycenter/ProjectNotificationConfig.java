@@ -60,11 +60,11 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var sccProjectNotification = new Topic("sccProjectNotification", TopicArgs.builder()
+ *         var sccProjectNotification = new Topic("scc_project_notification", TopicArgs.builder()
  *             .name("my-topic")
  *             .build());
  * 
- *         var customNotificationConfig = new ProjectNotificationConfig("customNotificationConfig", ProjectNotificationConfigArgs.builder()
+ *         var customNotificationConfig = new ProjectNotificationConfig("custom_notification_config", ProjectNotificationConfigArgs.builder()
  *             .configId("my-config")
  *             .project("my-project-name")
  *             .description("My custom Cloud Security Command Center Finding Notification Configuration")

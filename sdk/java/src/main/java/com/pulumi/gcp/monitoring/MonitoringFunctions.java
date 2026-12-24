@@ -106,7 +106,7 @@ public final class MonitoringFunctions {
      *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
      *                         var bucketName = values.t1;
      *                         var objectName = values.t2;
-     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
      *                     }))
      *                     .build())
      *                 .build())
@@ -202,7 +202,7 @@ public final class MonitoringFunctions {
      *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
      *                         var bucketName = values.t1;
      *                         var objectName = values.t2;
-     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
      *                     }))
      *                     .build())
      *                 .build())
@@ -298,7 +298,7 @@ public final class MonitoringFunctions {
      *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
      *                         var bucketName = values.t1;
      *                         var objectName = values.t2;
-     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
      *                     }))
      *                     .build())
      *                 .build())
@@ -394,7 +394,7 @@ public final class MonitoringFunctions {
      *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
      *                         var bucketName = values.t1;
      *                         var objectName = values.t2;
-     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
      *                     }))
      *                     .build())
      *                 .build())
@@ -490,7 +490,7 @@ public final class MonitoringFunctions {
      *                     .sourceUrl(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
      *                         var bucketName = values.t1;
      *                         var objectName = values.t2;
-     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName,objectName);
+     *                         return String.format("https://storage.googleapis.com/%s/%s", bucketName, objectName);
      *                     }))
      *                     .build())
      *                 .build())
@@ -554,7 +554,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default ClusterIstio service
-     *         final var default = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
      *             .location("us-west2-a")
      *             .clusterName("west")
      *             .serviceNamespace("istio-system")
@@ -612,7 +612,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default ClusterIstio service
-     *         final var default = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
      *             .location("us-west2-a")
      *             .clusterName("west")
      *             .serviceNamespace("istio-system")
@@ -670,7 +670,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default ClusterIstio service
-     *         final var default = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
      *             .location("us-west2-a")
      *             .clusterName("west")
      *             .serviceNamespace("istio-system")
@@ -728,7 +728,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default ClusterIstio service
-     *         final var default = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
      *             .location("us-west2-a")
      *             .clusterName("west")
      *             .serviceNamespace("istio-system")
@@ -786,7 +786,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default ClusterIstio service
-     *         final var default = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getClusterIstioService(GetClusterIstioServiceArgs.builder()
      *             .location("us-west2-a")
      *             .clusterName("west")
      *             .serviceNamespace("istio-system")
@@ -844,7 +844,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .canonicalServiceNamespace("istio-system")
      *             .canonicalService("prometheus")
@@ -901,7 +901,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .canonicalServiceNamespace("istio-system")
      *             .canonicalService("prometheus")
@@ -958,7 +958,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .canonicalServiceNamespace("istio-system")
      *             .canonicalService("prometheus")
@@ -1015,7 +1015,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .canonicalServiceNamespace("istio-system")
      *             .canonicalService("prometheus")
@@ -1072,7 +1072,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getIstioCanonicalService(GetIstioCanonicalServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .canonicalServiceNamespace("istio-system")
      *             .canonicalService("prometheus")
@@ -1129,7 +1129,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .serviceNamespace("istio-system")
      *             .serviceName("prometheus")
@@ -1186,7 +1186,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .serviceNamespace("istio-system")
      *             .serviceName("prometheus")
@@ -1243,7 +1243,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .serviceNamespace("istio-system")
      *             .serviceName("prometheus")
@@ -1300,7 +1300,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .serviceNamespace("istio-system")
      *             .serviceName("prometheus")
@@ -1357,7 +1357,7 @@ public final class MonitoringFunctions {
      * 
      *     public static void stack(Context ctx) {
      *         // Monitors the default MeshIstio service
-     *         final var default = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
+     *         final var default_ = MonitoringFunctions.getMeshIstioService(GetMeshIstioServiceArgs.builder()
      *             .meshUid("proj-573164786102")
      *             .serviceNamespace("istio-system")
      *             .serviceName("prometheus")
@@ -1420,7 +1420,7 @@ public final class MonitoringFunctions {
      *             .displayName("Test Notification Channel")
      *             .build());
      * 
-     *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+     *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
      *             .displayName("My Alert Policy")
      *             .notificationChannels(basic.name())
      *             .combiner("OR")
@@ -1495,7 +1495,7 @@ public final class MonitoringFunctions {
      *             .displayName("Test Notification Channel")
      *             .build());
      * 
-     *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+     *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
      *             .displayName("My Alert Policy")
      *             .notificationChannels(basic.name())
      *             .combiner("OR")
@@ -1570,7 +1570,7 @@ public final class MonitoringFunctions {
      *             .displayName("Test Notification Channel")
      *             .build());
      * 
-     *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+     *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
      *             .displayName("My Alert Policy")
      *             .notificationChannels(basic.name())
      *             .combiner("OR")
@@ -1645,7 +1645,7 @@ public final class MonitoringFunctions {
      *             .displayName("Test Notification Channel")
      *             .build());
      * 
-     *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+     *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
      *             .displayName("My Alert Policy")
      *             .notificationChannels(basic.name())
      *             .combiner("OR")
@@ -1720,7 +1720,7 @@ public final class MonitoringFunctions {
      *             .displayName("Test Notification Channel")
      *             .build());
      * 
-     *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+     *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
      *             .displayName("My Alert Policy")
      *             .notificationChannels(basic.name())
      *             .combiner("OR")
@@ -1795,7 +1795,7 @@ public final class MonitoringFunctions {
      *             .displayName("Test Notification Channel")
      *             .build());
      * 
-     *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+     *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
      *             .displayName("My Alert Policy")
      *             .notificationChannels(basic.name())
      *             .combiner("OR")
@@ -1870,7 +1870,7 @@ public final class MonitoringFunctions {
      *             .displayName("Test Notification Channel")
      *             .build());
      * 
-     *         var alertPolicy = new AlertPolicy("alertPolicy", AlertPolicyArgs.builder()
+     *         var alertPolicy = new AlertPolicy("alert_policy", AlertPolicyArgs.builder()
      *             .displayName("My Alert Policy")
      *             .notificationChannels(basic.name())
      *             .combiner("OR")

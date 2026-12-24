@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myRuntimeTemplate = new RuntimeTemplate("myRuntimeTemplate", RuntimeTemplateArgs.builder()
+ *         var myRuntimeTemplate = new RuntimeTemplate("my_runtime_template", RuntimeTemplateArgs.builder()
  *             .name("runtime-template")
  *             .displayName("Runtime template")
  *             .location("us-central1")
@@ -78,7 +78,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var outputBucket = new Bucket("outputBucket", BucketArgs.builder()
+ *         var outputBucket = new Bucket("output_bucket", BucketArgs.builder()
  *             .name("my_bucket")
  *             .location("US")
  *             .forceDestroy(true)
@@ -88,42 +88,7 @@ import javax.annotation.Nullable;
  *         var notebook = new BucketObject("notebook", BucketObjectArgs.builder()
  *             .name("hello_world.ipynb")
  *             .bucket(outputBucket.name())
- *             .content("""
- *     }{{@code
- *       }&#92;{@code "cells}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "cell_type}&#92;{@code ": }&#92;{@code "code}&#92;{@code ",
- *           }&#92;{@code "execution_count}&#92;{@code ": null,
- *           }&#92;{@code "metadata}&#92;{@code ": }{}{@code ,
- *           }&#92;{@code "outputs}&#92;{@code ": [],
- *           }&#92;{@code "source}&#92;{@code ": [
- *             }&#92;{@code "print(}&#92;&#92;&#92;{@code "Hello, World!}&#92;&#92;&#92;{@code ")}&#92;{@code "
- *           ]
- *         }}{@code
- *       ],
- *       }&#92;{@code "metadata}&#92;{@code ": }{{@code
- *         }&#92;{@code "kernelspec}&#92;{@code ": }{{@code
- *           }&#92;{@code "display_name}&#92;{@code ": }&#92;{@code "Python 3}&#92;{@code ",
- *           }&#92;{@code "language}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "python3}&#92;{@code "
- *         }}{@code ,
- *         }&#92;{@code "language_info}&#92;{@code ": }{{@code
- *           }&#92;{@code "codemirror_mode}&#92;{@code ": }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "ipython}&#92;{@code ",
- *             }&#92;{@code "version}&#92;{@code ": 3
- *           }}{@code ,
- *           }&#92;{@code "file_extension}&#92;{@code ": }&#92;{@code ".py}&#92;{@code ",
- *           }&#92;{@code "mimetype}&#92;{@code ": }&#92;{@code "text/x-python}&#92;{@code ",
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "nbconvert_exporter}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "pygments_lexer}&#92;{@code ": }&#92;{@code "ipython3}&#92;{@code ",
- *           }&#92;{@code "version}&#92;{@code ": }&#92;{@code "3.8.5}&#92;{@code "
- *         }}{@code
- *       }}{@code ,
- *       }&#92;{@code "nbformat}&#92;{@code ": 4,
- *       }&#92;{@code "nbformat_minor}&#92;{@code ": 4
- *     }}{@code
- *             """)
+ *             .content("    }{&#92;{@code n      }&#92;&#92;&#92;{@code "cells}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "cell_type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "code}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "execution_count}&#92;&#92;&#92;{@code ": null,}&#92;{@code n          }&#92;&#92;&#92;{@code "metadata}&#92;&#92;&#92;{@code ": }{}{@code ,}&#92;{@code n          }&#92;&#92;&#92;{@code "outputs}&#92;&#92;&#92;{@code ": [],}&#92;{@code n          }&#92;&#92;&#92;{@code "source}&#92;&#92;&#92;{@code ": [}&#92;{@code n            }&#92;&#92;&#92;{@code "print(}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "Hello, World!}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code ")}&#92;&#92;&#92;{@code "}&#92;{@code n          ]}&#92;{@code n        }}&#92;{@code n      ],}&#92;{@code n      }&#92;&#92;&#92;{@code "metadata}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "kernelspec}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "display_name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Python 3}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "language}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python3}&#92;&#92;&#92;{@code "}&#92;{@code n        }}{@code ,}&#92;{@code n        }&#92;&#92;&#92;{@code "language_info}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "codemirror_mode}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ipython}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "version}&#92;&#92;&#92;{@code ": 3}&#92;{@code n          }}{@code ,}&#92;{@code n          }&#92;&#92;&#92;{@code "file_extension}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code ".py}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "mimetype}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "text/x-python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "nbconvert_exporter}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "pygments_lexer}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ipython3}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "version}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "3.8.5}&#92;&#92;&#92;{@code "}&#92;{@code n        }}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "nbformat}&#92;&#92;&#92;{@code ": 4,}&#92;{@code n      }&#92;&#92;&#92;{@code "nbformat_minor}&#92;&#92;&#92;{@code ": 4}&#92;{@code n    }}&#92;{@code n")
  *             .build());
  * 
  *         var schedule = new Schedule("schedule", ScheduleArgs.builder()
@@ -138,7 +103,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(notebook.bucket(), notebook.name()).applyValue(values -> }{{@code
  *                             var bucket = values.t1;
  *                             var name = values.t2;
- *                             return String.format("gs://%s/%s", bucket,name);
+ *                             return String.format("gs://%s/%s", bucket, name);
  *                         }}{@code ))
  *                         .generation(notebook.generation())
  *                         .build())
@@ -146,7 +111,7 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var location = values.t2;
  *                         var name = values.t3;
- *                         return String.format("projects/%s/locations/%s/notebookRuntimeTemplates/%s", project,location,name);
+ *                         return String.format("projects/%s/locations/%s/notebookRuntimeTemplates/%s", project, location, name);
  *                     }}{@code ))
  *                     .gcsOutputUri(outputBucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *                     .serviceAccount("my}{@literal @}{@code service-account.com")
@@ -199,7 +164,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myRuntimeTemplate = new RuntimeTemplate("myRuntimeTemplate", RuntimeTemplateArgs.builder()
+ *         var myRuntimeTemplate = new RuntimeTemplate("my_runtime_template", RuntimeTemplateArgs.builder()
  *             .name("runtime-template")
  *             .displayName("Runtime template")
  *             .location("us-central1")
@@ -211,7 +176,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var outputBucket = new Bucket("outputBucket", BucketArgs.builder()
+ *         var outputBucket = new Bucket("output_bucket", BucketArgs.builder()
  *             .name("my_bucket")
  *             .location("US")
  *             .forceDestroy(true)
@@ -221,42 +186,7 @@ import javax.annotation.Nullable;
  *         var notebook = new BucketObject("notebook", BucketObjectArgs.builder()
  *             .name("hello_world.ipynb")
  *             .bucket(outputBucket.name())
- *             .content("""
- *     }{{@code
- *       }&#92;{@code "cells}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "cell_type}&#92;{@code ": }&#92;{@code "code}&#92;{@code ",
- *           }&#92;{@code "execution_count}&#92;{@code ": null,
- *           }&#92;{@code "metadata}&#92;{@code ": }{}{@code ,
- *           }&#92;{@code "outputs}&#92;{@code ": [],
- *           }&#92;{@code "source}&#92;{@code ": [
- *             }&#92;{@code "print(}&#92;&#92;&#92;{@code "Hello, World!}&#92;&#92;&#92;{@code ")}&#92;{@code "
- *           ]
- *         }}{@code
- *       ],
- *       }&#92;{@code "metadata}&#92;{@code ": }{{@code
- *         }&#92;{@code "kernelspec}&#92;{@code ": }{{@code
- *           }&#92;{@code "display_name}&#92;{@code ": }&#92;{@code "Python 3}&#92;{@code ",
- *           }&#92;{@code "language}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "python3}&#92;{@code "
- *         }}{@code ,
- *         }&#92;{@code "language_info}&#92;{@code ": }{{@code
- *           }&#92;{@code "codemirror_mode}&#92;{@code ": }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "ipython}&#92;{@code ",
- *             }&#92;{@code "version}&#92;{@code ": 3
- *           }}{@code ,
- *           }&#92;{@code "file_extension}&#92;{@code ": }&#92;{@code ".py}&#92;{@code ",
- *           }&#92;{@code "mimetype}&#92;{@code ": }&#92;{@code "text/x-python}&#92;{@code ",
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "nbconvert_exporter}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "pygments_lexer}&#92;{@code ": }&#92;{@code "ipython3}&#92;{@code ",
- *           }&#92;{@code "version}&#92;{@code ": }&#92;{@code "3.8.5}&#92;{@code "
- *         }}{@code
- *       }}{@code ,
- *       }&#92;{@code "nbformat}&#92;{@code ": 4,
- *       }&#92;{@code "nbformat_minor}&#92;{@code ": 4
- *     }}{@code
- *             """)
+ *             .content("    }{&#92;{@code n      }&#92;&#92;&#92;{@code "cells}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "cell_type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "code}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "execution_count}&#92;&#92;&#92;{@code ": null,}&#92;{@code n          }&#92;&#92;&#92;{@code "metadata}&#92;&#92;&#92;{@code ": }{}{@code ,}&#92;{@code n          }&#92;&#92;&#92;{@code "outputs}&#92;&#92;&#92;{@code ": [],}&#92;{@code n          }&#92;&#92;&#92;{@code "source}&#92;&#92;&#92;{@code ": [}&#92;{@code n            }&#92;&#92;&#92;{@code "print(}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "Hello, World!}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code ")}&#92;&#92;&#92;{@code "}&#92;{@code n          ]}&#92;{@code n        }}&#92;{@code n      ],}&#92;{@code n      }&#92;&#92;&#92;{@code "metadata}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "kernelspec}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "display_name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Python 3}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "language}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python3}&#92;&#92;&#92;{@code "}&#92;{@code n        }}{@code ,}&#92;{@code n        }&#92;&#92;&#92;{@code "language_info}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "codemirror_mode}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ipython}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "version}&#92;&#92;&#92;{@code ": 3}&#92;{@code n          }}{@code ,}&#92;{@code n          }&#92;&#92;&#92;{@code "file_extension}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code ".py}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "mimetype}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "text/x-python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "nbconvert_exporter}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "pygments_lexer}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ipython3}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "version}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "3.8.5}&#92;&#92;&#92;{@code "}&#92;{@code n        }}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "nbformat}&#92;&#92;&#92;{@code ": 4,}&#92;{@code n      }&#92;&#92;&#92;{@code "nbformat_minor}&#92;&#92;&#92;{@code ": 4}&#92;{@code n    }}&#92;{@code n")
  *             .build());
  * 
  *         var schedule = new Schedule("schedule", ScheduleArgs.builder()
@@ -272,7 +202,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(notebook.bucket(), notebook.name()).applyValue(values -> }{{@code
  *                             var bucket = values.t1;
  *                             var name = values.t2;
- *                             return String.format("gs://%s/%s", bucket,name);
+ *                             return String.format("gs://%s/%s", bucket, name);
  *                         }}{@code ))
  *                         .generation(notebook.generation())
  *                         .build())
@@ -280,7 +210,7 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var location = values.t2;
  *                         var name = values.t3;
- *                         return String.format("projects/%s/locations/%s/notebookRuntimeTemplates/%s", project,location,name);
+ *                         return String.format("projects/%s/locations/%s/notebookRuntimeTemplates/%s", project, location, name);
  *                     }}{@code ))
  *                     .gcsOutputUri(outputBucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *                     .serviceAccount("my}{@literal @}{@code service-account.com")
@@ -341,7 +271,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var myRuntimeTemplate = new RuntimeTemplate("myRuntimeTemplate", RuntimeTemplateArgs.builder()
+ *         var myRuntimeTemplate = new RuntimeTemplate("my_runtime_template", RuntimeTemplateArgs.builder()
  *             .name("runtime-template")
  *             .displayName("Runtime template")
  *             .location("us-central1")
@@ -353,7 +283,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var outputBucket = new Bucket("outputBucket", BucketArgs.builder()
+ *         var outputBucket = new Bucket("output_bucket", BucketArgs.builder()
  *             .name("my_bucket")
  *             .location("US")
  *             .forceDestroy(true)
@@ -368,12 +298,12 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var secretVersion = new SecretVersion("secretVersion", SecretVersionArgs.builder()
+ *         var secretVersion = new SecretVersion("secret_version", SecretVersionArgs.builder()
  *             .secret(secret.id())
  *             .secretData("secret-data")
  *             .build());
  * 
- *         var dataformRepository = new Repository("dataformRepository", RepositoryArgs.builder()
+ *         var dataformRepository = new Repository("dataform_repository", RepositoryArgs.builder()
  *             .name("dataform-repository")
  *             .displayName("dataform_repository")
  *             .npmrcEnvironmentVariablesSecretVersion(secretVersion.id())
@@ -413,7 +343,7 @@ import javax.annotation.Nullable;
  *                         var project = values.t1;
  *                         var location = values.t2;
  *                         var name = values.t3;
- *                         return String.format("projects/%s/locations/%s/notebookRuntimeTemplates/%s", project,location,name);
+ *                         return String.format("projects/%s/locations/%s/notebookRuntimeTemplates/%s", project, location, name);
  *                     }}{@code ))
  *                     .gcsOutputUri(outputBucket.name().applyValue(_name -> String.format("gs://%s", _name)))
  *                     .serviceAccount("my}{@literal @}{@code service-account.com")
@@ -487,50 +417,15 @@ import javax.annotation.Nullable;
  *         var notebook = new BucketObject("notebook", BucketObjectArgs.builder()
  *             .name("hello_world.ipynb")
  *             .bucket(bucket.name())
- *             .content("""
- *     }{{@code
- *       }&#92;{@code "cells}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "cell_type}&#92;{@code ": }&#92;{@code "code}&#92;{@code ",
- *           }&#92;{@code "execution_count}&#92;{@code ": null,
- *           }&#92;{@code "metadata}&#92;{@code ": }{}{@code ,
- *           }&#92;{@code "outputs}&#92;{@code ": [],
- *           }&#92;{@code "source}&#92;{@code ": [
- *             }&#92;{@code "print(}&#92;&#92;&#92;{@code "Hello, World!}&#92;&#92;&#92;{@code ")}&#92;{@code "
- *           ]
- *         }}{@code
- *       ],
- *       }&#92;{@code "metadata}&#92;{@code ": }{{@code
- *         }&#92;{@code "kernelspec}&#92;{@code ": }{{@code
- *           }&#92;{@code "display_name}&#92;{@code ": }&#92;{@code "Python 3}&#92;{@code ",
- *           }&#92;{@code "language}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "python3}&#92;{@code "
- *         }}{@code ,
- *         }&#92;{@code "language_info}&#92;{@code ": }{{@code
- *           }&#92;{@code "codemirror_mode}&#92;{@code ": }{{@code
- *             }&#92;{@code "name}&#92;{@code ": }&#92;{@code "ipython}&#92;{@code ",
- *             }&#92;{@code "version}&#92;{@code ": 3
- *           }}{@code ,
- *           }&#92;{@code "file_extension}&#92;{@code ": }&#92;{@code ".py}&#92;{@code ",
- *           }&#92;{@code "mimetype}&#92;{@code ": }&#92;{@code "text/x-python}&#92;{@code ",
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "nbconvert_exporter}&#92;{@code ": }&#92;{@code "python}&#92;{@code ",
- *           }&#92;{@code "pygments_lexer}&#92;{@code ": }&#92;{@code "ipython3}&#92;{@code ",
- *           }&#92;{@code "version}&#92;{@code ": }&#92;{@code "3.8.5}&#92;{@code "
- *         }}{@code
- *       }}{@code ,
- *       }&#92;{@code "nbformat}&#92;{@code ": 4,
- *       }&#92;{@code "nbformat_minor}&#92;{@code ": 4
- *     }}{@code
- *             """)
+ *             .content("    }{&#92;{@code n      }&#92;&#92;&#92;{@code "cells}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "cell_type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "code}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "execution_count}&#92;&#92;&#92;{@code ": null,}&#92;{@code n          }&#92;&#92;&#92;{@code "metadata}&#92;&#92;&#92;{@code ": }{}{@code ,}&#92;{@code n          }&#92;&#92;&#92;{@code "outputs}&#92;&#92;&#92;{@code ": [],}&#92;{@code n          }&#92;&#92;&#92;{@code "source}&#92;&#92;&#92;{@code ": [}&#92;{@code n            }&#92;&#92;&#92;{@code "print(}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code "Hello, World!}&#92;&#92;&#92;&#92;&#92;&#92;&#92;{@code ")}&#92;&#92;&#92;{@code "}&#92;{@code n          ]}&#92;{@code n        }}&#92;{@code n      ],}&#92;{@code n      }&#92;&#92;&#92;{@code "metadata}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "kernelspec}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "display_name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Python 3}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "language}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python3}&#92;&#92;&#92;{@code "}&#92;{@code n        }}{@code ,}&#92;{@code n        }&#92;&#92;&#92;{@code "language_info}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "codemirror_mode}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ipython}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "version}&#92;&#92;&#92;{@code ": 3}&#92;{@code n          }}{@code ,}&#92;{@code n          }&#92;&#92;&#92;{@code "file_extension}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code ".py}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "mimetype}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "text/x-python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "nbconvert_exporter}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "python}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "pygments_lexer}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "ipython3}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "version}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "3.8.5}&#92;&#92;&#92;{@code "}&#92;{@code n        }}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "nbformat}&#92;&#92;&#92;{@code ": 4,}&#92;{@code n      }&#92;&#92;&#92;{@code "nbformat_minor}&#92;&#92;&#92;{@code ": 4}&#92;{@code n    }}&#92;{@code n")
  *             .build());
  * 
- *         var myNetwork = new Network("myNetwork", NetworkArgs.builder()
+ *         var myNetwork = new Network("my_network", NetworkArgs.builder()
  *             .name("colab-test-default")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var mySubnetwork = new Subnetwork("mySubnetwork", SubnetworkArgs.builder()
+ *         var mySubnetwork = new Subnetwork("my_subnetwork", SubnetworkArgs.builder()
  *             .name("colab-test-default")
  *             .network(myNetwork.id())
  *             .region("us-central1")
@@ -554,7 +449,7 @@ import javax.annotation.Nullable;
  *                         .uri(Output.tuple(notebook.bucket(), notebook.name()).applyValue(values -> }{{@code
  *                             var bucket = values.t1;
  *                             var name = values.t2;
- *                             return String.format("gs://%s/%s", bucket,name);
+ *                             return String.format("gs://%s/%s", bucket, name);
  *                         }}{@code ))
  *                         .generation(notebook.generation())
  *                         .build())
@@ -636,7 +531,7 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var myNetwork = new Network("myNetwork", NetworkArgs.builder()
+ *         var myNetwork = new Network("my_network", NetworkArgs.builder()
  *             .name("colab-test-default")
  *             .autoCreateSubnetworks(false)
  *             .build());

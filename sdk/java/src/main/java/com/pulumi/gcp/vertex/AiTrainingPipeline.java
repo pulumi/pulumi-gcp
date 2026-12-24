@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicPipeline = new AiTrainingPipeline("basicPipeline", AiTrainingPipelineArgs.builder()
+ *         var basicPipeline = new AiTrainingPipeline("basic_pipeline", AiTrainingPipelineArgs.builder()
  *             .displayName("test-training-pipeline")
  *             .modelId("test-model-id")
  *             .region("us-central1")
@@ -129,7 +129,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var modelPipeline = new AiTrainingPipeline("modelPipeline", AiTrainingPipelineArgs.builder()
+ *         var modelPipeline = new AiTrainingPipeline("model_pipeline", AiTrainingPipelineArgs.builder()
  *             .displayName("test-training-pipeline-model")
  *             .region("us-central1")
  *             .trainingTaskDefinition("gs://google-cloud-aiplatform/schema/trainingjob/definition/custom_task_1.0.0.yaml")
@@ -274,7 +274,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var datasetPipeline = new AiTrainingPipeline("datasetPipeline", AiTrainingPipelineArgs.builder()
+ *         var datasetPipeline = new AiTrainingPipeline("dataset_pipeline", AiTrainingPipelineArgs.builder()
  *             .displayName("test-training-pipeline-dataset")
  *             .modelId("test-model-id")
  *             .region("us-central1")
@@ -346,7 +346,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var encryptionPipeline = new AiTrainingPipeline("encryptionPipeline", AiTrainingPipelineArgs.builder()
+ *         var encryptionPipeline = new AiTrainingPipeline("encryption_pipeline", AiTrainingPipelineArgs.builder()
  *             .displayName("test-training-pipeline-enc")
  *             .modelId("test-model-id")
  *             .region("us-central1")

@@ -79,7 +79,7 @@ import javax.annotation.Nullable;
  *             .celMatch("message.type == 'google.cloud.dataflow.job.v1beta3.statusChanged'")
  *             .build());
  * 
- *         var messageBus = new MessageBus("messageBus", MessageBusArgs.builder()
+ *         var messageBus = new MessageBus("message_bus", MessageBusArgs.builder()
  *             .location("us-central1")
  *             .messageBusId("some-message-bus")
  *             .build());

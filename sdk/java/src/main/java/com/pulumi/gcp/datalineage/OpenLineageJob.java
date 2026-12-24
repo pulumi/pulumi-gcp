@@ -125,7 +125,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var fullJob = new OpenLineageJob("fullJob", OpenLineageJobArgs.builder()
+ *         var fullJob = new OpenLineageJob("full_job", OpenLineageJobArgs.builder()
  *             .namespace("testNamespace")
  *             .name("test_full_job")
  *             .description("Test resource with all available facets")

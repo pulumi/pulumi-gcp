@@ -1624,7 +1624,7 @@ public final class VertexFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var defaultAiReasoningEngine = new AiReasoningEngine("defaultAiReasoningEngine", AiReasoningEngineArgs.builder()
+     *         var defaultAiReasoningEngine = new AiReasoningEngine("default", AiReasoningEngineArgs.builder()
      *             .displayName("vertex-mds-_13786")
      *             .description("Retrieves tenant project number")
      *             .region("us-central1")
@@ -1643,7 +1643,7 @@ public final class VertexFunctions {
      *                 .build())
      *             .build());
      * 
-     *         final var default = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
+     *         final var default_ = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
      *             .reasoningEngineId(defaultAiReasoningEngine.name())
      *             .region("us-central1")
      *             .classMethod("query")
@@ -1693,7 +1693,7 @@ public final class VertexFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var defaultAiReasoningEngine = new AiReasoningEngine("defaultAiReasoningEngine", AiReasoningEngineArgs.builder()
+     *         var defaultAiReasoningEngine = new AiReasoningEngine("default", AiReasoningEngineArgs.builder()
      *             .displayName("vertex-mds-_13786")
      *             .description("Retrieves tenant project number")
      *             .region("us-central1")
@@ -1712,7 +1712,7 @@ public final class VertexFunctions {
      *                 .build())
      *             .build());
      * 
-     *         final var default = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
+     *         final var default_ = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
      *             .reasoningEngineId(defaultAiReasoningEngine.name())
      *             .region("us-central1")
      *             .classMethod("query")
@@ -1762,7 +1762,7 @@ public final class VertexFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var defaultAiReasoningEngine = new AiReasoningEngine("defaultAiReasoningEngine", AiReasoningEngineArgs.builder()
+     *         var defaultAiReasoningEngine = new AiReasoningEngine("default", AiReasoningEngineArgs.builder()
      *             .displayName("vertex-mds-_13786")
      *             .description("Retrieves tenant project number")
      *             .region("us-central1")
@@ -1781,7 +1781,7 @@ public final class VertexFunctions {
      *                 .build())
      *             .build());
      * 
-     *         final var default = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
+     *         final var default_ = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
      *             .reasoningEngineId(defaultAiReasoningEngine.name())
      *             .region("us-central1")
      *             .classMethod("query")
@@ -1831,7 +1831,7 @@ public final class VertexFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var defaultAiReasoningEngine = new AiReasoningEngine("defaultAiReasoningEngine", AiReasoningEngineArgs.builder()
+     *         var defaultAiReasoningEngine = new AiReasoningEngine("default", AiReasoningEngineArgs.builder()
      *             .displayName("vertex-mds-_13786")
      *             .description("Retrieves tenant project number")
      *             .region("us-central1")
@@ -1850,7 +1850,7 @@ public final class VertexFunctions {
      *                 .build())
      *             .build());
      * 
-     *         final var default = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
+     *         final var default_ = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
      *             .reasoningEngineId(defaultAiReasoningEngine.name())
      *             .region("us-central1")
      *             .classMethod("query")
@@ -1900,7 +1900,7 @@ public final class VertexFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         var defaultAiReasoningEngine = new AiReasoningEngine("defaultAiReasoningEngine", AiReasoningEngineArgs.builder()
+     *         var defaultAiReasoningEngine = new AiReasoningEngine("default", AiReasoningEngineArgs.builder()
      *             .displayName("vertex-mds-_13786")
      *             .description("Retrieves tenant project number")
      *             .region("us-central1")
@@ -1919,7 +1919,7 @@ public final class VertexFunctions {
      *                 .build())
      *             .build());
      * 
-     *         final var default = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
+     *         final var default_ = VertexFunctions.getAiReasoningEngineQuery(GetAiReasoningEngineQueryArgs.builder()
      *             .reasoningEngineId(defaultAiReasoningEngine.name())
      *             .region("us-central1")
      *             .classMethod("query")

@@ -55,7 +55,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var internalServer = new FtpServer("internalServer", FtpServerArgs.builder()
+ *         var internalServer = new FtpServer("internal_server", FtpServerArgs.builder()
  *             .location("us-west1")
  *             .serverId("sftp-int")
  *             .displayName("My SFTP Server")
@@ -105,7 +105,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var externalServer = new FtpServer("externalServer", FtpServerArgs.builder()
+ *         var externalServer = new FtpServer("external_server", FtpServerArgs.builder()
  *             .location("us-west1")
  *             .serverId("sftp-ext")
  *             .displayName("My SFTP Server")

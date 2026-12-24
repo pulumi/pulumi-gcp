@@ -86,7 +86,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var advancedConfiguration = new Queue("advancedConfiguration", QueueArgs.builder()
+ *         var advancedConfiguration = new Queue("advanced_configuration", QueueArgs.builder()
  *             .name("instance-name")
  *             .location("us-central1")
  *             .appEngineRoutingOverride(QueueAppEngineRoutingOverrideArgs.builder()
@@ -148,12 +148,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var oidcServiceAccount = new Account("oidcServiceAccount", AccountArgs.builder()
+ *         var oidcServiceAccount = new Account("oidc_service_account", AccountArgs.builder()
  *             .accountId("example-oidc")
  *             .displayName("Tasks Queue OIDC Service Account")
  *             .build());
  * 
- *         var httpTargetOidc = new Queue("httpTargetOidc", QueueArgs.builder()
+ *         var httpTargetOidc = new Queue("http_target_oidc", QueueArgs.builder()
  *             .name("cloud-tasks-queue-http-target-oidc")
  *             .location("us-central1")
  *             .httpTarget(QueueHttpTargetArgs.builder()
@@ -228,12 +228,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var oauthServiceAccount = new Account("oauthServiceAccount", AccountArgs.builder()
+ *         var oauthServiceAccount = new Account("oauth_service_account", AccountArgs.builder()
  *             .accountId("example-oauth")
  *             .displayName("Tasks Queue OAuth Service Account")
  *             .build());
  * 
- *         var httpTargetOauth = new Queue("httpTargetOauth", QueueArgs.builder()
+ *         var httpTargetOauth = new Queue("http_target_oauth", QueueArgs.builder()
  *             .name("cloud-tasks-queue-http-target-oauth")
  *             .location("us-central1")
  *             .httpTarget(QueueHttpTargetArgs.builder()

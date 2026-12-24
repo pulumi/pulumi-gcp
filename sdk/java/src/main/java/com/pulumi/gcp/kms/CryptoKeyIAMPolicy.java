@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cryptoKey = new CryptoKeyIAMPolicy("cryptoKey", CryptoKeyIAMPolicyArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMPolicy("crypto_key", CryptoKeyIAMPolicyArgs.builder()
  *             .cryptoKeyId(key.id())
  *             .policyData(admin.policyData())
  *             .build());
@@ -146,7 +146,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var cryptoKey = new CryptoKeyIAMBinding("cryptoKey", CryptoKeyIAMBindingArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMBinding("crypto_key", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId(key.get("id"))
  *             .role("roles/cloudkms.cryptoKeyEncrypter")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -182,7 +182,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var cryptoKey = new CryptoKeyIAMBinding("cryptoKey", CryptoKeyIAMBindingArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMBinding("crypto_key", CryptoKeyIAMBindingArgs.builder()
  *             .cryptoKeyId(key.get("id"))
  *             .role("roles/cloudkms.cryptoKeyEncrypter")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -220,7 +220,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(key.get("id"))
  *             .role("roles/cloudkms.cryptoKeyEncrypter")
  *             .member("user:jane}{@literal @}{@code example.com")
@@ -256,7 +256,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(key.get("id"))
  *             .role("roles/cloudkms.cryptoKeyEncrypter")
  *             .member("user:jane}{@literal @}{@code example.com")

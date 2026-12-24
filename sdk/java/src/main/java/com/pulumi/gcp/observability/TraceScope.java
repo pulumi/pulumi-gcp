@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var observabilityTraceScope = new TraceScope("observabilityTraceScope", TraceScopeArgs.builder()
+ *         var observabilityTraceScope = new TraceScope("observability_trace_scope", TraceScopeArgs.builder()
  *             .traceScopeId("test-scope")
  *             .location("global")
  *             .resourceNames(            

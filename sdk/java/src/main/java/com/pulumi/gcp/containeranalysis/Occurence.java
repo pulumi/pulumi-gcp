@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *             .location("global")
  *             .build());
  * 
- *         final var crypto-key = KmsFunctions.getKMSCryptoKey(GetKMSCryptoKeyArgs.builder()
+ *         final var crypto_key = KmsFunctions.getKMSCryptoKey(GetKMSCryptoKeyArgs.builder()
  *             .name("my-key")
  *             .keyRing(keyring.id())
  *             .build());

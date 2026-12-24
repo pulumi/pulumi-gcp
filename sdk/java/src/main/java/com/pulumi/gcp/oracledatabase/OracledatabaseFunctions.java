@@ -93,7 +93,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
      *             .location("us-east4")
      *             .autonomousDatabaseId("autonomous_database_id")
      *             .build());
@@ -137,7 +137,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
      *             .location("us-east4")
      *             .autonomousDatabaseId("autonomous_database_id")
      *             .build());
@@ -181,7 +181,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
      *             .location("us-east4")
      *             .autonomousDatabaseId("autonomous_database_id")
      *             .build());
@@ -225,7 +225,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
      *             .location("us-east4")
      *             .autonomousDatabaseId("autonomous_database_id")
      *             .build());
@@ -269,7 +269,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getAutonomousDatabase(GetAutonomousDatabaseArgs.builder()
      *             .location("us-east4")
      *             .autonomousDatabaseId("autonomous_database_id")
      *             .build());
@@ -313,7 +313,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
+     *         final var my_adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
      *             .location("us-east4")
      *             .build());
      * 
@@ -356,7 +356,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
+     *         final var my_adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
      *             .location("us-east4")
      *             .build());
      * 
@@ -399,7 +399,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
+     *         final var my_adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
      *             .location("us-east4")
      *             .build());
      * 
@@ -442,7 +442,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
+     *         final var my_adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
      *             .location("us-east4")
      *             .build());
      * 
@@ -485,7 +485,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
+     *         final var my_adbs = OracledatabaseFunctions.getAutonomousDatabases(GetAutonomousDatabasesArgs.builder()
      *             .location("us-east4")
      *             .build());
      * 
@@ -528,7 +528,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
      *             .location("us-east4")
      *             .cloudExadataInfrastructureId("exadata-id")
      *             .build());
@@ -572,7 +572,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
      *             .location("us-east4")
      *             .cloudExadataInfrastructureId("exadata-id")
      *             .build());
@@ -616,7 +616,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
      *             .location("us-east4")
      *             .cloudExadataInfrastructureId("exadata-id")
      *             .build());
@@ -660,7 +660,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
      *             .location("us-east4")
      *             .cloudExadataInfrastructureId("exadata-id")
      *             .build());
@@ -704,7 +704,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
+     *         final var my_instance = OracledatabaseFunctions.getCloudExadataInfrastructure(GetCloudExadataInfrastructureArgs.builder()
      *             .location("us-east4")
      *             .cloudExadataInfrastructureId("exadata-id")
      *             .build());
@@ -963,7 +963,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
+     *         final var my_vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
      *             .location("us-east4")
      *             .cloudVmClusterId("vmcluster-id")
      *             .build());
@@ -1007,7 +1007,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
+     *         final var my_vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
      *             .location("us-east4")
      *             .cloudVmClusterId("vmcluster-id")
      *             .build());
@@ -1051,7 +1051,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
+     *         final var my_vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
      *             .location("us-east4")
      *             .cloudVmClusterId("vmcluster-id")
      *             .build());
@@ -1095,7 +1095,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
+     *         final var my_vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
      *             .location("us-east4")
      *             .cloudVmClusterId("vmcluster-id")
      *             .build());
@@ -1139,7 +1139,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
+     *         final var my_vmcluster = OracledatabaseFunctions.getCloudVmCluster(GetCloudVmClusterArgs.builder()
      *             .location("us-east4")
      *             .cloudVmClusterId("vmcluster-id")
      *             .build());
@@ -2238,7 +2238,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
+     *         final var my_vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
      *             .location("us-east4")
      *             .exascaleDbStorageVaultId("vault-id")
      *             .build());
@@ -2282,7 +2282,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
+     *         final var my_vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
      *             .location("us-east4")
      *             .exascaleDbStorageVaultId("vault-id")
      *             .build());
@@ -2326,7 +2326,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
+     *         final var my_vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
      *             .location("us-east4")
      *             .exascaleDbStorageVaultId("vault-id")
      *             .build());
@@ -2370,7 +2370,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
+     *         final var my_vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
      *             .location("us-east4")
      *             .exascaleDbStorageVaultId("vault-id")
      *             .build());
@@ -2414,7 +2414,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
+     *         final var my_vault = OracledatabaseFunctions.getExascaleDbStorageVault(GetExascaleDbStorageVaultArgs.builder()
      *             .location("us-east4")
      *             .exascaleDbStorageVaultId("vault-id")
      *             .build());
@@ -4043,7 +4043,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
+     *         final var my_zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
      *             .location("europe-west2")
      *             .odbnetwork("my-network-id")
      *             .odbDnsZoneId("my-dns-zone-id")
@@ -4088,7 +4088,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
+     *         final var my_zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
      *             .location("europe-west2")
      *             .odbnetwork("my-network-id")
      *             .odbDnsZoneId("my-dns-zone-id")
@@ -4133,7 +4133,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
+     *         final var my_zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
      *             .location("europe-west2")
      *             .odbnetwork("my-network-id")
      *             .odbDnsZoneId("my-dns-zone-id")
@@ -4178,7 +4178,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
+     *         final var my_zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
      *             .location("europe-west2")
      *             .odbnetwork("my-network-id")
      *             .odbDnsZoneId("my-dns-zone-id")
@@ -4223,7 +4223,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
+     *         final var my_zone = OracledatabaseFunctions.getOdbDnsZone(GetOdbDnsZoneArgs.builder()
      *             .location("europe-west2")
      *             .odbnetwork("my-network-id")
      *             .odbDnsZoneId("my-dns-zone-id")
@@ -4268,7 +4268,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
+     *         final var my_network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
      *             .location("us-east4")
      *             .odbNetworkId("my-network-id")
      *             .build());
@@ -4316,7 +4316,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
+     *         final var my_network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
      *             .location("us-east4")
      *             .odbNetworkId("my-network-id")
      *             .build());
@@ -4364,7 +4364,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
+     *         final var my_network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
      *             .location("us-east4")
      *             .odbNetworkId("my-network-id")
      *             .build());
@@ -4412,7 +4412,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
+     *         final var my_network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
      *             .location("us-east4")
      *             .odbNetworkId("my-network-id")
      *             .build());
@@ -4460,7 +4460,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
+     *         final var my_network = OracledatabaseFunctions.getOdbNetwork(GetOdbNetworkArgs.builder()
      *             .location("us-east4")
      *             .odbNetworkId("my-network-id")
      *             .build());
@@ -4508,7 +4508,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
+     *         final var my_subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
      *             .location("us-east4")
      *             .odbnetwork("my-network-id")
      *             .odbSubnetId("my-subnet-id")
@@ -4557,7 +4557,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
+     *         final var my_subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
      *             .location("us-east4")
      *             .odbnetwork("my-network-id")
      *             .odbSubnetId("my-subnet-id")
@@ -4606,7 +4606,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
+     *         final var my_subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
      *             .location("us-east4")
      *             .odbnetwork("my-network-id")
      *             .odbSubnetId("my-subnet-id")
@@ -4655,7 +4655,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
+     *         final var my_subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
      *             .location("us-east4")
      *             .odbnetwork("my-network-id")
      *             .odbSubnetId("my-subnet-id")
@@ -4704,7 +4704,7 @@ public final class OracledatabaseFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
+     *         final var my_subnet = OracledatabaseFunctions.getOdbSubnet(GetOdbSubnetArgs.builder()
      *             .location("us-east4")
      *             .odbnetwork("my-network-id")
      *             .odbSubnetId("my-subnet-id")

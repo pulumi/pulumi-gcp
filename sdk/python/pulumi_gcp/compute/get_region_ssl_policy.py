@@ -241,8 +241,8 @@ def get_region_ssl_policy(name: Optional[_builtins.str] = None,
         region=pulumi.get(__ret__, 'region'),
         self_link=pulumi.get(__ret__, 'self_link'))
 def get_region_ssl_policy_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                 project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                 region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 project: pulumi.Input[Optional[_builtins.str]] = None,
+                                 region: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRegionSSLPolicyResult]:
     """
     Gets a Regional SSL Policy within GCE from its name, for use with Target HTTPS and Target SSL Proxies.

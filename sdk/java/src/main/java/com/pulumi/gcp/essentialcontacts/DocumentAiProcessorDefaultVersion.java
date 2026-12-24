@@ -50,7 +50,7 @@ import javax.annotation.Nullable;
  *             .type("OCR_PROCESSOR")
  *             .build());
  * 
- *         var processorDocumentAiProcessorDefaultVersion = new DocumentAiProcessorDefaultVersion("processorDocumentAiProcessorDefaultVersion", DocumentAiProcessorDefaultVersionArgs.builder()
+ *         var processorDocumentAiProcessorDefaultVersion = new DocumentAiProcessorDefaultVersion("processor", DocumentAiProcessorDefaultVersionArgs.builder()
  *             .processor(processor.id())
  *             .version(processor.id().applyValue(_id -> String.format("%s/processorVersions/stable", _id)))
  *             .build());

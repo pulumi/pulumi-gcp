@@ -268,7 +268,7 @@ def get_backup_plan(backup_plan_id: Optional[_builtins.str] = None,
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_backup_plan_output(backup_plan_id: pulumi.Input[Optional[_builtins.str]] = None,
                            location: pulumi.Input[Optional[_builtins.str]] = None,
-                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           project: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBackupPlanResult]:
     """
     Use this data source to access information about an existing resource.

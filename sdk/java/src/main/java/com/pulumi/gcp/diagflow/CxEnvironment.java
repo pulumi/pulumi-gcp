@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var version1 = new CxVersion("version1", CxVersionArgs.builder()
+ *         var version1 = new CxVersion("version_1", CxVersionArgs.builder()
  *             .parent(agent.startFlow())
  *             .displayName("1.0.0")
  *             .description("version 1.0.0")

@@ -72,7 +72,7 @@ import javax.annotation.Nullable;
  *             .name("example-topic")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .ackDeadlineSeconds(20)
@@ -120,7 +120,7 @@ import javax.annotation.Nullable;
  *             .name("example-topic")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .labels(Map.of("foo", "bar"))
@@ -171,14 +171,11 @@ import javax.annotation.Nullable;
  *             .name("example-topic")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .labels(Map.of("foo", "bar"))
- *             .filter("""
- *     attributes.foo = }&#92;{@code "foo}&#92;{@code "
- *     AND attributes.bar = }&#92;{@code "bar}&#92;{@code "
- *             """)
+ *             .filter("    attributes.foo = }&#92;&#92;&#92;{@code "foo}&#92;&#92;&#92;{@code "}&#92;{@code n    AND attributes.bar = }&#92;&#92;&#92;{@code "bar}&#92;&#92;&#92;{@code "}&#92;{@code n")
  *             .ackDeadlineSeconds(20)
  *             .build());
  * 
@@ -218,11 +215,11 @@ import javax.annotation.Nullable;
  *             .name("example-topic")
  *             .build());
  * 
- *         var exampleDeadLetter = new Topic("exampleDeadLetter", TopicArgs.builder()
+ *         var exampleDeadLetter = new Topic("example_dead_letter", TopicArgs.builder()
  *             .name("example-topic-dead-letter")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .deadLetterPolicy(SubscriptionDeadLetterPolicyArgs.builder()
@@ -277,23 +274,14 @@ import javax.annotation.Nullable;
  *             .datasetId("example_dataset")
  *             .build());
  * 
- *         var testTable = new Table("testTable", TableArgs.builder()
+ *         var testTable = new Table("test", TableArgs.builder()
  *             .tableId("example_table")
  *             .datasetId(test.datasetId())
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "data}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *     }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The data}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "data}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The data}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .bigqueryConfig(SubscriptionBigqueryConfigArgs.builder()
@@ -301,7 +289,7 @@ import javax.annotation.Nullable;
  *                     var project = values.t1;
  *                     var datasetId = values.t2;
  *                     var tableId = values.t3;
- *                     return String.format("%s.%s.%s", project,datasetId,tableId);
+ *                     return String.format("%s.%s.%s", project, datasetId, tableId);
  *                 }}{@code ))
  *                 .build())
  *             .build());
@@ -355,23 +343,14 @@ import javax.annotation.Nullable;
  *             .datasetId("example_dataset")
  *             .build());
  * 
- *         var testTable = new Table("testTable", TableArgs.builder()
+ *         var testTable = new Table("test", TableArgs.builder()
  *             .tableId("example_table")
  *             .datasetId(test.datasetId())
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "data}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *     }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The data}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "data}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The data}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .bigqueryConfig(SubscriptionBigqueryConfigArgs.builder()
@@ -379,7 +358,7 @@ import javax.annotation.Nullable;
  *                     var project = values.t1;
  *                     var datasetId = values.t2;
  *                     var tableId = values.t3;
- *                     return String.format("%s.%s.%s", project,datasetId,tableId);
+ *                     return String.format("%s.%s.%s", project, datasetId, tableId);
  *                 }}{@code ))
  *                 .useTableSchema(true)
  *                 .build())
@@ -435,7 +414,7 @@ import javax.annotation.Nullable;
  *             .name("example-topic")
  *             .build());
  * 
- *         var bqWriteServiceAccount = new Account("bqWriteServiceAccount", AccountArgs.builder()
+ *         var bqWriteServiceAccount = new Account("bq_write_service_account", AccountArgs.builder()
  *             .accountId("example-bqw")
  *             .displayName("BQ Write Service Account")
  *             .build());
@@ -443,13 +422,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var bigqueryMetadataViewer = new IAMMember("bigqueryMetadataViewer", IAMMemberArgs.builder()
+ *         var bigqueryMetadataViewer = new IAMMember("bigquery_metadata_viewer", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/bigquery.metadataViewer")
  *             .member(bqWriteServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var bigqueryDataEditor = new IAMMember("bigqueryDataEditor", IAMMemberArgs.builder()
+ *         var bigqueryDataEditor = new IAMMember("bigquery_data_editor", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/bigquery.dataEditor")
  *             .member(bqWriteServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
@@ -459,23 +438,14 @@ import javax.annotation.Nullable;
  *             .datasetId("example_dataset")
  *             .build());
  * 
- *         var testTable = new Table("testTable", TableArgs.builder()
+ *         var testTable = new Table("test", TableArgs.builder()
  *             .deletionProtection(false)
  *             .tableId("example_table")
  *             .datasetId(test.datasetId())
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "data}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *     }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The data}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "data}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The data}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .bigqueryConfig(SubscriptionBigqueryConfigArgs.builder()
@@ -483,7 +453,7 @@ import javax.annotation.Nullable;
  *                     var project = values.t1;
  *                     var datasetId = values.t2;
  *                     var tableId = values.t3;
- *                     return String.format("%s.%s.%s", project,datasetId,tableId);
+ *                     return String.format("%s.%s.%s", project, datasetId, tableId);
  *                 }}{@code ))
  *                 .serviceAccountEmail(bqWriteServiceAccount.email())
  *                 .build())
@@ -539,7 +509,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var exampleTopic = new Topic("exampleTopic", TopicArgs.builder()
+ *         var exampleTopic = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .build());
  * 
@@ -552,7 +522,7 @@ import javax.annotation.Nullable;
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-pubsub.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(exampleTopic.id())
  *             .cloudStorageConfig(SubscriptionCloudStorageConfigArgs.builder()
@@ -616,7 +586,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var exampleTopic = new Topic("exampleTopic", TopicArgs.builder()
+ *         var exampleTopic = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .build());
  * 
@@ -629,7 +599,7 @@ import javax.annotation.Nullable;
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-pubsub.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(exampleTopic.id())
  *             .cloudStorageConfig(SubscriptionCloudStorageConfigArgs.builder()
@@ -695,7 +665,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var exampleTopic = new Topic("exampleTopic", TopicArgs.builder()
+ *         var exampleTopic = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .build());
  * 
@@ -708,7 +678,7 @@ import javax.annotation.Nullable;
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-pubsub.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(exampleTopic.id())
  *             .cloudStorageConfig(SubscriptionCloudStorageConfigArgs.builder()
@@ -777,11 +747,11 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var exampleTopic = new Topic("exampleTopic", TopicArgs.builder()
+ *         var exampleTopic = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .build());
  * 
- *         var storageWriteServiceAccount = new Account("storageWriteServiceAccount", AccountArgs.builder()
+ *         var storageWriteServiceAccount = new Account("storage_write_service_account", AccountArgs.builder()
  *             .accountId("example-stw")
  *             .displayName("Storage Write Service Account")
  *             .build());
@@ -792,7 +762,7 @@ import javax.annotation.Nullable;
  *             .member(storageWriteServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(exampleTopic.id())
  *             .cloudStorageConfig(SubscriptionCloudStorageConfigArgs.builder()
@@ -867,7 +837,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .build());
  * 
- *         var exampleAppProfile = new AppProfile("exampleAppProfile", AppProfileArgs.builder()
+ *         var exampleAppProfile = new AppProfile("example", AppProfileArgs.builder()
  *             .instance(example.name())
  *             .appProfileId("example-profile")
  *             .singleClusterRouting(AppProfileSingleClusterRoutingArgs.builder()
@@ -876,7 +846,7 @@ import javax.annotation.Nullable;
  *             .ignoreWarnings(true)
  *             .build());
  * 
- *         var exampleTable = new Table("exampleTable", TableArgs.builder()
+ *         var exampleTable = new Table("example", TableArgs.builder()
  *             .name("example-table")
  *             .instanceName(example.name())
  *             .columnFamilies(            
@@ -888,11 +858,11 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var exampleTopic = new Topic("exampleTopic", TopicArgs.builder()
+ *         var exampleTopic = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(exampleTopic.id())
  *             .bigtableConfig(SubscriptionBigtableConfigArgs.builder()
@@ -937,34 +907,29 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .messageTransforms(SubscriptionMessageTransformArgs.builder()
  *                 .javascriptUdf(SubscriptionMessageTransformJavascriptUdfArgs.builder()
  *                     .functionName("isYearEven")
- *                     .code("""
- * function isYearEven(message, metadata) {
- *   const data = JSON.parse(message.data);
- *   return message.year %2 === 0;
- * }
- *                     """)
+ *                     .code("function isYearEven(message, metadata) }{&#92;{@code n  const data = JSON.parse(message.data);}&#92;{@code n  return message.year %2 === 0;}&#92;{@code n}}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -990,41 +955,30 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .messageTransforms(            
  *                 SubscriptionMessageTransformArgs.builder()
  *                     .javascriptUdf(SubscriptionMessageTransformJavascriptUdfArgs.builder()
  *                         .functionName("redactSSN")
- *                         .code("""
- * function redactSSN(message, metadata) {
- *   const data = JSON.parse(message.data);
- *   delete data['ssn'];
- *   message.data = JSON.stringify(data);
- *   return message;
- * }
- *                         """)
+ *                         .code("function redactSSN(message, metadata) }{&#92;{@code n  const data = JSON.parse(message.data);}&#92;{@code n  delete data['ssn'];}&#92;{@code n  message.data = JSON.stringify(data);}&#92;{@code n  return message;}&#92;{@code n}}&#92;{@code n")
  *                         .build())
  *                     .build(),
  *                 SubscriptionMessageTransformArgs.builder()
  *                     .javascriptUdf(SubscriptionMessageTransformJavascriptUdfArgs.builder()
  *                         .functionName("otherFunc")
- *                         .code("""
- * function otherFunc(message, metadata) {
- *   return null;
- * }
- *                         """)
+ *                         .code("function otherFunc(message, metadata) }{&#92;{@code n  return null;}&#92;{@code n}}&#92;{@code n")
  *                         .build())
  *                     .build(),
  *                 SubscriptionMessageTransformArgs.builder()
@@ -1036,8 +990,8 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -1089,7 +1043,7 @@ import javax.annotation.Nullable;
  *             .shortName("tag_value")
  *             .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .tags(Map.of(tagKey.namespacedName(), tagValue.shortName()))
@@ -1140,24 +1094,24 @@ import javax.annotation.Nullable;
  *             .name("example-topic")
  *             .build());
  * 
- *         var geminiQueryServiceAccount = new Account("geminiQueryServiceAccount", AccountArgs.builder()
+ *         var geminiQueryServiceAccount = new Account("gemini_query_service_account", AccountArgs.builder()
  *             .accountId("example-sa")
  *             .displayName("Gemini Query Service Account")
  *             .build());
  * 
- *         var geminiInferenceGet = new IAMMember("geminiInferenceGet", IAMMemberArgs.builder()
+ *         var geminiInferenceGet = new IAMMember("gemini_inference_get", IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/aiplatform.user")
  *             .member(geminiQueryServiceAccount.email().applyValue(_email -> String.format("serviceAccount:%s", _email)))
  *             .build());
  * 
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(geminiInferenceGet)
  *                 .build());
  * 
- *         var exampleSubscription = new Subscription("exampleSubscription", SubscriptionArgs.builder()
+ *         var exampleSubscription = new Subscription("example", SubscriptionArgs.builder()
  *             .name("example-subscription")
  *             .topic(example.id())
  *             .messageTransforms(SubscriptionMessageTransformArgs.builder()

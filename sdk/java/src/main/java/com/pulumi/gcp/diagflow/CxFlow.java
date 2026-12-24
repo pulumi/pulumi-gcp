@@ -82,7 +82,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var basicFlow = new CxFlow("basicFlow", CxFlowArgs.builder()
+ *         var basicFlow = new CxFlow("basic_flow", CxFlowArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyFlow")
  *             .description("Test Flow")
@@ -236,7 +236,7 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var myDatastore = new DataStore("myDatastore", DataStoreArgs.builder()
+ *         var myDatastore = new DataStore("my_datastore", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("datastore-flow-full")
  *             .displayName("datastore-flow-full")
@@ -245,7 +245,7 @@ import javax.annotation.Nullable;
  *             .solutionTypes("SOLUTION_TYPE_CHAT")
  *             .build());
  * 
- *         var myWebhook = new CxWebhook("myWebhook", CxWebhookArgs.builder()
+ *         var myWebhook = new CxWebhook("my_webhook", CxWebhookArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyWebhook")
  *             .genericWebService(CxWebhookGenericWebServiceArgs.builder()
@@ -256,7 +256,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var basicFlow = new CxFlow("basicFlow", CxFlowArgs.builder()
+ *         var basicFlow = new CxFlow("basic_flow", CxFlowArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyFlow")
  *             .description("Test Flow")
@@ -310,15 +310,11 @@ import javax.annotation.Nullable;
  *                                     .build())
  *                                 .build(),
  *                             CxFlowEventHandlerTriggerFulfillmentMessageArgs.builder()
- *                                 .payload("""
- *           }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                                 """)
+ *                                 .payload("          }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                                 .build(),
  *                             CxFlowEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                                 .conversationSuccess(CxFlowEventHandlerTriggerFulfillmentMessageConversationSuccessArgs.builder()
- *                                     .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                     """)
+ *                                     .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                     .build())
  *                                 .build(),
  *                             CxFlowEventHandlerTriggerFulfillmentMessageArgs.builder()
@@ -328,16 +324,12 @@ import javax.annotation.Nullable;
  *                                 .build(),
  *                             CxFlowEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                                 .outputAudioText(CxFlowEventHandlerTriggerFulfillmentMessageOutputAudioTextArgs.builder()
- *                                     .ssml("""
- *             <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                     """)
+ *                                     .ssml("            <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                     .build())
  *                                 .build(),
  *                             CxFlowEventHandlerTriggerFulfillmentMessageArgs.builder()
  *                                 .liveAgentHandoff(CxFlowEventHandlerTriggerFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                     .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                     """)
+ *                                     .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                     .build())
  *                                 .build(),
  *                             CxFlowEventHandlerTriggerFulfillmentMessageArgs.builder()
@@ -420,15 +412,11 @@ import javax.annotation.Nullable;
  *                                 .build())
  *                             .build(),
  *                         CxFlowTransitionRouteTriggerFulfillmentMessageArgs.builder()
- *                             .payload("""
- *           }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                             """)
+ *                             .payload("          }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                             .build(),
  *                         CxFlowTransitionRouteTriggerFulfillmentMessageArgs.builder()
  *                             .conversationSuccess(CxFlowTransitionRouteTriggerFulfillmentMessageConversationSuccessArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxFlowTransitionRouteTriggerFulfillmentMessageArgs.builder()
@@ -438,16 +426,12 @@ import javax.annotation.Nullable;
  *                             .build(),
  *                         CxFlowTransitionRouteTriggerFulfillmentMessageArgs.builder()
  *                             .outputAudioText(CxFlowTransitionRouteTriggerFulfillmentMessageOutputAudioTextArgs.builder()
- *                                 .ssml("""
- *             <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                 """)
+ *                                 .ssml("            <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxFlowTransitionRouteTriggerFulfillmentMessageArgs.builder()
  *                             .liveAgentHandoff(CxFlowTransitionRouteTriggerFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxFlowTransitionRouteTriggerFulfillmentMessageArgs.builder()
@@ -554,15 +538,11 @@ import javax.annotation.Nullable;
  *                                 .build())
  *                             .build(),
  *                         CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
- *                             .payload("""
- *           }{&#92;{@code "some-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-key}&#92;{@code ": [}&#92;{@code "other-value}&#92;{@code "]}}{@code
- *                             """)
+ *                             .payload("          }{&#92;&#92;&#92;{@code "some-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-key}&#92;&#92;&#92;{@code ": [}&#92;&#92;&#92;{@code "other-value}&#92;&#92;&#92;{@code "]}}&#92;{@code n")
  *                             .build(),
  *                         CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
  *                             .conversationSuccess(CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageConversationSuccessArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
@@ -572,16 +552,12 @@ import javax.annotation.Nullable;
  *                             .build(),
  *                         CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
  *                             .outputAudioText(CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageOutputAudioTextArgs.builder()
- *                                 .ssml("""
- *             <speak>Some example <say-as interpret-as=}&#92;{@code "characters}&#92;{@code ">SSML XML</say-as></speak>
- *                                 """)
+ *                                 .ssml("            <speak>Some example <say-as interpret-as=}&#92;&#92;&#92;{@code "characters}&#92;&#92;&#92;{@code ">SSML XML</say-as></speak>}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
  *                             .liveAgentHandoff(CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageLiveAgentHandoffArgs.builder()
- *                                 .metadata("""
- *             }{&#92;{@code "some-metadata-key}&#92;{@code ": }&#92;{@code "some-value}&#92;{@code ", }&#92;{@code "other-metadata-key}&#92;{@code ": 1234}}{@code
- *                                 """)
+ *                                 .metadata("            }{&#92;&#92;&#92;{@code "some-metadata-key}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "some-value}&#92;&#92;&#92;{@code ", }&#92;&#92;&#92;{@code "other-metadata-key}&#92;&#92;&#92;{@code ": 1234}}&#92;{@code n")
  *                                 .build())
  *                             .build(),
  *                         CxFlowKnowledgeConnectorSettingsTriggerFulfillmentMessageArgs.builder()
@@ -656,7 +632,7 @@ import javax.annotation.Nullable;
  *                     .dataStore(Output.tuple(agent.location(), myDatastore.dataStoreId()).applyValue(values -> }{{@code
  *                         var location = values.t1;
  *                         var dataStoreId = values.t2;
- *                         return String.format("projects/%s/locations/%s/collections/default_collection/dataStores/%s", project.number(),location,dataStoreId);
+ *                         return String.format("projects/%s/locations/%s/collections/default_collection/dataStores/%s", project.number(), location, dataStoreId);
  *                     }}{@code ))
  *                     .documentProcessingMode("DOCUMENTS")
  *                     .build())

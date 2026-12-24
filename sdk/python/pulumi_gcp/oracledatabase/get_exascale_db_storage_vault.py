@@ -239,7 +239,7 @@ def get_exascale_db_storage_vault(exascale_db_storage_vault_id: Optional[_builti
         pulumi_labels=pulumi.get(__ret__, 'pulumi_labels'))
 def get_exascale_db_storage_vault_output(exascale_db_storage_vault_id: pulumi.Input[Optional[_builtins.str]] = None,
                                          location: pulumi.Input[Optional[_builtins.str]] = None,
-                                         project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                         project: pulumi.Input[Optional[_builtins.str]] = None,
                                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetExascaleDbStorageVaultResult]:
     """
     Get information about an ExascaleDbStorageVault.

@@ -108,7 +108,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var testSa = new Account("testSa", AccountArgs.builder()
+ *         var testSa = new Account("test_sa", AccountArgs.builder()
  *             .accountId("tf-test-sa-_35305")
  *             .displayName("Test Service Account")
  *             .build());
@@ -118,7 +118,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .dataProductId("data-product-full")
  *             .displayName("DP Full Test: Special Chars !}{@literal @}{@code #$")
- *             .description("Updated with emojis 🚀 and brackets }{{@code test}}{@code ")
+ *             .description("Updated with emojis }&#92;{@code ud83d}&#92;{@code ude80 and brackets }{{@code test}}{@code ")
  *             .ownerEmails("gterraformtestuser}{@literal @}{@code gmail.com")
  *             .accessApprovalConfig(DataProductAccessApprovalConfigArgs.builder()
  *                 .approverEmails("gterraformtestuser}{@literal @}{@code gmail.com")

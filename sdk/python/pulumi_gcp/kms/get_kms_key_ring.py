@@ -123,7 +123,7 @@ def get_kms_key_ring(location: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'))
 def get_kms_key_ring_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                             name: pulumi.Input[Optional[_builtins.str]] = None,
-                            project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            project: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKMSKeyRingResult]:
     """
     Provides access to Google Cloud Platform KMS KeyRing. For more information see

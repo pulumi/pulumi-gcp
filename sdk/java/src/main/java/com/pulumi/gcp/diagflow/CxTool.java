@@ -72,7 +72,7 @@ import javax.annotation.Nullable;
  *             .description("Example description.")
  *             .build());
  * 
- *         var openApiTool = new CxTool("openApiTool", CxToolArgs.builder()
+ *         var openApiTool = new CxTool("open_api_tool", CxToolArgs.builder()
  *             .parent(agent.id())
  *             .displayName("Example Open API Tool")
  *             .description("Example Description")
@@ -98,48 +98,7 @@ import javax.annotation.Nullable;
  *                 .serviceDirectoryConfig(CxToolOpenApiSpecServiceDirectoryConfigArgs.builder()
  *                     .service("projects/-/locations/-/namespaces/-/services/-")
  *                     .build())
- *                 .textSchema("""
- *     }{{@code
- *       }&#92;{@code "openapi}&#92;{@code ": }&#92;{@code "3.0.0}&#92;{@code ",
- *       }&#92;{@code "info}&#92;{@code ": }{{@code
- *         }&#92;{@code "title}&#92;{@code ": }&#92;{@code "Time API}&#92;{@code ",
- *         }&#92;{@code "version}&#92;{@code ": }&#92;{@code "1.0.0}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "A simple API to get the current time.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "servers}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "url}&#92;{@code ": }&#92;{@code "https://example-api-endpoint.com}&#92;{@code "
- *         }}{@code
- *       ],
- *       }&#92;{@code "paths}&#92;{@code ": }{{@code
- *         }&#92;{@code "/time}&#92;{@code ": }{{@code
- *           }&#92;{@code "get}&#92;{@code ": }{{@code
- *             }&#92;{@code "operationId}&#92;{@code ": }&#92;{@code "getCurrentTime}&#92;{@code ",
- *             }&#92;{@code "summary}&#92;{@code ": }&#92;{@code "Gets the current server time.}&#92;{@code ",
- *             }&#92;{@code "responses}&#92;{@code ": }{{@code
- *               }&#92;{@code "200}&#92;{@code ": }{{@code
- *                 }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Successful response with the current time.}&#92;{@code ",
- *                 }&#92;{@code "content}&#92;{@code ": }{{@code
- *                   }&#92;{@code "application/json}&#92;{@code ": }{{@code
- *                     }&#92;{@code "schema}&#92;{@code ": }{{@code
- *                       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *                       }&#92;{@code "properties}&#92;{@code ": }{{@code
- *                         }&#92;{@code "currentTime}&#92;{@code ": }{{@code
- *                           }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code ",
- *                           }&#92;{@code "format}&#92;{@code ": }&#92;{@code "date-time}&#92;{@code ",
- *                           }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The current time in ISO 8601 format.}&#92;{@code "
- *                         }}{@code
- *                       }}{@code
- *                     }}{@code
- *                   }}{@code
- *                 }}{@code
- *               }}{@code
- *             }}{@code
- *           }}{@code
- *         }}{@code
- *       }}{@code
- *     }}{@code
- *                 """)
+ *                 .textSchema("    }{&#92;{@code n      }&#92;&#92;&#92;{@code "openapi}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "3.0.0}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "info}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "title}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Time API}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "version}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "1.0.0}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "A simple API to get the current time.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "servers}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "url}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "https://example-api-endpoint.com}&#92;&#92;&#92;{@code "}&#92;{@code n        }}&#92;{@code n      ],}&#92;{@code n      }&#92;&#92;&#92;{@code "paths}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "/time}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "get}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "operationId}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "getCurrentTime}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "summary}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Gets the current server time.}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "responses}&#92;&#92;&#92;{@code ": }{&#92;{@code n              }&#92;&#92;&#92;{@code "200}&#92;&#92;&#92;{@code ": }{&#92;{@code n                }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Successful response with the current time.}&#92;&#92;&#92;{@code ",}&#92;{@code n                }&#92;&#92;&#92;{@code "content}&#92;&#92;&#92;{@code ": }{&#92;{@code n                  }&#92;&#92;&#92;{@code "application/json}&#92;&#92;&#92;{@code ": }{&#92;{@code n                    }&#92;&#92;&#92;{@code "schema}&#92;&#92;&#92;{@code ": }{&#92;{@code n                      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n                      }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n                        }&#92;&#92;&#92;{@code "currentTime}&#92;&#92;&#92;{@code ": }{&#92;{@code n                          }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code ",}&#92;{@code n                          }&#92;&#92;&#92;{@code "format}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "date-time}&#92;&#92;&#92;{@code ",}&#92;{@code n                          }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The current time in ISO 8601 format.}&#92;&#92;&#92;{@code "}&#92;{@code n                        }}&#92;{@code n                      }}&#92;{@code n                    }}&#92;{@code n                  }}&#92;{@code n                }}&#92;{@code n              }}&#92;{@code n            }}&#92;{@code n          }}&#92;{@code n        }}&#92;{@code n      }}&#92;{@code n    }}&#92;{@code n")
  *                 .build())
  *             .build());
  * 
@@ -182,7 +141,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myDatastore = new DataStore("myDatastore", DataStoreArgs.builder()
+ *         var myDatastore = new DataStore("my_datastore", DataStoreArgs.builder()
  *             .location("global")
  *             .dataStoreId("datastore-tool")
  *             .displayName("datastore for Tool test")
@@ -205,14 +164,14 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var dataStoreTool = new CxTool("dataStoreTool", CxToolArgs.builder()
+ *         var dataStoreTool = new CxTool("data_store_tool", CxToolArgs.builder()
  *             .parent(agent.id())
  *             .displayName("Example Data Store Tool")
  *             .description("Example Description")
  *             .dataStoreSpec(CxToolDataStoreSpecArgs.builder()
  *                 .dataStoreConnections(CxToolDataStoreSpecDataStoreConnectionArgs.builder()
  *                     .dataStoreType("UNSTRUCTURED")
- *                     .dataStore(myDatastore.dataStoreId().applyValue(_dataStoreId -> String.format("projects/%s/locations/global/collections/default_collection/dataStores/%s", project.number(),_dataStoreId)))
+ *                     .dataStore(myDatastore.dataStoreId().applyValue(_dataStoreId -> String.format("projects/%s/locations/global/collections/default_collection/dataStores/%s", project.number(), _dataStoreId)))
  *                     .documentProcessingMode("DOCUMENTS")
  *                     .build())
  *                 .fallbackPrompt(CxToolDataStoreSpecFallbackPromptArgs.builder()
@@ -264,36 +223,13 @@ import javax.annotation.Nullable;
  *             .description("Example description.")
  *             .build());
  * 
- *         var functionTool = new CxTool("functionTool", CxToolArgs.builder()
+ *         var functionTool = new CxTool("function_tool", CxToolArgs.builder()
  *             .parent(agent.id())
  *             .displayName("Example Function Tool")
  *             .description("Example Description")
  *             .functionSpec(CxToolFunctionSpecArgs.builder()
- *                 .inputSchema("""
- *       }{{@code
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *         }&#92;{@code "properties}&#92;{@code ": }{{@code
- *           }&#92;{@code "message_to_echo}&#92;{@code ": }{{@code
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code ",
- *             }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The message that should be echoed back.}&#92;{@code "
- *           }}{@code
- *         }}{@code ,
- *         }&#92;{@code "required}&#92;{@code ": [
- *           }&#92;{@code "message_to_echo}&#92;{@code "
- *         ]
- *       }}{@code
- *                 """)
- *                 .outputSchema("""
- *       }{{@code
- *         }&#92;{@code "type}&#92;{@code ": }&#92;{@code "object}&#92;{@code ",
- *         }&#92;{@code "properties}&#92;{@code ": }{{@code
- *           }&#92;{@code "echoed_message}&#92;{@code ": }{{@code
- *             }&#92;{@code "type}&#92;{@code ": }&#92;{@code "string}&#92;{@code ",
- *             }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The message that is echoed back.}&#92;{@code "
- *           }}{@code
- *         }}{@code
- *       }}{@code
- *                 """)
+ *                 .inputSchema("      }{&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "message_to_echo}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The message that should be echoed back.}&#92;&#92;&#92;{@code "}&#92;{@code n          }}&#92;{@code n        }}{@code ,}&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": [}&#92;{@code n          }&#92;&#92;&#92;{@code "message_to_echo}&#92;&#92;&#92;{@code "}&#92;{@code n        ]}&#92;{@code n      }}&#92;{@code n")
+ *                 .outputSchema("      }{&#92;{@code n        }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "object}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ": }{&#92;{@code n          }&#92;&#92;&#92;{@code "echoed_message}&#92;&#92;&#92;{@code ": }{&#92;{@code n            }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "string}&#92;&#92;&#92;{@code ",}&#92;{@code n            }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The message that is echoed back.}&#92;&#92;&#92;{@code "}&#92;{@code n          }}&#92;{@code n        }}&#92;{@code n      }}&#92;{@code n")
  *                 .build())
  *             .build());
  * 
@@ -352,7 +288,7 @@ import javax.annotation.Nullable;
  *             .deleteChatEngineOnDestroy(true)
  *             .build());
  * 
- *         var bqDataset = new Dataset("bqDataset", DatasetArgs.builder()
+ *         var bqDataset = new Dataset("bq_dataset", DatasetArgs.builder()
  *             .datasetId("terraformdatasetdfcxtool")
  *             .friendlyName("test")
  *             .description("This is a test description")
@@ -363,7 +299,7 @@ import javax.annotation.Nullable;
  *         final var testProject = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var integrationConnector = new Connection("integrationConnector", ConnectionArgs.builder()
+ *         var integrationConnector = new Connection("integration_connector", ConnectionArgs.builder()
  *             .name("terraform-df-cx-tool-connection")
  *             .location("us-central1")
  *             .connectorVersion(agent.project().applyValue(_project -> String.format("projects/%s/locations/global/providers/gcp/connectors/bigquery/versions/1", _project)))
@@ -391,20 +327,20 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var bqTable = new Table("bqTable", TableArgs.builder()
+ *         var bqTable = new Table("bq_table", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(bqDataset.datasetId())
  *             .tableId("terraformdatasetdfcxtooltable")
  *             .build());
  * 
- *         var connectorSaDatasetPerms = new DatasetIamMember("connectorSaDatasetPerms", DatasetIamMemberArgs.builder()
+ *         var connectorSaDatasetPerms = new DatasetIamMember("connector_sa_dataset_perms", DatasetIamMemberArgs.builder()
  *             .project(testProject.projectId())
  *             .datasetId(bqDataset.datasetId())
  *             .role("roles/bigquery.dataEditor")
  *             .member(String.format("serviceAccount:%s-compute}{@literal @}{@code developer.gserviceaccount.com", testProject.number()))
  *             .build());
  * 
- *         var connectorTool = new CxTool("connectorTool", CxToolArgs.builder()
+ *         var connectorTool = new CxTool("connector_tool", CxToolArgs.builder()
  *             .parent(agent.id())
  *             .displayName("Example Connector Tool")
  *             .description("Example Description")
@@ -412,7 +348,7 @@ import javax.annotation.Nullable;
  *                 .name(Output.tuple(agent.project(), integrationConnector.name()).applyValue(values -> }{{@code
  *                     var project = values.t1;
  *                     var name = values.t2;
- *                     return String.format("projects/%s/locations/us-central1/connections/%s", project,name);
+ *                     return String.format("projects/%s/locations/us-central1/connections/%s", project, name);
  *                 }}{@code ))
  *                 .actions(                
  *                     CxToolConnectorSpecActionArgs.builder()

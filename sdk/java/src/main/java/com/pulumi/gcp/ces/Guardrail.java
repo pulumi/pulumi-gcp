@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForGuardrail = new App("cesAppForGuardrail", AppArgs.builder()
+ *         var cesAppForGuardrail = new App("ces_app_for_guardrail", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailBasic = new Guardrail("cesGuardrailBasic", GuardrailArgs.builder()
+ *         var cesGuardrailBasic = new Guardrail("ces_guardrail_basic", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForGuardrail.location())
  *             .app(cesAppForGuardrail.appId())
@@ -136,7 +136,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForGuardrail = new App("cesAppForGuardrail", AppArgs.builder()
+ *         var cesAppForGuardrail = new App("ces_app_for_guardrail", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -154,7 +154,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailTransferAgentContentFilter = new Guardrail("cesGuardrailTransferAgentContentFilter", GuardrailArgs.builder()
+ *         var cesGuardrailTransferAgentContentFilter = new Guardrail("ces_guardrail_transfer_agent_content_filter", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForGuardrail.location())
  *             .app(cesAppForGuardrail.appId())
@@ -165,7 +165,7 @@ import javax.annotation.Nullable;
  *                     .agent(Output.tuple(cesAppForGuardrail.project(), cesAppForGuardrail.appId()).applyValue(values -> {
  *                         var project = values.t1;
  *                         var appId = values.t2;
- *                         return String.format("projects/%s/locations/us/apps/%s/agents/fake-agent", project,appId);
+ *                         return String.format("projects/%s/locations/us/apps/%s/agents/fake-agent", project, appId);
  *                     }))
  *                     .build())
  *                 .build())
@@ -217,7 +217,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForGuardrail = new App("cesAppForGuardrail", AppArgs.builder()
+ *         var cesAppForGuardrail = new App("ces_app_for_guardrail", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -235,7 +235,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailGenerativeAnswerLlmPromptSecurity = new Guardrail("cesGuardrailGenerativeAnswerLlmPromptSecurity", GuardrailArgs.builder()
+ *         var cesGuardrailGenerativeAnswerLlmPromptSecurity = new Guardrail("ces_guardrail_generative_answer_llm_prompt_security", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForGuardrail.location())
  *             .app(cesAppForGuardrail.appId())
@@ -299,7 +299,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForGuardrail = new App("cesAppForGuardrail", AppArgs.builder()
+ *         var cesAppForGuardrail = new App("ces_app_for_guardrail", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -317,7 +317,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailLlmPromptSecurityFailOpen = new Guardrail("cesGuardrailLlmPromptSecurityFailOpen", GuardrailArgs.builder()
+ *         var cesGuardrailLlmPromptSecurityFailOpen = new Guardrail("ces_guardrail_llm_prompt_security_fail_open", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForGuardrail.location())
  *             .app(cesAppForGuardrail.appId())
@@ -371,7 +371,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForGuardrail = new App("cesAppForGuardrail", AppArgs.builder()
+ *         var cesAppForGuardrail = new App("ces_app_for_guardrail", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -389,7 +389,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailLlmPromptSecurityDefaultSettings = new Guardrail("cesGuardrailLlmPromptSecurityDefaultSettings", GuardrailArgs.builder()
+ *         var cesGuardrailLlmPromptSecurityDefaultSettings = new Guardrail("ces_guardrail_llm_prompt_security_default_settings", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForGuardrail.location())
  *             .app(cesAppForGuardrail.appId())
@@ -441,13 +441,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var cesAppForGuardrail = new App("cesAppForGuardrail", AppArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var cesAppForGuardrail = new App("ces_app_for_guardrail", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -465,7 +465,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailCodeCallback = new Guardrail("cesGuardrailCodeCallback", GuardrailArgs.builder()
+ *         var cesGuardrailCodeCallback = new Guardrail("ces_guardrail_code_callback", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForGuardrail.location())
  *             .app(cesAppForGuardrail.appId())
@@ -481,37 +481,29 @@ import javax.annotation.Nullable;
  *                 .beforeAgentCallback(GuardrailCodeCallbackBeforeAgentCallbackArgs.builder()
  *                     .description("Example callback")
  *                     .disabled(true)
- *                     .pythonCode("""
- * def callback(context):
- *     return {'override': False}                    """)
+ *                     .pythonCode("def callback(context):}&#92;{@code n    return }{{@code 'override': False}}{@code ")
  *                     .build())
  *                 .afterAgentCallback(GuardrailCodeCallbackAfterAgentCallbackArgs.builder()
  *                     .description("Example callback")
  *                     .disabled(true)
- *                     .pythonCode("""
- * def callback(context):
- *     return {'override': False}                    """)
+ *                     .pythonCode("def callback(context):}&#92;{@code n    return }{{@code 'override': False}}{@code ")
  *                     .build())
  *                 .beforeModelCallback(GuardrailCodeCallbackBeforeModelCallbackArgs.builder()
  *                     .description("Example callback")
  *                     .disabled(true)
- *                     .pythonCode("""
- * def callback(context):
- *     return {'override': False}                    """)
+ *                     .pythonCode("def callback(context):}&#92;{@code n    return }{{@code 'override': False}}{@code ")
  *                     .build())
  *                 .afterModelCallback(GuardrailCodeCallbackAfterModelCallbackArgs.builder()
  *                     .description("Example callback")
  *                     .disabled(true)
- *                     .pythonCode("""
- * def callback(context):
- *     return {'override': False}                    """)
+ *                     .pythonCode("def callback(context):}&#92;{@code n    return }{{@code 'override': False}}{@code ")
  *                     .proactiveExecutionEnabled(true)
  *                     .build())
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -547,7 +539,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var cesAppForGuardrail = new App("cesAppForGuardrail", AppArgs.builder()
+ *         var cesAppForGuardrail = new App("ces_app_for_guardrail", AppArgs.builder()
  *             .appId("app-id")
  *             .location("us")
  *             .description("App used as parent for CES Toolset example")
@@ -565,7 +557,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesGuardrailLlmPolicy = new Guardrail("cesGuardrailLlmPolicy", GuardrailArgs.builder()
+ *         var cesGuardrailLlmPolicy = new Guardrail("ces_guardrail_llm_policy", GuardrailArgs.builder()
  *             .guardrailId("guardrail-id")
  *             .location(cesAppForGuardrail.location())
  *             .app(cesAppForGuardrail.appId())

@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .location("US")
  *             .build());
  * 
- *         var publicRule = new DefaultObjectAccessControl("publicRule", DefaultObjectAccessControlArgs.builder()
+ *         var publicRule = new DefaultObjectAccessControl("public_rule", DefaultObjectAccessControlArgs.builder()
  *             .bucket(bucket.name())
  *             .role("READER")
  *             .entity("allUsers")

@@ -52,14 +52,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bucketForMyHiveCatalog = new Bucket("bucketForMyHiveCatalog", BucketArgs.builder()
+ *         var bucketForMyHiveCatalog = new Bucket("bucket_for_my_hive_catalog", BucketArgs.builder()
  *             .name("my_hive_catalog")
  *             .location("us-central1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var myHiveCatalog = new HiveCatalog("myHiveCatalog", HiveCatalogArgs.builder()
+ *         var myHiveCatalog = new HiveCatalog("my_hive_catalog", HiveCatalogArgs.builder()
  *             .name("my_hive_catalog")
  *             .primaryLocation("us-central1")
  *             .locationUri(bucketForMyHiveCatalog.name().applyValue(_name -> String.format("gs://%s", _name)))
@@ -99,14 +99,14 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bucketForMyHiveCatalog = new Bucket("bucketForMyHiveCatalog", BucketArgs.builder()
+ *         var bucketForMyHiveCatalog = new Bucket("bucket_for_my_hive_catalog", BucketArgs.builder()
  *             .name("my_hive_catalog")
  *             .location("us-central1")
  *             .forceDestroy(true)
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var myHiveCatalog = new HiveCatalog("myHiveCatalog", HiveCatalogArgs.builder()
+ *         var myHiveCatalog = new HiveCatalog("my_hive_catalog", HiveCatalogArgs.builder()
  *             .name("my_hive_catalog")
  *             .primaryLocation("us-central1")
  *             .locationUri(bucketForMyHiveCatalog.name().applyValue(_name -> String.format("gs://%s", _name)))

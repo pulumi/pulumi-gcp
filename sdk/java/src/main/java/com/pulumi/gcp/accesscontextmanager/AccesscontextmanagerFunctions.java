@@ -50,11 +50,11 @@ public final class AccesscontextmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var policy-org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .build());
      * 
-     *         final var policy-scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .scopes("projects/1234567")
      *             .build());
@@ -95,11 +95,11 @@ public final class AccesscontextmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var policy-org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .build());
      * 
-     *         final var policy-scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .scopes("projects/1234567")
      *             .build());
@@ -140,11 +140,11 @@ public final class AccesscontextmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var policy-org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .build());
      * 
-     *         final var policy-scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .scopes("projects/1234567")
      *             .build());
@@ -185,11 +185,11 @@ public final class AccesscontextmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var policy-org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .build());
      * 
-     *         final var policy-scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .scopes("projects/1234567")
      *             .build());
@@ -230,11 +230,11 @@ public final class AccesscontextmanagerFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var policy-org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_org = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .build());
      * 
-     *         final var policy-scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
+     *         final var policy_scoped = AccesscontextmanagerFunctions.getAccessPolicy(GetAccessPolicyArgs.builder()
      *             .parent("organizations/1234567")
      *             .scopes("projects/1234567")
      *             .build());
@@ -853,6 +853,39 @@ public final class AccesscontextmanagerFunctions {
      * 
      * ### Filter to GA services available on restricted VIP
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.accesscontextmanager.AccesscontextmanagerFunctions;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var all = AccesscontextmanagerFunctions.getSupportedServices(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     * 
+     *         final var gaRestrictedServices = all.supportedServices().stream().filter(s -> java.util.Objects.equals(s.serviceSupportStage(), "GA") && s.availableOnRestrictedVip()).map(s -> s.name()).collect(Collectors.toList());
+     * 
+     *         ctx.export("gaRestrictedServices", gaRestrictedServices);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetSupportedServicesResult> getSupportedServices() {
         return getSupportedServices(InvokeArgs.Empty, InvokeOptions.Empty);
@@ -891,6 +924,39 @@ public final class AccesscontextmanagerFunctions {
      * </pre>
      * 
      * ### Filter to GA services available on restricted VIP
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.accesscontextmanager.AccesscontextmanagerFunctions;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var all = AccesscontextmanagerFunctions.getSupportedServices(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     * 
+     *         final var gaRestrictedServices = all.supportedServices().stream().filter(s -> java.util.Objects.equals(s.serviceSupportStage(), "GA") && s.availableOnRestrictedVip()).map(s -> s.name()).collect(Collectors.toList());
+     * 
+     *         ctx.export("gaRestrictedServices", gaRestrictedServices);
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetSupportedServicesResult> getSupportedServicesPlain() {
@@ -931,6 +997,39 @@ public final class AccesscontextmanagerFunctions {
      * 
      * ### Filter to GA services available on restricted VIP
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.accesscontextmanager.AccesscontextmanagerFunctions;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var all = AccesscontextmanagerFunctions.getSupportedServices(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     * 
+     *         final var gaRestrictedServices = all.supportedServices().stream().filter(s -> java.util.Objects.equals(s.serviceSupportStage(), "GA") && s.availableOnRestrictedVip()).map(s -> s.name()).collect(Collectors.toList());
+     * 
+     *         ctx.export("gaRestrictedServices", gaRestrictedServices);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetSupportedServicesResult> getSupportedServices(InvokeArgs args) {
         return getSupportedServices(args, InvokeOptions.Empty);
@@ -969,6 +1068,39 @@ public final class AccesscontextmanagerFunctions {
      * </pre>
      * 
      * ### Filter to GA services available on restricted VIP
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.accesscontextmanager.AccesscontextmanagerFunctions;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var all = AccesscontextmanagerFunctions.getSupportedServices(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     * 
+     *         final var gaRestrictedServices = all.supportedServices().stream().filter(s -> java.util.Objects.equals(s.serviceSupportStage(), "GA") && s.availableOnRestrictedVip()).map(s -> s.name()).collect(Collectors.toList());
+     * 
+     *         ctx.export("gaRestrictedServices", gaRestrictedServices);
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetSupportedServicesResult> getSupportedServicesPlain(InvokeArgs args) {
@@ -1009,6 +1141,39 @@ public final class AccesscontextmanagerFunctions {
      * 
      * ### Filter to GA services available on restricted VIP
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.accesscontextmanager.AccesscontextmanagerFunctions;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var all = AccesscontextmanagerFunctions.getSupportedServices(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     * 
+     *         final var gaRestrictedServices = all.supportedServices().stream().filter(s -> java.util.Objects.equals(s.serviceSupportStage(), "GA") && s.availableOnRestrictedVip()).map(s -> s.name()).collect(Collectors.toList());
+     * 
+     *         ctx.export("gaRestrictedServices", gaRestrictedServices);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetSupportedServicesResult> getSupportedServices(InvokeArgs args, InvokeOptions options) {
         return Deployment.getInstance().invoke("gcp:accesscontextmanager/getSupportedServices:getSupportedServices", TypeShape.of(GetSupportedServicesResult.class), args, Utilities.withVersion(options));
@@ -1048,6 +1213,39 @@ public final class AccesscontextmanagerFunctions {
      * 
      * ### Filter to GA services available on restricted VIP
      * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.accesscontextmanager.AccesscontextmanagerFunctions;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var all = AccesscontextmanagerFunctions.getSupportedServices(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     * 
+     *         final var gaRestrictedServices = all.supportedServices().stream().filter(s -> java.util.Objects.equals(s.serviceSupportStage(), "GA") && s.availableOnRestrictedVip()).map(s -> s.name()).collect(Collectors.toList());
+     * 
+     *         ctx.export("gaRestrictedServices", gaRestrictedServices);
+     *     }
+     * }
+     * }
+     * </pre>
+     * 
      */
     public static Output<GetSupportedServicesResult> getSupportedServices(InvokeArgs args, InvokeOutputOptions options) {
         return Deployment.getInstance().invoke("gcp:accesscontextmanager/getSupportedServices:getSupportedServices", TypeShape.of(GetSupportedServicesResult.class), args, Utilities.withVersion(options));
@@ -1086,6 +1284,39 @@ public final class AccesscontextmanagerFunctions {
      * </pre>
      * 
      * ### Filter to GA services available on restricted VIP
+     * 
+     * <pre>
+     * {@code
+     * package generated_program;
+     * 
+     * import com.pulumi.Context;
+     * import com.pulumi.Pulumi;
+     * import com.pulumi.core.Output;
+     * import com.pulumi.gcp.accesscontextmanager.AccesscontextmanagerFunctions;
+     * import java.util.stream.Collectors;
+     * import java.util.stream.IntStream;
+     * import java.util.ArrayList;
+     * import java.util.Arrays;
+     * import java.util.Map;
+     * import java.io.File;
+     * import java.nio.file.Files;
+     * import java.nio.file.Paths;
+     * 
+     * public class App {
+     *     public static void main(String[] args) {
+     *         Pulumi.run(App::stack);
+     *     }
+     * 
+     *     public static void stack(Context ctx) {
+     *         final var all = AccesscontextmanagerFunctions.getSupportedServices(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
+     * 
+     *         final var gaRestrictedServices = all.supportedServices().stream().filter(s -> java.util.Objects.equals(s.serviceSupportStage(), "GA") && s.availableOnRestrictedVip()).map(s -> s.name()).collect(Collectors.toList());
+     * 
+     *         ctx.export("gaRestrictedServices", gaRestrictedServices);
+     *     }
+     * }
+     * }
+     * </pre>
      * 
      */
     public static CompletableFuture<GetSupportedServicesResult> getSupportedServicesPlain(InvokeArgs args, InvokeOptions options) {

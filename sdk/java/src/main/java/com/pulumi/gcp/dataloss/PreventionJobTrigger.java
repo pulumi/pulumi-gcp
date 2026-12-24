@@ -132,7 +132,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bigqueryRowLimit = new PreventionJobTrigger("bigqueryRowLimit", PreventionJobTriggerArgs.builder()
+ *         var bigqueryRowLimit = new PreventionJobTrigger("bigquery_row_limit", PreventionJobTriggerArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("Description")
  *             .displayName("Displayname")
@@ -206,7 +206,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bigqueryRowLimitPercentage = new PreventionJobTrigger("bigqueryRowLimitPercentage", PreventionJobTriggerArgs.builder()
+ *         var bigqueryRowLimitPercentage = new PreventionJobTrigger("bigquery_row_limit_percentage", PreventionJobTriggerArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("Description")
  *             .displayName("Displayname")
@@ -278,7 +278,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var jobNotificationEmails = new PreventionJobTrigger("jobNotificationEmails", PreventionJobTriggerArgs.builder()
+ *         var jobNotificationEmails = new PreventionJobTrigger("job_notification_emails", PreventionJobTriggerArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("Description for the job_trigger created by terraform")
  *             .displayName("TerraformDisplayName")
@@ -357,7 +357,7 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("env", "default"))
  *             .build());
  * 
- *         var defaultTable = new Table("defaultTable", TableArgs.builder()
+ *         var defaultTable = new Table("default", TableArgs.builder()
  *             .datasetId(default_.datasetId())
  *             .tableId("tf_test")
  *             .deletionProtection(false)
@@ -365,22 +365,7 @@ import javax.annotation.Nullable;
  *                 .type("DAY")
  *                 .build())
  *             .labels(Map.of("env", "default"))
- *             .schema("""
- *     [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "quantity}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "NUMERIC}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "The quantity}&#92;{@code "
- *     }}{@code ,
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *       }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code ",
- *       }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Name of the object}&#92;{@code "
- *     }}{@code
- *     ]
- *             """)
+ *             .schema("    [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "quantity}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NUMERIC}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "The quantity}&#92;&#92;&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Name of the object}&#92;&#92;&#92;{@code "}&#92;{@code n    }}&#92;{@code n    ]}&#92;{@code n")
  *             .build());
  * 
  *         var deidentify = new PreventionJobTrigger("deidentify", PreventionJobTriggerArgs.builder()
@@ -464,7 +449,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var hybridTrigger = new PreventionJobTrigger("hybridTrigger", PreventionJobTriggerArgs.builder()
+ *         var hybridTrigger = new PreventionJobTrigger("hybrid_trigger", PreventionJobTriggerArgs.builder()
  *             .parent("projects/my-project-name")
  *             .triggers(PreventionJobTriggerTriggerArgs.builder()
  *                 .manual(PreventionJobTriggerTriggerManualArgs.builder()
@@ -670,7 +655,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var publishToStackdriver = new PreventionJobTrigger("publishToStackdriver", PreventionJobTriggerArgs.builder()
+ *         var publishToStackdriver = new PreventionJobTrigger("publish_to_stackdriver", PreventionJobTriggerArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("Description for the job_trigger created by terraform")
  *             .displayName("TerraformDisplayName")
@@ -734,7 +719,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var withTriggerId = new PreventionJobTrigger("withTriggerId", PreventionJobTriggerArgs.builder()
+ *         var withTriggerId = new PreventionJobTrigger("with_trigger_id", PreventionJobTriggerArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("Starting description")
  *             .displayName("display")
@@ -958,7 +943,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var timespanConfigBigQuery = new PreventionJobTrigger("timespanConfigBigQuery", PreventionJobTriggerArgs.builder()
+ *         var timespanConfigBigQuery = new PreventionJobTrigger("timespan_config_big_query", PreventionJobTriggerArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("BigQuery DLP Job Trigger with timespan config and row limit")
  *             .displayName("bigquery-dlp-job-trigger-limit-timespan")

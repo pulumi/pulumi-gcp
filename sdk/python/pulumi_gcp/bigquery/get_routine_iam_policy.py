@@ -140,7 +140,7 @@ def get_routine_iam_policy(dataset_id: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         routine_id=pulumi.get(__ret__, 'routine_id'))
 def get_routine_iam_policy_output(dataset_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                   routine_id: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRoutineIamPolicyResult]:
     """

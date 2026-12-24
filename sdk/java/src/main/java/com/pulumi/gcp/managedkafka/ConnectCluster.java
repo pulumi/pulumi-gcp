@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var mkcSecondarySubnet = new Subnetwork("mkcSecondarySubnet", SubnetworkArgs.builder()
+ *         var mkcSecondarySubnet = new Subnetwork("mkc_secondary_subnet", SubnetworkArgs.builder()
  *             .project(project.projectId())
  *             .name("my-secondary-subnetwork")
  *             .ipCidrRange("10.3.0.0/16")
@@ -90,7 +90,7 @@ import javax.annotation.Nullable;
  * 
  *         var example = new ConnectCluster("example", ConnectClusterArgs.builder()
  *             .connectClusterId("my-connect-cluster")
- *             .kafkaCluster(cluster.clusterId().applyValue(_clusterId -> String.format("projects/%s/locations/us-central1/clusters/%s", project.projectId(),_clusterId)))
+ *             .kafkaCluster(cluster.clusterId().applyValue(_clusterId -> String.format("projects/%s/locations/us-central1/clusters/%s", project.projectId(), _clusterId)))
  *             .location("us-central1")
  *             .capacityConfig(ConnectClusterCapacityConfigArgs.builder()
  *                 .vcpuCount("12")
@@ -101,7 +101,7 @@ import javax.annotation.Nullable;
  *                     .networkConfigs(ConnectClusterGcpConfigAccessConfigNetworkConfigArgs.builder()
  *                         .primarySubnet(String.format("projects/%s/regions/us-central1/subnetworks/default", project.number()))
  *                         .additionalSubnets(mkcSecondarySubnet.id())
- *                         .dnsDomainNames(cluster.clusterId().applyValue(_clusterId -> String.format("%s.us-central1.managedkafka.%s.cloud.goog", _clusterId,project.projectId())))
+ *                         .dnsDomainNames(cluster.clusterId().applyValue(_clusterId -> String.format("%s.us-central1.managedkafka.%s.cloud.goog", _clusterId, project.projectId())))
  *                         .build())
  *                     .build())
  *                 .build())

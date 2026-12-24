@@ -56,7 +56,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var summarizationBasicGenerator = new Generator("summarizationBasicGenerator", GeneratorArgs.builder()
+ *         var summarizationBasicGenerator = new Generator("summarization_basic_generator", GeneratorArgs.builder()
  *             .location("global")
  *             .description("A v4.0 summarization generator.")
  *             .inferenceParameter(GeneratorInferenceParameterArgs.builder()
@@ -103,7 +103,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var agentCoachingGenerator = new Generator("agentCoachingGenerator", GeneratorArgs.builder()
+ *         var agentCoachingGenerator = new Generator("agent_coaching_generator", GeneratorArgs.builder()
  *             .location("global")
  *             .description("An agent coaching generator.")
  *             .agentCoachingContext(GeneratorAgentCoachingContextArgs.builder()
@@ -149,36 +149,23 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var testTool = new Tool("testTool", ToolArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var testTool = new Tool("test_tool", ToolArgs.builder()
  *             .location("global")
  *             .toolKey("generator_tool_key")
  *             .displayName("test-tool")
  *             .description("A test tool")
  *             .openApiSpec(ToolOpenApiSpecArgs.builder()
- *                 .textSchema("""
- * openapi: 3.0.0
- * info:
- *   title: generator_tool_key
- *   version: 1.0.0
- * paths:
- *   /search:
- *     get:
- *       summary: Search function
- *       operationId: searchAction
- *       responses:
- *         '200':
- *           description: OK
- *                 """)
+ *                 .textSchema("openapi: 3.0.0}&#92;{@code ninfo:}&#92;{@code n  title: generator_tool_key}&#92;{@code n  version: 1.0.0}&#92;{@code npaths:}&#92;{@code n  /search:}&#92;{@code n    get:}&#92;{@code n      summary: Search function}&#92;{@code n      operationId: searchAction}&#92;{@code n      responses:}&#92;{@code n        '200':}&#92;{@code n          description: OK}&#92;{@code n")
  *                 .build())
  *             .build());
  * 
- *         var generatorWithTools = new Generator("generatorWithTools", GeneratorArgs.builder()
+ *         var generatorWithTools = new Generator("generator_with_tools", GeneratorArgs.builder()
  *             .location("global")
  *             .description("A generator with tools and free form context.")
  *             .tools(testTool.name())
@@ -188,8 +175,8 @@ import javax.annotation.Nullable;
  *             .triggerEvent("MANUAL_CALL")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

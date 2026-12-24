@@ -257,10 +257,10 @@ def get_agent(agent_id: Optional[_builtins.str] = None,
         update_time=pulumi.get(__ret__, 'update_time'),
         urn=pulumi.get(__ret__, 'urn'),
         version=pulumi.get(__ret__, 'version'))
-def get_agent_output(agent_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                     filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_agent_output(agent_id: pulumi.Input[Optional[_builtins.str]] = None,
+                     filter: pulumi.Input[Optional[_builtins.str]] = None,
                      location: pulumi.Input[Optional[_builtins.str]] = None,
-                     project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                     project: pulumi.Input[Optional[_builtins.str]] = None,
                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAgentResult]:
     """
     Get information about an Agent Registry Agent.

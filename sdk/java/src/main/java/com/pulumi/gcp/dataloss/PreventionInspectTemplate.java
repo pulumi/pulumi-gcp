@@ -364,7 +364,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var customTypeSurrogate = new PreventionInspectTemplate("customTypeSurrogate", PreventionInspectTemplateArgs.builder()
+ *         var customTypeSurrogate = new PreventionInspectTemplate("custom_type_surrogate", PreventionInspectTemplateArgs.builder()
  *             .parent("projects/my-project-name")
  *             .description("My description")
  *             .displayName("display_name")
@@ -453,7 +453,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var maxInfotypePerFindingDefault = new PreventionInspectTemplate("maxInfotypePerFindingDefault", PreventionInspectTemplateArgs.builder()
+ *         var maxInfotypePerFindingDefault = new PreventionInspectTemplate("max_infotype_per_finding_default", PreventionInspectTemplateArgs.builder()
  *             .parent("projects/my-project-name")
  *             .inspectConfig(PreventionInspectTemplateInspectConfigArgs.builder()
  *                 .infoTypes(                

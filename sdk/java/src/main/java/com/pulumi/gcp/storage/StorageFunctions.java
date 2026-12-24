@@ -114,7 +114,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
+     *         final var my_bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
      *             .name("my-bucket")
      *             .build());
      * 
@@ -157,7 +157,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
+     *         final var my_bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
      *             .name("my-bucket")
      *             .build());
      * 
@@ -200,7 +200,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
+     *         final var my_bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
      *             .name("my-bucket")
      *             .build());
      * 
@@ -243,7 +243,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
+     *         final var my_bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
      *             .name("my-bucket")
      *             .build());
      * 
@@ -286,7 +286,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
+     *         final var my_bucket = StorageFunctions.getBucket(GetBucketArgs.builder()
      *             .name("my-bucket")
      *             .build());
      * 
@@ -1089,6 +1089,7 @@ public final class StorageFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.gcp.storage.StorageFunctions;
      * import com.pulumi.gcp.storage.inputs.GetBucketObjectContentsArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -1108,7 +1109,7 @@ public final class StorageFunctions {
      *             .prefix("example")
      *             .build());
      * 
-     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().stream().map(element -> element.contentBase64()).collect(toList()));
+     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().orElse(Arrays.asList()).stream().map(element -> element.contentBase64()).collect(Collectors.toList()));
      *     }
      * }
      * }
@@ -1141,6 +1142,7 @@ public final class StorageFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.gcp.storage.StorageFunctions;
      * import com.pulumi.gcp.storage.inputs.GetBucketObjectContentsArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -1160,7 +1162,7 @@ public final class StorageFunctions {
      *             .prefix("example")
      *             .build());
      * 
-     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().stream().map(element -> element.contentBase64()).collect(toList()));
+     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().orElse(Arrays.asList()).stream().map(element -> element.contentBase64()).collect(Collectors.toList()));
      *     }
      * }
      * }
@@ -1193,6 +1195,7 @@ public final class StorageFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.gcp.storage.StorageFunctions;
      * import com.pulumi.gcp.storage.inputs.GetBucketObjectContentsArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -1212,7 +1215,7 @@ public final class StorageFunctions {
      *             .prefix("example")
      *             .build());
      * 
-     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().stream().map(element -> element.contentBase64()).collect(toList()));
+     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().orElse(Arrays.asList()).stream().map(element -> element.contentBase64()).collect(Collectors.toList()));
      *     }
      * }
      * }
@@ -1245,6 +1248,7 @@ public final class StorageFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.gcp.storage.StorageFunctions;
      * import com.pulumi.gcp.storage.inputs.GetBucketObjectContentsArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -1264,7 +1268,7 @@ public final class StorageFunctions {
      *             .prefix("example")
      *             .build());
      * 
-     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().stream().map(element -> element.contentBase64()).collect(toList()));
+     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().orElse(Arrays.asList()).stream().map(element -> element.contentBase64()).collect(Collectors.toList()));
      *     }
      * }
      * }
@@ -1297,6 +1301,7 @@ public final class StorageFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.gcp.storage.StorageFunctions;
      * import com.pulumi.gcp.storage.inputs.GetBucketObjectContentsArgs;
+     * import java.util.stream.Collectors;
      * import java.util.ArrayList;
      * import java.util.Arrays;
      * import java.util.Map;
@@ -1316,7 +1321,7 @@ public final class StorageFunctions {
      *             .prefix("example")
      *             .build());
      * 
-     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().stream().map(element -> element.contentBase64()).collect(toList()));
+     *         ctx.export("base64EncodedJsonContents", example.bucketObjects().orElse(Arrays.asList()).stream().map(element -> element.contentBase64()).collect(Collectors.toList()));
      *     }
      * }
      * }
@@ -1881,7 +1886,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -1921,7 +1926,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -1961,7 +1966,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2001,7 +2006,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2041,7 +2046,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlFolderIntelligenceConfig(GetControlFolderIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2281,7 +2286,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2321,7 +2326,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2361,7 +2366,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2401,7 +2406,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2441,7 +2446,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlOrganizationIntelligenceConfig(GetControlOrganizationIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2684,7 +2689,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
      *             .featureConfigId(example.get("featureConfigId"))
      *             .build());
      * 
@@ -2727,7 +2732,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
      *             .featureConfigId(example.get("featureConfigId"))
      *             .build());
      * 
@@ -2770,7 +2775,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
      *             .featureConfigId(example.get("featureConfigId"))
      *             .build());
      * 
@@ -2813,7 +2818,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
      *             .featureConfigId(example.get("featureConfigId"))
      *             .build());
      * 
@@ -2856,7 +2861,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectFeatureConfig(GetControlProjectFeatureConfigArgs.builder()
      *             .featureConfigId(example.get("featureConfigId"))
      *             .build());
      * 
@@ -2896,7 +2901,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2936,7 +2941,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -2976,7 +2981,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -3016,7 +3021,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -3056,7 +3061,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
+     *         final var default_ = StorageFunctions.getControlProjectIntelligenceConfig(GetControlProjectIntelligenceConfigArgs.builder()
      *             .name(example.get("name"))
      *             .build());
      * 
@@ -4269,7 +4274,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var sample-config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
+     *         final var sample_config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
      *             .project("sample_project")
      *             .location("sample_location")
      *             .datasetConfigId("sample_dataset_config_id")
@@ -4314,7 +4319,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var sample-config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
+     *         final var sample_config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
      *             .project("sample_project")
      *             .location("sample_location")
      *             .datasetConfigId("sample_dataset_config_id")
@@ -4359,7 +4364,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var sample-config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
+     *         final var sample_config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
      *             .project("sample_project")
      *             .location("sample_location")
      *             .datasetConfigId("sample_dataset_config_id")
@@ -4404,7 +4409,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var sample-config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
+     *         final var sample_config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
      *             .project("sample_project")
      *             .location("sample_location")
      *             .datasetConfigId("sample_dataset_config_id")
@@ -4449,7 +4454,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var sample-config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
+     *         final var sample_config = StorageFunctions.getInsightsDatasetConfig(GetInsightsDatasetConfigArgs.builder()
      *             .project("sample_project")
      *             .location("sample_location")
      *             .datasetConfigId("sample_dataset_config_id")
@@ -5904,7 +5909,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -5944,7 +5949,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -5984,7 +5989,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6024,7 +6029,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6064,7 +6069,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6104,7 +6109,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6144,7 +6149,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6184,7 +6189,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6227,7 +6232,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6270,7 +6275,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6313,7 +6318,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6356,7 +6361,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6399,7 +6404,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());
@@ -6442,7 +6447,7 @@ public final class StorageFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
+     *         final var default_ = StorageFunctions.getTransferProjectServiceAccount(GetTransferProjectServiceAccountArgs.builder()
      *             .build());
      * 
      *         ctx.export("defaultAccount", default_.email());

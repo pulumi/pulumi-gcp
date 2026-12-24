@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var testBasic = new Entry("testBasic", EntryArgs.builder()
+ *         var testBasic = new Entry("test_basic", EntryArgs.builder()
  *             .entryGroupId(entry_group_basic.entryGroupId())
  *             .project("1111111111111")
  *             .location("us-central1")
@@ -130,64 +130,14 @@ import javax.annotation.Nullable;
  *             .aspectTypeId("aspect-type-full-one")
  *             .location("us-central1")
  *             .project("1111111111111")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "tf-test-template}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *       }&#92;{@code "annotations}&#92;{@code ": }{{@code
- *         }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Type}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Specifies the type of view represented by the entry.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *         }&#92;{@code "required}&#92;{@code ": true
- *       }}{@code ,
- *       }&#92;{@code "enumValues}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "VIEW}&#92;{@code ",
- *           }&#92;{@code "index}&#92;{@code ": 1
- *         }}{@code
- *       ]
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "tf-test-template}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Type}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Specifies the type of view represented by the entry.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "VIEW}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n        }}&#92;{@code n      ]}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
  *         var aspect_type_full_two = new AspectType("aspect-type-full-two", AspectTypeArgs.builder()
  *             .aspectTypeId("aspect-type-full-two")
  *             .location("us-central1")
  *             .project("1111111111111")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "tf-test-template}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "story}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *       }&#92;{@code "annotations}&#92;{@code ": }{{@code
- *         }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Story}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Specifies the story of an entry.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *         }&#92;{@code "required}&#92;{@code ": true
- *       }}{@code ,
- *       }&#92;{@code "enumValues}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "SEQUENCE}&#92;{@code ",
- *           }&#92;{@code "index}&#92;{@code ": 1
- *         }}{@code
- *       ]
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "tf-test-template}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "story}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Story}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Specifies the story of an entry.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "SEQUENCE}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n        }}&#92;{@code n      ]}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
  *         var entry_group_full = new EntryGroup("entry-group-full", EntryGroupArgs.builder()
@@ -205,7 +155,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var testEntryFull = new Entry("testEntryFull", EntryArgs.builder()
+ *         var testEntryFull = new Entry("test_entry_full", EntryArgs.builder()
  *             .entryGroupId(entry_group_full.entryGroupId())
  *             .project("1111111111111")
  *             .location("us-central1")
@@ -236,17 +186,13 @@ import javax.annotation.Nullable;
  *                 EntryAspectArgs.builder()
  *                     .aspectKey("1111111111111.us-central1.aspect-type-full-one")
  *                     .aspect(EntryAspectAspectArgs.builder()
- *                         .data("""
- *           }{&#92;{@code "type}&#92;{@code ": }&#92;{@code "VIEW}&#92;{@code "    }}{@code
- *                         """)
+ *                         .data("          }{&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "VIEW}&#92;&#92;&#92;{@code "    }}&#92;{@code n")
  *                         .build())
  *                     .build(),
  *                 EntryAspectArgs.builder()
  *                     .aspectKey("1111111111111.us-central1.aspect-type-full-two")
  *                     .aspect(EntryAspectAspectArgs.builder()
- *                         .data("""
- *           }{&#92;{@code "story}&#92;{@code ": }&#92;{@code "SEQUENCE}&#92;{@code "    }}{@code
- *                         """)
+ *                         .data("          }{&#92;&#92;&#92;{@code "story}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "SEQUENCE}&#92;&#92;&#92;{@code "    }}&#92;{@code n")
  *                         .build())
  *                     .build())
  *             .build(), CustomResourceOptions.builder()
@@ -298,64 +244,14 @@ import javax.annotation.Nullable;
  *             .aspectTypeId("aspect-type-one")
  *             .location("us-central1")
  *             .project("1111111111111")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "tf-test-template}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *       }&#92;{@code "annotations}&#92;{@code ": }{{@code
- *         }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Type}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Specifies the type of view represented by the entry.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *         }&#92;{@code "required}&#92;{@code ": true
- *       }}{@code ,
- *       }&#92;{@code "enumValues}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "VIEW}&#92;{@code ",
- *           }&#92;{@code "index}&#92;{@code ": 1
- *         }}{@code
- *       ]
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "tf-test-template}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Type}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Specifies the type of view represented by the entry.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "VIEW}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n        }}&#92;{@code n      ]}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
  *         var aspect_type_full_two = new AspectType("aspect-type-full-two", AspectTypeArgs.builder()
  *             .aspectTypeId("aspect-type-two")
  *             .location("us-central1")
  *             .project("1111111111111")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "tf-test-template}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "story}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *       }&#92;{@code "annotations}&#92;{@code ": }{{@code
- *         }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Story}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Specifies the story of an entry.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *         }&#92;{@code "required}&#92;{@code ": true
- *       }}{@code ,
- *       }&#92;{@code "enumValues}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "SEQUENCE}&#92;{@code ",
- *           }&#92;{@code "index}&#92;{@code ": 1
- *         }}{@code
- *       ]
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "tf-test-template}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "story}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Story}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Specifies the story of an entry.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "SEQUENCE}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n        }}&#92;{@code n      ]}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
  *         var example_dataset = new Dataset("example-dataset", DatasetArgs.builder()
@@ -389,37 +285,33 @@ import javax.annotation.Nullable;
  *                 )))
  *             .build());
  * 
- *         var tfTestTable = new Entry("tfTestTable", EntryArgs.builder()
+ *         var tfTestTable = new Entry("tf_test_table", EntryArgs.builder()
  *             .entryGroupId("}{@literal @}{@code bigquery")
  *             .project("1111111111111")
  *             .location("us-central1")
  *             .entryId(Output.tuple(example_dataset.datasetId(), example_table.tableId()).applyValue(values -> }{{@code
  *                 var datasetId = values.t1;
  *                 var tableId = values.t2;
- *                 return String.format("bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId,tableId);
+ *                 return String.format("bigquery.googleapis.com/projects/my-project-name/datasets/%s/tables/%s", datasetId, tableId);
  *             }}{@code ))
  *             .entryType("projects/655216118709/locations/global/entryTypes/bigquery-table")
  *             .fullyQualifiedName(Output.tuple(example_dataset.datasetId(), example_table.tableId()).applyValue(values -> }{{@code
  *                 var datasetId = values.t1;
  *                 var tableId = values.t2;
- *                 return String.format("bigquery:my-project-name.%s.%s", datasetId,tableId);
+ *                 return String.format("bigquery:my-project-name.%s.%s", datasetId, tableId);
  *             }}{@code ))
  *             .parentEntry(example_dataset.datasetId().applyValue(_datasetId -> String.format("projects/1111111111111/locations/us-central1/entryGroups/}{@literal @}{@code bigquery/entries/bigquery.googleapis.com/projects/my-project-name/datasets/%s", _datasetId)))
  *             .aspects(            
  *                 EntryAspectArgs.builder()
  *                     .aspectKey("1111111111111.us-central1.aspect-type-one")
  *                     .aspect(EntryAspectAspectArgs.builder()
- *                         .data("""
- *           }{&#92;{@code "type}&#92;{@code ": }&#92;{@code "VIEW}&#92;{@code "    }}{@code
- *                         """)
+ *                         .data("          }{&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "VIEW}&#92;&#92;&#92;{@code "    }}&#92;{@code n")
  *                         .build())
  *                     .build(),
  *                 EntryAspectArgs.builder()
  *                     .aspectKey("1111111111111.us-central1.aspect-type-two}{@literal @}{@code Schema.event_type")
  *                     .aspect(EntryAspectAspectArgs.builder()
- *                         .data("""
- *           }{&#92;{@code "story}&#92;{@code ": }&#92;{@code "SEQUENCE}&#92;{@code "    }}{@code
- *                         """)
+ *                         .data("          }{&#92;&#92;&#92;{@code "story}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "SEQUENCE}&#92;&#92;&#92;{@code "    }}&#92;{@code n")
  *                         .build())
  *                     .build())
  *             .build(), CustomResourceOptions.builder()
@@ -485,23 +377,21 @@ import javax.annotation.Nullable;
  *                 .dependsOn(example_glossary_term)
  *                 .build());
  * 
- *         var tfTestGlossaryTerm = new Entry("tfTestGlossaryTerm", EntryArgs.builder()
+ *         var tfTestGlossaryTerm = new Entry("tf_test_glossary_term", EntryArgs.builder()
  *             .entryGroupId("}{@literal @}{@code dataplex")
  *             .project("1111111111111")
  *             .location("us-central1")
  *             .entryId(Output.tuple(example_glossary.glossaryId(), example_glossary_term.termId()).applyValue(values -> }{{@code
  *                 var glossaryId = values.t1;
  *                 var termId = values.t2;
- *                 return String.format("projects/1111111111111/locations/us-central1/glossaries/%s/terms/%s", glossaryId,termId);
+ *                 return String.format("projects/1111111111111/locations/us-central1/glossaries/%s/terms/%s", glossaryId, termId);
  *             }}{@code ))
  *             .entryType("projects/655216118709/locations/global/entryTypes/glossary-term")
  *             .parentEntry(example_glossary.glossaryId().applyValue(_glossaryId -> String.format("projects/1111111111111/locations/us-central1/entryGroups/}{@literal @}{@code dataplex/entries/projects/1111111111111/locations/us-central1/glossaries/%s", _glossaryId)))
  *             .aspects(EntryAspectArgs.builder()
  *                 .aspectKey("655216118709.global.overview")
  *                 .aspect(EntryAspectAspectArgs.builder()
- *                     .data("""
- *            }{&#92;{@code "content}&#92;{@code ": }&#92;{@code "Term Content}&#92;{@code "    }}{@code
- *                     """)
+ *                     .data("           }{&#92;&#92;&#92;{@code "content}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Term Content}&#92;&#92;&#92;{@code "    }}&#92;{@code n")
  *                     .build())
  *                 .build())
  *             .build(), CustomResourceOptions.builder()

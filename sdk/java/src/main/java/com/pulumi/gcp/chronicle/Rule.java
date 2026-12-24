@@ -48,23 +48,21 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Rule("example", RuleArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .deletionPolicy("DEFAULT")
- *             .text("""
- * rule test_rule { meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }
- *             """)
+ *             .text("rule test_rule }{{@code  meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }}&#92;{@code n")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -86,23 +84,21 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Rule("example", RuleArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .deletionPolicy("FORCE")
- *             .text("""
- * rule test_rule { meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }
- *             """)
+ *             .text("rule test_rule }{{@code  meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }}&#92;{@code n")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -127,13 +123,13 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var dataAccessScopeTest = new DataAccessScope("dataAccessScopeTest", DataAccessScopeArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var dataAccessScopeTest = new DataAccessScope("data_access_scope_test", DataAccessScopeArgs.builder()
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .dataAccessScopeId("scope-name")
@@ -147,13 +143,11 @@ import javax.annotation.Nullable;
  *             .location("us")
  *             .instance("00000000-0000-0000-0000-000000000000")
  *             .scope(googleChronicleDataAccessScope.get("dataAccessScopeTest").get("name"))
- *             .text("""
- * rule test_rule { meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }
- *             """)
+ *             .text("rule test_rule }{{@code  meta: events:  $userid = $e.principal.user.userid  match: $userid over 10m condition: $e }}&#92;{@code n")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

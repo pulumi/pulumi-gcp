@@ -177,7 +177,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var exampleFramework = new Framework("exampleFramework", FrameworkArgs.builder()
+ *         var exampleFramework = new Framework("example", FrameworkArgs.builder()
  *             .parent("organizations/123456789")
  *             .location("global")
  *             .frameworkId("example-framework")
@@ -195,7 +195,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleFrameworkDeployment = new FrameworkDeployment("exampleFrameworkDeployment", FrameworkDeploymentArgs.builder()
+ *         var exampleFrameworkDeployment = new FrameworkDeployment("example", FrameworkDeploymentArgs.builder()
  *             .parent("organizations/123456789")
  *             .location("global")
  *             .frameworkDeploymentId("example-deployment")
@@ -447,7 +447,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var exampleFramework = new Framework("exampleFramework", FrameworkArgs.builder()
+ *         var exampleFramework = new Framework("example", FrameworkArgs.builder()
  *             .parent(String.format("projects/%s", project.number()))
  *             .location("global")
  *             .frameworkId("example-framework")
@@ -465,7 +465,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleFrameworkDeployment = new FrameworkDeployment("exampleFrameworkDeployment", FrameworkDeploymentArgs.builder()
+ *         var exampleFrameworkDeployment = new FrameworkDeployment("example", FrameworkDeploymentArgs.builder()
  *             .parent(String.format("projects/%s", project.number()))
  *             .location("global")
  *             .frameworkDeploymentId("example-deployment")
@@ -621,7 +621,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleFrameworkDeployment = new FrameworkDeployment("exampleFrameworkDeployment", FrameworkDeploymentArgs.builder()
+ *         var exampleFrameworkDeployment = new FrameworkDeployment("example", FrameworkDeploymentArgs.builder()
  *             .parent("organizations/123456789")
  *             .location("global")
  *             .frameworkDeploymentId("example-deployment")
@@ -723,7 +723,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleFrameworkDeployment = new FrameworkDeployment("exampleFrameworkDeployment", FrameworkDeploymentArgs.builder()
+ *         var exampleFrameworkDeployment = new FrameworkDeployment("example", FrameworkDeploymentArgs.builder()
  *             .parent(String.format("projects/%s", project.number()))
  *             .location("global")
  *             .frameworkDeploymentId("example-deployment")
@@ -733,7 +733,7 @@ import javax.annotation.Nullable;
  *                 .majorRevisionId("1")
  *                 .build())
  *             .targetResourceConfig(FrameworkDeploymentTargetResourceConfigArgs.builder()
- *                 .existingTargetResource(application.applicationId().applyValue(_applicationId -> String.format("projects/%s/locations/us-central1/applications/%s", project.number(),_applicationId)))
+ *                 .existingTargetResource(application.applicationId().applyValue(_applicationId -> String.format("projects/%s/locations/us-central1/applications/%s", project.number(), _applicationId)))
  *                 .build())
  *             .cloudControlMetadatas(FrameworkDeploymentCloudControlMetadataArgs.builder()
  *                 .enforcementMode("DETECTIVE")
@@ -808,7 +808,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleFrameworkDeployment = new FrameworkDeployment("exampleFrameworkDeployment", FrameworkDeploymentArgs.builder()
+ *         var exampleFrameworkDeployment = new FrameworkDeployment("example", FrameworkDeploymentArgs.builder()
  *             .organization("123456789")
  *             .location("global")
  *             .frameworkDeploymentId("example-deployment")

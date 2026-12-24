@@ -84,7 +84,7 @@ import javax.annotation.Nullable;
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-bigquerydatatransfer.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var myDataset = new Dataset("myDataset", DatasetArgs.builder()
+ *         var myDataset = new Dataset("my_dataset", DatasetArgs.builder()
  *             .datasetId("my_dataset")
  *             .friendlyName("foo")
  *             .description("bar")
@@ -93,23 +93,23 @@ import javax.annotation.Nullable;
  *                 .dependsOn(permissions)
  *                 .build());
  * 
- *         var keyRing = new KeyRing("keyRing", KeyRingArgs.builder()
+ *         var keyRing = new KeyRing("key_ring", KeyRingArgs.builder()
  *             .name("example-keyring")
  *             .location("asia-northeast1")
  *             .build());
  * 
- *         var cryptoKey = new CryptoKey("cryptoKey", CryptoKeyArgs.builder()
+ *         var cryptoKey = new CryptoKey("crypto_key", CryptoKeyArgs.builder()
  *             .name("example-key")
  *             .keyRing(keyRing.id())
  *             .build());
  * 
- *         var bigqueryEncrypter = new CryptoKeyIAMMember("bigqueryEncrypter", CryptoKeyIAMMemberArgs.builder()
+ *         var bigqueryEncrypter = new CryptoKeyIAMMember("bigquery_encrypter", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(cryptoKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:bq-%s}{@literal @}{@code bigquery-encryption.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var queryConfig = new DataTransferConfig("queryConfig", DataTransferConfigArgs.builder()
+ *         var queryConfig = new DataTransferConfig("query_config", DataTransferConfigArgs.builder()
  *             .displayName("my-query")
  *             .location("asia-northeast1")
  *             .dataSourceId("scheduled_query")
@@ -170,37 +170,37 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var eventDriven = new Topic("eventDriven", TopicArgs.builder()
+ *         var eventDriven = new Topic("event_driven", TopicArgs.builder()
  *             .name("my-topic")
  *             .build());
  * 
- *         var eventDrivenSubscription = new Subscription("eventDrivenSubscription", SubscriptionArgs.builder()
+ *         var eventDrivenSubscription = new Subscription("event_driven", SubscriptionArgs.builder()
  *             .name("my-subscription")
  *             .topic(eventDriven.id())
  *             .build());
  * 
- *         var eventDrivenBucket = new Bucket("eventDrivenBucket", BucketArgs.builder()
+ *         var eventDrivenBucket = new Bucket("event_driven", BucketArgs.builder()
  *             .name("my-bucket")
  *             .location("US")
  *             .uniformBucketLevelAccess(true)
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var eventDrivenDataset = new Dataset("eventDrivenDataset", DatasetArgs.builder()
+ *         var eventDrivenDataset = new Dataset("event_driven", DatasetArgs.builder()
  *             .datasetId("my_dataset")
  *             .friendlyName("foo")
  *             .description("bar")
  *             .location("US")
  *             .build());
  * 
- *         var eventDrivenTable = new Table("eventDrivenTable", TableArgs.builder()
+ *         var eventDrivenTable = new Table("event_driven", TableArgs.builder()
  *             .deletionProtection(false)
  *             .datasetId(eventDrivenDataset.datasetId())
  *             .tableId("my_table")
  *             .schema("[}{&#92;{@code "name}&#92;{@code ":}&#92;{@code "name}&#92;{@code ",}&#92;{@code "type}&#92;{@code ":}&#92;{@code "STRING}&#92;{@code "}}{@code ]")
  *             .build());
  * 
- *         var eventDrivenConfig = new DataTransferConfig("eventDrivenConfig", DataTransferConfigArgs.builder()
+ *         var eventDrivenConfig = new DataTransferConfig("event_driven_config", DataTransferConfigArgs.builder()
  *             .displayName("my-event-driven-config")
  *             .location(eventDrivenDataset.location())
  *             .dataSourceId("google_cloud_storage")

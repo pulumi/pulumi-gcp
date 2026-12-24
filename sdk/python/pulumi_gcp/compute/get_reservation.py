@@ -298,7 +298,7 @@ def get_reservation(name: Optional[_builtins.str] = None,
         status=pulumi.get(__ret__, 'status'),
         zone=pulumi.get(__ret__, 'zone'))
 def get_reservation_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                           project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           project: pulumi.Input[Optional[_builtins.str]] = None,
                            zone: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetReservationResult]:
     """

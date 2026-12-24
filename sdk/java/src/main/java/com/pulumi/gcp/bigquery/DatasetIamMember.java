@@ -70,7 +70,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var datasetDataset = new Dataset("datasetDataset", DatasetArgs.builder()
+ *         var datasetDataset = new Dataset("dataset", DatasetArgs.builder()
  *             .datasetId("example_dataset")
  *             .build());
  * 
@@ -126,7 +126,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var datasetDataset = new Dataset("datasetDataset", DatasetArgs.builder()
+ *         var datasetDataset = new Dataset("dataset", DatasetArgs.builder()
  *             .datasetId("example_dataset")
  *             .build());
  * 
@@ -352,7 +352,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var datasetDataset = new Dataset("datasetDataset", DatasetArgs.builder()
+ *         var datasetDataset = new Dataset("dataset", DatasetArgs.builder()
  *             .datasetId("example_dataset")
  *             .build());
  * 
@@ -408,7 +408,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var datasetDataset = new Dataset("datasetDataset", DatasetArgs.builder()
+ *         var datasetDataset = new Dataset("dataset", DatasetArgs.builder()
  *             .datasetId("example_dataset")
  *             .build());
  * 

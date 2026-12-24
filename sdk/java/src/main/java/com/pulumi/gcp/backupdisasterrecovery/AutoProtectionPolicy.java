@@ -68,13 +68,13 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("bv-app")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
  *             .build());
  * 
- *         var myBackupPlan = new BackupPlan("myBackupPlan", BackupPlanArgs.builder()
+ *         var myBackupPlan = new BackupPlan("my_backup_plan", BackupPlanArgs.builder()
  *             .location("us-central1")
  *             .backupPlanId("bp-app")
  *             .resourceType("compute.googleapis.com/Instance")
@@ -151,13 +151,13 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myBackupVault = new BackupVault("myBackupVault", BackupVaultArgs.builder()
+ *         var myBackupVault = new BackupVault("my_backup_vault", BackupVaultArgs.builder()
  *             .location("us-central1")
  *             .backupVaultId("bv-app-update")
  *             .backupMinimumEnforcedRetentionDuration("100000s")
  *             .build());
  * 
- *         var instanceBackupPlan = new BackupPlan("instanceBackupPlan", BackupPlanArgs.builder()
+ *         var instanceBackupPlan = new BackupPlan("instance_backup_plan", BackupPlanArgs.builder()
  *             .location("us-central1")
  *             .backupPlanId("bp-app-update-vm")
  *             .resourceType("compute.googleapis.com/Instance")

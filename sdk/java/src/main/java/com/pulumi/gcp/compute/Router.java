@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var foobarNetwork = new Network("foobarNetwork", NetworkArgs.builder()
+ *         var foobarNetwork = new Network("foobar", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
@@ -179,7 +179,7 @@ import javax.annotation.Nullable;
  *             .network(network.selfLink())
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("hub")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))

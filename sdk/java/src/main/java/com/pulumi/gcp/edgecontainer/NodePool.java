@@ -93,7 +93,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultNodePool = new NodePool("defaultNodePool", NodePoolArgs.builder()
+ *         var defaultNodePool = new NodePool("default", NodePoolArgs.builder()
  *             .name("nodepool-1")
  *             .cluster(cluster.get("name"))
  *             .location("us-central1")

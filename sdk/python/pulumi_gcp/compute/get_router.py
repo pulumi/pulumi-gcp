@@ -228,8 +228,8 @@ def get_router(name: Optional[_builtins.str] = None,
         self_link=pulumi.get(__ret__, 'self_link'))
 def get_router_output(name: pulumi.Input[Optional[_builtins.str]] = None,
                       network: pulumi.Input[Optional[_builtins.str]] = None,
-                      project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                      region: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                      project: pulumi.Input[Optional[_builtins.str]] = None,
+                      region: pulumi.Input[Optional[_builtins.str]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRouterResult]:
     """
     Get a router within GCE from its name and VPC.

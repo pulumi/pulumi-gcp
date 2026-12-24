@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var myExadbVmCluster = new ExadbVmCluster("myExadbVmCluster", ExadbVmClusterArgs.builder()
+ *         var myExadbVmCluster = new ExadbVmCluster("my_exadb_vm_cluster", ExadbVmClusterArgs.builder()
  *             .exadbVmClusterId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("europe-west2")
@@ -145,7 +145,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var myExadbVmCluster = new ExadbVmCluster("myExadbVmCluster", ExadbVmClusterArgs.builder()
+ *         var myExadbVmCluster = new ExadbVmCluster("my_exadb_vm_cluster", ExadbVmClusterArgs.builder()
  *             .exadbVmClusterId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("europe-west2")

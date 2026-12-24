@@ -73,12 +73,12 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("new")
  *             .project("my-project")
  *             .build());
  * 
- *         var myVmcluster = new CloudVmCluster("myVmcluster", CloudVmClusterArgs.builder()
+ *         var myVmcluster = new CloudVmCluster("my_vmcluster", CloudVmClusterArgs.builder()
  *             .cloudVmClusterId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("us-east4")
@@ -144,7 +144,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var myVmcluster = new CloudVmCluster("myVmcluster", CloudVmClusterArgs.builder()
+ *         var myVmcluster = new CloudVmCluster("my_vmcluster", CloudVmClusterArgs.builder()
  *             .cloudVmClusterId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("europe-west2")
@@ -209,7 +209,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var myVmcluster = new CloudVmCluster("myVmcluster", CloudVmClusterArgs.builder()
+ *         var myVmcluster = new CloudVmCluster("my_vmcluster", CloudVmClusterArgs.builder()
  *             .cloudVmClusterId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("europe-west2")
@@ -281,7 +281,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("new")
  *             .project("my-project")
  *             .build());
@@ -292,7 +292,7 @@ import javax.annotation.Nullable;
  *             .cloudExadataInfrastructure(cloudExadataInfrastructures.cloudExadataInfrastructureId())
  *             .build());
  * 
- *         var myVmcluster = new CloudVmCluster("myVmcluster", CloudVmClusterArgs.builder()
+ *         var myVmcluster = new CloudVmCluster("my_vmcluster", CloudVmClusterArgs.builder()
  *             .cloudVmClusterId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("us-east4")
@@ -391,7 +391,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(true)
  *             .build());
  * 
- *         var exascaleConfig = new CloudExadataInfrastructureExascaleConfig("exascaleConfig", CloudExadataInfrastructureExascaleConfigArgs.builder()
+ *         var exascaleConfig = new CloudExadataInfrastructureExascaleConfig("exascale_config", CloudExadataInfrastructureExascaleConfigArgs.builder()
  *             .cloudExadataInfrastructure(infra.cloudExadataInfrastructureId())
  *             .location("us-east4")
  *             .project("my-project")
@@ -414,7 +414,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(exascaleConfig)
  *                 .build());
  * 
- *         final var default = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
+ *         final var default_ = ComputeFunctions.getNetwork(GetNetworkArgs.builder()
  *             .name("new")
  *             .project("my-project")
  *             .build());
@@ -425,7 +425,7 @@ import javax.annotation.Nullable;
  *             .cloudExadataInfrastructure(infra.cloudExadataInfrastructureId())
  *             .build());
  * 
- *         var myVmcluster = new CloudVmCluster("myVmcluster", CloudVmClusterArgs.builder()
+ *         var myVmcluster = new CloudVmCluster("my_vmcluster", CloudVmClusterArgs.builder()
  *             .cloudVmClusterId("my-instance")
  *             .displayName("my-instance displayname")
  *             .location("us-east4")

@@ -72,7 +72,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var a3Dws = new RegionInstanceTemplate("a3Dws", RegionInstanceTemplateArgs.builder()
+ *         var a3Dws = new RegionInstanceTemplate("a3_dws", RegionInstanceTemplateArgs.builder()
  *             .name("a3-dws")
  *             .region("us-central1")
  *             .description("This template is used to create a mig instance that is compatible with DWS resize requests.")
@@ -113,7 +113,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var a3DwsRegionInstanceGroupManager = new RegionInstanceGroupManager("a3DwsRegionInstanceGroupManager", RegionInstanceGroupManagerArgs.builder()
+ *         var a3DwsRegionInstanceGroupManager = new RegionInstanceGroupManager("a3_dws", RegionInstanceGroupManagerArgs.builder()
  *             .name("a3-dws")
  *             .baseInstanceName("a3-dws")
  *             .region("us-central1")
@@ -139,7 +139,7 @@ import javax.annotation.Nullable;
  *             .waitForInstances(false)
  *             .build());
  * 
- *         var a3ResizeRequest = new RegionResizeRequest("a3ResizeRequest", RegionResizeRequestArgs.builder()
+ *         var a3ResizeRequest = new RegionResizeRequest("a3_resize_request", RegionResizeRequestArgs.builder()
  *             .name("a3-dws")
  *             .instanceGroupManager(a3DwsRegionInstanceGroupManager.name())
  *             .region("us-central1")

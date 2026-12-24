@@ -65,7 +65,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var keyRing = new KeyRingIAMPolicy("keyRing", KeyRingIAMPolicyArgs.builder()
+ *         var keyRing = new KeyRingIAMPolicy("key_ring", KeyRingIAMPolicyArgs.builder()
  *             .keyRingId(keyring.id())
  *             .policyData(admin.policyData())
  *             .build());
@@ -122,7 +122,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var keyRing = new KeyRingIAMPolicy("keyRing", KeyRingIAMPolicyArgs.builder()
+ *         var keyRing = new KeyRingIAMPolicy("key_ring", KeyRingIAMPolicyArgs.builder()
  *             .keyRingId(keyring.id())
  *             .policyData(admin.policyData())
  *             .build());
@@ -156,7 +156,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMBinding("keyRing", KeyRingIAMBindingArgs.builder()
+ *         var keyRing = new KeyRingIAMBinding("key_ring", KeyRingIAMBindingArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -192,7 +192,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMBinding("keyRing", KeyRingIAMBindingArgs.builder()
+ *         var keyRing = new KeyRingIAMBinding("key_ring", KeyRingIAMBindingArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -232,7 +232,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMMember("keyRing", KeyRingIAMMemberArgs.builder()
+ *         var keyRing = new KeyRingIAMMember("key_ring", KeyRingIAMMemberArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .member("user:jane}{@literal @}{@code example.com")
@@ -268,7 +268,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMMember("keyRing", KeyRingIAMMemberArgs.builder()
+ *         var keyRing = new KeyRingIAMMember("key_ring", KeyRingIAMMemberArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .member("user:jane}{@literal @}{@code example.com")
@@ -308,7 +308,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMBinding("keyRing", KeyRingIAMBindingArgs.builder()
+ *         var keyRing = new KeyRingIAMBinding("key_ring", KeyRingIAMBindingArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -344,7 +344,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMBinding("keyRing", KeyRingIAMBindingArgs.builder()
+ *         var keyRing = new KeyRingIAMBinding("key_ring", KeyRingIAMBindingArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -384,7 +384,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMMember("keyRing", KeyRingIAMMemberArgs.builder()
+ *         var keyRing = new KeyRingIAMMember("key_ring", KeyRingIAMMemberArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .member("user:jane}{@literal @}{@code example.com")
@@ -420,7 +420,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var keyRing = new KeyRingIAMMember("keyRing", KeyRingIAMMemberArgs.builder()
+ *         var keyRing = new KeyRingIAMMember("key_ring", KeyRingIAMMemberArgs.builder()
  *             .keyRingId("your-key-ring-id")
  *             .role("roles/cloudkms.admin")
  *             .member("user:jane}{@literal @}{@code example.com")

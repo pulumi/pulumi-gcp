@@ -57,7 +57,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var exampleService = new Service("exampleService", ServiceArgs.builder()
+ *         var exampleService = new Service("example", ServiceArgs.builder()
  *             .serviceId("example-service")
  *             .namespace(example.id())
  *             .metadata(Map.ofEntries(

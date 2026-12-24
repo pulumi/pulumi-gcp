@@ -47,7 +47,7 @@ public final class Cloudfunctionsv2Functions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .location("us-central1")
      *             .build());
@@ -90,7 +90,7 @@ public final class Cloudfunctionsv2Functions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .location("us-central1")
      *             .build());
@@ -133,7 +133,7 @@ public final class Cloudfunctionsv2Functions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .location("us-central1")
      *             .build());
@@ -176,7 +176,7 @@ public final class Cloudfunctionsv2Functions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .location("us-central1")
      *             .build());
@@ -219,7 +219,7 @@ public final class Cloudfunctionsv2Functions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var my-function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
+     *         final var my_function = Cloudfunctionsv2Functions.getFunction(GetFunctionArgs.builder()
      *             .name("function")
      *             .location("us-central1")
      *             .build());

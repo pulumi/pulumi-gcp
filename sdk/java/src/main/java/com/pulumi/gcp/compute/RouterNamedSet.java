@@ -63,12 +63,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myNetwork = new Network("myNetwork", NetworkArgs.builder()
+ *         var myNetwork = new Network("my_network", NetworkArgs.builder()
  *             .name("my-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var myRouter = new Router("myRouter", RouterArgs.builder()
+ *         var myRouter = new Router("my_router", RouterArgs.builder()
  *             .name("my-router")
  *             .network(myNetwork.name())
  *             .region("us-central1")
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var myPrefixSet = new RouterNamedSet("myPrefixSet", RouterNamedSetArgs.builder()
+ *         var myPrefixSet = new RouterNamedSet("my_prefix_set", RouterNamedSetArgs.builder()
  *             .name("prefix-set-name")
  *             .router(myRouter.name())
  *             .region(myRouter.region())
@@ -97,7 +97,7 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var myRoutePolicy = new RouterRoutePolicy("myRoutePolicy", RouterRoutePolicyArgs.builder()
+ *         var myRoutePolicy = new RouterRoutePolicy("my_route_policy", RouterRoutePolicyArgs.builder()
  *             .name("policy-name")
  *             .router(myRouter.name())
  *             .region(myRouter.region())
@@ -158,7 +158,7 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var prefixSet = new RouterNamedSet("prefixSet", RouterNamedSetArgs.builder()
+ *         var prefixSet = new RouterNamedSet("prefix_set", RouterNamedSetArgs.builder()
  *             .name("my-prefix-set")
  *             .router(router.name())
  *             .region("us-central1")
@@ -221,7 +221,7 @@ import javax.annotation.Nullable;
  *             .region("us-central1")
  *             .build());
  * 
- *         var communitySet = new RouterNamedSet("communitySet", RouterNamedSetArgs.builder()
+ *         var communitySet = new RouterNamedSet("community_set", RouterNamedSetArgs.builder()
  *             .name("my-community-set")
  *             .router(router.name())
  *             .region("us-central1")

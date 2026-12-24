@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         //## Include these blocks only once per project if you are starting from scratch ###
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .project("my-project-name")
  *             .accountId("firebase-app-hosting-compute")
  *             .displayName("Firebase App Hosting compute service account")
@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *             .service("firebaseapphosting.googleapis.com")
  *             .build());
  * 
- *         var exampleAppHostingBackend = new AppHostingBackend("exampleAppHostingBackend", AppHostingBackendArgs.builder()
+ *         var exampleAppHostingBackend = new AppHostingBackend("example", AppHostingBackendArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .backendId("mini")
@@ -97,7 +97,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var appHostingSaRunner = new IAMMember("appHostingSaRunner", IAMMemberArgs.builder()
+ *         var appHostingSaRunner = new IAMMember("app_hosting_sa_runner", IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/firebaseapphosting.computeRunner")
  *             .member(serviceAccount.member())
@@ -144,7 +144,7 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) {
  *         //## Include these blocks only once per project if you are starting from scratch ###
- *         var serviceAccount = new Account("serviceAccount", AccountArgs.builder()
+ *         var serviceAccount = new Account("service_account", AccountArgs.builder()
  *             .project("my-project-name")
  *             .accountId("firebase-app-hosting-compute")
  *             .displayName("Firebase App Hosting compute service account")
@@ -156,7 +156,7 @@ import javax.annotation.Nullable;
  *             .service("firebaseapphosting.googleapis.com")
  *             .build());
  * 
- *         var exampleAppHostingBackend = new AppHostingBackend("exampleAppHostingBackend", AppHostingBackendArgs.builder()
+ *         var exampleAppHostingBackend = new AppHostingBackend("example", AppHostingBackendArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .backendId("full")
@@ -182,7 +182,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var appHostingSaRunner = new IAMMember("appHostingSaRunner", IAMMemberArgs.builder()
+ *         var appHostingSaRunner = new IAMMember("app_hosting_sa_runner", IAMMemberArgs.builder()
  *             .project("my-project-name")
  *             .role("roles/firebaseapphosting.computeRunner")
  *             .member(serviceAccount.member())
@@ -236,7 +236,7 @@ import javax.annotation.Nullable;
  *             .service("developerconnect.googleapis.com")
  *             .build());
  * 
- *         var exampleAppHostingBackend = new AppHostingBackend("exampleAppHostingBackend", AppHostingBackendArgs.builder()
+ *         var exampleAppHostingBackend = new AppHostingBackend("example", AppHostingBackendArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .backendId("mini")

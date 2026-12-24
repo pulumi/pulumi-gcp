@@ -152,7 +152,7 @@ import javax.annotation.Nullable;
  *             .password(pwd.get("result"))
  *             .build());
  * 
- *         var sourceConnectionProfile = new ConnectionProfile("sourceConnectionProfile", ConnectionProfileArgs.builder()
+ *         var sourceConnectionProfile = new ConnectionProfile("source_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Source connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("source-profile")
@@ -187,13 +187,13 @@ import javax.annotation.Nullable;
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-datastream.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var keyUser = new CryptoKeyIAMMember("keyUser", CryptoKeyIAMMemberArgs.builder()
+ *         var keyUser = new CryptoKeyIAMMember("key_user", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("kms-name")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-datastream.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var destinationConnectionProfile = new ConnectionProfile("destinationConnectionProfile", ConnectionProfileArgs.builder()
+ *         var destinationConnectionProfile = new ConnectionProfile("destination_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("destination-profile")
@@ -1065,7 +1065,7 @@ import javax.annotation.Nullable;
  *             .location("us-central1")
  *             .build());
  * 
- *         var destinationConnectionProfile2 = new ConnectionProfile("destinationConnectionProfile2", ConnectionProfileArgs.builder()
+ *         var destinationConnectionProfile2 = new ConnectionProfile("destination_connection_profile2", ConnectionProfileArgs.builder()
  *             .displayName("Connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("dest-profile")
@@ -1117,7 +1117,7 @@ import javax.annotation.Nullable;
  *             .password(pwd.get("result"))
  *             .build());
  * 
- *         var sourceConnectionProfile = new ConnectionProfile("sourceConnectionProfile", ConnectionProfileArgs.builder()
+ *         var sourceConnectionProfile = new ConnectionProfile("source_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Source connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("source-profile")
@@ -1266,7 +1266,7 @@ import javax.annotation.Nullable;
  *             .password(pwd.get("result"))
  *             .build());
  * 
- *         var sourceConnectionProfile = new ConnectionProfile("sourceConnectionProfile", ConnectionProfileArgs.builder()
+ *         var sourceConnectionProfile = new ConnectionProfile("source_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Source connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("source-profile")
@@ -1280,13 +1280,13 @@ import javax.annotation.Nullable;
  *         final var bqSa = BigqueryFunctions.getDefaultServiceAccount(GetDefaultServiceAccountArgs.builder()
  *             .build());
  * 
- *         var bigqueryKeyUser = new CryptoKeyIAMMember("bigqueryKeyUser", CryptoKeyIAMMemberArgs.builder()
+ *         var bigqueryKeyUser = new CryptoKeyIAMMember("bigquery_key_user", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("bigquery-kms-name")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:%s", bqSa.email()))
  *             .build());
  * 
- *         var destinationConnectionProfile = new ConnectionProfile("destinationConnectionProfile", ConnectionProfileArgs.builder()
+ *         var destinationConnectionProfile = new ConnectionProfile("destination_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("destination-profile")
@@ -1394,7 +1394,7 @@ import javax.annotation.Nullable;
  *             .deletionPolicy("DELETE")
  *             .build());
  * 
- *         var wait60Seconds = new Sleep("wait60Seconds", SleepArgs.builder()
+ *         var wait60Seconds = new Sleep("wait_60_seconds", SleepArgs.builder()
  *             .createDuration("60s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(cross_project_dataset)
@@ -1408,7 +1408,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(wait60Seconds)
  *                 .build());
  * 
- *         var datastreamBigqueryAdmin = new IAMMember("datastreamBigqueryAdmin", IAMMemberArgs.builder()
+ *         var datastreamBigqueryAdmin = new IAMMember("datastream_bigquery_admin", IAMMemberArgs.builder()
  *             .project(cross_project_dataset.projectId())
  *             .role("roles/bigquery.admin")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-datastream.iam.gserviceaccount.com", project.number()))
@@ -1465,7 +1465,7 @@ import javax.annotation.Nullable;
  *             .password(pwd.get("result"))
  *             .build());
  * 
- *         var sourceConnectionProfile = new ConnectionProfile("sourceConnectionProfile", ConnectionProfileArgs.builder()
+ *         var sourceConnectionProfile = new ConnectionProfile("source_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Source connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("source-profile")
@@ -1476,7 +1476,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var destinationConnectionProfile = new ConnectionProfile("destinationConnectionProfile", ConnectionProfileArgs.builder()
+ *         var destinationConnectionProfile = new ConnectionProfile("destination_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("destination-profile")
@@ -1615,7 +1615,7 @@ import javax.annotation.Nullable;
  *             .password(pwd.get("result"))
  *             .build());
  * 
- *         var sourceConnectionProfile = new ConnectionProfile("sourceConnectionProfile", ConnectionProfileArgs.builder()
+ *         var sourceConnectionProfile = new ConnectionProfile("source_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Source connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("source-profile")
@@ -1626,7 +1626,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var destinationConnectionProfile = new ConnectionProfile("destinationConnectionProfile", ConnectionProfileArgs.builder()
+ *         var destinationConnectionProfile = new ConnectionProfile("destination_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("destination-profile")
@@ -1769,13 +1769,13 @@ import javax.annotation.Nullable;
  *             .password(pwd.get("result"))
  *             .build());
  * 
- *         var blmtBucket = new Bucket("blmtBucket", BucketArgs.builder()
+ *         var blmtBucket = new Bucket("blmt_bucket", BucketArgs.builder()
  *             .name("blmt-bucket")
  *             .location("us-central1")
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var blmtConnection = new Connection("blmtConnection", ConnectionArgs.builder()
+ *         var blmtConnection = new Connection("blmt_connection", ConnectionArgs.builder()
  *             .project(project.projectId())
  *             .location("us-central1")
  *             .connectionId("blmt-connection")
@@ -1785,13 +1785,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var blmtConnectionBucketAdmin = new BucketIAMMember("blmtConnectionBucketAdmin", BucketIAMMemberArgs.builder()
+ *         var blmtConnectionBucketAdmin = new BucketIAMMember("blmt_connection_bucket_admin", BucketIAMMemberArgs.builder()
  *             .bucket(blmtBucket.name())
  *             .role("roles/storage.admin")
  *             .member(blmtConnection.cloudResource().applyValue(_cloudResource -> String.format("serviceAccount:%s", _cloudResource.serviceAccountId())))
  *             .build());
  * 
- *         var sourceConnectionProfile = new ConnectionProfile("sourceConnectionProfile", ConnectionProfileArgs.builder()
+ *         var sourceConnectionProfile = new ConnectionProfile("source_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Source connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("blmt-source-profile")
@@ -1802,7 +1802,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var destinationConnectionProfile = new ConnectionProfile("destinationConnectionProfile", ConnectionProfileArgs.builder()
+ *         var destinationConnectionProfile = new ConnectionProfile("destination_connection_profile", ConnectionProfileArgs.builder()
  *             .displayName("Connection profile")
  *             .location("us-central1")
  *             .connectionProfileId("blmt-destination-profile")
@@ -1833,7 +1833,7 @@ import javax.annotation.Nullable;
  *                             var project = values.t1;
  *                             var location = values.t2;
  *                             var connectionId = values.t3;
- *                             return String.format("%s.%s.%s", project,location,connectionId);
+ *                             return String.format("%s.%s.%s", project, location, connectionId);
  *                         }))
  *                         .fileFormat("PARQUET")
  *                         .tableFormat("ICEBERG")

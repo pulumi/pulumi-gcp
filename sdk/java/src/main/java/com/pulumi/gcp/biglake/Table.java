@@ -74,13 +74,13 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var metadataFolder = new BucketObject("metadataFolder", BucketObjectArgs.builder()
+ *         var metadataFolder = new BucketObject("metadata_folder", BucketObjectArgs.builder()
  *             .name("metadata/")
  *             .content(" ")
  *             .bucket(bucket.name())
  *             .build());
  * 
- *         var dataFolder = new BucketObject("dataFolder", BucketObjectArgs.builder()
+ *         var dataFolder = new BucketObject("data_folder", BucketObjectArgs.builder()
  *             .name("data/")
  *             .content(" ")
  *             .bucket(bucket.name())
@@ -94,7 +94,7 @@ import javax.annotation.Nullable;
  *                 .locationUri(Output.tuple(bucket.name(), metadataFolder.name()).applyValue(values -> }{{@code
  *                     var bucketName = values.t1;
  *                     var metadataFolderName = values.t2;
- *                     return String.format("gs://%s/%s", bucketName,metadataFolderName);
+ *                     return String.format("gs://%s/%s", bucketName, metadataFolderName);
  *                 }}{@code ))
  *                 .parameters(Map.of("owner", "Alex"))
  *                 .build())
@@ -110,7 +110,7 @@ import javax.annotation.Nullable;
  *                     .locationUri(Output.tuple(bucket.name(), dataFolder.name()).applyValue(values -> }{{@code
  *                         var bucketName = values.t1;
  *                         var dataFolderName = values.t2;
- *                         return String.format("gs://%s/%s", bucketName,dataFolderName);
+ *                         return String.format("gs://%s/%s", bucketName, dataFolderName);
  *                     }}{@code ))
  *                     .inputFormat("org.apache.hadoop.mapred.SequenceFileInputFormat")
  *                     .outputFormat("org.apache.hadoop.hive.ql.io.HiveSequenceFileOutputFormat")

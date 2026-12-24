@@ -85,7 +85,7 @@ import javax.annotation.Nullable;
  *             .canIpForward(true)
  *             .build());
  * 
- *         var tplInstanceFromTemplate = new InstanceFromTemplate("tplInstanceFromTemplate", InstanceFromTemplateArgs.builder()
+ *         var tplInstanceFromTemplate = new InstanceFromTemplate("tpl", InstanceFromTemplateArgs.builder()
  *             .name("instance-from-template")
  *             .zone("us-central1-a")
  *             .sourceInstanceTemplate(tpl.selfLinkUnique())

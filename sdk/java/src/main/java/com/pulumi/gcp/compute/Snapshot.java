@@ -195,7 +195,7 @@ import javax.annotation.Nullable;
  *             .zone("us-central1-a")
  *             .build());
  * 
- *         var instantSnapshot = new InstantSnapshot("instantSnapshot", InstantSnapshotArgs.builder()
+ *         var instantSnapshot = new InstantSnapshot("instant_snapshot", InstantSnapshotArgs.builder()
  *             .name("my-instant-snapshot")
  *             .sourceDisk(persistent.selfLink())
  *             .zone(persistent.zone())

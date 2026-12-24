@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultRegionSslCertificate = new RegionSslCertificate("defaultRegionSslCertificate", RegionSslCertificateArgs.builder()
+ *         var defaultRegionSslCertificate = new RegionSslCertificate("default", RegionSslCertificateArgs.builder()
  *             .region("us-central1")
  *             .name("my-certificate")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
@@ -77,7 +77,7 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .region("us-central1")
  *             .name("http-health-check")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -85,7 +85,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .region("us-central1")
  *             .name("backend-service")
  *             .protocol("HTTP")
@@ -94,7 +94,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultRegionHealthCheck.id())
  *             .build());
  * 
- *         var defaultRegionUrlMap = new RegionUrlMap("defaultRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var defaultRegionUrlMap = new RegionUrlMap("default", RegionUrlMapArgs.builder()
  *             .region("us-central1")
  *             .name("url-map")
  *             .description("a description")
@@ -163,7 +163,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultRegionSslCertificate = new RegionSslCertificate("defaultRegionSslCertificate", RegionSslCertificateArgs.builder()
+ *         var defaultRegionSslCertificate = new RegionSslCertificate("default", RegionSslCertificateArgs.builder()
  *             .region("us-central1")
  *             .name("my-certificate")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
@@ -174,7 +174,7 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .region("us-central1")
  *             .name("http-health-check")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -182,7 +182,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .region("us-central1")
  *             .name("backend-service")
  *             .portName("http")
@@ -192,7 +192,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultRegionHealthCheck.id())
  *             .build());
  * 
- *         var defaultRegionUrlMap = new RegionUrlMap("defaultRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var defaultRegionUrlMap = new RegionUrlMap("default", RegionUrlMapArgs.builder()
  *             .region("us-central1")
  *             .name("url-map")
  *             .description("a description")
@@ -275,7 +275,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var defaultTrustConfig = new TrustConfig("defaultTrustConfig", TrustConfigArgs.builder()
+ *         var defaultTrustConfig = new TrustConfig("default", TrustConfigArgs.builder()
  *             .location("us-central1")
  *             .name("my-trust-config")
  *             .description("sample description for trust config")
@@ -294,18 +294,18 @@ import javax.annotation.Nullable;
  *             .labels(Map.of("foo", "bar"))
  *             .build());
  * 
- *         var defaultServerTlsPolicy = new ServerTlsPolicy("defaultServerTlsPolicy", ServerTlsPolicyArgs.builder()
+ *         var defaultServerTlsPolicy = new ServerTlsPolicy("default", ServerTlsPolicyArgs.builder()
  *             .location("us-central1")
  *             .name("my-tls-policy")
  *             .description("my description")
  *             .allowOpen(false)
  *             .mtlsPolicy(ServerTlsPolicyMtlsPolicyArgs.builder()
  *                 .clientValidationMode("REJECT_INVALID")
- *                 .clientValidationTrustConfig(defaultTrustConfig.name().applyValue(_name -> String.format("projects/%s/locations/us-central1/trustConfigs/%s", project.number(),_name)))
+ *                 .clientValidationTrustConfig(defaultTrustConfig.name().applyValue(_name -> String.format("projects/%s/locations/us-central1/trustConfigs/%s", project.number(), _name)))
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionSslCertificate = new RegionSslCertificate("defaultRegionSslCertificate", RegionSslCertificateArgs.builder()
+ *         var defaultRegionSslCertificate = new RegionSslCertificate("default", RegionSslCertificateArgs.builder()
  *             .region("us-central1")
  *             .name("my-certificate")
  *             .privateKey(StdFunctions.file(FileArgs.builder()
@@ -316,7 +316,7 @@ import javax.annotation.Nullable;
  *                 .build()).result())
  *             .build());
  * 
- *         var defaultRegionHealthCheck = new RegionHealthCheck("defaultRegionHealthCheck", RegionHealthCheckArgs.builder()
+ *         var defaultRegionHealthCheck = new RegionHealthCheck("default", RegionHealthCheckArgs.builder()
  *             .region("us-central1")
  *             .name("http-health-check")
  *             .checkIntervalSec(1)
@@ -326,7 +326,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .region("us-central1")
  *             .name("backend-service")
  *             .portName("http")
@@ -336,7 +336,7 @@ import javax.annotation.Nullable;
  *             .healthChecks(defaultRegionHealthCheck.id())
  *             .build());
  * 
- *         var defaultRegionUrlMap = new RegionUrlMap("defaultRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var defaultRegionUrlMap = new RegionUrlMap("default", RegionUrlMapArgs.builder()
  *             .region("us-central1")
  *             .name("url-map")
  *             .description("a description")
@@ -401,7 +401,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultCertificate = new Certificate("defaultCertificate", CertificateArgs.builder()
+ *         var defaultCertificate = new Certificate("default", CertificateArgs.builder()
  *             .name("my-certificate")
  *             .location("us-central1")
  *             .selfManaged(CertificateSelfManagedArgs.builder()
@@ -414,7 +414,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultRegionBackendService = new RegionBackendService("defaultRegionBackendService", RegionBackendServiceArgs.builder()
+ *         var defaultRegionBackendService = new RegionBackendService("default", RegionBackendServiceArgs.builder()
  *             .name("backend-service")
  *             .region("us-central1")
  *             .protocol("HTTPS")
@@ -422,7 +422,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("INTERNAL_MANAGED")
  *             .build());
  * 
- *         var defaultRegionUrlMap = new RegionUrlMap("defaultRegionUrlMap", RegionUrlMapArgs.builder()
+ *         var defaultRegionUrlMap = new RegionUrlMap("default", RegionUrlMapArgs.builder()
  *             .name("url-map")
  *             .defaultService(defaultRegionBackendService.id())
  *             .region("us-central1")

@@ -53,12 +53,12 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new AnalystAgentPersona("example", AnalystAgentPersonaArgs.builder()
  *             .project("1111111111111")
  *             .location("us")
@@ -85,9 +85,7 @@ import javax.annotation.Nullable;
  *             .skills(AnalystAgentPersonaSkillArgs.builder()
  *                 .skillId("finance_analysis_skill")
  *                 .description("Skill for finance analysis")
- *                 .content("""
- * # Finance Analysis
- * Analyze financial data.                """)
+ *                 .content("# Finance Analysis}&#92;{@code nAnalyze financial data.")
  *                 .build())
  *             .mathRenderingMode("MATH_RENDERING_MODE_LATEX")
  *             .webSearchConfig(AnalystAgentPersonaWebSearchConfigArgs.builder()
@@ -95,8 +93,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -156,18 +154,18 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var bqDs = new Dataset("bqDs", DatasetArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var bqDs = new Dataset("bq_ds", DatasetArgs.builder()
  *             .datasetId("dataset_id")
  *             .location("US")
  *             .build());
  * 
- *         var bqTbl = new Table("bqTbl", TableArgs.builder()
+ *         var bqTbl = new Table("bq_tbl", TableArgs.builder()
  *             .datasetId(bqDs.datasetId())
  *             .tableId("table")
  *             .deletionProtection(false)
@@ -214,11 +212,11 @@ import javax.annotation.Nullable;
  *                         .modelDescription("Sample BQ dataset model description")
  *                         .useRag(false)
  *                         .bigqueryResource(AnalystAgentPersonaArtifactExampleResourceBigqueryResourceArgs.builder()
- *                             .bigqueryDataset(Output.tuple(bqDs.project(), bqDs.datasetId()).applyValue(values -> {
+ *                             .bigqueryDataset(Output.tuple(bqDs.project(), bqDs.datasetId()).applyValue(values -> }{{@code
  *                                 var project = values.t1;
  *                                 var datasetId = values.t2;
- *                                 return String.format("projects/%s/datasets/%s", project,datasetId);
- *                             }))
+ *                                 return String.format("projects/%s/datasets/%s", project, datasetId);
+ *                             }}{@code ))
  *                             .build())
  *                         .build())
  *                     .build(),
@@ -228,11 +226,11 @@ import javax.annotation.Nullable;
  *                         .modelDescription("Sample GCS model description")
  *                         .useRag(false)
  *                         .googleCloudStorageResource(AnalystAgentPersonaArtifactExampleResourceGoogleCloudStorageResourceArgs.builder()
- *                             .googleCloudStorageObject(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
+ *                             .googleCloudStorageObject(Output.tuple(bucket.name(), object.name()).applyValue(values -> }{{@code
  *                                 var bucketName = values.t1;
  *                                 var objectName = values.t2;
- *                                 return String.format("gs://%s/%s", bucketName,objectName);
- *                             }))
+ *                                 return String.format("gs://%s/%s", bucketName, objectName);
+ *                             }}{@code ))
  *                             .fileExtensionRestrictions("txt")
  *                             .build())
  *                         .build())
@@ -259,11 +257,11 @@ import javax.annotation.Nullable;
  *                                 .modelDescription("Sample doc BQ description")
  *                                 .useRag(false)
  *                                 .bigqueryResource(AnalystAgentPersonaArtifactsConfigDocumentGenerationOptionsDocumentExampleResourceBigqueryResourceArgs.builder()
- *                                     .bigqueryDataset(Output.tuple(bqDs.project(), bqDs.datasetId()).applyValue(values -> {
+ *                                     .bigqueryDataset(Output.tuple(bqDs.project(), bqDs.datasetId()).applyValue(values -> }{{@code
  *                                         var project = values.t1;
  *                                         var datasetId = values.t2;
- *                                         return String.format("projects/%s/datasets/%s", project,datasetId);
- *                                     }))
+ *                                         return String.format("projects/%s/datasets/%s", project, datasetId);
+ *                                     }}{@code ))
  *                                     .build())
  *                                 .build())
  *                             .build())
@@ -333,12 +331,12 @@ import javax.annotation.Nullable;
  *                     .modelDescription("BigQuery table resource description")
  *                     .useRag(false)
  *                     .bigqueryResource(AnalystAgentPersonaResourceBigqueryResourceArgs.builder()
- *                         .bigqueryTable(Output.tuple(bqDs.project(), bqDs.datasetId(), bqTbl.tableId()).applyValue(values -> {
+ *                         .bigqueryTable(Output.tuple(bqDs.project(), bqDs.datasetId(), bqTbl.tableId()).applyValue(values -> }{{@code
  *                             var project = values.t1;
  *                             var datasetId = values.t2;
  *                             var tableId = values.t3;
- *                             return String.format("projects/%s/datasets/%s/tables/%s", project,datasetId,tableId);
- *                         }))
+ *                             return String.format("projects/%s/datasets/%s/tables/%s", project, datasetId, tableId);
+ *                         }}{@code ))
  *                         .build())
  *                     .build(),
  *                 AnalystAgentPersonaResourceArgs.builder()
@@ -346,20 +344,18 @@ import javax.annotation.Nullable;
  *                     .modelDescription("GCS resource description")
  *                     .useRag(false)
  *                     .googleCloudStorageResource(AnalystAgentPersonaResourceGoogleCloudStorageResourceArgs.builder()
- *                         .googleCloudStorageObject(Output.tuple(bucket.name(), object.name()).applyValue(values -> {
+ *                         .googleCloudStorageObject(Output.tuple(bucket.name(), object.name()).applyValue(values -> }{{@code
  *                             var bucketName = values.t1;
  *                             var objectName = values.t2;
- *                             return String.format("gs://%s/%s", bucketName,objectName);
- *                         }))
+ *                             return String.format("gs://%s/%s", bucketName, objectName);
+ *                         }}{@code ))
  *                         .fileExtensionRestrictions("txt")
  *                         .build())
  *                     .build())
  *             .skills(AnalystAgentPersonaSkillArgs.builder()
  *                 .skillId("finance_analysis_skill")
  *                 .description("Skill for finance analysis")
- *                 .content("""
- * # Finance Analysis
- * Analyze financial data.                """)
+ *                 .content("# Finance Analysis}&#92;{@code nAnalyze financial data.")
  *                 .references(AnalystAgentPersonaSkillReferenceArgs.builder()
  *                     .referenceId("ref_1")
  *                     .content("Reference content for skill")
@@ -381,8 +377,8 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

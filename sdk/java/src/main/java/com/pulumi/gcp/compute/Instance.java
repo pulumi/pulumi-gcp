@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *             .displayName("Custom SA for VM Instance")
  *             .build());
  * 
- *         var defaultInstance = new Instance("defaultInstance", InstanceArgs.builder()
+ *         var defaultInstance = new Instance("default", InstanceArgs.builder()
  *             .networkInterfaces(InstanceNetworkInterfaceArgs.builder()
  *                 .accessConfigs(InstanceNetworkInterfaceAccessConfigArgs.builder()
  *                     .build())
@@ -149,7 +149,7 @@ import javax.annotation.Nullable;
  *             .displayName("Custom SA for VM Instance")
  *             .build());
  * 
- *         var confidentialInstance = new Instance("confidentialInstance", InstanceArgs.builder()
+ *         var confidentialInstance = new Instance("confidential_instance", InstanceArgs.builder()
  *             .networkInterfaces(InstanceNetworkInterfaceArgs.builder()
  *                 .accessConfigs(InstanceNetworkInterfaceAccessConfigArgs.builder()
  *                     .build())

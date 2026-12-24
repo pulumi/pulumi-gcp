@@ -85,7 +85,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var ragCorpus = new AiRagCorpus("ragCorpus", AiRagCorpusArgs.builder()
+ *         var ragCorpus = new AiRagCorpus("rag_corpus", AiRagCorpusArgs.builder()
  *             .displayName("rag-corpus-file")
  *             .region("europe-west4")
  *             .vectorDbConfig(AiRagCorpusVectorDbConfigArgs.builder()
@@ -116,7 +116,7 @@ import javax.annotation.Nullable;
  * 
  *         // The RAG Engine service agent is created on first use of RAG Engine, so grant it
  *         // access after the RagCorpus exists.
- *         var ragServiceAgent = new BucketIAMMember("ragServiceAgent", BucketIAMMemberArgs.builder()
+ *         var ragServiceAgent = new BucketIAMMember("rag_service_agent", BucketIAMMemberArgs.builder()
  *             .bucket(bucket.name())
  *             .role("roles/storage.objectViewer")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-vertex-rag.iam.gserviceaccount.com", project.number()))
@@ -131,7 +131,7 @@ import javax.annotation.Nullable;
  *                 .uris(Output.tuple(bucket.name(), file.name()).applyValue(values -> }{{@code
  *                     var bucketName = values.t1;
  *                     var fileName = values.t2;
- *                     return String.format("gs://%s/%s", bucketName,fileName);
+ *                     return String.format("gs://%s/%s", bucketName, fileName);
  *                 }}{@code ))
  *                 .build())
  *             .build(), CustomResourceOptions.builder()
@@ -192,7 +192,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var ragCorpus = new AiRagCorpus("ragCorpus", AiRagCorpusArgs.builder()
+ *         var ragCorpus = new AiRagCorpus("rag_corpus", AiRagCorpusArgs.builder()
  *             .displayName("rag-corpus-file-full")
  *             .region("europe-west4")
  *             .vectorDbConfig(AiRagCorpusVectorDbConfigArgs.builder()
@@ -223,7 +223,7 @@ import javax.annotation.Nullable;
  * 
  *         // The RAG Engine service agent is created on first use of RAG Engine, so grant it
  *         // access after the RagCorpus exists.
- *         var ragServiceAgent = new BucketIAMMember("ragServiceAgent", BucketIAMMemberArgs.builder()
+ *         var ragServiceAgent = new BucketIAMMember("rag_service_agent", BucketIAMMemberArgs.builder()
  *             .bucket(bucket.name())
  *             .role("roles/storage.objectViewer")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-vertex-rag.iam.gserviceaccount.com", project.number()))
@@ -238,7 +238,7 @@ import javax.annotation.Nullable;
  *                 .uris(Output.tuple(bucket.name(), file.name()).applyValue(values -> }{{@code
  *                     var bucketName = values.t1;
  *                     var fileName = values.t2;
- *                     return String.format("gs://%s/%s", bucketName,fileName);
+ *                     return String.format("gs://%s/%s", bucketName, fileName);
  *                 }}{@code ))
  *                 .build())
  *             .ragFileParsingConfig(AiRagFileRagFileParsingConfigArgs.builder()
@@ -313,7 +313,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var layoutParser = new DocumentAiProcessor("layoutParser", DocumentAiProcessorArgs.builder()
+ *         var layoutParser = new DocumentAiProcessor("layout_parser", DocumentAiProcessorArgs.builder()
  *             .location("eu")
  *             .displayName("rag-layout-parser")
  *             .type("LAYOUT_PARSER_PROCESSOR")
@@ -322,7 +322,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var ragCorpus = new AiRagCorpus("ragCorpus", AiRagCorpusArgs.builder()
+ *         var ragCorpus = new AiRagCorpus("rag_corpus", AiRagCorpusArgs.builder()
  *             .displayName("rag-corpus-file-layout")
  *             .region("europe-west4")
  *             .vectorDbConfig(AiRagCorpusVectorDbConfigArgs.builder()
@@ -354,7 +354,7 @@ import javax.annotation.Nullable;
  * 
  *         // The RAG Engine service agent is created on first use of RAG Engine, so grant it
  *         // access after the RagCorpus exists.
- *         var ragServiceAgent = new BucketIAMMember("ragServiceAgent", BucketIAMMemberArgs.builder()
+ *         var ragServiceAgent = new BucketIAMMember("rag_service_agent", BucketIAMMemberArgs.builder()
  *             .bucket(bucket.name())
  *             .role("roles/storage.objectViewer")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-vertex-rag.iam.gserviceaccount.com", project.number()))
@@ -362,7 +362,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(ragCorpus)
  *                 .build());
  * 
- *         var ragServiceAgentDocumentAi = new IAMMember("ragServiceAgentDocumentAi", IAMMemberArgs.builder()
+ *         var ragServiceAgentDocumentAi = new IAMMember("rag_service_agent_document_ai", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/documentai.apiUser")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-vertex-rag.iam.gserviceaccount.com", project.number()))
@@ -377,7 +377,7 @@ import javax.annotation.Nullable;
  *                 .uris(Output.tuple(bucket.name(), file.name()).applyValue(values -> }{{@code
  *                     var bucketName = values.t1;
  *                     var fileName = values.t2;
- *                     return String.format("gs://%s/%s", bucketName,fileName);
+ *                     return String.format("gs://%s/%s", bucketName, fileName);
  *                 }}{@code ))
  *                 .build())
  *             .ragFileParsingConfig(AiRagFileRagFileParsingConfigArgs.builder()
@@ -425,7 +425,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var ragCorpus = new AiRagCorpus("ragCorpus", AiRagCorpusArgs.builder()
+ *         var ragCorpus = new AiRagCorpus("rag_corpus", AiRagCorpusArgs.builder()
  *             .displayName("rag-corpus-drive")
  *             .region("europe-west4")
  *             .build());

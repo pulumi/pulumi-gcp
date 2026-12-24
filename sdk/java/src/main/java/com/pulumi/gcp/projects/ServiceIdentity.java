@@ -63,12 +63,12 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var hcSa = new ServiceIdentity("hcSa", ServiceIdentityArgs.builder()
+ *         var hcSa = new ServiceIdentity("hc_sa", ServiceIdentityArgs.builder()
  *             .project(project.projectId())
  *             .service("healthcare.googleapis.com")
  *             .build());
  * 
- *         var hcSaBqJobuser = new IAMMember("hcSaBqJobuser", IAMMemberArgs.builder()
+ *         var hcSaBqJobuser = new IAMMember("hc_sa_bq_jobuser", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/bigquery.jobUser")
  *             .member(hcSa.member())

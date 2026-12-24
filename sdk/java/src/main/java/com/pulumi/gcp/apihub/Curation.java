@@ -48,7 +48,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var apihubCurationBasic = new Curation("apihubCurationBasic", CurationArgs.builder()
+ *         var apihubCurationBasic = new Curation("apihub_curation_basic", CurationArgs.builder()
  *             .location("us-central1")
  *             .curationId("test")
  *             .project("apihub-terraform")

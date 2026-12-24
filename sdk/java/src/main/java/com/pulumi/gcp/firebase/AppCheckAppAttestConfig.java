@@ -63,13 +63,13 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for App Check to recognize the new app
  *         // If your app already exists, you don't have to wait 30 seconds.
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var defaultAppCheckAppAttestConfig = new AppCheckAppAttestConfig("defaultAppCheckAppAttestConfig", AppCheckAppAttestConfigArgs.builder()
+ *         var defaultAppCheckAppAttestConfig = new AppCheckAppAttestConfig("default", AppCheckAppAttestConfigArgs.builder()
  *             .project("my-project-name")
  *             .appId(default_.appId())
  *             .build(), CustomResourceOptions.builder()
@@ -119,13 +119,13 @@ import javax.annotation.Nullable;
  * 
  *         // It takes a while for App Check to recognize the new app
  *         // If your app already exists, you don't have to wait 30 seconds.
- *         var wait30s = new Sleep("wait30s", SleepArgs.builder()
+ *         var wait30s = new Sleep("wait_30s", SleepArgs.builder()
  *             .createDuration("30s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(default_)
  *                 .build());
  * 
- *         var defaultAppCheckAppAttestConfig = new AppCheckAppAttestConfig("defaultAppCheckAppAttestConfig", AppCheckAppAttestConfigArgs.builder()
+ *         var defaultAppCheckAppAttestConfig = new AppCheckAppAttestConfig("default", AppCheckAppAttestConfigArgs.builder()
  *             .project("my-project-name")
  *             .appId(default_.appId())
  *             .tokenTtl("7200s")

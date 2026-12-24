@@ -87,7 +87,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var nodePool = new NodePool("nodePool", NodePoolArgs.builder()
+ *         var nodePool = new NodePool("node_pool", NodePoolArgs.builder()
  *             .name("nodepool-1")
  *             .cluster(cluster.name())
  *             .location("us-central1")
@@ -102,7 +102,7 @@ import javax.annotation.Nullable;
  *         var default_ = new VpnConnection("default", VpnConnectionArgs.builder()
  *             .name("vpn-connection-1")
  *             .location("us-central1")
- *             .cluster(cluster.name().applyValue(_name -> String.format("projects/%s/locations/us-east1/clusters/%s", project.number(),_name)))
+ *             .cluster(cluster.name().applyValue(_name -> String.format("projects/%s/locations/us-east1/clusters/%s", project.number(), _name)))
  *             .vpc(vpc.name())
  *             .enableHighAvailability(true)
  *             .labels(Map.ofEntries(

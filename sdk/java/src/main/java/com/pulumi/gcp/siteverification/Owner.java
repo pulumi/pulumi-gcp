@@ -103,7 +103,7 @@ import javax.annotation.Nullable;
  *             .bucket(bucket.name())
  *             .build());
  * 
- *         var publicRule = new ObjectAccessControl("publicRule", ObjectAccessControlArgs.builder()
+ *         var publicRule = new ObjectAccessControl("public_rule", ObjectAccessControlArgs.builder()
  *             .bucket(bucket.name())
  *             .object(object.name())
  *             .role("READER")
@@ -118,7 +118,7 @@ import javax.annotation.Nullable;
  *             .verificationMethod(token.applyValue(_token -> _token.verificationMethod()))
  *             .build());
  * 
- *         var exampleOwner = new Owner("exampleOwner", OwnerArgs.builder()
+ *         var exampleOwner = new Owner("example", OwnerArgs.builder()
  *             .webResourceId(example.id())
  *             .email("user}{@literal @}{@code example.com")
  *             .build());

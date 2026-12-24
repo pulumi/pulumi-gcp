@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var multicastDomain = new MulticastDomain("multicastDomain", MulticastDomainArgs.builder()
+ *         var multicastDomain = new MulticastDomain("multicast_domain", MulticastDomainArgs.builder()
  *             .multicastDomainId("test-domain-mpa")
  *             .location("global")
  *             .adminNetwork(network.id())
@@ -75,13 +75,13 @@ import javax.annotation.Nullable;
  *                 .dependsOn(network)
  *                 .build());
  * 
- *         var multicastDomainActivation = new MulticastDomainActivation("multicastDomainActivation", MulticastDomainActivationArgs.builder()
+ *         var multicastDomainActivation = new MulticastDomainActivation("multicast_domain_activation", MulticastDomainActivationArgs.builder()
  *             .multicastDomainActivationId("test-domain-activation-mpa")
  *             .location("us-central1-b")
  *             .multicastDomain(multicastDomain.id())
  *             .build());
  * 
- *         var mpaTest = new MulticastProducerAssociation("mpaTest", MulticastProducerAssociationArgs.builder()
+ *         var mpaTest = new MulticastProducerAssociation("mpa_test", MulticastProducerAssociationArgs.builder()
  *             .multicastProducerAssociationId("test-producer-association-mpa")
  *             .location("us-central1-b")
  *             .network(network.id())

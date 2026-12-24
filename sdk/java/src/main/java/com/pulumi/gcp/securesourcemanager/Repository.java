@@ -131,14 +131,14 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var ssmP4saDlpReader = new IAMMember("ssmP4saDlpReader", IAMMemberArgs.builder()
+ *         var ssmP4saDlpReader = new IAMMember("ssm_p4sa_dlp_reader", IAMMemberArgs.builder()
  *             .project(project.projectId())
  *             .role("roles/dlp.inspectTemplatesReader")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-sourcemanager.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
  *         // IAM permissions can take time to propagate
- *         var wait120Seconds = new Sleep("wait120Seconds", SleepArgs.builder()
+ *         var wait120Seconds = new Sleep("wait_120_seconds", SleepArgs.builder()
  *             .createDuration("120s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(ssmP4saDlpReader)

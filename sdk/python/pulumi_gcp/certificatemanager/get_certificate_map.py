@@ -181,7 +181,7 @@ def get_certificate_map(name: Optional[_builtins.str] = None,
         pulumi_labels=pulumi.get(__ret__, 'pulumi_labels'),
         update_time=pulumi.get(__ret__, 'update_time'))
 def get_certificate_map_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                               project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                               project: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCertificateMapResult]:
     """
     Get info about a Google Certificate Manager Certificate Map resource.

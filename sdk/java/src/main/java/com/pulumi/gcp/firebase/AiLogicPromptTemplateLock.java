@@ -45,30 +45,25 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var basic = new AiLogicPromptTemplate("basic", AiLogicPromptTemplateArgs.builder()
  *             .location("global")
  *             .templateId("lock-template")
- *             .templateString("""
- * ---
- * model: googleai/gemini-1.5-flash
- * ---
- * Hello World
- *             """)
+ *             .templateString("---}&#92;{@code nmodel: googleai/gemini-1.5-flash}&#92;{@code n---}&#92;{@code nHello World}&#92;{@code n")
  *             .build());
  * 
- *         var basicLock = new AiLogicPromptTemplateLock("basicLock", AiLogicPromptTemplateLockArgs.builder()
+ *         var basicLock = new AiLogicPromptTemplateLock("basic_lock", AiLogicPromptTemplateLockArgs.builder()
  *             .location(basic.location())
  *             .templateId(basic.templateId())
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -92,31 +87,26 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
- *         var globalOnly = new AiLogicPromptTemplate("globalOnly", AiLogicPromptTemplateArgs.builder()
+ *     public static void stack(Context ctx) }{{@code
+ *         var globalOnly = new AiLogicPromptTemplate("global_only", AiLogicPromptTemplateArgs.builder()
  *             .location("global")
  *             .templateId("global-only-lock-template")
- *             .templateString("""
- * ---
- * model: googleai/gemini-1.5-flash
- * ---
- * Hello World
- *             """)
+ *             .templateString("---}&#92;{@code nmodel: googleai/gemini-1.5-flash}&#92;{@code n---}&#92;{@code nHello World}&#92;{@code n")
  *             .build());
  * 
- *         var globalOnlyLock = new AiLogicPromptTemplateLock("globalOnlyLock", AiLogicPromptTemplateLockArgs.builder()
+ *         var globalOnlyLock = new AiLogicPromptTemplateLock("global_only_lock", AiLogicPromptTemplateLockArgs.builder()
  *             .location(globalOnly.location())
  *             .templateId(globalOnly.templateId())
  *             .regionalPropagationDisabled(true)
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

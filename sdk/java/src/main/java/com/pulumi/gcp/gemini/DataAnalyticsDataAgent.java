@@ -253,7 +253,7 @@ import javax.annotation.Nullable;
  *                                 var project = values.t1;
  *                                 var datasetId = values.t2;
  *                                 var tableId = values.t3;
- *                                 return String.format("%s.%s.%s", project,datasetId,tableId);
+ *                                 return String.format("%s.%s.%s", project, datasetId, tableId);
  *                             }}{@code ))
  *                             .paths("order_id")
  *                             .build())
@@ -262,7 +262,7 @@ import javax.annotation.Nullable;
  *                                 var project = values.t1;
  *                                 var datasetId = values.t2;
  *                                 var tableId = values.t3;
- *                                 return String.format("%s.%s.%s", project,datasetId,tableId);
+ *                                 return String.format("%s.%s.%s", project, datasetId, tableId);
  *                             }}{@code ))
  *                             .paths("order_total")
  *                             .build())
@@ -317,7 +317,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var kmsIam = new CryptoKeyIAMMember("kmsIam", CryptoKeyIAMMemberArgs.builder()
+ *         var kmsIam = new CryptoKeyIAMMember("kms_iam", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("kms-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-geminidataanalytics.iam.gserviceaccount.com", project.number()))

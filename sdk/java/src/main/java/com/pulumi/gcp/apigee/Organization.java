@@ -62,11 +62,11 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -74,7 +74,7 @@ import javax.annotation.Nullable;
  *             .network(apigeeNetwork.id())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
@@ -214,11 +214,11 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -226,28 +226,28 @@ import javax.annotation.Nullable;
  *             .network(apigeeNetwork.id())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
  *             .build());
  * 
- *         var apigeeKeyring = new KeyRing("apigeeKeyring", KeyRingArgs.builder()
+ *         var apigeeKeyring = new KeyRing("apigee_keyring", KeyRingArgs.builder()
  *             .name("apigee-keyring")
  *             .location("us-central1")
  *             .build());
  * 
- *         var apigeeKey = new CryptoKey("apigeeKey", CryptoKeyArgs.builder()
+ *         var apigeeKey = new CryptoKey("apigee_key", CryptoKeyArgs.builder()
  *             .name("apigee-key")
  *             .keyRing(apigeeKeyring.id())
  *             .build());
  * 
- *         var apigeeSa = new ServiceIdentity("apigeeSa", ServiceIdentityArgs.builder()
+ *         var apigeeSa = new ServiceIdentity("apigee_sa", ServiceIdentityArgs.builder()
  *             .project(project.get("projectId"))
  *             .service(apigee.get("service"))
  *             .build());
  * 
- *         var apigeeSaKeyuser = new CryptoKeyIAMMember("apigeeSaKeyuser", CryptoKeyIAMMemberArgs.builder()
+ *         var apigeeSaKeyuser = new CryptoKeyIAMMember("apigee_sa_keyuser", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(apigeeKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(apigeeSa.member())
@@ -307,22 +307,22 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeKeyring = new KeyRing("apigeeKeyring", KeyRingArgs.builder()
+ *         var apigeeKeyring = new KeyRing("apigee_keyring", KeyRingArgs.builder()
  *             .name("apigee-keyring")
  *             .location("us-central1")
  *             .build());
  * 
- *         var apigeeKey = new CryptoKey("apigeeKey", CryptoKeyArgs.builder()
+ *         var apigeeKey = new CryptoKey("apigee_key", CryptoKeyArgs.builder()
  *             .name("apigee-key")
  *             .keyRing(apigeeKeyring.id())
  *             .build());
  * 
- *         var apigeeSa = new ServiceIdentity("apigeeSa", ServiceIdentityArgs.builder()
+ *         var apigeeSa = new ServiceIdentity("apigee_sa", ServiceIdentityArgs.builder()
  *             .project(project.get("projectId"))
  *             .service(apigee.get("service"))
  *             .build());
  * 
- *         var apigeeSaKeyuser = new CryptoKeyIAMMember("apigeeSaKeyuser", CryptoKeyIAMMemberArgs.builder()
+ *         var apigeeSaKeyuser = new CryptoKeyIAMMember("apigee_sa_keyuser", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId(apigeeKey.id())
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(apigeeSa.member())

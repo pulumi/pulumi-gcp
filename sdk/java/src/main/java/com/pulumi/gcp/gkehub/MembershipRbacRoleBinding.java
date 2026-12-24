@@ -86,7 +86,7 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var membershipRbacRoleBinding = new MembershipRbacRoleBinding("membershipRbacRoleBinding", MembershipRbacRoleBindingArgs.builder()
+ *         var membershipRbacRoleBinding = new MembershipRbacRoleBinding("membership_rbac_role_binding", MembershipRbacRoleBindingArgs.builder()
  *             .membershipRbacRoleBindingId("tf-test-membership-rbac-role-binding_88987")
  *             .membershipId(membership.membershipId())
  *             .user(String.format("service-%s}{@literal @}{@code gcp-sa-anthossupport.iam.gserviceaccount.com", project.number()))

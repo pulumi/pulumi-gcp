@@ -44,35 +44,20 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Schema("example", SchemaArgs.builder()
  *             .name("example-schema")
  *             .type("AVRO")
- *             .definition("""
- * {
- *   "type" : "record",
- *   "name" : "Avro",
- *   "fields" : [
- *     {
- *       "name" : "StringField",
- *       "type" : "string"
- *     },
- *     {
- *       "name" : "IntField",
- *       "type" : "int"
- *     }
- *   ]
- * }
- *             """)
+ *             .definition("}{&#92;{@code n  }&#92;{@code "type}&#92;{@code " : }&#92;{@code "record}&#92;{@code ",}&#92;{@code n  }&#92;{@code "name}&#92;{@code " : }&#92;{@code "Avro}&#92;{@code ",}&#92;{@code n  }&#92;{@code "fields}&#92;{@code " : [}&#92;{@code n    }{&#92;{@code n      }&#92;{@code "name}&#92;{@code " : }&#92;{@code "StringField}&#92;{@code ",}&#92;{@code n      }&#92;{@code "type}&#92;{@code " : }&#92;{@code "string}&#92;{@code "}&#92;{@code n    }}{@code ,}&#92;{@code n    }{&#92;{@code n      }&#92;{@code "name}&#92;{@code " : }&#92;{@code "IntField}&#92;{@code ",}&#92;{@code n      }&#92;{@code "type}&#92;{@code " : }&#92;{@code "int}&#92;{@code "}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 
@@ -98,26 +83,19 @@ import javax.annotation.Nullable;
  * import java.nio.file.Files;
  * import java.nio.file.Paths;
  * 
- * public class App {
- *     public static void main(String[] args) {
+ * public class App }{{@code
+ *     public static void main(String[] args) }{{@code
  *         Pulumi.run(App::stack);
- *     }
+ *     }}{@code
  * 
- *     public static void stack(Context ctx) {
+ *     public static void stack(Context ctx) }{{@code
  *         var example = new Schema("example", SchemaArgs.builder()
  *             .name("example")
  *             .type("PROTOCOL_BUFFER")
- *             .definition("""
- * syntax = "proto3";
- * message Results {
- * string message_request = 1;
- * string message_response = 2;
- * string timestamp_request = 3;
- * string timestamp_response = 4;
- * }            """)
+ *             .definition("syntax = }&#92;{@code "proto3}&#92;{@code ";}&#92;{@code nmessage Results }{&#92;{@code nstring message_request = 1;}&#92;{@code nstring message_response = 2;}&#92;{@code nstring timestamp_request = 3;}&#92;{@code nstring timestamp_response = 4;}&#92;{@code n}}{@code ")
  *             .build());
  * 
- *         var exampleTopic = new Topic("exampleTopic", TopicArgs.builder()
+ *         var exampleTopic = new Topic("example", TopicArgs.builder()
  *             .name("example-topic")
  *             .schemaSettings(TopicSchemaSettingsArgs.builder()
  *                 .schema("projects/my-project-name/schemas/example")
@@ -127,8 +105,8 @@ import javax.annotation.Nullable;
  *                 .dependsOn(example)
  *                 .build());
  * 
- *     }
- * }
+ *     }}{@code
+ * }}{@code
  * }
  * </pre>
  * 

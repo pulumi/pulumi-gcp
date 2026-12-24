@@ -137,7 +137,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var basicTestCase = new CxTestCase("basicTestCase", CxTestCaseArgs.builder()
+ *         var basicTestCase = new CxTestCase("basic_test_case", CxTestCaseArgs.builder()
  *             .parent(agent.id())
  *             .displayName("MyTestCase")
  *             .tags("#tag1")

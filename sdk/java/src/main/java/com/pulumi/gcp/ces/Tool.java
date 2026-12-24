@@ -81,7 +81,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolClientFunctionBasic = new Tool("cesToolClientFunctionBasic", ToolArgs.builder()
+ *         var cesToolClientFunctionBasic = new Tool("ces_tool_client_function_basic", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.name())
  *             .toolId("ces_tool_basic1")
@@ -257,7 +257,7 @@ import javax.annotation.Nullable;
  *             .createAdvancedSiteSearch(false)
  *             .build());
  * 
- *         var basicSearchEngine = new SearchEngine("basicSearchEngine", SearchEngineArgs.builder()
+ *         var basicSearchEngine = new SearchEngine("basic", SearchEngineArgs.builder()
  *             .engineId("tool_engine_id")
  *             .collectionId("default_collection")
  *             .location(basic.location())
@@ -276,7 +276,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolDataStoreToolEngineSourceBasic = new Tool("cesToolDataStoreToolEngineSourceBasic", ToolArgs.builder()
+ *         var cesToolDataStoreToolEngineSourceBasic = new Tool("ces_tool_data_store_tool_engine_source_basic", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.name())
  *             .toolId("ces_tool_basic2")
@@ -386,7 +386,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolGoogleSearchToolBasic = new Tool("cesToolGoogleSearchToolBasic", ToolArgs.builder()
+ *         var cesToolGoogleSearchToolBasic = new Tool("ces_tool_google_search_tool_basic", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.name())
  *             .toolId("ces_tool_basic3")
@@ -448,7 +448,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolPythonFunctionBasic = new Tool("cesToolPythonFunctionBasic", ToolArgs.builder()
+ *         var cesToolPythonFunctionBasic = new Tool("ces_tool_python_function_basic", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.name())
  *             .toolId("ces_tool_basic4")
@@ -504,7 +504,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var targetAgent = new Agent("targetAgent", AgentArgs.builder()
+ *         var targetAgent = new Agent("target_agent", AgentArgs.builder()
  *             .agentId("target-agent")
  *             .location("us")
  *             .app(my_app.appId())
@@ -514,7 +514,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolAgentBasic = new Tool("cesToolAgentBasic", ToolArgs.builder()
+ *         var cesToolAgentBasic = new Tool("ces_tool_agent_basic", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.name())
  *             .toolId("ces_tool_basic5")
@@ -526,7 +526,7 @@ import javax.annotation.Nullable;
  *                     var project = values.t1;
  *                     var appId = values.t2;
  *                     var agentId = values.t3;
- *                     return String.format("projects/%s/locations/us/apps/%s/agents/%s", project,appId,agentId);
+ *                     return String.format("projects/%s/locations/us/apps/%s/agents/%s", project, appId, agentId);
  *                 }))
  *                 .build())
  *             .build());
@@ -573,7 +573,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolFileSearchBasic = new Tool("cesToolFileSearchBasic", ToolArgs.builder()
+ *         var cesToolFileSearchBasic = new Tool("ces_tool_file_search_basic", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.name())
  *             .toolId("ces_tool_basic6")
@@ -632,7 +632,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var cesToolWidgetBasic = new Tool("cesToolWidgetBasic", ToolArgs.builder()
+ *         var cesToolWidgetBasic = new Tool("ces_tool_widget_basic", ToolArgs.builder()
  *             .location("us")
  *             .app(my_app.name())
  *             .toolId("ces_tool_basic7")

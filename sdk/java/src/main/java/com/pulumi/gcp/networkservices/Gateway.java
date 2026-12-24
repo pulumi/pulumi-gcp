@@ -155,13 +155,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("my-network")
  *             .routingMode("REGIONAL")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("my-subnetwork-name")
  *             .purpose("PRIVATE")
  *             .ipCidrRange("10.128.0.0/20")
@@ -179,12 +179,12 @@ import javax.annotation.Nullable;
  *             .role("ACTIVE")
  *             .build());
  * 
- *         var defaultGatewaySecurityPolicy = new GatewaySecurityPolicy("defaultGatewaySecurityPolicy", GatewaySecurityPolicyArgs.builder()
+ *         var defaultGatewaySecurityPolicy = new GatewaySecurityPolicy("default", GatewaySecurityPolicyArgs.builder()
  *             .name("my-policy-name")
  *             .location("us-central1")
  *             .build());
  * 
- *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("defaultGatewaySecurityPolicyRule", GatewaySecurityPolicyRuleArgs.builder()
+ *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("default", GatewaySecurityPolicyRuleArgs.builder()
  *             .name("my-policyrule-name")
  *             .location("us-central1")
  *             .gatewaySecurityPolicy(defaultGatewaySecurityPolicy.name())
@@ -194,7 +194,7 @@ import javax.annotation.Nullable;
  *             .basicProfile("ALLOW")
  *             .build());
  * 
- *         var defaultGateway = new Gateway("defaultGateway", GatewayArgs.builder()
+ *         var defaultGateway = new Gateway("default", GatewayArgs.builder()
  *             .name("my-gateway1")
  *             .location("us-central1")
  *             .addresses("10.128.0.99")
@@ -266,13 +266,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultNetwork = new Network("defaultNetwork", NetworkArgs.builder()
+ *         var defaultNetwork = new Network("default", NetworkArgs.builder()
  *             .name("my-network")
  *             .routingMode("REGIONAL")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("my-subnetwork-name")
  *             .purpose("PRIVATE")
  *             .ipCidrRange("10.128.0.0/20")
@@ -290,12 +290,12 @@ import javax.annotation.Nullable;
  *             .role("ACTIVE")
  *             .build());
  * 
- *         var defaultGatewaySecurityPolicy = new GatewaySecurityPolicy("defaultGatewaySecurityPolicy", GatewaySecurityPolicyArgs.builder()
+ *         var defaultGatewaySecurityPolicy = new GatewaySecurityPolicy("default", GatewaySecurityPolicyArgs.builder()
  *             .name("my-policy-name")
  *             .location("us-south1")
  *             .build());
  * 
- *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("defaultGatewaySecurityPolicyRule", GatewaySecurityPolicyRuleArgs.builder()
+ *         var defaultGatewaySecurityPolicyRule = new GatewaySecurityPolicyRule("default", GatewaySecurityPolicyRuleArgs.builder()
  *             .name("my-policyrule-name")
  *             .location("us-south1")
  *             .gatewaySecurityPolicy(defaultGatewaySecurityPolicy.name())
@@ -305,7 +305,7 @@ import javax.annotation.Nullable;
  *             .basicProfile("ALLOW")
  *             .build());
  * 
- *         var defaultGateway = new Gateway("defaultGateway", GatewayArgs.builder()
+ *         var defaultGateway = new Gateway("default", GatewayArgs.builder()
  *             .name("my-gateway1")
  *             .location("us-south1")
  *             .addresses("10.128.0.99")

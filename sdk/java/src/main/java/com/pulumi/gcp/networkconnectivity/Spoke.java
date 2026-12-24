@@ -68,7 +68,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("hub1")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))
@@ -132,13 +132,13 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("hub1-spoke")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))
  *             .build());
  * 
- *         var defaultGroup = new Group("defaultGroup", GroupArgs.builder()
+ *         var defaultGroup = new Group("default_group", GroupArgs.builder()
  *             .hub(basicHub.id())
  *             .name("default")
  *             .description("A sample hub group")
@@ -236,7 +236,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("tf-test-hub_58845")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))
@@ -308,7 +308,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("basic-hub1")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))
@@ -331,7 +331,7 @@ import javax.annotation.Nullable;
  *             .network(network.id())
  *             .build());
  * 
- *         var externalVpnGw = new ExternalVpnGateway("externalVpnGw", ExternalVpnGatewayArgs.builder()
+ *         var externalVpnGw = new ExternalVpnGateway("external_vpn_gw", ExternalVpnGatewayArgs.builder()
  *             .name("external-vpn-gateway")
  *             .redundancyType("SINGLE_IP_INTERNALLY_REDUNDANT")
  *             .description("An externally managed VPN gateway")
@@ -372,7 +372,7 @@ import javax.annotation.Nullable;
  *             .vpnGatewayInterface(1)
  *             .build());
  * 
- *         var routerInterface1 = new RouterInterface("routerInterface1", RouterInterfaceArgs.builder()
+ *         var routerInterface1 = new RouterInterface("router_interface1", RouterInterfaceArgs.builder()
  *             .name("router-interface1")
  *             .router(router.name())
  *             .region("us-central1")
@@ -380,7 +380,7 @@ import javax.annotation.Nullable;
  *             .vpnTunnel(tunnel1.name())
  *             .build());
  * 
- *         var routerPeer1 = new RouterPeer("routerPeer1", RouterPeerArgs.builder()
+ *         var routerPeer1 = new RouterPeer("router_peer1", RouterPeerArgs.builder()
  *             .name("router-peer1")
  *             .router(router.name())
  *             .region("us-central1")
@@ -390,7 +390,7 @@ import javax.annotation.Nullable;
  *             .interface_(routerInterface1.name())
  *             .build());
  * 
- *         var routerInterface2 = new RouterInterface("routerInterface2", RouterInterfaceArgs.builder()
+ *         var routerInterface2 = new RouterInterface("router_interface2", RouterInterfaceArgs.builder()
  *             .name("router-interface2")
  *             .router(router.name())
  *             .region("us-central1")
@@ -398,7 +398,7 @@ import javax.annotation.Nullable;
  *             .vpnTunnel(tunnel2.name())
  *             .build());
  * 
- *         var routerPeer2 = new RouterPeer("routerPeer2", RouterPeerArgs.builder()
+ *         var routerPeer2 = new RouterPeer("router_peer2", RouterPeerArgs.builder()
  *             .name("router-peer2")
  *             .router(router.name())
  *             .region("us-central1")
@@ -408,7 +408,7 @@ import javax.annotation.Nullable;
  *             .interface_(routerInterface2.name())
  *             .build());
  * 
- *         var tunnel1Spoke = new Spoke("tunnel1Spoke", SpokeArgs.builder()
+ *         var tunnel1Spoke = new Spoke("tunnel1", SpokeArgs.builder()
  *             .name("vpn-tunnel-1-spoke")
  *             .location("us-central1")
  *             .description("A sample spoke with a linked VPN Tunnel")
@@ -421,7 +421,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var tunnel2Spoke = new Spoke("tunnel2Spoke", SpokeArgs.builder()
+ *         var tunnel2Spoke = new Spoke("tunnel2", SpokeArgs.builder()
  *             .name("vpn-tunnel-2-spoke")
  *             .location("us-central1")
  *             .description("A sample spoke with a linked VPN Tunnel")
@@ -473,7 +473,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("basic-hub1")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))
@@ -574,11 +574,11 @@ import javax.annotation.Nullable;
  *             .reservedPeeringRanges(address.name())
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("hub-basic")
  *             .build());
  * 
- *         var linkedVpcSpoke = new Spoke("linkedVpcSpoke", SpokeArgs.builder()
+ *         var linkedVpcSpoke = new Spoke("linked_vpc_spoke", SpokeArgs.builder()
  *             .name("vpc-spoke")
  *             .location("global")
  *             .hub(basicHub.id())
@@ -646,12 +646,12 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var starHub = new Hub("starHub", HubArgs.builder()
+ *         var starHub = new Hub("star_hub", HubArgs.builder()
  *             .name("hub-basic")
  *             .presetTopology("STAR")
  *             .build());
  * 
- *         var centerGroup = new Group("centerGroup", GroupArgs.builder()
+ *         var centerGroup = new Group("center_group", GroupArgs.builder()
  *             .name("center")
  *             .hub(starHub.id())
  *             .autoAccept(GroupAutoAcceptArgs.builder()
@@ -712,7 +712,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("hub1")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))
@@ -781,7 +781,7 @@ import javax.annotation.Nullable;
  *             .network(network.selfLink())
  *             .build());
  * 
- *         var basicHub = new Hub("basicHub", HubArgs.builder()
+ *         var basicHub = new Hub("basic_hub", HubArgs.builder()
  *             .name("hub")
  *             .description("A sample hub")
  *             .labels(Map.of("label-two", "value-one"))

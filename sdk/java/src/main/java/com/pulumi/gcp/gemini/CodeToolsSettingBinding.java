@@ -69,7 +69,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleCodeToolsSettingBinding = new CodeToolsSettingBinding("exampleCodeToolsSettingBinding", CodeToolsSettingBindingArgs.builder()
+ *         var exampleCodeToolsSettingBinding = new CodeToolsSettingBinding("example", CodeToolsSettingBindingArgs.builder()
  *             .codeToolsSettingId(basic.get("codeToolsSettingId"))
  *             .settingBindingId("ls-tf1b1")
  *             .location("global")

@@ -58,7 +58,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var osconfigSa = new ServiceIdentity("osconfigSa", ServiceIdentityArgs.builder()
+ *         var osconfigSa = new ServiceIdentity("osconfig_sa", ServiceIdentityArgs.builder()
  *             .organization("123456789")
  *             .service("osconfig.googleapis.com")
  *             .build());

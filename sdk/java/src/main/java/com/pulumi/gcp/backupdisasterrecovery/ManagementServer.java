@@ -63,7 +63,7 @@ import javax.annotation.Nullable;
  *             .name("vpc-network")
  *             .build());
  * 
- *         var privateIpAddress = new GlobalAddress("privateIpAddress", GlobalAddressArgs.builder()
+ *         var privateIpAddress = new GlobalAddress("private_ip_address", GlobalAddressArgs.builder()
  *             .name("vpc-network")
  *             .addressType("INTERNAL")
  *             .purpose("VPC_PEERING")
@@ -71,7 +71,7 @@ import javax.annotation.Nullable;
  *             .network(default_.id())
  *             .build());
  * 
- *         var defaultConnection = new Connection("defaultConnection", ConnectionArgs.builder()
+ *         var defaultConnection = new Connection("default", ConnectionArgs.builder()
  *             .network(default_.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(privateIpAddress.name())

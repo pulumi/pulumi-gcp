@@ -267,7 +267,7 @@ def get_target_https_proxy(name: Optional[_builtins.str] = None,
         tls_early_data=pulumi.get(__ret__, 'tls_early_data'),
         url_map=pulumi.get(__ret__, 'url_map'))
 def get_target_https_proxy_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                  project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  project: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTargetHttpsProxyResult]:
     """
     Get information about a Compute Engine TargetHttpsProxy.

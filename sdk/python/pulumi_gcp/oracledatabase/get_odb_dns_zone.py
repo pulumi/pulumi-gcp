@@ -218,10 +218,10 @@ def get_odb_dns_zone(location: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         pulumi_labels=pulumi.get(__ret__, 'pulumi_labels'),
         state=pulumi.get(__ret__, 'state'))
-def get_odb_dns_zone_output(location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_odb_dns_zone_output(location: pulumi.Input[Optional[_builtins.str]] = None,
                             odb_dns_zone_id: pulumi.Input[Optional[_builtins.str]] = None,
                             odbnetwork: pulumi.Input[Optional[_builtins.str]] = None,
-                            project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                            project: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetOdbDnsZoneResult]:
     """
     Get information about an ODB DNS Zone.

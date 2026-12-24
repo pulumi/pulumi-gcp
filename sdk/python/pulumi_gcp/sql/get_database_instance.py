@@ -488,7 +488,7 @@ def get_database_instance(name: Optional[_builtins.str] = None,
         settings=pulumi.get(__ret__, 'settings'),
         switch_transaction_logs_to_cloud_storage_enabled=pulumi.get(__ret__, 'switch_transaction_logs_to_cloud_storage_enabled'))
 def get_database_instance_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                 project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 project: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDatabaseInstanceResult]:
     """
     Use this data source to get information about a Cloud SQL instance.

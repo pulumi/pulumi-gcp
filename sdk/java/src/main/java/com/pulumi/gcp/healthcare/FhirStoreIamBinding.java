@@ -64,7 +64,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var fhirStore = new FhirStoreIamPolicy("fhirStore", FhirStoreIamPolicyArgs.builder()
+ *         var fhirStore = new FhirStoreIamPolicy("fhir_store", FhirStoreIamPolicyArgs.builder()
  *             .fhirStoreId("your-fhir-store-id")
  *             .policyData(admin.policyData())
  *             .build());
@@ -98,7 +98,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var fhirStore = new FhirStoreIamBinding("fhirStore", FhirStoreIamBindingArgs.builder()
+ *         var fhirStore = new FhirStoreIamBinding("fhir_store", FhirStoreIamBindingArgs.builder()
  *             .fhirStoreId("your-fhir-store-id")
  *             .role("roles/editor")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -133,7 +133,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var fhirStore = new FhirStoreIamMember("fhirStore", FhirStoreIamMemberArgs.builder()
+ *         var fhirStore = new FhirStoreIamMember("fhir_store", FhirStoreIamMemberArgs.builder()
  *             .fhirStoreId("your-fhir-store-id")
  *             .role("roles/editor")
  *             .member("user:jane}{@literal @}{@code example.com")
@@ -168,7 +168,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var fhirStore = new FhirStoreIamBinding("fhirStore", FhirStoreIamBindingArgs.builder()
+ *         var fhirStore = new FhirStoreIamBinding("fhir_store", FhirStoreIamBindingArgs.builder()
  *             .fhirStoreId("your-fhir-store-id")
  *             .role("roles/editor")
  *             .members("user:jane}{@literal @}{@code example.com")
@@ -203,7 +203,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var fhirStore = new FhirStoreIamMember("fhirStore", FhirStoreIamMemberArgs.builder()
+ *         var fhirStore = new FhirStoreIamMember("fhir_store", FhirStoreIamMemberArgs.builder()
  *             .fhirStoreId("your-fhir-store-id")
  *             .role("roles/editor")
  *             .member("user:jane}{@literal @}{@code example.com")

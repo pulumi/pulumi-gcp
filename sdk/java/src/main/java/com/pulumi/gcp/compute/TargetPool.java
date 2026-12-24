@@ -49,7 +49,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultHttpHealthCheck = new HttpHealthCheck("defaultHttpHealthCheck", HttpHealthCheckArgs.builder()
+ *         var defaultHttpHealthCheck = new HttpHealthCheck("default", HttpHealthCheckArgs.builder()
  *             .name("default")
  *             .requestPath("/")
  *             .checkIntervalSec(1)

@@ -134,7 +134,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultAuthority = new Authority("defaultAuthority", AuthorityArgs.builder()
+ *         var defaultAuthority = new Authority("default", AuthorityArgs.builder()
  *             .pool(default_.name())
  *             .certificateAuthorityId("my-basic-certificate-authority")
  *             .location("us-central1")
@@ -173,13 +173,13 @@ import javax.annotation.Nullable;
  *         final var project = OrganizationsFunctions.getProject(GetProjectArgs.builder()
  *             .build());
  * 
- *         var tlsInspectionPermission = new CaPoolIamMember("tlsInspectionPermission", CaPoolIamMemberArgs.builder()
+ *         var tlsInspectionPermission = new CaPoolIamMember("tls_inspection_permission", CaPoolIamMemberArgs.builder()
  *             .caPool(default_.id())
  *             .role("roles/privateca.certificateManager")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-networksecurity.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var defaultTlsInspectionPolicy = new TlsInspectionPolicy("defaultTlsInspectionPolicy", TlsInspectionPolicyArgs.builder()
+ *         var defaultTlsInspectionPolicy = new TlsInspectionPolicy("default", TlsInspectionPolicyArgs.builder()
  *             .name("my-tls-inspection-policy")
  *             .location("us-central1")
  *             .caPool(default_.id())
@@ -190,7 +190,7 @@ import javax.annotation.Nullable;
  *                     tlsInspectionPermission)
  *                 .build());
  * 
- *         var defaultGatewaySecurityPolicy = new GatewaySecurityPolicy("defaultGatewaySecurityPolicy", GatewaySecurityPolicyArgs.builder()
+ *         var defaultGatewaySecurityPolicy = new GatewaySecurityPolicy("default", GatewaySecurityPolicyArgs.builder()
  *             .name("my-gateway-security-policy")
  *             .location("us-central1")
  *             .description("my description")

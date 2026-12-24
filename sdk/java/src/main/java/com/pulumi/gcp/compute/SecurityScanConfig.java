@@ -59,7 +59,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var scannerStaticIp = new Address("scannerStaticIp", AddressArgs.builder()
+ *         var scannerStaticIp = new Address("scanner_static_ip", AddressArgs.builder()
  *             .name("scan-basic-static-ip")
  *             .build());
  * 
@@ -103,11 +103,11 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var scannerStaticIp = new Address("scannerStaticIp", AddressArgs.builder()
+ *         var scannerStaticIp = new Address("scanner_static_ip", AddressArgs.builder()
  *             .name("scan-ignore-http-ip")
  *             .build());
  * 
- *         var wait15Seconds = new Sleep("wait15Seconds", SleepArgs.builder()
+ *         var wait15Seconds = new Sleep("wait_15_seconds", SleepArgs.builder()
  *             .createDuration("15s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(scannerStaticIp)
@@ -153,7 +153,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var scannerStaticIp = new Address("scannerStaticIp", AddressArgs.builder()
+ *         var scannerStaticIp = new Address("scanner_static_ip", AddressArgs.builder()
  *             .name("scan-static-ip")
  *             .build());
  * 

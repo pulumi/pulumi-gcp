@@ -90,7 +90,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(composer_worker)
  *                 .build());
  * 
- *         var configMap = new UserWorkloadsConfigMap("configMap", UserWorkloadsConfigMapArgs.builder()
+ *         var configMap = new UserWorkloadsConfigMap("config_map", UserWorkloadsConfigMapArgs.builder()
  *             .name("test-config-map")
  *             .region("us-central1")
  *             .environment(environment.name())

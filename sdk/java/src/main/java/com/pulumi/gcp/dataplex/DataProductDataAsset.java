@@ -74,13 +74,13 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleDataset = new Dataset("exampleDataset", DatasetArgs.builder()
+ *         var exampleDataset = new Dataset("example", DatasetArgs.builder()
  *             .project("my-project-name")
  *             .datasetId("tf_test_dataset__49082")
  *             .location("us-central1")
  *             .build());
  * 
- *         var exampleDataProductDataAsset = new DataProductDataAsset("exampleDataProductDataAsset", DataProductDataAssetArgs.builder()
+ *         var exampleDataProductDataAsset = new DataProductDataAsset("example", DataProductDataAssetArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .dataProductId(example.dataProductId())
@@ -88,7 +88,7 @@ import javax.annotation.Nullable;
  *             .resource(Output.tuple(exampleDataset.project(), exampleDataset.datasetId()).applyValue(values -> }{{@code
  *                 var project = values.t1;
  *                 var datasetId = values.t2;
- *                 return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s", project,datasetId);
+ *                 return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s", project, datasetId);
  *             }}{@code ))
  *             .build());
  * 
@@ -153,13 +153,13 @@ import javax.annotation.Nullable;
  *                     .build())
  *             .build());
  * 
- *         var exampleDataset = new Dataset("exampleDataset", DatasetArgs.builder()
+ *         var exampleDataset = new Dataset("example", DatasetArgs.builder()
  *             .project("my-project-name")
  *             .datasetId("tf_test_dataset__80215")
  *             .location("us-central1")
  *             .build());
  * 
- *         var exampleDataProductDataAsset = new DataProductDataAsset("exampleDataProductDataAsset", DataProductDataAssetArgs.builder()
+ *         var exampleDataProductDataAsset = new DataProductDataAsset("example", DataProductDataAssetArgs.builder()
  *             .project("my-project-name")
  *             .location("us-central1")
  *             .dataProductId(example.dataProductId())
@@ -167,7 +167,7 @@ import javax.annotation.Nullable;
  *             .resource(Output.tuple(exampleDataset.project(), exampleDataset.datasetId()).applyValue(values -> }{{@code
  *                 var project = values.t1;
  *                 var datasetId = values.t2;
- *                 return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s", project,datasetId);
+ *                 return String.format("//bigquery.googleapis.com/projects/%s/datasets/%s", project, datasetId);
  *             }}{@code ))
  *             .labels(Map.ofEntries(
  *                 Map.entry("env", "prod"),

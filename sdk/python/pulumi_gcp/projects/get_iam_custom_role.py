@@ -169,7 +169,7 @@ def get_iam_custom_role(project: Optional[_builtins.str] = None,
         role_id=pulumi.get(__ret__, 'role_id'),
         stage=pulumi.get(__ret__, 'stage'),
         title=pulumi.get(__ret__, 'title'))
-def get_iam_custom_role_output(project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_iam_custom_role_output(project: pulumi.Input[Optional[_builtins.str]] = None,
                                role_id: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetIamCustomRoleResult]:
     """

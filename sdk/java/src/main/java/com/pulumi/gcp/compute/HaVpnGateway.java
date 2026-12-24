@@ -63,7 +63,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var haGateway1 = new HaVpnGateway("haGateway1", HaVpnGatewayArgs.builder()
+ *         var haGateway1 = new HaVpnGateway("ha_gateway1", HaVpnGatewayArgs.builder()
  *             .region("us-central1")
  *             .name("ha-vpn-1")
  *             .network(network1.id())
@@ -105,7 +105,7 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var haGateway1 = new HaVpnGateway("haGateway1", HaVpnGatewayArgs.builder()
+ *         var haGateway1 = new HaVpnGateway("ha_gateway1", HaVpnGatewayArgs.builder()
  *             .region("us-central1")
  *             .name("ha-vpn-1")
  *             .network(network1.id())

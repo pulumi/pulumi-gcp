@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("exampleUserWorkloadsSecret", UserWorkloadsSecretArgs.builder()
+ *         var exampleUserWorkloadsSecret = new UserWorkloadsSecret("example", UserWorkloadsSecretArgs.builder()
  *             .name("example-secret")
  *             .project("example-project")
  *             .region("us-central1")

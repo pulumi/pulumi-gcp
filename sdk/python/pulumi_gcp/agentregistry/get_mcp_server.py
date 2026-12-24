@@ -231,10 +231,10 @@ def get_mcp_server(filter: Optional[_builtins.str] = None,
         tools=pulumi.get(__ret__, 'tools'),
         update_time=pulumi.get(__ret__, 'update_time'),
         urn=pulumi.get(__ret__, 'urn'))
-def get_mcp_server_output(filter: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_mcp_server_output(filter: pulumi.Input[Optional[_builtins.str]] = None,
                           location: pulumi.Input[Optional[_builtins.str]] = None,
-                          mcp_server_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                          mcp_server_id: pulumi.Input[Optional[_builtins.str]] = None,
+                          project: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetMcpServerResult]:
     """
     Get information about an Agent Registry MCP Server.

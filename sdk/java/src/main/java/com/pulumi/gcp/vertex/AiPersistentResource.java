@@ -62,7 +62,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var persistentResource = new AiPersistentResource("persistentResource", AiPersistentResourceArgs.builder()
+ *         var persistentResource = new AiPersistentResource("persistent_resource", AiPersistentResourceArgs.builder()
  *             .name("example-persistent-resource")
  *             .location("us-central1")
  *             .displayName("Example persistent resource")
@@ -111,7 +111,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var persistentResource = new AiPersistentResource("persistentResource", AiPersistentResourceArgs.builder()
+ *         var persistentResource = new AiPersistentResource("persistent_resource", AiPersistentResourceArgs.builder()
  *             .name("example-persistent-resource")
  *             .location("us-central1")
  *             .displayName("Example persistent resource")
@@ -159,7 +159,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var persistentResource = new AiPersistentResource("persistentResource", AiPersistentResourceArgs.builder()
+ *         var persistentResource = new AiPersistentResource("persistent_resource", AiPersistentResourceArgs.builder()
  *             .name("example-persistent-resource")
  *             .location("us-central1")
  *             .resourcePools(AiPersistentResourceResourcePoolArgs.builder()
@@ -231,13 +231,13 @@ import javax.annotation.Nullable;
  * 
  *     public static void stack(Context ctx) }{{@code
  *         // VPC network for Vertex AI peering
- *         var vertexNetwork = new Network("vertexNetwork", NetworkArgs.builder()
+ *         var vertexNetwork = new Network("vertex_network", NetworkArgs.builder()
  *             .name("vertex-network")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
  *         // Reserved IP range for Vertex AI peering
- *         var vertexRange = new GlobalAddress("vertexRange", GlobalAddressArgs.builder()
+ *         var vertexRange = new GlobalAddress("vertex_range", GlobalAddressArgs.builder()
  *             .name("vertex-ip-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -246,14 +246,14 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Service networking connection for Vertex AI
- *         var vertexVpcConnection = new Connection("vertexVpcConnection", ConnectionArgs.builder()
+ *         var vertexVpcConnection = new Connection("vertex_vpc_connection", ConnectionArgs.builder()
  *             .network(vertexNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(vertexRange.name())
  *             .build());
  * 
  *         // Subnetwork for the network attachment
- *         var pscSubnetwork = new Subnetwork("pscSubnetwork", SubnetworkArgs.builder()
+ *         var pscSubnetwork = new Subnetwork("psc_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-subnetwork")
  *             .region("us-central1")
  *             .ipCidrRange("10.0.0.0/16")
@@ -261,14 +261,14 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Network attachment for PSC-I
- *         var pscAttachment = new NetworkAttachment("pscAttachment", NetworkAttachmentArgs.builder()
+ *         var pscAttachment = new NetworkAttachment("psc_attachment", NetworkAttachmentArgs.builder()
  *             .name("psc-attachment")
  *             .region("us-central1")
  *             .connectionPreference("ACCEPT_MANUAL")
  *             .subnetworks(pscSubnetwork.id())
  *             .build());
  * 
- *         var waitForDeletion = new Sleep("waitForDeletion", SleepArgs.builder()
+ *         var waitForDeletion = new Sleep("wait_for_deletion", SleepArgs.builder()
  *             .destroyDuration("300s")
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                
@@ -280,18 +280,18 @@ import javax.annotation.Nullable;
  *             .build());
  * 
  *         // Grant Vertex AI service agent access to the KMS key
- *         var cryptoKey = new CryptoKeyIAMMember("cryptoKey", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKey = new CryptoKeyIAMMember("crypto_key", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("example-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-aiplatform.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var persistentResource = new AiPersistentResource("persistentResource", AiPersistentResourceArgs.builder()
+ *         var persistentResource = new AiPersistentResource("persistent_resource", AiPersistentResourceArgs.builder()
  *             .name("example-persistent-resource")
  *             .location("us-central1")
  *             .displayName("test-persistent-resource-full")
  *             .labels(Map.of("env", "test"))
- *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(),_name)))
+ *             .network(vertexNetwork.name().applyValue(_name -> String.format("projects/%s/global/networks/%s", project.number(), _name)))
  *             .reservedIpRanges(vertexRange.name())
  *             .encryptionSpec(AiPersistentResourceEncryptionSpecArgs.builder()
  *                 .kmsKeyName("example-key")

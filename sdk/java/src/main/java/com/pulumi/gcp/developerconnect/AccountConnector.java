@@ -133,7 +133,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gheAcClientId = new Secret("gheAcClientId", SecretArgs.builder()
+ *         var gheAcClientId = new Secret("ghe_ac_client_id", SecretArgs.builder()
  *             .secretId("ghe-ac-id")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -141,12 +141,12 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var gheAcClientIdVersion = new SecretVersion("gheAcClientIdVersion", SecretVersionArgs.builder()
+ *         var gheAcClientIdVersion = new SecretVersion("ghe_ac_client_id_version", SecretVersionArgs.builder()
  *             .secret(gheAcClientId.name())
  *             .secretData("dummy-client-id")
  *             .build());
  * 
- *         var gheAcClientSecret = new Secret("gheAcClientSecret", SecretArgs.builder()
+ *         var gheAcClientSecret = new Secret("ghe_ac_client_secret", SecretArgs.builder()
  *             .secretId("ghe-ac-sec")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -154,7 +154,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var gheAcClientSecretVersion = new SecretVersion("gheAcClientSecretVersion", SecretVersionArgs.builder()
+ *         var gheAcClientSecretVersion = new SecretVersion("ghe_ac_client_secret_version", SecretVersionArgs.builder()
  *             .secret(gheAcClientSecret.name())
  *             .secretData("dummy-client-secret")
  *             .build());
@@ -209,7 +209,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var gleAcClientId = new Secret("gleAcClientId", SecretArgs.builder()
+ *         var gleAcClientId = new Secret("gle_ac_client_id", SecretArgs.builder()
  *             .secretId("gle-ac-id")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -217,12 +217,12 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var gleAcClientIdVersion = new SecretVersion("gleAcClientIdVersion", SecretVersionArgs.builder()
+ *         var gleAcClientIdVersion = new SecretVersion("gle_ac_client_id_version", SecretVersionArgs.builder()
  *             .secret(gleAcClientId.name())
  *             .secretData("dummy-client-id")
  *             .build());
  * 
- *         var gleAcClientSecret = new Secret("gleAcClientSecret", SecretArgs.builder()
+ *         var gleAcClientSecret = new Secret("gle_ac_client_secret", SecretArgs.builder()
  *             .secretId("gle-ac-sec")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -230,7 +230,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var gleAcClientSecretVersion = new SecretVersion("gleAcClientSecretVersion", SecretVersionArgs.builder()
+ *         var gleAcClientSecretVersion = new SecretVersion("gle_ac_client_secret_version", SecretVersionArgs.builder()
  *             .secret(gleAcClientSecret.name())
  *             .secretData("dummy-client-secret")
  *             .build());
@@ -285,7 +285,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bbdcAcPrivClientId = new Secret("bbdcAcPrivClientId", SecretArgs.builder()
+ *         var bbdcAcPrivClientId = new Secret("bbdc_ac_priv_client_id", SecretArgs.builder()
  *             .secretId("bbdc-ac-id")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -293,12 +293,12 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var bbdcAcPrivClientIdVersion = new SecretVersion("bbdcAcPrivClientIdVersion", SecretVersionArgs.builder()
+ *         var bbdcAcPrivClientIdVersion = new SecretVersion("bbdc_ac_priv_client_id_version", SecretVersionArgs.builder()
  *             .secret(bbdcAcPrivClientId.name())
  *             .secretData("dummy-client-id")
  *             .build());
  * 
- *         var bbdcAcPrivClientSecret = new Secret("bbdcAcPrivClientSecret", SecretArgs.builder()
+ *         var bbdcAcPrivClientSecret = new Secret("bbdc_ac_priv_client_secret", SecretArgs.builder()
  *             .secretId("bbdc-ac-sec")
  *             .replication(SecretReplicationArgs.builder()
  *                 .auto(SecretReplicationAutoArgs.builder()
@@ -306,7 +306,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var bbdcAcPrivClientSecretVersion = new SecretVersion("bbdcAcPrivClientSecretVersion", SecretVersionArgs.builder()
+ *         var bbdcAcPrivClientSecretVersion = new SecretVersion("bbdc_ac_priv_client_secret_version", SecretVersionArgs.builder()
  *             .secret(bbdcAcPrivClientSecret.name())
  *             .secretData("dummy-client-secret")
  *             .build());

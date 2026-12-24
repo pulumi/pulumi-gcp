@@ -66,7 +66,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyRule = new SecurityPolicyRule("policyRule", SecurityPolicyRuleArgs.builder()
+ *         var policyRule = new SecurityPolicyRule("policy_rule", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(default_.name())
  *             .description("new rule")
  *             .priority(100)
@@ -119,7 +119,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var defaultRule = new SecurityPolicyRule("defaultRule", SecurityPolicyRuleArgs.builder()
+ *         var defaultRule = new SecurityPolicyRule("default_rule", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(default_.name())
  *             .description("default rule")
  *             .action("deny")
@@ -132,7 +132,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var policyRule = new SecurityPolicyRule("policyRule", SecurityPolicyRuleArgs.builder()
+ *         var policyRule = new SecurityPolicyRule("policy_rule", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(default_.name())
  *             .description("new rule")
  *             .priority(100)
@@ -185,7 +185,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyRuleOne = new SecurityPolicyRule("policyRuleOne", SecurityPolicyRuleArgs.builder()
+ *         var policyRuleOne = new SecurityPolicyRule("policy_rule_one", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(default_.name())
  *             .description("new rule one")
  *             .priority(100)
@@ -199,7 +199,7 @@ import javax.annotation.Nullable;
  *             .preview(true)
  *             .build());
  * 
- *         var policyRuleTwo = new SecurityPolicyRule("policyRuleTwo", SecurityPolicyRuleArgs.builder()
+ *         var policyRuleTwo = new SecurityPolicyRule("policy_rule_two", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(default_.name())
  *             .description("new rule two")
  *             .priority(101)
@@ -258,7 +258,7 @@ import javax.annotation.Nullable;
  *             .description("Security policy with WAF exclusions, Headers, and Redirect")
  *             .build());
  * 
- *         var policySecurityPolicyRule = new SecurityPolicyRule("policySecurityPolicyRule", SecurityPolicyRuleArgs.builder()
+ *         var policySecurityPolicyRule = new SecurityPolicyRule("policy", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(policy.name())
  *             .description("Complex rule using advanced features: WAF config, header actions, and redirect options")
  *             .priority(100)
@@ -347,21 +347,21 @@ import javax.annotation.Nullable;
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var defaultSubnetwork = new Subnetwork("defaultSubnetwork", SubnetworkArgs.builder()
+ *         var defaultSubnetwork = new Subnetwork("default", SubnetworkArgs.builder()
  *             .name("test-subnet")
  *             .region("us-west2")
  *             .network(default_.id())
  *             .ipCidrRange("10.10.0.0/24")
  *             .build());
  * 
- *         var defaultHealthCheck = new HealthCheck("defaultHealthCheck", HealthCheckArgs.builder()
+ *         var defaultHealthCheck = new HealthCheck("default", HealthCheckArgs.builder()
  *             .name("test-health-check")
  *             .httpHealthCheck(HealthCheckHttpHealthCheckArgs.builder()
  *                 .port(80)
  *                 .build())
  *             .build());
  * 
- *         var defaultSecurityPolicy = new SecurityPolicy("defaultSecurityPolicy", SecurityPolicyArgs.builder()
+ *         var defaultSecurityPolicy = new SecurityPolicy("default", SecurityPolicyArgs.builder()
  *             .name("policyruletest")
  *             .description("global security policy with body inspection")
  *             .type("CLOUD_ARMOR")
@@ -371,7 +371,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultInstanceTemplate = new InstanceTemplate("defaultInstanceTemplate", InstanceTemplateArgs.builder()
+ *         var defaultInstanceTemplate = new InstanceTemplate("default", InstanceTemplateArgs.builder()
  *             .networkInterfaces(InstanceTemplateNetworkInterfaceArgs.builder()
  *                 .accessConfigs(InstanceTemplateNetworkInterfaceAccessConfigArgs.builder()
  *                     .build())
@@ -386,7 +386,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var defaultInstanceGroupManager = new InstanceGroupManager("defaultInstanceGroupManager", InstanceGroupManagerArgs.builder()
+ *         var defaultInstanceGroupManager = new InstanceGroupManager("default", InstanceGroupManagerArgs.builder()
  *             .name("backendpolicy")
  *             .baseInstanceName("backend")
  *             .zone("us-west2-a")
@@ -396,7 +396,7 @@ import javax.annotation.Nullable;
  *             .targetSize(1)
  *             .build());
  * 
- *         var defaultBackendService = new BackendService("defaultBackendService", BackendServiceArgs.builder()
+ *         var defaultBackendService = new BackendService("default", BackendServiceArgs.builder()
  *             .name("backendpolicy")
  *             .protocol("HTTP")
  *             .loadBalancingScheme("EXTERNAL_MANAGED")
@@ -408,7 +408,7 @@ import javax.annotation.Nullable;
  *             .securityPolicy(defaultSecurityPolicy.id())
  *             .build());
  * 
- *         var policyRuleOne = new SecurityPolicyRule("policyRuleOne", SecurityPolicyRuleArgs.builder()
+ *         var policyRuleOne = new SecurityPolicyRule("policy_rule_one", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(defaultSecurityPolicy.name())
  *             .description("waf body rule")
  *             .action("deny(403)")
@@ -471,7 +471,7 @@ import javax.annotation.Nullable;
  *             .type("CLOUD_ARMOR")
  *             .build());
  * 
- *         var policyRule = new SecurityPolicyRule("policyRule", SecurityPolicyRuleArgs.builder()
+ *         var policyRule = new SecurityPolicyRule("policy_rule", SecurityPolicyRuleArgs.builder()
  *             .securityPolicy(default_.name())
  *             .description("Deny requests containing specific body string")
  *             .action("deny(403)")

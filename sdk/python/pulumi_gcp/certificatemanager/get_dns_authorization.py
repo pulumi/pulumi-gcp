@@ -195,9 +195,9 @@ def get_dns_authorization(domain: Optional[_builtins.str] = None,
         pulumi_labels=pulumi.get(__ret__, 'pulumi_labels'),
         type=pulumi.get(__ret__, 'type'))
 def get_dns_authorization_output(domain: pulumi.Input[Optional[_builtins.str]] = None,
-                                 location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 location: pulumi.Input[Optional[_builtins.str]] = None,
                                  name: pulumi.Input[Optional[_builtins.str]] = None,
-                                 project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 project: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDnsAuthorizationResult]:
     """
     Use this data source to get information about a Certificate Manager DNS Authorization. For more details, see the [API documentation](https://cloud.google.com/certificate-manager/docs/reference/certificate-manager/rest/v1/projects.locations.dnsAuthorizations).

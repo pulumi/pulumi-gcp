@@ -190,7 +190,7 @@ def get_kms_secret_asymmetric(ciphertext: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         plaintext=pulumi.get(__ret__, 'plaintext'))
 def get_kms_secret_asymmetric_output(ciphertext: pulumi.Input[Optional[_builtins.str]] = None,
-                                     crc32: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                     crc32: pulumi.Input[Optional[_builtins.str]] = None,
                                      crypto_key_version: pulumi.Input[Optional[_builtins.str]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKMSSecretAsymmetricResult]:
     """

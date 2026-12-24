@@ -61,7 +61,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleSessionTemplatesJupyter = new SessionTemplate("exampleSessionTemplatesJupyter", SessionTemplateArgs.builder()
+ *         var exampleSessionTemplatesJupyter = new SessionTemplate("example_session_templates_jupyter", SessionTemplateArgs.builder()
  *             .name("projects/my-project-name/locations/us-east1/sessionTemplates/jupyter-session-template")
  *             .location("us-east1")
  *             .labels(Map.of("session_template_test", "terraform"))
@@ -160,7 +160,7 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var cryptoKeyMember1 = new CryptoKeyIAMMember("cryptoKeyMember1", CryptoKeyIAMMemberArgs.builder()
+ *         var cryptoKeyMember1 = new CryptoKeyIAMMember("crypto_key_member_1", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("example-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code dataproc-accounts.iam.gserviceaccount.com", project.number()))
@@ -215,7 +215,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var dataprocSessionTemplatesJupyterFull = new SessionTemplate("dataprocSessionTemplatesJupyterFull", SessionTemplateArgs.builder()
+ *         var dataprocSessionTemplatesJupyterFull = new SessionTemplate("dataproc_session_templates_jupyter_full", SessionTemplateArgs.builder()
  *             .name("projects/my-project-name/locations/us-east1/sessionTemplates/jupyter-session-template")
  *             .location("us-east1")
  *             .labels(Map.of("session_template_test", "terraform"))
@@ -286,7 +286,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var exampleSessionTemplatesSparkConnect = new SessionTemplate("exampleSessionTemplatesSparkConnect", SessionTemplateArgs.builder()
+ *         var exampleSessionTemplatesSparkConnect = new SessionTemplate("example_session_templates_spark_connect", SessionTemplateArgs.builder()
  *             .name("projects/my-project-name/locations/us-east1/sessionTemplates/sc-session-template")
  *             .location("us-east1")
  *             .labels(Map.of("session_template_test", "terraform"))

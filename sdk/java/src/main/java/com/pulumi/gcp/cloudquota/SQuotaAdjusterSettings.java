@@ -49,7 +49,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var adjusterSettings = new SQuotaAdjusterSettings("adjusterSettings", SQuotaAdjusterSettingsArgs.builder()
+ *         var adjusterSettings = new SQuotaAdjusterSettings("adjuster_settings", SQuotaAdjusterSettingsArgs.builder()
  *             .parent("projects/104740170505")
  *             .enablement("ENABLED")
  *             .build());

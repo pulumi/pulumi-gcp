@@ -47,7 +47,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var bigDataJob = new Job("bigDataJob", JobArgs.builder()
+ *         var bigDataJob = new Job("big_data_job", JobArgs.builder()
  *             .name("dataflow-job")
  *             .templateGcsPath("gs://my-bucket/templates/template_file")
  *             .tempGcsLocation("gs://my-bucket/tmp_dir")
@@ -104,7 +104,7 @@ import javax.annotation.Nullable;
  *             .forceDestroy(true)
  *             .build());
  * 
- *         var pubsubStream = new Job("pubsubStream", JobArgs.builder()
+ *         var pubsubStream = new Job("pubsub_stream", JobArgs.builder()
  *             .name("tf-test-dataflow-job1")
  *             .templateGcsPath("gs://my-bucket/templates/template_file")
  *             .tempGcsLocation("gs://my-bucket/tmp_dir")
@@ -161,7 +161,7 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var config = ctx.config();
  *         final var bigDataJobSubscriptionId = config.get("bigDataJobSubscriptionId").orElse("projects/myproject/subscriptions/messages");
- *         var bigDataJobNameSuffix = new Id("bigDataJobNameSuffix", IdArgs.builder()
+ *         var bigDataJobNameSuffix = new Id("big_data_job_name_suffix", IdArgs.builder()
  *             .byteLength(4)
  *             .keepers(Map.ofEntries(
  *                 Map.entry("region", region),
@@ -169,7 +169,7 @@ import javax.annotation.Nullable;
  *             ))
  *             .build());
  * 
- *         var bigDataJob = new FlexTemplateJob("bigDataJob", FlexTemplateJobArgs.builder()
+ *         var bigDataJob = new FlexTemplateJob("big_data_job", FlexTemplateJobArgs.builder()
  *             .name(String.format("dataflow-flextemplates-job-%s", bigDataJobNameSuffix.get("dec")))
  *             .region(region)
  *             .containerSpecGcsPath("gs://my-bucket/templates/template.json")

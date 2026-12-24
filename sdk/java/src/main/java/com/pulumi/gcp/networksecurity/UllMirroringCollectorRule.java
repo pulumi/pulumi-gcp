@@ -75,7 +75,7 @@ import javax.annotation.Nullable;
  *             .network(network.name())
  *             .build());
  * 
- *         var healthCheck = new RegionHealthCheck("healthCheck", RegionHealthCheckArgs.builder()
+ *         var healthCheck = new RegionHealthCheck("health_check", RegionHealthCheckArgs.builder()
  *             .name("example-hc")
  *             .region("us-south1")
  *             .httpHealthCheck(RegionHealthCheckHttpHealthCheckArgs.builder()
@@ -83,7 +83,7 @@ import javax.annotation.Nullable;
  *                 .build())
  *             .build());
  * 
- *         var backendService = new RegionBackendService("backendService", RegionBackendServiceArgs.builder()
+ *         var backendService = new RegionBackendService("backend_service", RegionBackendServiceArgs.builder()
  *             .name("example-bs")
  *             .region("us-south1")
  *             .healthChecks(healthCheck.id())
@@ -91,7 +91,7 @@ import javax.annotation.Nullable;
  *             .loadBalancingScheme("INTERNAL")
  *             .build());
  * 
- *         var forwardingRule = new ForwardingRule("forwardingRule", ForwardingRuleArgs.builder()
+ *         var forwardingRule = new ForwardingRule("forwarding_rule", ForwardingRuleArgs.builder()
  *             .name("example-fwr")
  *             .region("us-south1")
  *             .network(network.name())
@@ -103,7 +103,7 @@ import javax.annotation.Nullable;
  *             .isMirroringCollector(true)
  *             .build());
  * 
- *         var ullMirroringEngine = new UllMirroringEngine("ullMirroringEngine", UllMirroringEngineArgs.builder()
+ *         var ullMirroringEngine = new UllMirroringEngine("ull_mirroring_engine", UllMirroringEngineArgs.builder()
  *             .ullMirroringEngineId("example-ull-eng")
  *             .location("us-south1-d")
  *             .build());

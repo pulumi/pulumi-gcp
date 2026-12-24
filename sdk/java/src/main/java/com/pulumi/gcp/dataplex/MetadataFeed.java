@@ -69,13 +69,13 @@ import javax.annotation.Nullable;
  *             .name("tf-test-feed-topic")
  *             .build());
  * 
- *         var primaryPublisher = new TopicIAMMember("primaryPublisher", TopicIAMMemberArgs.builder()
+ *         var primaryPublisher = new TopicIAMMember("primary_publisher", TopicIAMMemberArgs.builder()
  *             .topic(primary.name())
  *             .role("roles/pubsub.publisher")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-dataplex.iam.gserviceaccount.com", project.number()))
  *             .build());
  * 
- *         var primaryViewer = new TopicIAMMember("primaryViewer", TopicIAMMemberArgs.builder()
+ *         var primaryViewer = new TopicIAMMember("primary_viewer", TopicIAMMemberArgs.builder()
  *             .topic(primary.name())
  *             .role("roles/pubsub.viewer")
  *             .member(String.format("serviceAccount:service-%s}{@literal @}{@code gcp-sa-dataplex.iam.gserviceaccount.com", project.number()))
@@ -99,47 +99,22 @@ import javax.annotation.Nullable;
  *             .aspectTypeId("tf-test-feed-aspect")
  *             .project("my-project-name")
  *             .location("us-central1")
- *             .metadataTemplate("""
- * }{{@code
- *   }&#92;{@code "name}&#92;{@code ": }&#92;{@code "tf-test-template}&#92;{@code ",
- *   }&#92;{@code "type}&#92;{@code ": }&#92;{@code "record}&#92;{@code ",
- *   }&#92;{@code "recordFields}&#92;{@code ": [
- *     }{{@code
- *       }&#92;{@code "name}&#92;{@code ": }&#92;{@code "type}&#92;{@code ",
- *       }&#92;{@code "type}&#92;{@code ": }&#92;{@code "enum}&#92;{@code ",
- *       }&#92;{@code "annotations}&#92;{@code ": }{{@code
- *         }&#92;{@code "displayName}&#92;{@code ": }&#92;{@code "Type}&#92;{@code ",
- *         }&#92;{@code "description}&#92;{@code ": }&#92;{@code "Specifies the type of view represented by the entry.}&#92;{@code "
- *       }}{@code ,
- *       }&#92;{@code "index}&#92;{@code ": 1,
- *       }&#92;{@code "constraints}&#92;{@code ": }{{@code
- *         }&#92;{@code "required}&#92;{@code ": true
- *       }}{@code ,
- *       }&#92;{@code "enumValues}&#92;{@code ": [
- *         }{{@code
- *           }&#92;{@code "name}&#92;{@code ": }&#92;{@code "VIEW}&#92;{@code ",
- *           }&#92;{@code "index}&#92;{@code ": 1
- *         }}{@code
- *       ]
- *     }}{@code
- *   ]
- * }}{@code
- *             """)
+ *             .metadataTemplate("}{&#92;{@code n  }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "tf-test-template}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "record}&#92;&#92;&#92;{@code ",}&#92;{@code n  }&#92;&#92;&#92;{@code "recordFields}&#92;&#92;&#92;{@code ": [}&#92;{@code n    }{&#92;{@code n      }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "enum}&#92;&#92;&#92;{@code ",}&#92;{@code n      }&#92;&#92;&#92;{@code "annotations}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "displayName}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Type}&#92;&#92;&#92;{@code ",}&#92;{@code n        }&#92;&#92;&#92;{@code "description}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "Specifies the type of view represented by the entry.}&#92;&#92;&#92;{@code "}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1,}&#92;{@code n      }&#92;&#92;&#92;{@code "constraints}&#92;&#92;&#92;{@code ": }{&#92;{@code n        }&#92;&#92;&#92;{@code "required}&#92;&#92;&#92;{@code ": true}&#92;{@code n      }}{@code ,}&#92;{@code n      }&#92;&#92;&#92;{@code "enumValues}&#92;&#92;&#92;{@code ": [}&#92;{@code n        }{&#92;{@code n          }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "VIEW}&#92;&#92;&#92;{@code ",}&#92;{@code n          }&#92;&#92;&#92;{@code "index}&#92;&#92;&#92;{@code ": 1}&#92;{@code n        }}&#92;{@code n      ]}&#92;{@code n    }}&#92;{@code n  ]}&#92;{@code n}}&#92;{@code n")
  *             .build());
  * 
- *         var primaryMetadataFeed = new MetadataFeed("primaryMetadataFeed", MetadataFeedArgs.builder()
+ *         var primaryMetadataFeed = new MetadataFeed("primary", MetadataFeedArgs.builder()
  *             .metadataFeedId("tf-test-feed")
  *             .location("us-central1")
  *             .project("my-project-name")
  *             .pubsubTopic(primary.id())
  *             .labels(Map.of("foo", "bar"))
  *             .filters(MetadataFeedFiltersArgs.builder()
- *                 .aspectTypes(aspect.aspectTypeId().applyValue(_aspectTypeId -> String.format("projects/%s/locations/us-central1/aspectTypes/%s", project.number(),_aspectTypeId)))
+ *                 .aspectTypes(aspect.aspectTypeId().applyValue(_aspectTypeId -> String.format("projects/%s/locations/us-central1/aspectTypes/%s", project.number(), _aspectTypeId)))
  *                 .changeTypes("CREATE")
- *                 .entryTypes(type.entryTypeId().applyValue(_entryTypeId -> String.format("projects/%s/locations/us-central1/entryTypes/%s", project.number(),_entryTypeId)))
+ *                 .entryTypes(type.entryTypeId().applyValue(_entryTypeId -> String.format("projects/%s/locations/us-central1/entryTypes/%s", project.number(), _entryTypeId)))
  *                 .build())
  *             .scope(MetadataFeedScopeArgs.builder()
- *                 .entryGroups(group.entryGroupId().applyValue(_entryGroupId -> String.format("projects/%s/locations/us-central1/entryGroups/%s", project.number(),_entryGroupId)))
+ *                 .entryGroups(group.entryGroupId().applyValue(_entryGroupId -> String.format("projects/%s/locations/us-central1/entryGroups/%s", project.number(), _entryGroupId)))
  *                 .build())
  *             .build(), CustomResourceOptions.builder()
  *                 .dependsOn(                

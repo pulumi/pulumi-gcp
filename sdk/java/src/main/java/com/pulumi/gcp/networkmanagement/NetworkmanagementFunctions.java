@@ -123,7 +123,7 @@ public final class NetworkmanagementFunctions {
      *             .labels(Map.of("env", "test"))
      *             .build());
      * 
-     *         final var instance-test-run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
+     *         final var instance_test_run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
      *             .name(instance_test.name())
      *             .build());
      * 
@@ -241,7 +241,7 @@ public final class NetworkmanagementFunctions {
      *             .labels(Map.of("env", "test"))
      *             .build());
      * 
-     *         final var instance-test-run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
+     *         final var instance_test_run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
      *             .name(instance_test.name())
      *             .build());
      * 
@@ -359,7 +359,7 @@ public final class NetworkmanagementFunctions {
      *             .labels(Map.of("env", "test"))
      *             .build());
      * 
-     *         final var instance-test-run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
+     *         final var instance_test_run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
      *             .name(instance_test.name())
      *             .build());
      * 
@@ -477,7 +477,7 @@ public final class NetworkmanagementFunctions {
      *             .labels(Map.of("env", "test"))
      *             .build());
      * 
-     *         final var instance-test-run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
+     *         final var instance_test_run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
      *             .name(instance_test.name())
      *             .build());
      * 
@@ -595,7 +595,7 @@ public final class NetworkmanagementFunctions {
      *             .labels(Map.of("env", "test"))
      *             .build());
      * 
-     *         final var instance-test-run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
+     *         final var instance_test_run = NetworkmanagementFunctions.getConnectivityTestRun(GetConnectivityTestRunArgs.builder()
      *             .name(instance_test.name())
      *             .build());
      * 

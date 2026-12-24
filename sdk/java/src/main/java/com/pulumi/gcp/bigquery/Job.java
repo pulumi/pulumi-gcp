@@ -282,10 +282,7 @@ import javax.annotation.Nullable;
  *         var object = new BucketObject("object", BucketObjectArgs.builder()
  *             .name("geojson-data.jsonl")
  *             .bucket(bucket.name())
- *             .content("""
- * }{&#92;{@code "type}&#92;{@code ":}&#92;{@code "Feature}&#92;{@code ",}&#92;{@code "properties}&#92;{@code ":}{&#92;{@code "continent}&#92;{@code ":}&#92;{@code "Europe}&#92;{@code ",}&#92;{@code "region}&#92;{@code ":}&#92;{@code "Scandinavia}&#92;{@code "}}{@code ,}&#92;{@code "geometry}&#92;{@code ":}{&#92;{@code "type}&#92;{@code ":}&#92;{@code "Polygon}&#92;{@code ",}&#92;{@code "coordinates}&#92;{@code ":[[[-30.94,53.33],[33.05,53.33],[33.05,71.86],[-30.94,71.86],[-30.94,53.33]]]}}}{@code
- * }{&#92;{@code "type}&#92;{@code ":}&#92;{@code "Feature}&#92;{@code ",}&#92;{@code "properties}&#92;{@code ":}{&#92;{@code "continent}&#92;{@code ":}&#92;{@code "Africa}&#92;{@code ",}&#92;{@code "region}&#92;{@code ":}&#92;{@code "West Africa}&#92;{@code "}}{@code ,}&#92;{@code "geometry}&#92;{@code ":}{&#92;{@code "type}&#92;{@code ":}&#92;{@code "Polygon}&#92;{@code ",}&#92;{@code "coordinates}&#92;{@code ":[[[-23.91,0],[11.95,0],[11.95,18.98],[-23.91,18.98],[-23.91,0]]]}}}{@code
- *             """)
+ *             .content("}{&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "Feature}&#92;&#92;&#92;{@code ",}&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ":}{&#92;&#92;&#92;{@code "continent}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "Europe}&#92;&#92;&#92;{@code ",}&#92;&#92;&#92;{@code "region}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "Scandinavia}&#92;&#92;&#92;{@code "}}{@code ,}&#92;&#92;&#92;{@code "geometry}&#92;&#92;&#92;{@code ":}{&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "Polygon}&#92;&#92;&#92;{@code ",}&#92;&#92;&#92;{@code "coordinates}&#92;&#92;&#92;{@code ":[[[-30.94,53.33],[33.05,53.33],[33.05,71.86],[-30.94,71.86],[-30.94,53.33]]]}}}&#92;{@code n}{&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "Feature}&#92;&#92;&#92;{@code ",}&#92;&#92;&#92;{@code "properties}&#92;&#92;&#92;{@code ":}{&#92;&#92;&#92;{@code "continent}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "Africa}&#92;&#92;&#92;{@code ",}&#92;&#92;&#92;{@code "region}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "West Africa}&#92;&#92;&#92;{@code "}}{@code ,}&#92;&#92;&#92;{@code "geometry}&#92;&#92;&#92;{@code ":}{&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ":}&#92;&#92;&#92;{@code "Polygon}&#92;&#92;&#92;{@code ",}&#92;&#92;&#92;{@code "coordinates}&#92;&#92;&#92;{@code ":[[[-23.91,0],[11.95,0],[11.95,18.98],[-23.91,18.98],[-23.91,0]]]}}}&#92;{@code n")
  *             .build());
  * 
  *         var bar = new Dataset("bar", DatasetArgs.builder()
@@ -308,7 +305,7 @@ import javax.annotation.Nullable;
  *                 .sourceUris(Output.tuple(object.bucket(), object.name()).applyValue(values -> }{{@code
  *                     var bucket = values.t1;
  *                     var name = values.t2;
- *                     return String.format("gs://%s/%s", bucket,name);
+ *                     return String.format("gs://%s/%s", bucket, name);
  *                 }}{@code ))
  *                 .destinationTable(JobLoadDestinationTableArgs.builder()
  *                     .projectId(foo.project())
@@ -371,20 +368,20 @@ import javax.annotation.Nullable;
  *             .uniformBucketLevelAccess(true)
  *             .build());
  * 
- *         var testBucketObject = new BucketObject("testBucketObject", BucketObjectArgs.builder()
+ *         var testBucketObject = new BucketObject("test", BucketObjectArgs.builder()
  *             .name("job_load_bucket_object")
  *             .source(new FileAsset("./test-fixtures/test.parquet.gzip"))
  *             .bucket(test.name())
  *             .build());
  * 
- *         var testDataset = new Dataset("testDataset", DatasetArgs.builder()
+ *         var testDataset = new Dataset("test", DatasetArgs.builder()
  *             .datasetId("job_load_dataset")
  *             .friendlyName("test")
  *             .description("This is a test description")
  *             .location("US")
  *             .build());
  * 
- *         var testTable = new Table("testTable", TableArgs.builder()
+ *         var testTable = new Table("test", TableArgs.builder()
  *             .deletionProtection(false)
  *             .tableId("job_load_table")
  *             .datasetId(testDataset.datasetId())
@@ -397,7 +394,7 @@ import javax.annotation.Nullable;
  *                 .sourceUris(Output.tuple(testBucketObject.bucket(), testBucketObject.name()).applyValue(values -> {
  *                     var bucket = values.t1;
  *                     var name = values.t2;
- *                     return String.format("gs://%s/%s", bucket,name);
+ *                     return String.format("gs://%s/%s", bucket, name);
  *                 }))
  *                 .destinationTable(JobLoadDestinationTableArgs.builder()
  *                     .projectId(testTable.project())
@@ -464,8 +461,8 @@ import javax.annotation.Nullable;
  *         final var count = 2;
  * 
  *         for (var i = 0; i < count; i++) }{{@code
- *             new Dataset("sourceDataset-" + i, DatasetArgs.builder()
- *                 .datasetId(String.format("job_copy_%s_dataset", range.value()))
+ *             new Dataset("source-" + i, DatasetArgs.builder()
+ *                 .datasetId(String.format("job_copy_%s_dataset", i))
  *                 .friendlyName("test")
  *                 .description("This is a test description")
  *                 .location("US")
@@ -475,33 +472,15 @@ import javax.annotation.Nullable;
  * }}{@code
  *         for (var i = 0; i < count; i++) }{{@code
  *             new Table("source-" + i, TableArgs.builder()
- *                 .datasetId(sourceDataset[range.value()].datasetId())
- *                 .tableId(String.format("job_copy_%s_table", range.value()))
+ *                 .datasetId(sourceDataset[i].datasetId())
+ *                 .tableId(String.format("job_copy_%s_table", i))
  *                 .deletionProtection(false)
- *                 .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "post_abbr}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "date}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "DATE}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code
- * ]
- *                 """)
+ *                 .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "post_abbr}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "date}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "DATE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *                 .build());
  * 
  *         
  * }}{@code
- *         var destDataset = new Dataset("destDataset", DatasetArgs.builder()
+ *         var destDataset = new Dataset("dest", DatasetArgs.builder()
  *             .datasetId("job_copy_dest_dataset")
  *             .friendlyName("test")
  *             .description("This is a test description")
@@ -512,7 +491,7 @@ import javax.annotation.Nullable;
  *             .projectId("my-project-name")
  *             .build());
  * 
- *         var encryptRole = new CryptoKeyIAMMember("encryptRole", CryptoKeyIAMMemberArgs.builder()
+ *         var encryptRole = new CryptoKeyIAMMember("encrypt_role", CryptoKeyIAMMemberArgs.builder()
  *             .cryptoKeyId("example-key")
  *             .role("roles/cloudkms.cryptoKeyEncrypterDecrypter")
  *             .member(String.format("serviceAccount:bq-%s}{@literal @}{@code bigquery-encryption.iam.gserviceaccount.com", project.number()))
@@ -522,25 +501,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .datasetId(destDataset.datasetId())
  *             .tableId("job_copy_dest_table")
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "post_abbr}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "date}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "DATE}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "post_abbr}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "date}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "DATE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .encryptionConfiguration(TableEncryptionConfigurationArgs.builder()
  *                 .kmsKeyName("example-key")
  *                 .build())
@@ -612,7 +573,7 @@ import javax.annotation.Nullable;
  *     }}{@code
  * 
  *     public static void stack(Context ctx) }{{@code
- *         var source_oneDataset = new Dataset("source-oneDataset", DatasetArgs.builder()
+ *         var source_oneDataset = new Dataset("source-one", DatasetArgs.builder()
  *             .datasetId("job_extract_dataset")
  *             .friendlyName("test")
  *             .description("This is a test description")
@@ -623,25 +584,7 @@ import javax.annotation.Nullable;
  *             .deletionProtection(false)
  *             .datasetId(source_oneDataset.datasetId())
  *             .tableId("job_extract_table")
- *             .schema("""
- * [
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "name}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "post_abbr}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "STRING}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code ,
- *   }{{@code
- *     }&#92;{@code "name}&#92;{@code ": }&#92;{@code "date}&#92;{@code ",
- *     }&#92;{@code "type}&#92;{@code ": }&#92;{@code "DATE}&#92;{@code ",
- *     }&#92;{@code "mode}&#92;{@code ": }&#92;{@code "NULLABLE}&#92;{@code "
- *   }}{@code
- * ]
- *             """)
+ *             .schema("[}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "post_abbr}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "STRING}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}{@code ,}&#92;{@code n  }{&#92;{@code n    }&#92;&#92;&#92;{@code "name}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "date}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "type}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "DATE}&#92;&#92;&#92;{@code ",}&#92;{@code n    }&#92;&#92;&#92;{@code "mode}&#92;&#92;&#92;{@code ": }&#92;&#92;&#92;{@code "NULLABLE}&#92;&#92;&#92;{@code "}&#92;{@code n  }}&#92;{@code n]}&#92;{@code n")
  *             .build());
  * 
  *         var dest = new Bucket("dest", BucketArgs.builder()

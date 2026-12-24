@@ -164,8 +164,8 @@ def get_control_project_intelligence_finding_revision(finding_id: Optional[_buil
         revision_id=pulumi.get(__ret__, 'revision_id'),
         snapshots=pulumi.get(__ret__, 'snapshots'))
 def get_control_project_intelligence_finding_revision_output(finding_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                             location: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                             project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                             location: pulumi.Input[Optional[_builtins.str]] = None,
+                                                             project: pulumi.Input[Optional[_builtins.str]] = None,
                                                              revision_id: pulumi.Input[Optional[_builtins.str]] = None,
                                                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetControlProjectIntelligenceFindingRevisionResult]:
     """

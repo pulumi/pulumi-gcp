@@ -113,7 +113,7 @@ def get_static_ips(location: Optional[_builtins.str] = None,
         project=pulumi.get(__ret__, 'project'),
         static_ips=pulumi.get(__ret__, 'static_ips'))
 def get_static_ips_output(location: pulumi.Input[Optional[_builtins.str]] = None,
-                          project: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                          project: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetStaticIpsResult]:
     """
     Returns the list of IP addresses that Datastream connects from. For more information see

@@ -200,7 +200,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultTrustConfig = new TrustConfig("defaultTrustConfig", TrustConfigArgs.builder()
+ *         var defaultTrustConfig = new TrustConfig("default", TrustConfigArgs.builder()
  *             .name("my-trust-config")
  *             .description("sample trust config description")
  *             .location("global")
@@ -268,7 +268,7 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var defaultTrustConfig = new TrustConfig("defaultTrustConfig", TrustConfigArgs.builder()
+ *         var defaultTrustConfig = new TrustConfig("default", TrustConfigArgs.builder()
  *             .name("my-trust-config")
  *             .description("sample trust config description")
  *             .location("global")

@@ -73,12 +73,12 @@ import javax.annotation.Nullable;
  *     public static void stack(Context ctx) {
  *         final var current = OrganizationsFunctions.getClientConfig(%!v(PANIC=Format method: runtime error: invalid memory address or nil pointer dereference);
  * 
- *         var apigeeNetwork = new Network("apigeeNetwork", NetworkArgs.builder()
+ *         var apigeeNetwork = new Network("apigee_network", NetworkArgs.builder()
  *             .name("apigee-network")
  *             .project(current.project())
  *             .build());
  * 
- *         var apigeeRange = new GlobalAddress("apigeeRange", GlobalAddressArgs.builder()
+ *         var apigeeRange = new GlobalAddress("apigee_range", GlobalAddressArgs.builder()
  *             .name("apigee-range")
  *             .purpose("VPC_PEERING")
  *             .addressType("INTERNAL")
@@ -87,13 +87,13 @@ import javax.annotation.Nullable;
  *             .project(current.project())
  *             .build());
  * 
- *         var apigeeVpcConnection = new Connection("apigeeVpcConnection", ConnectionArgs.builder()
+ *         var apigeeVpcConnection = new Connection("apigee_vpc_connection", ConnectionArgs.builder()
  *             .network(apigeeNetwork.id())
  *             .service("servicenetworking.googleapis.com")
  *             .reservedPeeringRanges(apigeeRange.name())
  *             .build());
  * 
- *         var producerServiceHealthCheck = new HealthCheck("producerServiceHealthCheck", HealthCheckArgs.builder()
+ *         var producerServiceHealthCheck = new HealthCheck("producer_service_health_check", HealthCheckArgs.builder()
  *             .name("producer-service-health-check")
  *             .checkIntervalSec(1)
  *             .timeoutSec(1)
@@ -103,20 +103,20 @@ import javax.annotation.Nullable;
  *             .project(current.project())
  *             .build());
  * 
- *         var producerServiceBackend = new RegionBackendService("producerServiceBackend", RegionBackendServiceArgs.builder()
+ *         var producerServiceBackend = new RegionBackendService("producer_service_backend", RegionBackendServiceArgs.builder()
  *             .name("producer-service")
  *             .region("us-central1")
  *             .healthChecks(producerServiceHealthCheck.id())
  *             .project(current.project())
  *             .build());
  * 
- *         var pscIlbNetwork = new Network("pscIlbNetwork", NetworkArgs.builder()
+ *         var pscIlbNetwork = new Network("psc_ilb_network", NetworkArgs.builder()
  *             .name("psc-ilb-network")
  *             .autoCreateSubnetworks(false)
  *             .project(current.project())
  *             .build());
  * 
- *         var pscIlbProducerSubnetwork = new Subnetwork("pscIlbProducerSubnetwork", SubnetworkArgs.builder()
+ *         var pscIlbProducerSubnetwork = new Subnetwork("psc_ilb_producer_subnetwork", SubnetworkArgs.builder()
  *             .name("psc-ilb-producer-subnetwork")
  *             .region("us-central1")
  *             .network(pscIlbNetwork.id())
@@ -124,7 +124,7 @@ import javax.annotation.Nullable;
  *             .project(current.project())
  *             .build());
  * 
- *         var pscIlbTargetService = new ForwardingRule("pscIlbTargetService", ForwardingRuleArgs.builder()
+ *         var pscIlbTargetService = new ForwardingRule("psc_ilb_target_service", ForwardingRuleArgs.builder()
  *             .name("producer-forwarding-rule")
  *             .region("us-central1")
  *             .loadBalancingScheme("INTERNAL")
@@ -135,7 +135,7 @@ import javax.annotation.Nullable;
  *             .project(project.get("projectId"))
  *             .build());
  * 
- *         var pscIlbNat = new Subnetwork("pscIlbNat", SubnetworkArgs.builder()
+ *         var pscIlbNat = new Subnetwork("psc_ilb_nat", SubnetworkArgs.builder()
  *             .name("psc-ilb-nat")
  *             .region("us-central1")
  *             .network(pscIlbNetwork.id())
@@ -144,7 +144,7 @@ import javax.annotation.Nullable;
  *             .project(current.project())
  *             .build());
  * 
- *         var pscIlbServiceAttachment = new ServiceAttachment("pscIlbServiceAttachment", ServiceAttachmentArgs.builder()
+ *         var pscIlbServiceAttachment = new ServiceAttachment("psc_ilb_service_attachment", ServiceAttachmentArgs.builder()
  *             .name("my-psc-ilb")
  *             .region("us-central1")
  *             .description("A service attachment configured with Terraform")
@@ -155,7 +155,7 @@ import javax.annotation.Nullable;
  *             .project(current.project())
  *             .build());
  * 
- *         var apigeeOrg = new Organization("apigeeOrg", OrganizationArgs.builder()
+ *         var apigeeOrg = new Organization("apigee_org", OrganizationArgs.builder()
  *             .analyticsRegion("us-central1")
  *             .projectId(current.project())
  *             .authorizedNetwork(apigeeNetwork.id())
@@ -163,7 +163,7 @@ import javax.annotation.Nullable;
  *                 .dependsOn(apigeeVpcConnection)
  *                 .build());
  * 
- *         var apigeeEndpointAttachment = new EndpointAttachment("apigeeEndpointAttachment", EndpointAttachmentArgs.builder()
+ *         var apigeeEndpointAttachment = new EndpointAttachment("apigee_endpoint_attachment", EndpointAttachmentArgs.builder()
  *             .orgId(apigeeOrg.id())
  *             .endpointAttachmentId("tf-test_77884")
  *             .location("us-central1")

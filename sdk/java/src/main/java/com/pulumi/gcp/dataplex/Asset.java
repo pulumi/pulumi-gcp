@@ -60,20 +60,20 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var basicBucket = new Bucket("basicBucket", BucketArgs.builder()
+ *         var basicBucket = new Bucket("basic_bucket", BucketArgs.builder()
  *             .name("bucket")
  *             .location("us-west1")
  *             .uniformBucketLevelAccess(true)
  *             .project("my-project-name")
  *             .build());
  * 
- *         var basicLake = new Lake("basicLake", LakeArgs.builder()
+ *         var basicLake = new Lake("basic_lake", LakeArgs.builder()
  *             .name("lake")
  *             .location("us-west1")
  *             .project("my-project-name")
  *             .build());
  * 
- *         var basicZone = new Zone("basicZone", ZoneArgs.builder()
+ *         var basicZone = new Zone("basic_zone", ZoneArgs.builder()
  *             .name("zone")
  *             .location("us-west1")
  *             .lake(basicLake.name())

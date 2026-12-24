@@ -297,7 +297,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = LoggingFunctions.getLogView(GetLogViewArgs.builder()
+     *         final var default_ = LoggingFunctions.getLogView(GetLogViewArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .bucket("_Default")
@@ -342,7 +342,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = LoggingFunctions.getLogView(GetLogViewArgs.builder()
+     *         final var default_ = LoggingFunctions.getLogView(GetLogViewArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .bucket("_Default")
@@ -387,7 +387,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = LoggingFunctions.getLogView(GetLogViewArgs.builder()
+     *         final var default_ = LoggingFunctions.getLogView(GetLogViewArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .bucket("_Default")
@@ -432,7 +432,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = LoggingFunctions.getLogView(GetLogViewArgs.builder()
+     *         final var default_ = LoggingFunctions.getLogView(GetLogViewArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .bucket("_Default")
@@ -477,7 +477,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var default = LoggingFunctions.getLogView(GetLogViewArgs.builder()
+     *         final var default_ = LoggingFunctions.getLogView(GetLogViewArgs.builder()
      *             .parent("projects/my-project")
      *             .location("global")
      *             .bucket("_Default")
@@ -1445,7 +1445,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var project-sink = LoggingFunctions.getSink(GetSinkArgs.builder()
+     *         final var project_sink = LoggingFunctions.getSink(GetSinkArgs.builder()
      *             .id("projects/0123456789/sinks/my-sink-name")
      *             .build());
      * 
@@ -1490,7 +1490,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var project-sink = LoggingFunctions.getSink(GetSinkArgs.builder()
+     *         final var project_sink = LoggingFunctions.getSink(GetSinkArgs.builder()
      *             .id("projects/0123456789/sinks/my-sink-name")
      *             .build());
      * 
@@ -1535,7 +1535,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var project-sink = LoggingFunctions.getSink(GetSinkArgs.builder()
+     *         final var project_sink = LoggingFunctions.getSink(GetSinkArgs.builder()
      *             .id("projects/0123456789/sinks/my-sink-name")
      *             .build());
      * 
@@ -1580,7 +1580,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var project-sink = LoggingFunctions.getSink(GetSinkArgs.builder()
+     *         final var project_sink = LoggingFunctions.getSink(GetSinkArgs.builder()
      *             .id("projects/0123456789/sinks/my-sink-name")
      *             .build());
      * 
@@ -1625,7 +1625,7 @@ public final class LoggingFunctions {
      *     }
      * 
      *     public static void stack(Context ctx) {
-     *         final var project-sink = LoggingFunctions.getSink(GetSinkArgs.builder()
+     *         final var project_sink = LoggingFunctions.getSink(GetSinkArgs.builder()
      *             .id("projects/0123456789/sinks/my-sink-name")
      *             .build());
      * 

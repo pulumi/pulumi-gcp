@@ -164,12 +164,12 @@ import javax.annotation.Nullable;
  *     }
  * 
  *     public static void stack(Context ctx) {
- *         var myNetwork = new Network("myNetwork", NetworkArgs.builder()
+ *         var myNetwork = new Network("my_network", NetworkArgs.builder()
  *             .name("colab-test-default")
  *             .autoCreateSubnetworks(false)
  *             .build());
  * 
- *         var mySubnetwork = new Subnetwork("mySubnetwork", SubnetworkArgs.builder()
+ *         var mySubnetwork = new Subnetwork("my_subnetwork", SubnetworkArgs.builder()
  *             .name("colab-test-default")
  *             .network(myNetwork.id())
  *             .region("us-central1")
