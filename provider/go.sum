@@ -647,8 +647,8 @@ github.com/pulumi/providertest v0.9.0 h1:ssZJJHWA0vxPkWLs9umcgwvwqGMfWzz/Ev3FT7T
 github.com/pulumi/providertest v0.9.0/go.mod h1:jQptJqNGdkfopfc1l6P1uf/cWKw3pJ33wBk3Zml9VfY=
 github.com/pulumi/pulumi-cloud-sdk/go v1.20261224.0 h1:ApG2PGWOo15tLQbFAnxutOllAG3y+fufukQufaFg1h0=
 github.com/pulumi/pulumi-cloud-sdk/go v1.20261224.0/go.mod h1:aMwd3130zrFnJzpXi0X+Jd9DidPGT2I5zwGOhqqQ/GA=
-github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.2 h1:Yju82l5wXk4JtfcaE86vxkcSuVaWMoZoaWJoIu1JKnA=
-github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.2/go.mod h1:SpG1fTG01yGEKh5SCgkos/S4ZAVri2ugfSThbNvTTao=
+github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.3 h1:7eobjxzXBPYzxi61G8MM+jk92/QY+gsCjh7keiYT8Z4=
+github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.3/go.mod h1:mZsbKa0GNK0ZBjDDhTwMf2HXBgaXtElrBcy25l9vRxo=
 github.com/pulumi/pulumi-hcl v0.21.2 h1:pcPqasf49jYCcWIDqHD4EiHTb40S68Tj3uSoBbM5tmA=
 github.com/pulumi/pulumi-hcl v0.21.2/go.mod h1:jmt8F4ctw34vW025pAbhh1DmyT6u2cQ/+veJ1vHAsOE=
 github.com/pulumi/pulumi-java v1.42.0 h1:cIdL1ilcWqpX4b9qPFXh+J//2ZJaytlJd11yGy7KwAE=
