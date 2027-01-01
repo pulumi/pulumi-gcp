@@ -419,6 +419,12 @@ func credentialsFailure(err error) tfbridge.CheckFailureError {
 //go:embed errors/no_project.txt
 var noProjectErr string
 
+// configBoolValue is [tfbridge.ConfigBoolValue], but it also accepts the string "true":
+// Pulumi may mis-type boolean config values as strings.
+func configBoolValue(vars resource.PropertyMap, prop resource.PropertyKey, envs []string) bool {
+	return tfbridge.ConfigBoolValue(vars, prop, envs) || tfbridge.StringValue(vars, prop) == "true"
+}
+
 // gcpClientOpts is used to pass in options during testing.
 func preConfigureCallbackWithLogger(
 	credentialsValidationRun *atomic.Bool, gcpClientOpts []option.ClientOption,
@@ -436,15 +442,10 @@ func preConfigureCallbackWithLogger(
 			"CLOUDSDK_CORE_PROJECT",
 		})
 		if project == "" {
-			if !tfbridge.ConfigBoolValue(
+			if !configBoolValue(
 				vars, "disableGlobalProjectWarning",
 				[]string{"PULUMI_GCP_DISABLE_GLOBAL_PROJECT_WARNING"},
-			) && tfbridge.StringValue(
-				// Pulumi may mis-type the value of
-				// disableGlobalProjectWarning as a string, so we check
-				// for strings as well.
-				vars, "disableGlobalProjectWarning",
-			) != "true" {
+			) {
 				tfbridge.GetLogger(ctx).Warn(noProjectErr)
 			}
 			return nil
@@ -473,7 +474,7 @@ func preConfigureCallbackWithLogger(
 			}),
 		}
 
-		skipRegionValidation := tfbridge.ConfigBoolValue(
+		skipRegionValidation := configBoolValue(
 			vars, "skipRegionValidation", []string{"PULUMI_GCP_SKIP_REGION_VALIDATION"},
 		)
 

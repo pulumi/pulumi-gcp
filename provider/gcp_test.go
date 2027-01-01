@@ -4,6 +4,7 @@ package gcp
 import (
 	"context"
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"net/http/httptest"
 	"sync/atomic"
@@ -104,6 +105,49 @@ func TestPreConfigureCallbackNoErrWhenRegionCheckSkipped(t *testing.T) {
 
 	err := preConfigureCall(context.Background(), nil, nil, nil)
 	require.NoError(t, err)
+}
+
+// TestPreConfigureCallbackSkipRegionValidationConfig checks that skipRegionValidation is
+// respected when Pulumi string-encodes the bool value.
+func TestPreConfigureCallbackSkipRegionValidationConfig(t *testing.T) {
+	t.Parallel()
+
+	ts := httptest.NewServer(http.HandlerFunc(RegionListReturnHandler([]string{"region1"})))
+	t.Cleanup(ts.Close)
+
+	regionWarning := []string{fmt.Sprintf(wrongRegionErr, "region2", "myproject")}
+
+	tests := []struct {
+		name     string
+		value    resource.PropertyValue
+		expected []string
+	}{
+		{"bool true", resource.NewProperty(true), nil},
+		{"string true", resource.NewProperty("true"), nil},
+		{"bool false", resource.NewProperty(false), regionWarning},
+		{"string false", resource.NewProperty("false"), regionWarning},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			expectedLogs := &expectLogs{t, tt.expected}
+			defer expectedLogs.assertDone()
+
+			ctx := testutil.InitLogging(t, context.Background(), expectedLogs)
+			callback := preConfigureCallbackWithLogger(new(atomic.Bool), []option.ClientOption{
+				option.WithoutAuthentication(), option.WithEndpoint(ts.URL),
+			})
+
+			require.NoError(t, callback(ctx, nil, resource.PropertyMap{
+				"accessToken":          resource.NewProperty("fake-token"),
+				"project":              resource.NewProperty("myproject"),
+				"region":               resource.NewProperty("region2"),
+				"skipRegionValidation": tt.value,
+			}, nil))
+		})
+	}
 }
 
 func RegionListErrorHandler(message string, status int) func(http.ResponseWriter, *http.Request) {
